@@ -437,6 +437,137 @@
       visibility: hidden;
       pointer-events: none;
     }
+    .vocabulary-mode h1 { font-size: clamp(28px, 3vw, 38px); }
+    .vocabulary-mode .section-heading { flex-wrap: wrap; align-items: center; }
+    .vocabulary-mode .setting-row { white-space: nowrap; }
+    .sentence-list.vocabulary-list {
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+      gap: 10px;
+    }
+    .vocabulary-toolbar {
+      grid-column: 1 / -1;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 4px;
+    }
+    .vocabulary-search {
+      min-width: 0;
+      flex: 1;
+      height: 42px;
+      padding: 9px 12px;
+      border: 1px solid var(--line);
+      border-radius: 0;
+      outline: none;
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 13px;
+    }
+    .vocabulary-search:focus { border-color: var(--teal); }
+    .vocabulary-count { color: var(--muted); white-space: nowrap; font-size: 12px; }
+    .vocabulary-card {
+      display: grid;
+      grid-template-columns: 28px minmax(0, 1fr);
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+      min-height: 110px;
+      padding: 12px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      text-align: left;
+      cursor: pointer;
+    }
+    .vocabulary-card:hover,
+    .vocabulary-card:focus-visible {
+      outline: none;
+      border-color: var(--audio);
+      background: #fff9ef;
+    }
+    .vocabulary-card.selected { border-color: var(--teal); box-shadow: 3px 0 0 var(--teal) inset; }
+    .vocabulary-index { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+    .vocabulary-content { display: block; min-width: 0; }
+    .vocabulary-card .japanese { display: block; font-size: 22px; line-height: 1.9; }
+    .vocabulary-romaji { display: block; margin-top: 2px; color: var(--muted); font-size: 12px; }
+    .vocabulary-card .translation-preview { display: block; line-height: 1.5; }
+    .vocabulary-empty { grid-column: 1 / -1; margin: 0; }
+    main.kana-mode { padding: 20px 26px 24px; }
+    .kana-mode .topbar { margin-bottom: 14px; }
+    .kana-mode h1 { font-size: 32px; }
+    .kana-mode .section-heading {
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      margin-bottom: 10px;
+    }
+    .kana-mode .study-settings {
+      flex: 0 0 auto;
+      flex-wrap: wrap;
+    }
+    .kana-mode .setting-row {
+      flex: 0 0 auto;
+      white-space: nowrap;
+    }
+    .sentence-list.kana-list {
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+      align-items: start;
+      gap: 6px;
+    }
+    .kana-card {
+      grid-template-columns: minmax(0, 1fr);
+      min-height: 0;
+      gap: 0;
+      padding: 4px 8px;
+      cursor: default;
+    }
+    .kana-card .sentence-index { display: none; }
+    .kana-row-title {
+      margin-bottom: 2px;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 650;
+      line-height: 1.2;
+    }
+    .kana-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 4px;
+    }
+    .kana-cell {
+      display: flex;
+      min-width: 0;
+      flex-direction: column;
+      align-items: center;
+      gap: 0;
+      padding: 0 2px 2px;
+      border: 0;
+      border-bottom: 1px dotted #9a9e96;
+      background: transparent;
+      cursor: pointer;
+    }
+    .kana-cell:hover,
+    .kana-cell:focus-visible {
+      outline: 2px solid var(--teal);
+      outline-offset: 1px;
+      background: var(--teal-soft);
+    }
+    .kana-glyph {
+      font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+      font-size: 24px;
+      line-height: 1.5;
+    }
+    .kana-glyph rt { font-size: .55em; }
+    .kana-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0 4px;
+      line-height: 1.4;
+    }
+    .kana-romaji { color: var(--teal); font-size: 11px; font-weight: 650; }
+    .kana-mnemonic { color: var(--muted); font-size: 11px; }
+    .kana-spacer { min-width: 0; }
+    .sentence-list.translations-hidden .kana-mnemonic { visibility: hidden; }
     .empty-state {
       padding: 40px 20px;
       border: 1px solid var(--line);
@@ -716,6 +847,7 @@
       .media-band { display: block; }
       .lesson-intro { border-top: 1px solid var(--line); border-left: 0; }
       .section-heading { align-items: flex-start; flex-direction: column; }
+      .vocabulary-mode .section-heading { align-items: flex-start; }
       .study-settings { width: 100%; gap: 10px 16px; }
       .sentence-card {
         grid-template-columns: 34px minmax(0, 1fr);
@@ -724,6 +856,13 @@
       }
       .sentence-index { width: 30px; height: 30px; }
       .japanese { font-size: 18px; }
+      main.kana-mode { padding: 18px 16px 40px; }
+      .kana-mode h1 { font-size: 28px; }
+      .sentence-list.kana-list { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+      .kana-card { grid-template-columns: minmax(0, 1fr); gap: 0; padding: 6px 8px; }
+      .kana-grid { gap: 4px; }
+      .kana-glyph { font-size: 24px; }
+      .kana-romaji, .kana-mnemonic { font-size: 11px; }
       .detail-panel {
         left: 0;
         max-height: min(66dvh, 520px);
@@ -3230,6 +3369,87 @@
     lesson4WordAudioKeys.forEach(wordKey => {
       words[wordKey].audio = `${wordAudioBase}/${wordKey}.mp3`;
     });
+    const lesson4VocabularyData = [
+      ["heya", "部屋", "へや", "heya", "房间；屋子"],
+      ["niwa", "庭", "にわ", "niwa", "院子；庭院"],
+      ["ie", "家", "いえ", "ie", "家；住宅"],
+      ["ima", "居間", "いま", "ima", "起居室；客厅"],
+      ["reizouko", "冷蔵庫", "れいぞうこ", "reizōko", "冰箱"],
+      ["kabe", "壁", "かべ", "kabe", "墙壁"],
+      ["suicchi", "スイッチ", "すいっち", "suicchi", "开关"],
+      ["hondana", "本棚", "ほんだな", "hondana", "书架"],
+      ["beddo", "ベッド", "べっど", "beddo", "床"],
+      ["neko", "猫", "ねこ", "neko", "猫"],
+      ["inu", "犬", "いぬ", "inu", "狗"],
+      ["hako", "箱", "はこ", "hako", "盒子；箱子"],
+      ["megane", "眼鏡", "めがね", "megane", "眼镜"],
+      ["bideo", "ビデオ", "びでお", "bideo", "录像机；录像"],
+      ["sakkaabooru", "サッカーボール", "さっかーぼーる", "sakkā bōru", "足球"],
+      ["biiru", "ビール", "びーる", "bīru", "啤酒"],
+      ["uisukii", "ウイスキー", "ういすきー", "uisukī", "威士忌"],
+      ["kodomo", "子供", "こども", "kodomo", "孩子；小孩"],
+      ["kyoudai", "兄弟", "きょうだい", "kyōdai", "兄弟姐妹"],
+      ["ryoushin", "両親", "りょうしん", "ryōshin", "父母；双亲"],
+      ["imouto", "妹", "いもうと", "imōto", "妹妹"],
+      ["otoko", "男", "おとこ", "otoko", "男性；男人"],
+      ["otokonoko", "男の子", "おとこのこ", "otoko no ko", "男孩"],
+      ["onna", "女", "おんな", "onna", "女性；女人"],
+      ["seito", "生徒", "せいと", "seito", "学生"],
+      ["ue", "上", "うえ", "ue", "上面；上方"],
+      ["soto", "外", "そと", "soto", "外面；外部"],
+      ["naka", "中", "なか", "naka", "里面；内部；中间"],
+      ["shita", "下", "した", "shita", "下面；下方"],
+      ["mae", "前", "まえ", "mae", "前面；前方"],
+      ["ushiro", "後ろ", "うしろ", "ushiro", "后面；后方"],
+      ["chikaku", "近く", "ちかく", "chikaku", "附近；近旁"],
+      ["chikai", "近い", "ちかい", "chikai", "近；距离近"],
+      ["basho", "場所", "ばしょ", "basho", "地方；所在地"],
+      ["kyoushitsu", "教室", "きょうしつ", "kyōshitsu", "教室"],
+      ["kaigishitsu", "会議室", "かいぎしつ", "kaigishitsu", "会议室"],
+      ["toshoshitsu", "図書室", "としょしつ", "toshoshitsu", "图书室"],
+      ["kouen", "公園", "こうえん", "kōen", "公园"],
+      ["hanaya", "花屋", "はなや", "hanaya", "花店"],
+      ["baiten", "売店", "ばいてん", "baiten", "小卖部；售货亭"],
+      ["eki", "駅", "えき", "eki", "车站"],
+      ["chikatetsu", "地下鉄", "ちかてつ", "chikatetsu", "地铁"],
+      ["ki", "木", "き", "ki", "树；树木"],
+      ["hitorigurashi", "一人暮らし", "ひとりぐらし", "hitori gurashi", "独自生活；一个人生活"],
+      ["arimasu", "あります", "あります", "arimasu", "有；在（用于无生命事物）"],
+      ["imasu", "います", "います", "imasu", "有；在（用于人或动物）"],
+      ["eeto", "ええと", "ええと", "ēto", "嗯；啊（思考时的停顿语）"],
+      ["yokohama", "横浜", "よこはま", "Yokohama", "横滨（日本城市）"],
+      ["nagoya", "名古屋", "なごや", "Nagoya", "名古屋（日本城市）"],
+      ["oosaka", "大阪", "おおさか", "Ōsaka", "大阪（日本城市）"],
+      ["jr", "JR", "じぇーあーる", "Jē Āru", "日本铁路公司（Japan Railways）"]
+    ];
+    const lesson4VocabularyRuby = {
+      otokonoko: [{ text: "男", reading: "おとこ" }, { text: "の" }, { text: "子", reading: "こ" }],
+      ushiro: [{ text: "後", reading: "うし" }, { text: "ろ" }],
+      chikaku: [{ text: "近", reading: "ちか" }, { text: "く" }],
+      chikai: [{ text: "近", reading: "ちか" }, { text: "い" }],
+      hitorigurashi: [{ text: "一人", reading: "ひとり" }, { text: "暮", reading: "ぐ" }, { text: "らし" }]
+    };
+    const lesson4Vocabulary = lesson4VocabularyData.map(([slug, text, reading, romaji, meaning]) => {
+      const key = `l4_vocab_${slug}`;
+      const word = {
+        ...W(text, reading, romaji, meaning),
+        key,
+        audio: `${wordAudioBase}/l4-vocab-${slug}.mp3`,
+        rubyParts: lesson4VocabularyRuby[slug]
+      };
+      words[key] = word;
+      return word;
+    });
+    Object.entries(words).forEach(([key, word]) => {
+      if (!key.startsWith("l4_") || key.startsWith("l4_vocab_")) return;
+      const match = lesson4Vocabulary.find(candidate =>
+        (candidate.text === word.text || (candidate.text === "眼鏡" && word.text === "メガネ"))
+        && candidate.reading.replaceAll(" ", "") === word.reading.replaceAll(" ", "")
+      );
+      if (!match) return;
+      Object.assign(word, { audio: match.audio, meaning: match.meaning, romaji: match.romaji });
+      if (word.text === match.text && match.rubyParts) word.rubyParts = match.rubyParts;
+    });
     const lesson5WordAudioKeys = [
       "l5_ima",
       "l5_ji",
@@ -4074,7 +4294,7 @@ const renderParts = parts => parts.map(part => {
       S("l4-d2", "dialogues", "ええ、わたしの犬です。", "ええ、わたしの いぬです。", "Ē, watashi no inu desu.", "是的，是我的狗。", [p("l4_ee", "、"), p("watashi"), p("no"), p("l4_inu"), p("desu", "。")], { speaker: "乙" }),
 
       S("l4-e1", "story", "小野さん、会社はどこにありますか。", "おのさん、かいしゃは どこに ありますか。", "Ono-san, kaisha wa doko ni arimasu ka.", "小野，公司在哪里？", [p("l4_ono", "、"), p("l4_kaisha", "は"), p("l4_doko", "に"), p("l4_arimasu", "か。")], { speaker: "李" }),
-      S("l4-e2", "story", "ええと、ここです。", "ええと、ここです。", "Ēto, koko desu.", "嗯，在这里。", [t("ええと、"), p("l4_koko"), p("desu", "。")], { speaker: "小野" }),
+      S("l4-e2", "story", "ええと、ここです。", "ええと、ここです。", "Ēto, koko desu.", "嗯，在这里。", [p("l4_vocab_eeto", "、"), p("l4_koko"), p("desu", "。")], { speaker: "小野" }),
       S("l4-e3", "story", "近くに駅がありますか。", "ちかくに えきが ありますか。", "Chikaku ni eki ga arimasu ka.", "附近有车站吗？", [p("l4_chikaku", "に"), p("l4_eki", "が"), p("l4_arimasu", "か。")], { speaker: "李" }),
       S("l4-e4", "story", "ええ。JRと地下鉄の駅があります。", "ええ。じぇーあーると ちかてつの えきが あります。", "Ē. Jēāru to chikatetsu no eki ga arimasu.", "有，有JR车站和地铁站。", [p("l4_ee", "。"), p("l4_jr", "と"), p("l4_chikatetsu"), p("no"), p("l4_eki", "が"), p("l4_arimasu", "。")], { speaker: "小野" }),
       S("l4-e5", "story", "JRの駅はここです。", "じぇーあーるの えきは ここです。", "Jēāru no eki wa koko desu.", "JR车站在这里。", [p("l4_jr"), p("no"), p("l4_eki", "は"), p("l4_koko"), p("desu", "。")], { speaker: "小野" }),
@@ -4089,6 +4309,13 @@ const renderParts = parts => parts.map(part => {
       S("l4-e14", "story", "ご兄弟は？", "ごきょうだいは？", "Go-kyōdai wa?", "您的兄弟姐妹呢？", [t("ご"), p("l4_kyoudai", "は？")], { speaker: "李" }),
       S("l4-e15", "story", "大阪に妹がいます。", "おおさかに いもうとが います。", "Ōsaka ni imōto ga imasu.", "妹妹在大阪。", [p("l4_oosaka", "に"), p("l4_imouto", "が"), p("l4_imasu", "。")], { speaker: "小野" })
     ];
+
+    const lesson4VocabularyItems = lesson4Vocabulary.map(word => ({
+      ...word,
+      id: word.key,
+      group: "vocabulary",
+      vocabularyWord: word
+    }));
 
     const lesson5Sentences = [
       S("l5-p1", "patterns", "今4時です。", "いま よじです。", "Ima yo-ji desu.", "现在四点。", [p("l5_ima"), t("4"), p("l5_ji"), p("desu", "。")]),
@@ -4211,6 +4438,84 @@ const renderParts = parts => parts.map(part => {
       )
     ];
 
+    const kanaRows = [
+      { id: "a", label: "あ行", cells: [
+        ["あ", "ア", "a", "阿"], ["い", "イ", "i", "依"],
+        ["う", "ウ", "u", "呜"], ["え", "エ", "e", "欸"], ["お", "オ", "o", "哦"]
+      ] },
+      { id: "ka", label: "か行", cells: [
+        ["か", "カ", "ka", "卡"], ["き", "キ", "ki", "ki"],
+        ["く", "ク", "ku", "哭"], ["け", "ケ", "ke", "克"], ["こ", "コ", "ko", "扣"]
+      ] },
+      { id: "sa", label: "さ行", cells: [
+        ["さ", "サ", "sa", "撒"], ["し", "シ", "shi", "西"],
+        ["す", "ス", "su", "嘶"], ["せ", "セ", "se", "塞"], ["そ", "ソ", "so", "嗖"]
+      ] },
+      { id: "ta", label: "た行", cells: [
+        ["た", "タ", "ta", "他"], ["ち", "チ", "chi", "七"],
+        ["つ", "ツ", "tsu", "次"], ["て", "テ", "te", "忒"], ["と", "ト", "to", "偷"]
+      ] },
+      { id: "na", label: "な行", cells: [
+        ["な", "ナ", "na", "呐"], ["に", "ニ", "ni", "妮"],
+        ["ぬ", "ヌ", "nu", "奴"], ["ね", "ネ", "ne", "内"], ["の", "ノ", "no", "no"]
+      ] },
+      { id: "ha", label: "は行", cells: [
+        ["は", "ハ", "ha", "哈"], ["ひ", "ヒ", "hi", "hi"],
+        ["ふ", "フ", "fu", "夫"], ["へ", "ヘ", "he", "嘿"], ["ほ", "ホ", "ho", "呼"]
+      ] },
+      { id: "ma", label: "ま行", cells: [
+        ["ま", "マ", "ma", "妈"], ["み", "ミ", "mi", "咪"],
+        ["む", "ム", "mu", "姆"], ["め", "メ", "me", "妹"], ["も", "モ", "mo", "摸"]
+      ] },
+      { id: "ya", label: "や行", cells: [
+        ["や", "ヤ", "ya", "鸭"], null, ["ゆ", "ユ", "yu", "鱼"], null, ["よ", "ヨ", "yo", "油"]
+      ] },
+      { id: "ra", label: "ら行", cells: [
+        ["ら", "ラ", "ra", "拉"], ["り", "リ", "ri", "哩"],
+        ["る", "ル", "ru", "撸"], ["れ", "レ", "re", "啦"], ["ろ", "ロ", "ro", "咯"]
+      ] },
+      { id: "wa", label: "わ行", cells: [
+        ["わ", "ワ", "wa", "哇"], null, null, null, ["を", "ヲ", "wo / o", "哦"]
+      ] },
+      { id: "n", label: "拨音 · 补充", cells: [
+        ["ん", "ン", "n", null], null, null, null, null
+      ] }
+    ];
+    const kanaReadingNotes = {
+      "う": "「う」发音时嘴唇不要像中文“呜”那样明显圆起。",
+      "し": "「し」读 shi，不读 si；中文“西”只用于辅助记忆。",
+      "ち": "「ち」读 chi，不读 ti；中文“七”只用于辅助记忆。",
+      "つ": "「つ」读 tsu，以 ts 起音，不能直接读成中文“次”。",
+      "は": "单独读 ha；用作提示主题的助词时读 wa。",
+      "ふ": "「ふ」读 fu，双唇轻轻吹气，发音介于中文 f 与 h 之间。",
+      "へ": "单独读 he；用作表示移动方向的助词时读 e。",
+      "れ": "「れ」读 re；图一用“啦”作记忆提示，实际发音不读 la。",
+      "を": "罗马音通常写 wo，现代日语作宾语助词时通常读 o。",
+      "ん": "「ん」是独立占一拍的拨音，不能在后面补一个元音；片假名写作「ン」。"
+    };
+    const kanaSentences = kanaRows.map(row => {
+      const entries = row.cells.filter(Boolean);
+      const parts = row.cells.map(cell => {
+        if (!cell) return { kanaSpacer: true };
+        const [hiragana, katakana, romaji, mnemonic] = cell;
+        const key = `kana_${hiragana}`;
+        const kind = hiragana === "ん" ? "拨音" : "五十音清音";
+        const word = {
+          ...W(katakana, hiragana, romaji,
+            `平假名：${hiragana}；片假名：${katakana}。${mnemonic ? `图一谐音提示：${mnemonic}。` : "图一未列出的拨音，已补齐。"}`,
+            `${kanaReadingNotes[hiragana] || `${kind}，读作 ${romaji}。`}${mnemonic ? "谐音仅用于记形，发音以日语读音为准。" : ""}`),
+          key, mnemonic, kana: true
+        };
+        words[key] = word;
+        return { word, suffix: "" };
+      });
+      return S(`kana-${row.id}`, "kana",
+        entries.map(cell => cell[1]).join("、"),
+        entries.map(cell => `(${cell[0]})`).join(" "),
+        entries.map(cell => cell[2]).join(" · "),
+        `${row.label} · 平假名与片假名对照`, parts,
+        { audio: null, kanaRow: true, rowLabel: row.label });
+    });
 
     const lesson7Sentences = [
       S("l07-p1", "patterns", "李さんは毎日コーヒーを飲みます。", "りさん は まいにち こーひー を のみます。", "risan ha mainichi koohii wo nomimasu", "李先生每天都喝咖啡。", [p("n_a4bce746d3f1"), p("n_a87527b8a149"), p("l7_mainichi"), p("l7_koohii"), p("n_429f31dc9886"), p("l7_nomimasu", "。")]),
@@ -4906,11 +5211,13 @@ const renderParts = parts => parts.map(part => {
         title: "部屋に机と椅子があります",
         titleHtml: "<ruby><rb>部屋</rb><rt>へや</rt></ruby>に<ruby><rb>机</rb><rt>つくえ</rt></ruby>と<ruby><rb>椅子</rb><rt>いす</rt></ruby>があります",
         eyebrow: "第 4 课 · 存在句与方位",
-        sentences: lesson4Sentences,
+        sentences: [...lesson4Sentences, ...lesson4VocabularyItems],
+        groupOrder: ["story", "dialogues", "patterns", "vocabulary"],
         groups: {
           patterns: { label: "核心句型", desc: "区分「あります」与「います」，描述物品、人物和动物的位置。" },
           dialogues: { label: "基础会话", desc: "练习询问箱内物品、房间里的人和住宅位置。" },
-          story: { label: "应用课文", desc: "会社の場所：说明车站、住宅和家人的所在地。" }
+          story: { label: "应用课文", desc: "会社の場所：说明车站、住宅和家人的所在地。" },
+          vocabulary: { label: "单词", title: "第4课单词", titleHtml: "第4课单词", desc: "51 个词 · 点击词卡听发音，查看读音与释义。" }
         }
       },
       lesson5: {
@@ -4941,15 +5248,21 @@ const renderParts = parts => parts.map(part => {
       },
       numbers: {
         number: "1-10",
-        label: "数字 1-10",
+        label: "数字与五十音",
         title: "一から億まで",
         titleHtml: "<ruby><rb>一</rb><rt>いち</rt></ruby>から<ruby><rb>億</rb><rt>おく</rt></ruby>まで",
-        eyebrow: "数字扩展 · 1 到 1 亿",
-        sentences: numberSentences,
+        eyebrow: "基础扩展 · 数字、星期与五十音",
+        sentences: [...numberSentences, ...kanaSentences],
         defaultGroup: "story",
-        groupOrder: ["story"],
+        groupOrder: ["story", "kana"],
         groups: {
-          story: { label: "数字读音", desc: "数字与星期连续读音合并展示；红色内容是需要重点记忆的音变。" }
+          story: { label: "数字读音", desc: "数字与星期连续读音合并展示；红色内容是需要重点记忆的音变。" },
+          kana: {
+            label: "五十音速记",
+            title: "五十音を覚えよう",
+            titleHtml: "<ruby><rb>五十音</rb><rt>ごじゅうおん</rt></ruby>を<ruby><rb>覚</rb><rt>おぼ</rt></ruby>えよう",
+            desc: ""
+          }
         }
       },
       lesson7: {
@@ -5199,6 +5512,7 @@ const renderParts = parts => parts.map(part => {
         ? requestedGroup
         : (lessons[initialLessonKey].defaultGroup || "story"),
       rate: 1,
+      vocabularyQuery: "",
       showTranslation: typeof window.__initialTranslation === "boolean"
         ? window.__initialTranslation
         : pageParams.get("translation") !== "hide",
@@ -5383,9 +5697,18 @@ const renderParts = parts => parts.map(part => {
     function renderSentences() {
       const groups = activeGroups();
       const meta = groups[state.group];
+      const lesson = activeLesson();
+      const isKana = state.lesson === "numbers" && state.group === "kana";
+      document.querySelector("main").classList.toggle("kana-mode", isKana);
+      document.querySelector("main").classList.toggle("vocabulary-mode", state.group === "vocabulary");
+      list.classList.toggle("kana-list", isKana);
+      list.classList.toggle("vocabulary-list", state.group === "vocabulary");
+      document.title = `${lesson.label} · ${meta.title || lesson.title}`;
+      document.getElementById("lessonTitle").innerHTML = meta.titleHtml || lesson.titleHtml;
       list.classList.toggle("translations-hidden", !state.showTranslation);
       document.getElementById("sectionTitle").textContent = meta.label;
       document.getElementById("sectionDesc").textContent = meta.desc;
+      document.getElementById("sectionDesc").hidden = !meta.desc;
       const data = sectionSentences();
       list.innerHTML = "";
 
@@ -5395,29 +5718,42 @@ const renderParts = parts => parts.map(part => {
       }
 
       data.forEach(sentence => preloadAudio(sentence.audio));
+      if (state.group === "vocabulary") {
+        renderVocabulary(data);
+        return;
+      }
       data.forEach((sentence, index) => {
         const card = document.createElement("article");
-        card.className = `sentence-card${state.selectedId === sentence.id ? " selected" : ""}${sentence.emphasis ? " number-emphasis" : ""}`;
+        card.className = `sentence-card${state.selectedId === sentence.id ? " selected" : ""}${sentence.emphasis ? " number-emphasis" : ""}${sentence.kanaRow ? " kana-card" : ""}`;
         card.tabIndex = 0;
         card.dataset.id = sentence.id;
 
-        const content = renderParts(sentence.parts);
+        const content = sentence.kanaRow
+          ? `<div class="kana-row-title">${sentence.rowLabel}</div><div class="kana-grid">${sentence.parts.map(part => {
+              if (part.kanaSpacer) return '<span class="kana-spacer" aria-hidden="true"></span>';
+              const word = part.word;
+              const encodedWord = encodeURIComponent(JSON.stringify(word)).replace(/'/g, "%27");
+              return `<button class="word kana-cell" data-word='${encodedWord}' aria-label="平假名 ${word.reading}，片假名 ${word.text}，罗马音 ${word.romaji}" title="查看读音与谐音提示"><span class="kana-glyph">${renderWordText(word)}</span><span class="kana-meta"><span class="kana-romaji">${word.romaji}</span><span class="kana-mnemonic">${word.mnemonic ? `[${word.mnemonic}]` : "拨音"}</span></span></button>`;
+            }).join("")}</div>`
+          : renderParts(sentence.parts);
 
         card.innerHTML = `
           <button class="sentence-index" aria-label="查看第 ${String(index + 1).padStart(2, "0")} 句详情" title="查看详情">${String(index + 1).padStart(2, "0")}</button>
           <div>
             ${sentence.speaker ? `<div class="speaker">${renderSpeaker(sentence.speaker)}</div>` : ""}
-            <div class="japanese">${content}</div>
-            <div class="translation-preview">${sentence.meaning}</div>
+            <div class="${sentence.kanaRow ? "kana-content" : "japanese"}">${content}</div>
+            ${sentence.kanaRow ? "" : `<div class="translation-preview">${sentence.meaning}</div>`}
           </div>`;
 
         card.addEventListener("click", event => {
           if (event.target.closest(".word") || event.target.closest(".sentence-index")) return;
+          if (sentence.kanaRow) { showSentence(sentence); return; }
           speak(sentence.text, sentence.audio);
         });
         card.addEventListener("keydown", event => {
           if ((event.key === "Enter" || event.key === " ") && event.target === card) {
             event.preventDefault();
+            if (sentence.kanaRow) { showSentence(sentence); return; }
             speak(sentence.text, sentence.audio);
           }
         });
@@ -5437,6 +5773,67 @@ const renderParts = parts => parts.map(part => {
         });
         list.appendChild(card);
       });
+    }
+
+    function renderVocabulary(data) {
+      const toolbar = document.createElement("div");
+      toolbar.className = "vocabulary-toolbar";
+      const search = document.createElement("input");
+      search.className = "vocabulary-search";
+      search.type = "search";
+      search.placeholder = "搜索日语、假名、罗马音或中文";
+      search.setAttribute("aria-label", "搜索第4课单词");
+      search.value = state.vocabularyQuery;
+      const count = document.createElement("span");
+      count.className = "vocabulary-count";
+      count.setAttribute("aria-live", "polite");
+      toolbar.append(search, count);
+      list.appendChild(toolbar);
+
+      const cards = data.map((item, index) => {
+        const word = item.vocabularyWord;
+        const card = document.createElement("button");
+        card.type = "button";
+        card.className = `vocabulary-card${state.selectedId === item.id ? " selected" : ""}`;
+        card.dataset.id = item.id;
+        card.title = "点击发音";
+        card.setAttribute("aria-label", `${index + 1} ${word.text}，点击发音`);
+        card.innerHTML = `
+          <span class="vocabulary-index">${String(index + 1).padStart(2, "0")}</span>
+          <span class="vocabulary-content">
+            <span class="japanese"><span class="word has-audio">${renderWordText(word)}</span></span>
+            <span class="vocabulary-romaji">${word.romaji}</span>
+            <span class="translation-preview">${word.meaning}</span>
+          </span>`;
+        card.addEventListener("click", () => {
+          showWord(word, item.id);
+          list.querySelector(`[data-id="${item.id}"]`)?.focus({ preventScroll: true });
+          speak(word.text, word.audio);
+        });
+        list.appendChild(card);
+        return card;
+      });
+      const empty = document.createElement("p");
+      empty.className = "empty-state vocabulary-empty";
+      empty.textContent = "没有找到匹配单词";
+      list.appendChild(empty);
+      const normalize = value => value.normalize("NFKC").toLocaleLowerCase();
+      const filter = () => {
+        const query = normalize(state.vocabularyQuery.trim());
+        let visible = 0;
+        cards.forEach((card, index) => {
+          const word = data[index].vocabularyWord;
+          card.hidden = !normalize([word.text, word.reading, word.romaji, word.meaning].join(" ")).includes(query);
+          if (!card.hidden) visible += 1;
+        });
+        count.textContent = `${visible} / ${data.length} 词`;
+        empty.hidden = visible > 0;
+      };
+      search.addEventListener("input", () => {
+        state.vocabularyQuery = search.value;
+        filter();
+      });
+      filter();
     }
 
     const sentenceInsightRules = [
@@ -5498,6 +5895,18 @@ const renderParts = parts => parts.map(part => {
     ];
 
     function buildSentenceInsights(sentence) {
+      if (sentence.kanaRow) {
+        const rowWords = sentence.parts.map(part => part.word).filter(Boolean);
+        return {
+          structure: `${sentence.rowLabel}：${rowWords.map(word => `${word.reading}／${word.text}`).join(" · ")}`,
+          grammar: [
+            "平假名与片假名表示相同的音。按同一行从左到右记忆，并核对罗马音。",
+            ...rowWords.filter(word => kanaReadingNotes[word.reading]).map(word => kanaReadingNotes[word.reading]),
+            "方括号内保留图一的谐音提示，仅辅助记忆；它不是这些假名的中文词义。"
+          ],
+          collocations: []
+        };
+      }
       const matches = sentenceInsightRules.filter(([pattern]) => pattern.test(sentence.text));
       let structure = matches[0]?.[1];
       if (!structure) {
@@ -5539,7 +5948,7 @@ const renderParts = parts => parts.map(part => {
       detailContent.hidden = false;
       document.getElementById("detailType").textContent = type;
       document.getElementById("detailJp").innerHTML = data.parts
-        ? data.parts.map(part => part.text || `${renderWordText(part.word)}${part.suffix || ""}`).join("")
+        ? data.parts.filter(part => !part.kanaSpacer).map(part => part.text || `${renderWordText(part.word)}${part.suffix || ""}`).join(data.kanaRow ? "、" : "")
         : renderWordText(data);
       document.getElementById("detailReading").textContent = data.reading;
       document.getElementById("detailRomaji").textContent = data.romaji;
@@ -5549,7 +5958,7 @@ const renderParts = parts => parts.map(part => {
       note.textContent = data.note || "";
       const speakButton = document.getElementById("speakDetail");
       const isSentence = type === "整句";
-      detailLabel.textContent = isSentence ? "句子学习解析" : "读音与释义";
+      detailLabel.textContent = data.kana || data.kanaRow ? "假名读音与记忆提示" : isSentence ? "句子学习解析" : "读音与释义";
       meaningBlock.hidden = isSentence;
       sentenceStudy.hidden = !isSentence;
       if (isSentence) {
@@ -5559,8 +5968,8 @@ const renderParts = parts => parts.map(part => {
         renderStudyList(sentenceCollocations, insights.collocations);
         sentenceCollocationSection.hidden = !insights.collocations.length;
       }
-      speakButton.hidden = !isSentence;
-      speakButton.onclick = isSentence ? () => speak(data.text, data.audio) : null;
+      speakButton.hidden = !isSentence || !data.audio;
+      speakButton.onclick = isSentence && data.audio ? () => speak(data.text, data.audio) : null;
       activeWordNoteKey = isSentence ? null : `${state.lesson}:${data.key || `${data.text}:${data.reading}`}`;
       wordNoteEditor.hidden = isSentence;
       wordNoteInput.value = activeWordNoteKey ? wordNotes[activeWordNoteKey] || "" : "";
@@ -5575,10 +5984,10 @@ const renderParts = parts => parts.map(part => {
       openDetail(sentence, "整句");
     }
 
-    function showWord(word) {
-      state.selectedId = null;
+    function showWord(word, selectedId = null) {
+      state.selectedId = selectedId;
       renderSentences();
-      openDetail(word, "单词 / 表达");
+      openDetail(word, word.kana ? "平假名 / 片假名" : "单词 / 表达");
     }
 
     const audioCache = new Map();
