@@ -55,14 +55,14 @@
     }
     .lesson-list {
       display: grid;
-      grid-template-columns: repeat(auto-fill, 44px);
+      grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 7px;
-      padding-right: 34px;
     }
     .lesson-button {
       display: grid;
       place-items: center;
-      width: 44px;
+      width: 100%;
+      min-width: 0;
       height: 44px;
       padding: 0;
       border: 1px solid #39413c;
@@ -79,62 +79,10 @@
       background: #313732;
       color: #fff;
     }
-    .lesson-button.more-lessons {
-      font-size: 20px;
-      line-height: 1;
-    }
-    .sidebar-primary[hidden],
-    .sidebar-all[hidden] { display: none; }
-    .sidebar.show-all-lessons .pin-window-button { display: none; }
-    .sidebar-all-header {
-      position: sticky;
-      top: -28px;
-      z-index: 2;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      margin: -8px 0 18px;
-      padding: 8px 0 10px;
-      background: var(--black);
-    }
-    .lesson-picker-title {
-      margin: 0;
+    .sidebar-title {
+      margin: 0 34px 16px 0;
       color: #fff;
       font-size: 16px;
-    }
-    .lesson-picker-close {
-      width: 34px;
-      height: 34px;
-      padding: 0;
-      border: 1px solid #39413c;
-      background: transparent;
-      color: #dfe4e0;
-      cursor: pointer;
-      font-size: 22px;
-      line-height: 1;
-    }
-    .lesson-picker-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(40px, 1fr));
-      gap: 7px;
-    }
-    .picker-lesson-button {
-      min-width: 0;
-      min-height: 44px;
-      padding: 6px 3px;
-      border: 1px solid #39413c;
-      background: transparent;
-      color: #dfe4e0;
-      cursor: pointer;
-      font-size: 13px;
-      font-weight: 750;
-    }
-    .picker-lesson-button:hover { background: #2b312d; }
-    .picker-lesson-button.active {
-      border-color: var(--mustard);
-      background: #313732;
-      color: #fff;
     }
     .nav-label {
       margin: 24px 8px 10px;
@@ -817,17 +765,9 @@
       }
       .nav-label { display: none; }
       .lesson-list {
-        display: grid;
-        grid-template-columns: repeat(auto-fill, 44px);
-        gap: 7px;
-        margin-bottom: 8px;
+        grid-template-columns: repeat(auto-fill, minmax(44px, 1fr));
+        margin-bottom: 16px;
       }
-      .lesson-button {
-        width: 44px;
-        height: 44px;
-      }
-      .sidebar-all { max-height: 78vh; overflow-y: auto; }
-      .sidebar-all-header { top: -16px; margin-top: -4px; }
       .nav-list {
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -938,19 +878,10 @@
   <div class="app-shell">
     <aside class="sidebar">
       <button class="pin-window-button" id="pinWindow" type="button" title="打开置顶窗口" aria-label="打开置顶窗口">↗</button>
-      <div class="sidebar-primary" id="sidebarPrimary">
-        <div class="nav-label">选择课程</div>
-        <nav class="lesson-list" id="lessonList" aria-label="课程选择"></nav>
-        <div class="nav-label">课程内容</div>
-        <nav class="nav-list" id="navList" aria-label="课程章节"></nav>
-      </div>
-      <div class="sidebar-all" id="sidebarAll" hidden>
-        <div class="sidebar-all-header">
-          <h2 class="lesson-picker-title">全部课程</h2>
-          <button class="lesson-picker-close" id="lessonPickerClose" type="button" aria-label="返回课程导航">×</button>
-        </div>
-        <nav class="lesson-picker-grid" id="lessonPickerList" aria-label="全部课程"></nav>
-      </div>
+      <h2 class="sidebar-title">全部课程</h2>
+      <nav class="lesson-list" id="lessonList" aria-label="全部课程"></nav>
+      <div class="nav-label">课程内容</div>
+      <nav class="nav-list" id="navList" aria-label="课程章节"></nav>
     </aside>
 
     <main>
@@ -5522,12 +5453,7 @@ const renderParts = parts => parts.map(part => {
       selectedId: null
     };
 
-    const sidebar = document.querySelector(".sidebar");
-    const sidebarPrimary = document.getElementById("sidebarPrimary");
-    const sidebarAll = document.getElementById("sidebarAll");
     const lessonList = document.getElementById("lessonList");
-    const lessonPickerList = document.getElementById("lessonPickerList");
-    const lessonPickerClose = document.getElementById("lessonPickerClose");
     const navList = document.getElementById("navList");
     const list = document.getElementById("sentenceList");
     const detailPanel = document.getElementById("detailPanel");
@@ -5582,67 +5508,19 @@ const renderParts = parts => parts.map(part => {
       Object.entries(lessons)
         .sort(([keyA], [keyB]) => lessonRank(keyA) - lessonRank(keyB));
 
-    function closeLessonPicker(restoreFocus = true) {
-      sidebarAll.hidden = true;
-      sidebarPrimary.hidden = false;
-      sidebar.classList.remove("show-all-lessons");
-      const moreButton = lessonList.querySelector(".more-lessons");
-      if (moreButton) {
-        moreButton.setAttribute("aria-expanded", "false");
-        if (restoreFocus) moreButton.focus();
-      }
-    }
-
-    function openLessonPicker() {
-      const moreButton = lessonList.querySelector(".more-lessons");
-      if (moreButton) moreButton.setAttribute("aria-expanded", "true");
-      sidebarPrimary.hidden = true;
-      sidebarAll.hidden = false;
-      sidebar.classList.add("show-all-lessons");
-      const activeButton = lessonPickerList.querySelector(".active");
-      (activeButton || lessonPickerClose).focus();
-    }
-
-    function buildLessonPicker(entries) {
-      lessonPickerList.innerHTML = "";
-      entries.forEach(([key, lesson]) => {
-        const button = document.createElement("button");
-        button.className = `picker-lesson-button${state.lesson === key ? " active" : ""}`;
-        button.type = "button";
-        button.textContent = lesson.number;
-        button.title = `${lesson.label} · ${lesson.title}`;
-        button.setAttribute("aria-label", `${lesson.label} · ${lesson.title}`);
-        button.addEventListener("click", () => switchLesson(key));
-        lessonPickerList.appendChild(button);
-      });
-    }
-
     function buildLessonList() {
       lessonList.innerHTML = "";
-      const entries = sortedLessons();
-      const primaryEntries = entries.slice(0, 5);
-      const secondaryEntries = entries.slice(5);
-      primaryEntries.forEach(([key, lesson]) => {
+      sortedLessons().forEach(([key, lesson]) => {
         const button = document.createElement("button");
         button.className = `lesson-button${state.lesson === key ? " active" : ""}`;
         button.type = "button";
         button.textContent = lesson.number;
         button.title = `${lesson.label} · ${lesson.title}`;
         button.setAttribute("aria-label", `${lesson.label} · ${lesson.title}`);
+        button.setAttribute("aria-current", state.lesson === key ? "page" : "false");
         button.addEventListener("click", () => switchLesson(key));
         lessonList.appendChild(button);
       });
-      const moreButton = document.createElement("button");
-      const secondaryActive = secondaryEntries.some(([key]) => key === state.lesson);
-      moreButton.className = `lesson-button more-lessons${secondaryActive ? " active" : ""}`;
-      moreButton.type = "button";
-      moreButton.textContent = "…";
-      moreButton.title = "查看全部课程";
-      moreButton.setAttribute("aria-label", "查看全部课程");
-      moreButton.setAttribute("aria-expanded", "false");
-      moreButton.addEventListener("click", openLessonPicker);
-      lessonList.appendChild(moreButton);
-      buildLessonPicker(entries);
     }
 
     function switchLesson(key) {
@@ -5657,8 +5535,6 @@ const renderParts = parts => parts.map(part => {
       buildNav();
       renderSentences();
     }
-
-    lessonPickerClose.addEventListener("click", () => closeLessonPicker());
 
     function applyLessonMeta() {
       const lesson = activeLesson();
@@ -5676,6 +5552,8 @@ const renderParts = parts => parts.map(part => {
         const count = sentences.filter(s => s.group === key).length;
         const button = document.createElement("button");
         button.className = `nav-button${state.group === key ? " active" : ""}`;
+        button.type = "button";
+        button.setAttribute("aria-current", state.group === key ? "true" : "false");
         button.innerHTML = `<span>${groups[key].label}</span><span class="nav-count">${count}</span>`;
         button.addEventListener("click", () => {
           stopPlayback();
