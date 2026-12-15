@@ -5647,10 +5647,7 @@ const renderParts = parts => parts.map(part => {
 
     function switchLesson(key) {
       if (!lessons[key] || state.lesson === key) return;
-      if (currentAudio) {
-        currentAudio.pause();
-        currentAudio.currentTime = 0;
-      }
+      stopPlayback();
       state.lesson = key;
       state.group = lessons[key].defaultGroup || "story";
       state.selectedId = null;
@@ -5681,7 +5678,10 @@ const renderParts = parts => parts.map(part => {
         button.className = `nav-button${state.group === key ? " active" : ""}`;
         button.innerHTML = `<span>${groups[key].label}</span><span class="nav-count">${count}</span>`;
         button.addEventListener("click", () => {
+          stopPlayback();
           state.group = key;
+          state.selectedId = null;
+          closeDetailPanel();
           buildNav();
           renderSentences();
         });
@@ -5990,13 +5990,32 @@ const renderParts = parts => parts.map(part => {
       openDetail(word, word.kana ? "平假名 / 片假名" : "单词 / 表达");
     }
 
-    const audioCache = new Map();
+    const audioCache = new Set();
+    const audioPreloadQueue = [];
+    let audioPreloadsRunning = 0;
+    const runAudioPreloads = () => {
+      while (audioPreloadsRunning < 2 && audioPreloadQueue.length) {
+        const { key, url } = audioPreloadQueue.shift();
+        audioPreloadsRunning += 1;
+        fetch(url, { cache: "force-cache" })
+          .then(response => {
+            if (!response.ok) throw new Error("Audio preload failed");
+            return response.arrayBuffer();
+          })
+          .catch(() => audioCache.delete(key))
+          .finally(() => {
+            audioPreloadsRunning -= 1;
+            runAudioPreloads();
+          });
+      }
+    };
     const preloadAudio = audioSrc => {
       if (!audioSrc || audioCache.has(audioSrc)) return;
-      const audio = new Audio(audioSrc);
-      audio.preload = "auto";
-      audio.load();
-      audioCache.set(audioSrc, audio);
+      const url = new URL(audioSrc, document.baseURI);
+      if (url.protocol !== "http:" && url.protocol !== "https:") return;
+      audioCache.add(audioSrc);
+      audioPreloadQueue.push({ key: audioSrc, url: url.href });
+      runAudioPreloads();
     };
     window.addEventListener("load", () => {
       const boundWordAudio = [...new Set(
@@ -6007,15 +6026,25 @@ const renderParts = parts => parts.map(part => {
       });
     }, { once: true });
 
+    // Reuse one media element so long study sessions cannot exhaust browser players.
+    const playbackAudio = new Audio();
+    playbackAudio.preload = "auto";
     let currentAudio = null;
     let playbackRun = 0;
+    function stopPlayback() {
+      playbackRun += 1;
+      playbackAudio.onended = null;
+      playbackAudio.onerror = null;
+      playbackAudio.pause();
+      if (playbackAudio.readyState > 0) playbackAudio.currentTime = 0;
+      currentAudio = null;
+    }
     function speak(_text, audioSrc) {
-      const run = ++playbackRun;
-      if (currentAudio) {
-        currentAudio.pause();
-        currentAudio.currentTime = 0;
-      }
+      stopPlayback();
       if (!audioSrc) return;
+      const run = playbackRun;
+      const audio = playbackAudio;
+      currentAudio = audio;
       const repeatCount = state.brainwashMode ? 5 : 1;
       let playCount = 0;
       const alternateAudioSrc = audioSrc.startsWith("./assets/")
@@ -6023,33 +6052,36 @@ const renderParts = parts => parts.map(part => {
         : audioSrc.replace("./audio/", "./assets/audio/");
       const audioSources = [...new Set([audioSrc, alternateAudioSrc])];
       let sourceIndex = 0;
-      const cachedAudio = audioCache.get(audioSrc);
-      currentAudio = cachedAudio && cachedAudio.readyState > 0
-        ? cachedAudio
-        : new Audio(audioSources[sourceIndex]);
-      audioCache.set(audioSrc, currentAudio);
-      currentAudio.preload = "auto";
-      if (currentAudio.readyState === 0) currentAudio.load();
-      currentAudio.playbackRate = state.rate;
-      currentAudio.preservesPitch = true;
-      currentAudio.addEventListener("error", () => {
-        if (run !== playbackRun || sourceIndex >= audioSources.length - 1) return;
+      const playOnce = () => {
+        if (run !== playbackRun || currentAudio !== audio) return;
+        const expectedSource = new URL(audioSources[sourceIndex], document.baseURI).href;
+        if (audio.src !== expectedSource) {
+          audio.src = expectedSource;
+          audio.load();
+        } else if (audio.readyState > 0) {
+          audio.currentTime = 0;
+        }
+        audio.playbackRate = state.rate;
+        audio.preservesPitch = true;
+        playCount += 1;
+        // Keep play() in the click handler's user gesture for Safari.
+        audio.play().catch(error => {
+          if (run !== playbackRun || audio.src !== expectedSource || error.name === "AbortError") return;
+          console.warn("音频播放失败", error);
+        });
+      };
+      audio.onerror = () => {
+        if (run !== playbackRun || currentAudio !== audio || !audio.error) return;
+        if (sourceIndex >= audioSources.length - 1) return;
         sourceIndex += 1;
-        currentAudio.src = audioSources[sourceIndex];
         playCount = 0;
         playOnce();
-      });
-      const playOnce = () => {
-        if (run !== playbackRun || !currentAudio) return;
-        currentAudio.currentTime = 0;
-        playCount += 1;
-        currentAudio.play().catch(() => {});
       };
-      currentAudio.addEventListener("ended", () => {
-        if (run !== playbackRun) return;
+      audio.onended = () => {
+        if (run !== playbackRun || currentAudio !== audio || !audio.ended) return;
         if (playCount < repeatCount) playOnce();
         else currentAudio = null;
-      });
+      };
       playOnce();
     }
 
