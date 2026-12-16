@@ -5148,7 +5148,7 @@ const renderParts = parts => parts.map(part => {
           patterns: { label: "核心句型", desc: "区分「あります」与「います」，描述物品、人物和动物的位置。" },
           dialogues: { label: "基础会话", desc: "练习询问箱内物品、房间里的人和住宅位置。" },
           story: { label: "应用课文", desc: "会社の場所：说明车站、住宅和家人的所在地。" },
-          vocabulary: { label: "单词", title: "第4课单词", titleHtml: "第4课单词", desc: "51 个词 · 点击词卡听发音，查看读音与释义。" }
+          vocabulary: { label: "单词", title: "第4课单词", titleHtml: "第4课单词", desc: "51 个词 · 点击词卡听发音，点击单词查看读音与释义。" }
         }
       },
       lesson5: {
@@ -5679,13 +5679,20 @@ const renderParts = parts => parts.map(part => {
         card.innerHTML = `
           <span class="vocabulary-index">${String(index + 1).padStart(2, "0")}</span>
           <span class="vocabulary-content">
-            <span class="japanese"><span class="word has-audio">${renderWordText(word)}</span></span>
+            <span class="japanese"><span class="word has-audio" title="点击查看读音与释义">${renderWordText(word)}</span></span>
             <span class="vocabulary-romaji">${word.romaji}</span>
             <span class="translation-preview">${word.meaning}</span>
           </span>`;
-        card.addEventListener("click", () => {
-          showWord(word, item.id);
-          list.querySelector(`[data-id="${item.id}"]`)?.focus({ preventScroll: true });
+        card.addEventListener("click", event => {
+          if (event.target.closest(".word")) {
+            showWord(word, item.id);
+            list.querySelector(`[data-id="${item.id}"]`)?.focus({ preventScroll: true });
+          } else {
+            state.selectedId = item.id;
+            cards.forEach(candidate => {
+              candidate.classList.toggle("selected", candidate.dataset.id === item.id);
+            });
+          }
           speak(word.text, word.audio);
         });
         list.appendChild(card);
