@@ -2,9 +2,15 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#202522">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="日语">
   <title>日语互动学习 · 第一课至第二十四课</title>
-  <link rel="icon" href="data:,">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/icons/favicon-32.png?v=20261217-2">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/icons/apple-touch-icon.png?v=20261217-2">
+  <link rel="manifest" href="./manifest.webmanifest?v=20261217-2">
   <style>
     :root {
       --paper: #f6f1e5;
@@ -24,10 +30,12 @@
 
     * { box-sizing: border-box; }
     [hidden] { display: none !important; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; background: var(--black); }
     body {
       margin: 0;
       min-width: 320px;
+      min-height: 100vh;
+      min-height: 100dvh;
       color: var(--ink);
       background: var(--paper);
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans GB",
@@ -41,13 +49,17 @@
       display: grid;
       grid-template-columns: 236px minmax(0, 1fr) 340px;
       min-height: 100vh;
+      min-height: 100dvh;
     }
 
     .sidebar {
       position: sticky;
       top: 0;
       height: 100vh;
-      padding: 28px 20px;
+      height: 100dvh;
+      padding: calc(28px + env(safe-area-inset-top, 0px))
+        calc(20px + env(safe-area-inset-right, 0px)) 28px
+        calc(20px + env(safe-area-inset-left, 0px));
       overflow-y: auto;
       color: #fff;
       background: var(--black);
@@ -120,7 +132,13 @@
     }
     .nav-button.active .nav-count { color: var(--teal); }
 
-    main { min-width: 0; padding: 34px 38px 70px; }
+    main {
+      min-width: 0;
+      padding: calc(34px + env(safe-area-inset-top, 0px))
+        calc(38px + env(safe-area-inset-right, 0px))
+        calc(70px + env(safe-area-inset-bottom, 0px))
+        calc(38px + env(safe-area-inset-left, 0px));
+    }
     .topbar {
       display: flex;
       align-items: center;
@@ -169,6 +187,9 @@
       border-color: var(--line);
       color: var(--muted);
       cursor: not-allowed;
+    }
+    @media (hover: none) and (pointer: coarse) {
+      .pin-window-button:disabled { display: none; }
     }
 
     .media-band {
@@ -528,7 +549,11 @@
       position: sticky;
       top: 0;
       height: 100vh;
-      padding: 28px 26px;
+      height: 100dvh;
+      padding: calc(28px + env(safe-area-inset-top, 0px))
+        calc(26px + env(safe-area-inset-right, 0px))
+        calc(28px + env(safe-area-inset-bottom, 0px))
+        calc(26px + env(safe-area-inset-left, 0px));
       overflow-y: auto;
       overscroll-behavior: contain;
       border-left: 1px solid var(--line);
@@ -733,7 +758,9 @@
         left: 210px;
         height: auto;
         max-height: 72vh;
-        padding: 24px;
+        max-height: 72dvh;
+        padding: 24px calc(24px + env(safe-area-inset-right, 0px))
+          calc(24px + env(safe-area-inset-bottom, 0px)) 24px;
         border-top: 1px solid var(--line);
         box-shadow: 0 -12px 36px rgba(44, 40, 31, .16);
         transform: translateY(105%);
@@ -760,33 +787,47 @@
       .sidebar {
         position: relative;
         height: auto;
-        padding: 16px;
+        padding: calc(12px + env(safe-area-inset-top, 0px))
+          calc(12px + env(safe-area-inset-right, 0px)) 12px
+          calc(12px + env(safe-area-inset-left, 0px));
         overflow: visible;
+        border-right: 0;
       }
+      .sidebar-title { margin: 0 0 10px; font-size: 15px; }
+      .pin-window-button { top: calc(8px + env(safe-area-inset-top, 0px)); }
       .nav-label { display: none; }
       .lesson-list {
         grid-template-columns: repeat(auto-fill, minmax(44px, 1fr));
-        margin-bottom: 16px;
+        gap: 6px;
+        margin-bottom: 10px;
       }
+      .lesson-button { height: 44px; font-size: 13px; }
       .nav-list {
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 7px;
+        gap: 6px;
       }
       .nav-button {
         width: 100%;
         min-width: 0;
-        min-height: 38px;
-        padding: 8px;
+        min-height: 44px;
+        padding: 6px;
         gap: 4px;
         white-space: nowrap;
+        font-size: 14px;
       }
+      .nav-button span:first-child { min-width: 0; }
       .nav-count { min-width: 0; margin-left: 0; }
-      main { padding: 24px 16px 100px; }
-      .topbar { align-items: flex-start; flex-direction: column; }
+      main {
+        padding: 18px calc(12px + env(safe-area-inset-right, 0px))
+          calc(32px + env(safe-area-inset-bottom, 0px))
+          calc(12px + env(safe-area-inset-left, 0px));
+      }
+      .topbar { align-items: flex-start; flex-direction: column; margin-bottom: 20px; }
+      h1 { font-size: clamp(26px, 7vw, 34px); line-height: 1.3; overflow-wrap: anywhere; }
       .media-band { display: block; }
       .lesson-intro { border-top: 1px solid var(--line); border-left: 0; }
-      .section-heading { align-items: flex-start; flex-direction: column; }
+      .section-heading { align-items: flex-start; flex-direction: column; gap: 12px; }
       .vocabulary-mode .section-heading { align-items: flex-start; }
       .study-settings { width: 100%; gap: 10px 16px; }
       .sentence-card {
@@ -796,7 +837,11 @@
       }
       .sentence-index { width: 30px; height: 30px; }
       .japanese { font-size: 18px; }
-      main.kana-mode { padding: 18px 16px 40px; }
+      main.kana-mode {
+        padding: 18px calc(12px + env(safe-area-inset-right, 0px))
+          calc(32px + env(safe-area-inset-bottom, 0px))
+          calc(12px + env(safe-area-inset-left, 0px));
+      }
       .kana-mode h1 { font-size: 28px; }
       .sentence-list.kana-list { grid-template-columns: minmax(0, 1fr); gap: 6px; }
       .kana-card { grid-template-columns: minmax(0, 1fr); gap: 0; padding: 6px 8px; }
@@ -806,7 +851,9 @@
       .detail-panel {
         left: 0;
         max-height: min(66dvh, 520px);
-        padding: 18px 16px 16px;
+        padding: 18px calc(16px + env(safe-area-inset-right, 0px))
+          calc(16px + env(safe-area-inset-bottom, 0px))
+          calc(16px + env(safe-area-inset-left, 0px));
       }
       .detail-jp {
         margin: 14px 34px 8px 0;

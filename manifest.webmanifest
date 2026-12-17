@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "日语互动学习",
+  "short_name": "日语",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#202522",
+  "theme_color": "#202522",
+  "icons": [
+    {
+      "src": "./assets/icons/icon-192.png?v=20261217-2",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icons/icon-512.png?v=20261217-2",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
