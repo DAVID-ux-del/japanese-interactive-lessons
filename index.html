@@ -3297,11 +3297,12 @@
       templateFilenames.has(currentFilename);
     const sentenceAudioBase = isTemplatePreview ? "./audio/sentences" : "./assets/audio/sentences";
     const wordAudioBase = isTemplatePreview ? "./audio/words" : "./assets/audio/words";
+    const monthAudioVersion = "months-1.3";
     const monthWordAudioKeys = Array.from(
       { length: 12 }, (_, index) => `l7_month${String(index + 1).padStart(2, "0")}`
     );
     monthWordAudioKeys.forEach(wordKey => {
-      words[wordKey].audio = `${wordAudioBase}/${wordKey}.mp3`;
+      words[wordKey].audio = `${wordAudioBase}/${wordKey}.mp3?v=${monthAudioVersion}`;
     });
     ["l7_month04", "l7_month07", "l7_month09"].forEach(wordKey => {
       words[wordKey].emphasis = true;
@@ -4443,7 +4444,8 @@ const renderParts = parts => parts.map(part => {
         "いちがつ、にがつ、さんがつ、しがつ、ごがつ、ろくがつ、しちがつ、はちがつ、くがつ、じゅうがつ、じゅういちがつ、じゅうにがつ。",
         "Ichigatsu, nigatsu, sangatsu, shigatsu, gogatsu, rokugatsu, shichigatsu, hachigatsu, kugatsu, jūgatsu, jūichigatsu, jūnigatsu.",
         "1 月到 12 月。",
-        monthWordAudioKeys.map((wordKey, index) => p(wordKey, index === 11 ? "。" : "、"))
+        monthWordAudioKeys.map((wordKey, index) => p(wordKey, index === 11 ? "。" : "、")),
+        { audio: `${sentenceAudioBase}/l7-months.mp3?v=${monthAudioVersion}` }
       )
     ];
 
