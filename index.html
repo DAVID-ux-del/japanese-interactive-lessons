@@ -351,7 +351,8 @@
     .sentence-card[data-id="l7-sequence"] .japanese,
     .sentence-card[data-id="l7-hundreds-thousands"] .japanese,
     .sentence-card[data-id="l7-large-numbers"] .japanese,
-    .sentence-card[data-id="l7-weekdays"] .japanese {
+    .sentence-card[data-id="l7-weekdays"] .japanese,
+    .sentence-card[data-id="l7-months"] .japanese {
       display: flex;
       flex-wrap: wrap;
       align-items: baseline;
@@ -1145,7 +1146,19 @@
       l7_mokuyoubi: W("木曜日", "もくようび", "mokuyōbi", "星期四；周四"),
       l7_kinyoubi: W("金曜日", "きんようび", "kin'yōbi", "星期五；周五"),
       l7_doyoubi: W("土曜日", "どようび", "doyōbi", "星期六；周六"),
-      l7_nichiyoubi: W("日曜日", "にちようび", "nichiyōbi", "星期日；周日")
+      l7_nichiyoubi: W("日曜日", "にちようび", "nichiyōbi", "星期日；周日"),
+      l7_month01: W("一月", "いちがつ", "ichigatsu", "1 月；一月"),
+      l7_month02: W("二月", "にがつ", "nigatsu", "2 月；二月"),
+      l7_month03: W("三月", "さんがつ", "sangatsu", "3 月；三月"),
+      l7_month04: W("四月", "しがつ", "shigatsu", "4 月；四月", "月份名称中「四」读「し」，四月读「しがつ」。"),
+      l7_month05: W("五月", "ごがつ", "gogatsu", "5 月；五月"),
+      l7_month06: W("六月", "ろくがつ", "rokugatsu", "6 月；六月"),
+      l7_month07: W("七月", "しちがつ", "shichigatsu", "7 月；七月", "本组月份读音采用「しちがつ」，注意「しち」的发音。"),
+      l7_month08: W("八月", "はちがつ", "hachigatsu", "8 月；八月"),
+      l7_month09: W("九月", "くがつ", "kugatsu", "9 月；九月", "月份名称中「九」读「く」，九月读「くがつ」。"),
+      l7_month10: W("十月", "じゅうがつ", "jūgatsu", "10 月；十月"),
+      l7_month11: W("十一月", "じゅういちがつ", "jūichigatsu", "11 月；十一月"),
+      l7_month12: W("十二月", "じゅうにがつ", "jūnigatsu", "12 月；十二月")
     };
     Object.assign(words, {
       l3_depaato: W("デパート", "でぱーと", "depāto", "百货商店"),
@@ -3284,6 +3297,15 @@
       templateFilenames.has(currentFilename);
     const sentenceAudioBase = isTemplatePreview ? "./audio/sentences" : "./assets/audio/sentences";
     const wordAudioBase = isTemplatePreview ? "./audio/words" : "./assets/audio/words";
+    const monthWordAudioKeys = Array.from(
+      { length: 12 }, (_, index) => `l7_month${String(index + 1).padStart(2, "0")}`
+    );
+    monthWordAudioKeys.forEach(wordKey => {
+      words[wordKey].audio = `${wordAudioBase}/${wordKey}.mp3`;
+    });
+    ["l7_month04", "l7_month07", "l7_month09"].forEach(wordKey => {
+      words[wordKey].emphasis = true;
+    });
     const lesson3WordAudioKeys = [
       "l3_konbini",
       "l3_tonari",
@@ -4413,6 +4435,15 @@ const renderParts = parts => parts.map(part => {
           p("l7_mokuyoubi", "、"), p("l7_kinyoubi", "、"), p("l7_doyoubi", "、"),
           p("l7_nichiyoubi", "。")
         ]
+      ),
+      S(
+        "l7-months",
+        "story",
+        "一月、二月、三月、四月、五月、六月、七月、八月、九月、十月、十一月、十二月。",
+        "いちがつ、にがつ、さんがつ、しがつ、ごがつ、ろくがつ、しちがつ、はちがつ、くがつ、じゅうがつ、じゅういちがつ、じゅうにがつ。",
+        "Ichigatsu, nigatsu, sangatsu, shigatsu, gogatsu, rokugatsu, shichigatsu, hachigatsu, kugatsu, jūgatsu, jūichigatsu, jūnigatsu.",
+        "1 月到 12 月。",
+        monthWordAudioKeys.map((wordKey, index) => p(wordKey, index === 11 ? "。" : "、"))
       )
     ];
 
@@ -5229,12 +5260,12 @@ const renderParts = parts => parts.map(part => {
         label: "数字与五十音",
         title: "一から億まで",
         titleHtml: "<ruby><rb>一</rb><rt>いち</rt></ruby>から<ruby><rb>億</rb><rt>おく</rt></ruby>まで",
-        eyebrow: "基础扩展 · 数字、星期与五十音",
+        eyebrow: "基础扩展 · 数字、星期、月份与五十音",
         sentences: [...numberSentences, ...kanaSentences],
         defaultGroup: "story",
         groupOrder: ["story", "kana"],
         groups: {
-          story: { label: "数字读音", desc: "数字与星期连续读音合并展示；红色内容是需要重点记忆的音变。" },
+          story: { label: "数字读音", desc: "数字、星期与月份连续读音合并展示；红色内容是需要重点记忆的读音。" },
           kana: {
             label: "五十音速记",
             title: "五十音を覚えよう",
@@ -5827,6 +5858,17 @@ const renderParts = parts => parts.map(part => {
     ];
 
     function buildSentenceInsights(sentence) {
+      if (sentence.id === "l7-months") {
+        return {
+          structure: "月份名称：数字 + 月（がつ），按一月到十二月的顺序朗读。",
+          grammar: [
+            "表示一年中的月份时，「月」读「がつ」；月份名称可以直接作为时间词使用。",
+            "重点读音：四月「しがつ」、七月「しちがつ」、九月「くがつ」。",
+            "十月、十一月和十二月分别读「じゅうがつ」「じゅういちがつ」「じゅうにがつ」，注意「じゅう」的长音。"
+          ],
+          collocations: []
+        };
+      }
       if (sentence.kanaRow) {
         const rowWords = sentence.parts.map(part => part.word).filter(Boolean);
         return {
