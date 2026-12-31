@@ -1,0 +1,1518 @@
+{
+  "playing": 108,
+  "ended": 108,
+  "evidence": [
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kotoba.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "1 / 27 · 言葉 · 日文 1 / 3",
+      "time": 1414.199999988079
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kotoba.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "1 / 27 · 言葉 · 日文 1 / 3",
+      "time": 2129.699999988079
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kotoba.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "1 / 27 · 言葉 · 日文 2 / 3",
+      "time": 2250.5999999940395
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kotoba.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "1 / 27 · 言葉 · 日文 2 / 3",
+      "time": 2961.699999988079
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kotoba.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "1 / 27 · 言葉 · 日文 3 / 3",
+      "time": 3083.4000000059605
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kotoba.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "1 / 27 · 言葉 · 日文 3 / 3",
+      "time": 3793.7999999821186
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_kotoba.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "1 / 27 · 言葉 · 中文 1 / 1",
+      "time": 3924.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_kotoba.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "1 / 27 · 言葉 · 中文 1 / 1",
+      "time": 5628.299999982119
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-meeruadoresu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "2 / 27 · メールアドレス · 日文 1 / 3",
+      "time": 5889.299999982119
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-meeruadoresu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "2 / 27 · メールアドレス · 日文 1 / 3",
+      "time": 7143.0999999940395
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-meeruadoresu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "2 / 27 · メールアドレス · 日文 2 / 3",
+      "time": 7265.0999999940395
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-meeruadoresu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "2 / 27 · メールアドレス · 日文 2 / 3",
+      "time": 8508.199999988079
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-meeruadoresu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "2 / 27 · メールアドレス · 日文 3 / 3",
+      "time": 8629.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-meeruadoresu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "2 / 27 · メールアドレス · 日文 3 / 3",
+      "time": 9873.699999988079
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_meeruadoresu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "2 / 27 · メールアドレス · 中文 1 / 1",
+      "time": 10005
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_meeruadoresu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "2 / 27 · メールアドレス · 中文 1 / 1",
+      "time": 11559
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-renkyuu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "3 / 27 · 連休 · 日文 1 / 3",
+      "time": 11819.699999988079
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-renkyuu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "3 / 27 · 連休 · 日文 1 / 3",
+      "time": 12732.299999982119
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-renkyuu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "3 / 27 · 連休 · 日文 2 / 3",
+      "time": 12855.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-renkyuu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "3 / 27 · 連休 · 日文 2 / 3",
+      "time": 13756.199999988079
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-renkyuu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "3 / 27 · 連休 · 日文 3 / 3",
+      "time": 13877.199999988079
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-renkyuu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "3 / 27 · 連休 · 日文 3 / 3",
+      "time": 14780.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_renkyuu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "3 / 27 · 連休 · 中文 1 / 1",
+      "time": 14911
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_renkyuu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "3 / 27 · 連休 · 中文 1 / 1",
+      "time": 16294.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-gooruden_uiiku.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "4 / 27 · ゴールデンウィーク · 日文 1 / 3",
+      "time": 16553.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-gooruden_uiiku.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "4 / 27 · ゴールデンウィーク · 日文 1 / 3",
+      "time": 17894.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-gooruden_uiiku.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "4 / 27 · ゴールデンウィーク · 日文 2 / 3",
+      "time": 18016.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-gooruden_uiiku.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "4 / 27 · ゴールデンウィーク · 日文 2 / 3",
+      "time": 19345.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-gooruden_uiiku.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "4 / 27 · ゴールデンウィーク · 日文 3 / 3",
+      "time": 19467
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-gooruden_uiiku.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "4 / 27 · ゴールデンウィーク · 日文 3 / 3",
+      "time": 20796.29999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_gooruden_uiiku.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "4 / 27 · ゴールデンウィーク · 中文 1 / 1",
+      "time": 20926.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_gooruden_uiiku.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "4 / 27 · ゴールデンウィーク · 中文 1 / 1",
+      "time": 22033.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-owari.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "5 / 27 · 終わり · 日文 1 / 3",
+      "time": 22292.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-owari.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "5 / 27 · 終わり · 日文 1 / 3",
+      "time": 22993.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-owari.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "5 / 27 · 終わり · 日文 2 / 3",
+      "time": 23114.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-owari.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "5 / 27 · 終わり · 日文 2 / 3",
+      "time": 23804.29999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-owari.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "5 / 27 · 終わり · 日文 3 / 3",
+      "time": 23926.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-owari.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "5 / 27 · 終わり · 日文 3 / 3",
+      "time": 24614.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_owari.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "5 / 27 · 終わり · 中文 1 / 1",
+      "time": 24746.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_owari.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "5 / 27 · 終わり · 中文 1 / 1",
+      "time": 25660.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kyuukeijikan.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "6 / 27 · 休憩時間 · 日文 1 / 3",
+      "time": 25921.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kyuukeijikan.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "6 / 27 · 休憩時間 · 日文 1 / 3",
+      "time": 27110.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kyuukeijikan.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "6 / 27 · 休憩時間 · 日文 2 / 3",
+      "time": 27231.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kyuukeijikan.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "6 / 27 · 休憩時間 · 日文 2 / 3",
+      "time": 28412.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kyuukeijikan.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "6 / 27 · 休憩時間 · 日文 3 / 3",
+      "time": 28533.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kyuukeijikan.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "6 / 27 · 休憩時間 · 日文 3 / 3",
+      "time": 29713.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_kyuukeijikan.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "6 / 27 · 休憩時間 · 中文 1 / 1",
+      "time": 29844.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_kyuukeijikan.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "6 / 27 · 休憩時間 · 中文 1 / 1",
+      "time": 31057.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kyougeki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "7 / 27 · 京劇 · 日文 1 / 3",
+      "time": 31316.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kyougeki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "7 / 27 · 京劇 · 日文 1 / 3",
+      "time": 32209.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kyougeki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "7 / 27 · 京劇 · 日文 2 / 3",
+      "time": 32330.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kyougeki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "7 / 27 · 京劇 · 日文 2 / 3",
+      "time": 33212.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kyougeki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "7 / 27 · 京劇 · 日文 3 / 3",
+      "time": 33333
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kyougeki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "7 / 27 · 京劇 · 日文 3 / 3",
+      "time": 34214.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_kyougeki.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "7 / 27 · 京劇 · 中文 1 / 1",
+      "time": 34344
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_kyougeki.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "7 / 27 · 京劇 · 中文 1 / 1",
+      "time": 35238.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kippu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "8 / 27 · 切符 · 日文 1 / 3",
+      "time": 35498
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kippu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "8 / 27 · 切符 · 日文 1 / 3",
+      "time": 36241.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kippu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "8 / 27 · 切符 · 日文 2 / 3",
+      "time": 36363.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kippu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "8 / 27 · 切符 · 日文 2 / 3",
+      "time": 37094.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kippu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "8 / 27 · 切符 · 日文 3 / 3",
+      "time": 37216.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kippu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "8 / 27 · 切符 · 日文 3 / 3",
+      "time": 37948
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_kippu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "8 / 27 · 切符 · 中文 1 / 1",
+      "time": 38077
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_kippu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "8 / 27 · 切符 · 中文 1 / 1",
+      "time": 39676.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-karada.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "9 / 27 · 体 · 日文 1 / 3",
+      "time": 39934.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-karada.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "9 / 27 · 体 · 日文 1 / 3",
+      "time": 40636
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-karada.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "9 / 27 · 体 · 日文 2 / 3",
+      "time": 40757.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-karada.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "9 / 27 · 体 · 日文 2 / 3",
+      "time": 41446.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-karada.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "9 / 27 · 体 · 日文 3 / 3",
+      "time": 41568.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-karada.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "9 / 27 · 体 · 日文 3 / 3",
+      "time": 42257.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_karada.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "9 / 27 · 体 · 中文 1 / 1",
+      "time": 42386.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_karada.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "9 / 27 · 体 · 中文 1 / 1",
+      "time": 43366.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-jishin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "10 / 27 · 地震 · 日文 1 / 3",
+      "time": 43625
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-jishin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "10 / 27 · 地震 · 日文 1 / 3",
+      "time": 44454.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-jishin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "10 / 27 · 地震 · 日文 2 / 3",
+      "time": 44575.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-jishin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "10 / 27 · 地震 · 日文 2 / 3",
+      "time": 45393.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-jishin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "10 / 27 · 地震 · 日文 3 / 3",
+      "time": 45514.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-jishin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "10 / 27 · 地震 · 日文 3 / 3",
+      "time": 46332
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_jishin.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "10 / 27 · 地震 · 中文 1 / 1",
+      "time": 46464.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_jishin.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "10 / 27 · 地震 · 中文 1 / 1",
+      "time": 47356.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-dorobou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "11 / 27 · 泥棒 · 日文 1 / 3",
+      "time": 47615.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-dorobou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "11 / 27 · 泥棒 · 日文 1 / 3",
+      "time": 48572.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-dorobou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "11 / 27 · 泥棒 · 日文 2 / 3",
+      "time": 48694.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-dorobou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "11 / 27 · 泥棒 · 日文 2 / 3",
+      "time": 49639.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-dorobou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "11 / 27 · 泥棒 · 日文 3 / 3",
+      "time": 49760.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-dorobou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "11 / 27 · 泥棒 · 日文 3 / 3",
+      "time": 50705.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_dorobou.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "11 / 27 · 泥棒 · 中文 1 / 1",
+      "time": 50835.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_dorobou.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "11 / 27 · 泥棒 · 中文 1 / 1",
+      "time": 51857.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-chuushajou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "12 / 27 · 駐車場 · 日文 1 / 3",
+      "time": 52116.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-chuushajou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "12 / 27 · 駐車場 · 日文 1 / 3",
+      "time": 53265.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-chuushajou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "12 / 27 · 駐車場 · 日文 2 / 3",
+      "time": 53387.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-chuushajou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "12 / 27 · 駐車場 · 日文 2 / 3",
+      "time": 54524
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-chuushajou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "12 / 27 · 駐車場 · 日文 3 / 3",
+      "time": 54645.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-chuushajou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "12 / 27 · 駐車場 · 日文 3 / 3",
+      "time": 55783.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_chuushajou.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "12 / 27 · 駐車場 · 中文 1 / 1",
+      "time": 55934.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_chuushajou.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "12 / 27 · 駐車場 · 中文 1 / 1",
+      "time": 57126.79999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-watashimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "13 / 27 · 渡します · 日文 1 / 3",
+      "time": 57390.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-watashimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "13 / 27 · 渡します · 日文 1 / 3",
+      "time": 58577.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-watashimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "13 / 27 · 渡します · 日文 2 / 3",
+      "time": 58698.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-watashimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "13 / 27 · 渡します · 日文 2 / 3",
+      "time": 59878.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-watashimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "13 / 27 · 渡します · 日文 3 / 3",
+      "time": 60001.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-watashimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "13 / 27 · 渡します · 日文 3 / 3",
+      "time": 61180.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_watashimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "13 / 27 · 渡します · 中文 1 / 1",
+      "time": 61310.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_watashimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "13 / 27 · 渡します · 中文 1 / 1",
+      "time": 62993.29999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-okuremasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "14 / 27 · 遅れます · 日文 1 / 3",
+      "time": 63252.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-okuremasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "14 / 27 · 遅れます · 日文 1 / 3",
+      "time": 64273.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-okuremasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "14 / 27 · 遅れます · 日文 2 / 3",
+      "time": 64394.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-okuremasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "14 / 27 · 遅れます · 日文 2 / 3",
+      "time": 65404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-okuremasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "14 / 27 · 遅れます · 日文 3 / 3",
+      "time": 65525.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-okuremasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "14 / 27 · 遅れます · 日文 3 / 3",
+      "time": 66534.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_okuremasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "14 / 27 · 遅れます · 中文 1 / 1",
+      "time": 66987
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_okuremasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "14 / 27 · 遅れます · 中文 1 / 1",
+      "time": 68817.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kangaemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "15 / 27 · 考えます · 日文 1 / 3",
+      "time": 69077.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kangaemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "15 / 27 · 考えます · 日文 1 / 3",
+      "time": 70203.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kangaemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "15 / 27 · 考えます · 日文 2 / 3",
+      "time": 70325.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kangaemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "15 / 27 · 考えます · 日文 2 / 3",
+      "time": 71441.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kangaemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "15 / 27 · 考えます · 日文 3 / 3",
+      "time": 71563.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kangaemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "15 / 27 · 考えます · 日文 3 / 3",
+      "time": 72678.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_kangaemasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "15 / 27 · 考えます · 中文 1 / 1",
+      "time": 72809.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_kangaemasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "15 / 27 · 考えます · 中文 1 / 1",
+      "time": 74769.29999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-shirabemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "16 / 27 · 調べます · 日文 1 / 3",
+      "time": 75030.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-shirabemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "16 / 27 · 調べます · 日文 1 / 3",
+      "time": 76177.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-shirabemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "16 / 27 · 調べます · 日文 2 / 3",
+      "time": 76298.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-shirabemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "16 / 27 · 調べます · 日文 2 / 3",
+      "time": 77435.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-shirabemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "16 / 27 · 調べます · 日文 3 / 3",
+      "time": 77556.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-shirabemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "16 / 27 · 調べます · 日文 3 / 3",
+      "time": 78694.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_shirabemasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "16 / 27 · 調べます · 中文 1 / 1",
+      "time": 78826.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_shirabemasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "16 / 27 · 調べます · 中文 1 / 1",
+      "time": 80593.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "17 / 27 · 着ます · 日文 1 / 3",
+      "time": 80852.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "17 / 27 · 着ます · 日文 1 / 3",
+      "time": 81702.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "17 / 27 · 着ます · 日文 2 / 3",
+      "time": 81824.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "17 / 27 · 着ます · 日文 2 / 3",
+      "time": 82663
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "17 / 27 · 着ます · 日文 3 / 3",
+      "time": 82785.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "17 / 27 · 着ます · 日文 3 / 3",
+      "time": 83622.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_kimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "17 / 27 · 着ます · 中文 1 / 1",
+      "time": 83754.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_kimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "17 / 27 · 着ます · 中文 1 / 1",
+      "time": 84540
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-yoyakushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "18 / 27 · 予約します · 日文 1 / 3",
+      "time": 84799
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-yoyakushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "18 / 27 · 予約します · 日文 1 / 3",
+      "time": 86075.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-yoyakushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "18 / 27 · 予約します · 日文 2 / 3",
+      "time": 86197.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-yoyakushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "18 / 27 · 予約します · 日文 2 / 3",
+      "time": 87462.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-yoyakushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "18 / 27 · 予約します · 日文 3 / 3",
+      "time": 87583.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-yoyakushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "18 / 27 · 予約します · 日文 3 / 3",
+      "time": 88849.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_yoyakushimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "18 / 27 · 予約します · 中文 1 / 1",
+      "time": 88980.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_yoyakushimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "18 / 27 · 予約します · 中文 1 / 1",
+      "time": 90769.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kanshashimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "19 / 27 · 感謝します · 日文 1 / 3",
+      "time": 91027
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kanshashimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "19 / 27 · 感謝します · 日文 1 / 3",
+      "time": 92219.79999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kanshashimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "19 / 27 · 感謝します · 日文 2 / 3",
+      "time": 92341
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kanshashimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "19 / 27 · 感謝します · 日文 2 / 3",
+      "time": 93521
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kanshashimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "19 / 27 · 感謝します · 日文 3 / 3",
+      "time": 93642.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-kanshashimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "19 / 27 · 感謝します · 日文 3 / 3",
+      "time": 94822.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_kanshashimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "19 / 27 · 感謝します · 中文 1 / 1",
+      "time": 94953.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_kanshashimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "19 / 27 · 感謝します · 中文 1 / 1",
+      "time": 95867.79999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-undoushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "20 / 27 · 運動します · 日文 1 / 3",
+      "time": 96126.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-undoushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "20 / 27 · 運動します · 日文 1 / 3",
+      "time": 97489.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-undoushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "20 / 27 · 運動します · 日文 2 / 3",
+      "time": 97611.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-undoushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "20 / 27 · 運動します · 日文 2 / 3",
+      "time": 98961.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-undoushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "20 / 27 · 運動します · 日文 3 / 3",
+      "time": 99082.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-undoushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "20 / 27 · 運動します · 日文 3 / 3",
+      "time": 100433.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_undoushimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "20 / 27 · 運動します · 中文 1 / 1",
+      "time": 100563.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_undoushimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "20 / 27 · 運動します · 中文 1 / 1",
+      "time": 101436.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-sentakushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "21 / 27 · 洗濯します · 日文 1 / 3",
+      "time": 101697.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-sentakushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "21 / 27 · 洗濯します · 日文 1 / 3",
+      "time": 103049.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-sentakushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "21 / 27 · 洗濯します · 日文 2 / 3",
+      "time": 103172.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-sentakushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "21 / 27 · 洗濯します · 日文 2 / 3",
+      "time": 104511.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-sentakushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "21 / 27 · 洗濯します · 日文 3 / 3",
+      "time": 104633.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-sentakushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "21 / 27 · 洗濯します · 日文 3 / 3",
+      "time": 105991.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_sentakushimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "21 / 27 · 洗濯します · 中文 1 / 1",
+      "time": 106157.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_sentakushimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "21 / 27 · 洗濯します · 中文 1 / 1",
+      "time": 107281.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-houkokushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "22 / 27 · 報告します · 日文 1 / 3",
+      "time": 107542.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-houkokushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "22 / 27 · 報告します · 日文 1 / 3",
+      "time": 108881.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-houkokushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "22 / 27 · 報告します · 日文 2 / 3",
+      "time": 109002.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-houkokushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "22 / 27 · 報告します · 日文 2 / 3",
+      "time": 110331.79999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-houkokushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "22 / 27 · 報告します · 日文 3 / 3",
+      "time": 110454.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-houkokushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "22 / 27 · 報告します · 日文 3 / 3",
+      "time": 111782.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_houkokushimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "22 / 27 · 報告します · 中文 1 / 1",
+      "time": 111914.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_houkokushimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "22 / 27 · 報告します · 中文 1 / 1",
+      "time": 113446.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-abunai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "23 / 27 · 危ない · 日文 1 / 3",
+      "time": 113711.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-abunai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "23 / 27 · 危ない · 日文 1 / 3",
+      "time": 114555.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-abunai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "23 / 27 · 危ない · 日文 2 / 3",
+      "time": 114679
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-abunai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "23 / 27 · 危ない · 日文 2 / 3",
+      "time": 115515.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-abunai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "23 / 27 · 危ない · 日文 3 / 3",
+      "time": 115637.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-abunai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "23 / 27 · 危ない · 日文 3 / 3",
+      "time": 116475.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_abunai.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "23 / 27 · 危ない · 中文 1 / 1",
+      "time": 116607.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_abunai.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "23 / 27 · 危ない · 中文 1 / 1",
+      "time": 117585
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-soretomo.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "24 / 27 · それとも · 日文 1 / 3",
+      "time": 117845
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-soretomo.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "24 / 27 · それとも · 日文 1 / 3",
+      "time": 118886.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-soretomo.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "24 / 27 · それとも · 日文 2 / 3",
+      "time": 119007.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-soretomo.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "24 / 27 · それとも · 日文 2 / 3",
+      "time": 120038.29999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-soretomo.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "24 / 27 · それとも · 日文 3 / 3",
+      "time": 120159.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-soretomo.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "24 / 27 · それとも · 日文 3 / 3",
+      "time": 121190.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_soretomo.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "24 / 27 · それとも · 中文 1 / 1",
+      "time": 121322.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_soretomo.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "24 / 27 · それとも · 中文 1 / 1",
+      "time": 122257.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-toukyoutawaa.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "25 / 27 · 東京タワー · 日文 1 / 3",
+      "time": 122517.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-toukyoutawaa.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "25 / 27 · 東京タワー · 日文 1 / 3",
+      "time": 124049.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-toukyoutawaa.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "25 / 27 · 東京タワー · 日文 2 / 3",
+      "time": 124171.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-toukyoutawaa.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "25 / 27 · 東京タワー · 日文 2 / 3",
+      "time": 125712.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-toukyoutawaa.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "25 / 27 · 東京タワー · 日文 3 / 3",
+      "time": 125834.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-toukyoutawaa.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "25 / 27 · 東京タワー · 日文 3 / 3",
+      "time": 127377
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_toukyoutawaa.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "25 / 27 · 東京タワー · 中文 1 / 1",
+      "time": 127508.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_toukyoutawaa.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "25 / 27 · 東京タワー · 中文 1 / 1",
+      "time": 128635.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-sonnani.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "26 / 27 · そんなに · 日文 1 / 3",
+      "time": 128895.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-sonnani.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "26 / 27 · そんなに · 日文 1 / 3",
+      "time": 129809
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-sonnani.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "26 / 27 · そんなに · 日文 2 / 3",
+      "time": 129930.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-sonnani.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "26 / 27 · そんなに · 日文 2 / 3",
+      "time": 130832.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-sonnani.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "26 / 27 · そんなに · 日文 3 / 3",
+      "time": 130955.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-sonnani.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "26 / 27 · そんなに · 日文 3 / 3",
+      "time": 131857
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_sonnani.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "26 / 27 · そんなに · 中文 1 / 1",
+      "time": 131988.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_sonnani.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "26 / 27 · そんなに · 中文 1 / 1",
+      "time": 133819.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-sugi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "27 / 27 · ～過ぎ · 日文 1 / 3",
+      "time": 134079
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-sugi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "27 / 27 · ～過ぎ · 日文 1 / 3",
+      "time": 134907.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-sugi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "27 / 27 · ～過ぎ · 日文 2 / 3",
+      "time": 135029.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-sugi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "27 / 27 · ～過ぎ · 日文 2 / 3",
+      "time": 135846.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-sugi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "27 / 27 · ～過ぎ · 日文 3 / 3",
+      "time": 135968.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l21-vocab-sugi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "27 / 27 · ～過ぎ · 日文 3 / 3",
+      "time": 136785
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_sugi.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "27 / 27 · ～過ぎ · 中文 1 / 1",
+      "time": 136916.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_sugi.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "已读完 27 个词 · 日文 3 遍 · 中文 1 遍",
+      "time": 138705.09999999404
+    }
+  ]
+}

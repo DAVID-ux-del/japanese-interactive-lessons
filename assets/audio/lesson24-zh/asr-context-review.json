@@ -1,0 +1,1400 @@
+{
+  "lesson": 24,
+  "model": "mlx-community/whisper-large-v3-turbo",
+  "items": [
+    {
+      "key": "l24_haikingu",
+      "expected": "徒步郊游",
+      "start": 0,
+      "end": 1.3727437641723357,
+      "recognized": "徒步交由"
+    },
+    {
+      "key": "l24_owakare",
+      "expected": "分别，告别",
+      "start": 1.7727437641723358,
+      "end": 3.7641269841269844,
+      "recognized": "别告别"
+    },
+    {
+      "key": "l24_hanashi",
+      "expected": "说话，谈话",
+      "start": 4.164126984126984,
+      "end": 6.170204081632653,
+      "recognized": "话谈话"
+    },
+    {
+      "key": "l24_miokuri",
+      "expected": "送行",
+      "start": 6.570204081632653,
+      "end": 7.493922902494331,
+      "recognized": "行"
+    },
+    {
+      "key": "l24_aida",
+      "expected": "期间，这段时间",
+      "start": 7.893922902494332,
+      "end": 10.41780045351474,
+      "recognized": "言这段时间"
+    },
+    {
+      "key": "l24_houritsu",
+      "expected": "法律",
+      "start": 10.817800453514739,
+      "end": 11.543492063492064,
+      "recognized": "律"
+    },
+    {
+      "key": "l24_omoimasu",
+      "expected": "想，认为",
+      "start": 11.943492063492062,
+      "end": 13.816031746031745,
+      "recognized": "想认为"
+    },
+    {
+      "key": "l24_iimasu",
+      "expected": "说",
+      "start": 14.216031746031746,
+      "end": 14.735555555555555,
+      "recognized": "说"
+    },
+    {
+      "key": "l24_sagashimasu",
+      "expected": "找，寻找",
+      "start": 15.135555555555555,
+      "end": 16.886802721088436,
+      "recognized": "找寻找"
+    },
+    {
+      "key": "l24_waraimasu",
+      "expected": "笑",
+      "start": 17.286802721088435,
+      "end": 17.843061224489794,
+      "recognized": "笑"
+    },
+    {
+      "key": "l24_yamemasu",
+      "expected": "停止，放弃",
+      "start": 18.243061224489797,
+      "end": 20.27997732426304,
+      "recognized": "止放弃"
+    },
+    {
+      "key": "l24_kimemasu",
+      "expected": "决定",
+      "start": 20.67997732426304,
+      "end": 21.390997732426303,
+      "recognized": "决定"
+    },
+    {
+      "key": "l24_neboushimasu",
+      "expected": "睡懒觉，睡过头",
+      "start": 21.790997732426305,
+      "end": 24.356802721088435,
+      "recognized": "懒觉睡过头"
+    },
+    {
+      "key": "l24_gaishutsushimasu",
+      "expected": "外出",
+      "start": 24.756802721088437,
+      "end": 25.448185941043086,
+      "recognized": "出"
+    },
+    {
+      "key": "l24_kenkyuushimasu",
+      "expected": "研究",
+      "start": 25.848185941043084,
+      "end": 26.556780045351474,
+      "recognized": "究"
+    },
+    {
+      "key": "l24_okashii",
+      "expected": "可笑，滑稽",
+      "start": 26.956780045351476,
+      "end": 28.888707482993198,
+      "recognized": "笑滑稽"
+    },
+    {
+      "key": "l24_ippai",
+      "expected": "满，装满",
+      "start": 29.2887074829932,
+      "end": 31.09530612244898,
+      "recognized": "满装满"
+    },
+    {
+      "key": "l24_sugoi",
+      "expected": "厉害，了不起",
+      "start": 31.49530612244898,
+      "end": 33.82818594104308,
+      "recognized": "厉害了不起"
+    },
+    {
+      "key": "l24_toutou",
+      "expected": "终于",
+      "start": 34.22818594104309,
+      "end": 34.94784580498867,
+      "recognized": "于"
+    },
+    {
+      "key": "l24_kanarazu",
+      "expected": "一定",
+      "start": 35.347845804988665,
+      "end": 36.06383219954649,
+      "recognized": "一定"
+    },
+    {
+      "key": "l24_zettaini",
+      "expected": "绝对",
+      "start": 36.46383219954649,
+      "end": 37.16981859410431,
+      "recognized": "对"
+    },
+    {
+      "key": "l24_ba",
+      "expected": "马",
+      "start": 37.56981859410431,
+      "end": 38.34836734693878,
+      "recognized": "马"
+    },
+    {
+      "key": "l24_osewaninarimashita",
+      "expected": "谢谢您一直以来的照顾",
+      "start": 38.74836734693878,
+      "end": 40.841292517006806,
+      "recognized": "您一直以来的照顾"
+    },
+    {
+      "key": "l24_yoroshikuotsutaekudasai",
+      "expected": "请代我问好",
+      "start": 41.241292517006805,
+      "end": 42.581269841269844,
+      "recognized": "带我问好"
+    },
+    {
+      "key": "l24_ogenkide",
+      "expected": "请多保重",
+      "start": 42.98126984126984,
+      "end": 44.44827664399093,
+      "recognized": "请多保重"
+    },
+    {
+      "key": "l24_okiwotsukete",
+      "expected": "请小心，一路小心",
+      "start": 44.84827664399093,
+      "end": 47.369682539682536,
+      "recognized": "小心一路小心"
+    },
+    {
+      "key": "l24_sayounara",
+      "expected": "再见",
+      "start": 47.769682539682535,
+      "end": 48.420748299319726,
+      "recognized": "再见"
+    },
+    {
+      "key": "l24_douyatte",
+      "expected": "怎样，用什么方法",
+      "start": 48.820748299319725,
+      "end": 51.16222222222222,
+      "recognized": "样用什么方法"
+    },
+    {
+      "key": "l24_yakunitachimasu",
+      "expected": "有用，派得上用场",
+      "start": 51.56222222222222,
+      "end": 53.90741496598639,
+      "recognized": "用派得上用场"
+    },
+    {
+      "key": "l24_onakagaippaidesu",
+      "expected": "我吃饱了",
+      "start": 54.30741496598639,
+      "end": 55.39052154195011,
+      "recognized": "吃饱了"
+    },
+    {
+      "key": "l24_chuu_nitsuite",
+      "expected": "正在做某件事，关于某件事",
+      "start": 55.790521541950106,
+      "end": 59.1412925170068,
+      "recognized": "在做某件事关于某件事"
+    }
+  ],
+  "transcription": {
+    "text": "徒步交由分别告别说话谈话送行起言这段时间法律想认为说找寻找笑停止放弃决定睡懒觉睡过头外出研究可笑滑稽满装满厉害了不起终于一定绝对马谢谢您一直以来的照顾请带我问好请多保重请小心一路小心再见怎样用什么方法有用派得上用场我吃饱了正在做某件事关于某件事",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 29.7,
+        "text": "徒步交由分别告别说话谈话送行起言这段时间法律想认为说找寻找笑停止放弃决定睡懒觉睡过头外出研究可笑滑稽满",
+        "tokens": [
+          50365,
+          2172,
+          240,
+          31429,
+          28455,
+          23786,
+          6627,
+          18453,
+          16846,
+          18453,
+          8090,
+          21596,
+          8897,
+          230,
+          21596,
+          29309,
+          8082,
+          9147,
+          12009,
+          5562,
+          28427,
+          44848,
+          11148,
+          2172,
+          233,
+          7093,
+          7422,
+          97,
+          13992,
+          8090,
+          25085,
+          4510,
+          119,
+          25085,
+          11600,
+          36135,
+          30438,
+          12744,
+          5702,
+          225,
+          5676,
+          111,
+          12088,
+          40490,
+          13183,
+          240,
+          24447,
+          40490,
+          16866,
+          39862,
+          12022,
+          7781,
+          23230,
+          242,
+          44704,
+          4429,
+          11600,
+          15868,
+          239,
+          10415,
+          121,
+          15868,
+          94,
+          51851
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.1306103046123798,
+        "compression_ratio": 1.06993006993007,
+        "no_speech_prob": 2.210416398529258e-11,
+        "words": [
+          {
+            "word": "徒",
+            "start": 0.0,
+            "end": 0.26,
+            "probability": 0.759765625
+          },
+          {
+            "word": "步",
+            "start": 0.26,
+            "end": 0.52,
+            "probability": 0.9873046875
+          },
+          {
+            "word": "交",
+            "start": 0.52,
+            "end": 0.84,
+            "probability": 0.533203125
+          },
+          {
+            "word": "由",
+            "start": 0.84,
+            "end": 1.22,
+            "probability": 0.2900390625
+          },
+          {
+            "word": "分",
+            "start": 1.22,
+            "end": 2.04,
+            "probability": 0.7412109375
+          },
+          {
+            "word": "别",
+            "start": 2.04,
+            "end": 2.46,
+            "probability": 0.99365234375
+          },
+          {
+            "word": "告",
+            "start": 2.46,
+            "end": 3.24,
+            "probability": 0.9462890625
+          },
+          {
+            "word": "别",
+            "start": 3.24,
+            "end": 3.66,
+            "probability": 0.99609375
+          },
+          {
+            "word": "说",
+            "start": 3.66,
+            "end": 4.42,
+            "probability": 0.9921875
+          },
+          {
+            "word": "话",
+            "start": 4.42,
+            "end": 4.84,
+            "probability": 0.99951171875
+          },
+          {
+            "word": "谈",
+            "start": 4.84,
+            "end": 5.74,
+            "probability": 0.994140625
+          },
+          {
+            "word": "话",
+            "start": 5.74,
+            "end": 6.08,
+            "probability": 0.9990234375
+          },
+          {
+            "word": "送",
+            "start": 6.08,
+            "end": 6.84,
+            "probability": 0.97021484375
+          },
+          {
+            "word": "行",
+            "start": 6.84,
+            "end": 7.38,
+            "probability": 0.9951171875
+          },
+          {
+            "word": "起",
+            "start": 7.38,
+            "end": 8.14,
+            "probability": 0.63818359375
+          },
+          {
+            "word": "言",
+            "start": 8.14,
+            "end": 8.46,
+            "probability": 0.11431884765625
+          },
+          {
+            "word": "这",
+            "start": 8.46,
+            "end": 9.42,
+            "probability": 0.99609375
+          },
+          {
+            "word": "段",
+            "start": 9.42,
+            "end": 9.68,
+            "probability": 0.99951171875
+          },
+          {
+            "word": "时间",
+            "start": 9.68,
+            "end": 10.26,
+            "probability": 0.99951171875
+          },
+          {
+            "word": "法",
+            "start": 10.26,
+            "end": 11.06,
+            "probability": 0.79638671875
+          },
+          {
+            "word": "律",
+            "start": 11.06,
+            "end": 11.38,
+            "probability": 0.9990234375
+          },
+          {
+            "word": "想",
+            "start": 11.38,
+            "end": 12.38,
+            "probability": 0.9697265625
+          },
+          {
+            "word": "认",
+            "start": 12.38,
+            "end": 13.36,
+            "probability": 0.98779296875
+          },
+          {
+            "word": "为",
+            "start": 13.36,
+            "end": 13.7,
+            "probability": 0.9990234375
+          },
+          {
+            "word": "说",
+            "start": 13.7,
+            "end": 14.56,
+            "probability": 0.9931640625
+          },
+          {
+            "word": "找",
+            "start": 14.56,
+            "end": 15.54,
+            "probability": 0.99267578125
+          },
+          {
+            "word": "寻",
+            "start": 15.54,
+            "end": 16.42,
+            "probability": 0.98828125
+          },
+          {
+            "word": "找",
+            "start": 16.42,
+            "end": 16.84,
+            "probability": 1.0
+          },
+          {
+            "word": "笑",
+            "start": 16.84,
+            "end": 17.66,
+            "probability": 0.9697265625
+          },
+          {
+            "word": "停",
+            "start": 17.66,
+            "end": 18.46,
+            "probability": 0.998046875
+          },
+          {
+            "word": "止",
+            "start": 18.46,
+            "end": 18.88,
+            "probability": 0.99951171875
+          },
+          {
+            "word": "放",
+            "start": 18.88,
+            "end": 19.86,
+            "probability": 0.998046875
+          },
+          {
+            "word": "弃",
+            "start": 19.86,
+            "end": 20.22,
+            "probability": 0.9990234375
+          },
+          {
+            "word": "决",
+            "start": 20.22,
+            "end": 20.96,
+            "probability": 0.99853515625
+          },
+          {
+            "word": "定",
+            "start": 20.96,
+            "end": 21.26,
+            "probability": 1.0
+          },
+          {
+            "word": "睡",
+            "start": 21.26,
+            "end": 22.08,
+            "probability": 0.99609375
+          },
+          {
+            "word": "懒",
+            "start": 22.08,
+            "end": 22.34,
+            "probability": 0.99267578125
+          },
+          {
+            "word": "觉",
+            "start": 22.34,
+            "end": 22.66,
+            "probability": 0.99658203125
+          },
+          {
+            "word": "睡",
+            "start": 22.66,
+            "end": 23.54,
+            "probability": 0.99951171875
+          },
+          {
+            "word": "过",
+            "start": 23.54,
+            "end": 23.82,
+            "probability": 0.9990234375
+          },
+          {
+            "word": "头",
+            "start": 23.82,
+            "end": 24.26,
+            "probability": 1.0
+          },
+          {
+            "word": "外",
+            "start": 24.26,
+            "end": 24.96,
+            "probability": 0.99560546875
+          },
+          {
+            "word": "出",
+            "start": 24.96,
+            "end": 25.38,
+            "probability": 0.99951171875
+          },
+          {
+            "word": "研",
+            "start": 25.38,
+            "end": 26.08,
+            "probability": 0.966796875
+          },
+          {
+            "word": "究",
+            "start": 26.08,
+            "end": 26.4,
+            "probability": 0.99609375
+          },
+          {
+            "word": "可",
+            "start": 26.4,
+            "end": 27.2,
+            "probability": 0.98486328125
+          },
+          {
+            "word": "笑",
+            "start": 27.2,
+            "end": 27.6,
+            "probability": 0.99951171875
+          },
+          {
+            "word": "滑",
+            "start": 27.6,
+            "end": 28.54,
+            "probability": 0.9970703125
+          },
+          {
+            "word": "稽",
+            "start": 28.54,
+            "end": 28.82,
+            "probability": 0.978515625
+          },
+          {
+            "word": "满",
+            "start": 28.82,
+            "end": 29.7,
+            "probability": 0.9921875
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "seek": 3000,
+        "start": 30.0,
+        "end": 30.98,
+        "text": "装满",
+        "tokens": [
+          50365,
+          8083,
+          227,
+          15868,
+          94,
+          50414
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.22429033362347148,
+        "compression_ratio": 1.1703296703296704,
+        "no_speech_prob": 1.5863855368225543e-11,
+        "words": [
+          {
+            "word": "装",
+            "start": 30.0,
+            "end": 30.62,
+            "probability": 0.9052734375
+          },
+          {
+            "word": "满",
+            "start": 30.62,
+            "end": 30.98,
+            "probability": 1.0
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "seek": 3000,
+        "start": 30.98,
+        "end": 32.14,
+        "text": "厉害",
+        "tokens": [
+          50414,
+          5014,
+          231,
+          14694,
+          50472
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.22429033362347148,
+        "compression_ratio": 1.1703296703296704,
+        "no_speech_prob": 1.5863855368225543e-11,
+        "words": [
+          {
+            "word": "厉",
+            "start": 30.98,
+            "end": 31.82,
+            "probability": 0.71875
+          },
+          {
+            "word": "害",
+            "start": 31.82,
+            "end": 32.14,
+            "probability": 0.99951171875
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "seek": 3000,
+        "start": 32.14,
+        "end": 33.54,
+        "text": "了不起",
+        "tokens": [
+          50472,
+          2289,
+          26451,
+          50543
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.22429033362347148,
+        "compression_ratio": 1.1703296703296704,
+        "no_speech_prob": 1.5863855368225543e-11,
+        "words": [
+          {
+            "word": "了",
+            "start": 32.14,
+            "end": 32.9,
+            "probability": 0.953125
+          },
+          {
+            "word": "不起",
+            "start": 32.9,
+            "end": 33.54,
+            "probability": 1.0
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "seek": 3000,
+        "start": 33.54,
+        "end": 34.86,
+        "text": "终于",
+        "tokens": [
+          50543,
+          10115,
+          230,
+          37732,
+          50611
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.22429033362347148,
+        "compression_ratio": 1.1703296703296704,
+        "no_speech_prob": 1.5863855368225543e-11,
+        "words": [
+          {
+            "word": "终",
+            "start": 33.54,
+            "end": 34.52,
+            "probability": 0.9970703125
+          },
+          {
+            "word": "于",
+            "start": 34.52,
+            "end": 34.86,
+            "probability": 1.0
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "seek": 3000,
+        "start": 34.86,
+        "end": 35.86,
+        "text": "一定",
+        "tokens": [
+          50611,
+          24272,
+          50663
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.22429033362347148,
+        "compression_ratio": 1.1703296703296704,
+        "no_speech_prob": 1.5863855368225543e-11,
+        "words": [
+          {
+            "word": "一定",
+            "start": 34.86,
+            "end": 35.86,
+            "probability": 0.986328125
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "seek": 3000,
+        "start": 35.86,
+        "end": 37.2,
+        "text": "绝对",
+        "tokens": [
+          50663,
+          10115,
+          251,
+          8713,
+          50724
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.22429033362347148,
+        "compression_ratio": 1.1703296703296704,
+        "no_speech_prob": 1.5863855368225543e-11,
+        "words": [
+          {
+            "word": "绝",
+            "start": 35.86,
+            "end": 36.76,
+            "probability": 0.9990234375
+          },
+          {
+            "word": "对",
+            "start": 36.76,
+            "end": 37.2,
+            "probability": 1.0
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "seek": 3000,
+        "start": 37.2,
+        "end": 37.88,
+        "text": "马",
+        "tokens": [
+          50724,
+          49970,
+          50768
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.22429033362347148,
+        "compression_ratio": 1.1703296703296704,
+        "no_speech_prob": 1.5863855368225543e-11,
+        "words": [
+          {
+            "word": "马",
+            "start": 37.2,
+            "end": 37.88,
+            "probability": 0.6337890625
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "seek": 3000,
+        "start": 37.88,
+        "end": 40.78,
+        "text": "谢谢您一直以来的照顾",
+        "tokens": [
+          50768,
+          19879,
+          23414,
+          34448,
+          3588,
+          6912,
+          1546,
+          32150,
+          10178,
+          122,
+          50906
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.22429033362347148,
+        "compression_ratio": 1.1703296703296704,
+        "no_speech_prob": 1.5863855368225543e-11,
+        "words": [
+          {
+            "word": "谢谢",
+            "start": 37.88,
+            "end": 39.06,
+            "probability": 0.97314453125
+          },
+          {
+            "word": "您",
+            "start": 39.06,
+            "end": 39.4,
+            "probability": 0.998046875
+          },
+          {
+            "word": "一直",
+            "start": 39.4,
+            "end": 39.86,
+            "probability": 0.9990234375
+          },
+          {
+            "word": "以",
+            "start": 39.86,
+            "end": 40.08,
+            "probability": 1.0
+          },
+          {
+            "word": "来",
+            "start": 40.08,
+            "end": 40.2,
+            "probability": 1.0
+          },
+          {
+            "word": "的",
+            "start": 40.2,
+            "end": 40.34,
+            "probability": 1.0
+          },
+          {
+            "word": "照",
+            "start": 40.34,
+            "end": 40.52,
+            "probability": 1.0
+          },
+          {
+            "word": "顾",
+            "start": 40.52,
+            "end": 40.78,
+            "probability": 0.99853515625
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "seek": 3000,
+        "start": 40.78,
+        "end": 42.48,
+        "text": "请带我问好",
+        "tokens": [
+          50906,
+          27908,
+          4845,
+          99,
+          1654,
+          22064,
+          2131,
+          50993
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.22429033362347148,
+        "compression_ratio": 1.1703296703296704,
+        "no_speech_prob": 1.5863855368225543e-11,
+        "words": [
+          {
+            "word": "请",
+            "start": 40.78,
+            "end": 41.46,
+            "probability": 0.998046875
+          },
+          {
+            "word": "带",
+            "start": 41.46,
+            "end": 41.74,
+            "probability": 0.7998046875
+          },
+          {
+            "word": "我",
+            "start": 41.74,
+            "end": 41.92,
+            "probability": 1.0
+          },
+          {
+            "word": "问",
+            "start": 41.92,
+            "end": 42.12,
+            "probability": 0.99951171875
+          },
+          {
+            "word": "好",
+            "start": 42.12,
+            "end": 42.48,
+            "probability": 0.96484375
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "seek": 3000,
+        "start": 42.48,
+        "end": 44.36,
+        "text": "请多保重",
+        "tokens": [
+          50993,
+          27908,
+          6392,
+          24302,
+          12624,
+          51085
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.22429033362347148,
+        "compression_ratio": 1.1703296703296704,
+        "no_speech_prob": 1.5863855368225543e-11,
+        "words": [
+          {
+            "word": "请",
+            "start": 42.48,
+            "end": 43.54,
+            "probability": 0.998046875
+          },
+          {
+            "word": "多",
+            "start": 43.54,
+            "end": 43.82,
+            "probability": 1.0
+          },
+          {
+            "word": "保",
+            "start": 43.82,
+            "end": 44.04,
+            "probability": 1.0
+          },
+          {
+            "word": "重",
+            "start": 44.04,
+            "end": 44.36,
+            "probability": 0.994140625
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "seek": 3000,
+        "start": 44.36,
+        "end": 45.58,
+        "text": "请小心",
+        "tokens": [
+          51085,
+          27908,
+          34021,
+          51150
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.22429033362347148,
+        "compression_ratio": 1.1703296703296704,
+        "no_speech_prob": 1.5863855368225543e-11,
+        "words": [
+          {
+            "word": "请",
+            "start": 44.36,
+            "end": 45.06,
+            "probability": 0.99755859375
+          },
+          {
+            "word": "小心",
+            "start": 45.06,
+            "end": 45.58,
+            "probability": 0.9990234375
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "seek": 3000,
+        "start": 45.58,
+        "end": 47.2,
+        "text": "一路小心",
+        "tokens": [
+          51150,
+          2257,
+          24658,
+          34021,
+          51230
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.22429033362347148,
+        "compression_ratio": 1.1703296703296704,
+        "no_speech_prob": 1.5863855368225543e-11,
+        "words": [
+          {
+            "word": "一",
+            "start": 45.58,
+            "end": 46.46,
+            "probability": 0.998046875
+          },
+          {
+            "word": "路",
+            "start": 46.46,
+            "end": 46.68,
+            "probability": 0.9990234375
+          },
+          {
+            "word": "小心",
+            "start": 46.68,
+            "end": 47.2,
+            "probability": 0.99951171875
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "seek": 3000,
+        "start": 47.2,
+        "end": 48.22,
+        "text": "再见",
+        "tokens": [
+          51230,
+          44176,
+          51275
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.22429033362347148,
+        "compression_ratio": 1.1703296703296704,
+        "no_speech_prob": 1.5863855368225543e-11,
+        "words": [
+          {
+            "word": "再见",
+            "start": 47.2,
+            "end": 48.22,
+            "probability": 0.99365234375
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "seek": 3000,
+        "start": 48.22,
+        "end": 49.34,
+        "text": "怎样",
+        "tokens": [
+          51275,
+          7627,
+          14496,
+          51334
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.22429033362347148,
+        "compression_ratio": 1.1703296703296704,
+        "no_speech_prob": 1.5863855368225543e-11,
+        "words": [
+          {
+            "word": "怎",
+            "start": 48.22,
+            "end": 49.0,
+            "probability": 0.978515625
+          },
+          {
+            "word": "样",
+            "start": 49.0,
+            "end": 49.34,
+            "probability": 1.0
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "seek": 3000,
+        "start": 49.34,
+        "end": 51.08,
+        "text": "用什么方法",
+        "tokens": [
+          51334,
+          9254,
+          10440,
+          9249,
+          11148,
+          51423
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.22429033362347148,
+        "compression_ratio": 1.1703296703296704,
+        "no_speech_prob": 1.5863855368225543e-11,
+        "words": [
+          {
+            "word": "用",
+            "start": 49.34,
+            "end": 50.16,
+            "probability": 0.99169921875
+          },
+          {
+            "word": "什么",
+            "start": 50.16,
+            "end": 50.56,
+            "probability": 1.0
+          },
+          {
+            "word": "方",
+            "start": 50.56,
+            "end": 50.78,
+            "probability": 0.9990234375
+          },
+          {
+            "word": "法",
+            "start": 50.78,
+            "end": 51.08,
+            "probability": 1.0
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "seek": 3000,
+        "start": 51.08,
+        "end": 52.16,
+        "text": "有用",
+        "tokens": [
+          51423,
+          2412,
+          9254,
+          51476
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.22429033362347148,
+        "compression_ratio": 1.1703296703296704,
+        "no_speech_prob": 1.5863855368225543e-11,
+        "words": [
+          {
+            "word": "有",
+            "start": 51.08,
+            "end": 51.82,
+            "probability": 0.99755859375
+          },
+          {
+            "word": "用",
+            "start": 51.82,
+            "end": 52.16,
+            "probability": 1.0
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "seek": 3000,
+        "start": 52.16,
+        "end": 53.82,
+        "text": "派得上用场",
+        "tokens": [
+          51476,
+          12136,
+          122,
+          5916,
+          5708,
+          9254,
+          50255,
+          51559
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.22429033362347148,
+        "compression_ratio": 1.1703296703296704,
+        "no_speech_prob": 1.5863855368225543e-11,
+        "words": [
+          {
+            "word": "派",
+            "start": 52.16,
+            "end": 53.0,
+            "probability": 0.99658203125
+          },
+          {
+            "word": "得",
+            "start": 53.0,
+            "end": 53.16,
+            "probability": 0.9833984375
+          },
+          {
+            "word": "上",
+            "start": 53.16,
+            "end": 53.36,
+            "probability": 1.0
+          },
+          {
+            "word": "用",
+            "start": 53.36,
+            "end": 53.58,
+            "probability": 0.99951171875
+          },
+          {
+            "word": "场",
+            "start": 53.58,
+            "end": 53.82,
+            "probability": 0.9970703125
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "seek": 3000,
+        "start": 53.82,
+        "end": 55.32,
+        "text": "我吃饱了",
+        "tokens": [
+          51559,
+          1654,
+          10123,
+          41520,
+          109,
+          2289,
+          51635
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.22429033362347148,
+        "compression_ratio": 1.1703296703296704,
+        "no_speech_prob": 1.5863855368225543e-11,
+        "words": [
+          {
+            "word": "我",
+            "start": 53.82,
+            "end": 54.48,
+            "probability": 0.9990234375
+          },
+          {
+            "word": "吃",
+            "start": 54.48,
+            "end": 54.78,
+            "probability": 1.0
+          },
+          {
+            "word": "饱",
+            "start": 54.78,
+            "end": 55.06,
+            "probability": 0.99951171875
+          },
+          {
+            "word": "了",
+            "start": 55.06,
+            "end": 55.32,
+            "probability": 1.0
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "seek": 3000,
+        "start": 55.32,
+        "end": 57.18,
+        "text": "正在做某件事",
+        "tokens": [
+          51635,
+          15789,
+          3581,
+          10907,
+          17238,
+          238,
+          20485,
+          6973,
+          51727
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.22429033362347148,
+        "compression_ratio": 1.1703296703296704,
+        "no_speech_prob": 1.5863855368225543e-11,
+        "words": [
+          {
+            "word": "正",
+            "start": 55.32,
+            "end": 55.96,
+            "probability": 0.99853515625
+          },
+          {
+            "word": "在",
+            "start": 55.96,
+            "end": 56.22,
+            "probability": 1.0
+          },
+          {
+            "word": "做",
+            "start": 56.22,
+            "end": 56.42,
+            "probability": 1.0
+          },
+          {
+            "word": "某",
+            "start": 56.42,
+            "end": 56.66,
+            "probability": 1.0
+          },
+          {
+            "word": "件",
+            "start": 56.66,
+            "end": 56.86,
+            "probability": 0.99951171875
+          },
+          {
+            "word": "事",
+            "start": 56.86,
+            "end": 57.18,
+            "probability": 1.0
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "seek": 3000,
+        "start": 57.18,
+        "end": 59.06,
+        "text": "关于某件事",
+        "tokens": [
+          51727,
+          28053,
+          37732,
+          17238,
+          238,
+          20485,
+          6973,
+          51820
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.22429033362347148,
+        "compression_ratio": 1.1703296703296704,
+        "no_speech_prob": 1.5863855368225543e-11,
+        "words": [
+          {
+            "word": "关",
+            "start": 57.18,
+            "end": 58.06,
+            "probability": 0.9970703125
+          },
+          {
+            "word": "于",
+            "start": 58.06,
+            "end": 58.32,
+            "probability": 0.99951171875
+          },
+          {
+            "word": "某",
+            "start": 58.32,
+            "end": 58.56,
+            "probability": 1.0
+          },
+          {
+            "word": "件",
+            "start": 58.56,
+            "end": 58.78,
+            "probability": 1.0
+          },
+          {
+            "word": "事",
+            "start": 58.78,
+            "end": 59.06,
+            "probability": 1.0
+          }
+        ]
+      }
+    ],
+    "language": "zh"
+  }
+}

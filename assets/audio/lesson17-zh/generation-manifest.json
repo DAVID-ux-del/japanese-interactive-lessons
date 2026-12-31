@@ -1,0 +1,531 @@
+{
+  "lesson": "lesson17",
+  "count": 32,
+  "reference": {
+    "local": "/Users/bytedance/Documents/日语互动/assets/audio/lesson17-zh/reference-japanese.wav",
+    "url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O"
+  },
+  "tool": "audio_to_audio_plus",
+  "items": [
+    {
+      "key": "l17_youfuku",
+      "text": "西式服装",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/UpbBwUl2yl",
+      "original_path": "originals/l17_youfuku-original.wav",
+      "final_path": "l17_youfuku.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 1.398
+      },
+      "duration_sec": 1.4,
+      "non_silent": true
+    },
+    {
+      "key": "l17_seetaa",
+      "text": "毛衣",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/TUPqUFOEW1",
+      "original_path": "originals/l17_seetaa-original.wav",
+      "final_path": "l17_seetaa.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 0.749
+      },
+      "duration_sec": 0.75,
+      "non_silent": true
+    },
+    {
+      "key": "l17_nootopasokon",
+      "text": "笔记本电脑",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/vM7FYjLFAu",
+      "original_path": "originals/l17_nootopasokon-original.wav",
+      "final_path": "l17_nootopasokon.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 1.371
+      },
+      "duration_sec": 1.37,
+      "non_silent": true
+    },
+    {
+      "key": "l17_baiku",
+      "text": "摩托车",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/KCdLNNj7PU",
+      "original_path": "originals/l17_baiku-original.wav",
+      "final_path": "l17_baiku.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 0.962
+      },
+      "duration_sec": 0.96,
+      "non_silent": true
+    },
+    {
+      "key": "l17_oshiruko",
+      "text": "年糕红豆汤",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/2Okbe9mIqe",
+      "original_path": "originals/l17_oshiruko-original.wav",
+      "final_path": "l17_oshiruko.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 1.628
+      },
+      "duration_sec": 1.63,
+      "non_silent": true
+    },
+    {
+      "key": "l17_tenpura",
+      "text": "天妇罗",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/8v6SHznzxf",
+      "original_path": "originals/l17_tenpura-original.wav",
+      "final_path": "l17_tenpura.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 1.048
+      },
+      "duration_sec": 1.05,
+      "non_silent": true
+    },
+    {
+      "key": "l17_hatsumoude",
+      "text": "新年第一次参拜",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/93JPCd6OS6",
+      "original_path": "originals/l17_hatsumoude-original.wav",
+      "final_path": "l17_hatsumoude.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 1.887
+      },
+      "duration_sec": 1.89,
+      "non_silent": true
+    },
+    {
+      "key": "l17_kenkou",
+      "text": "健康",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/heQc26lxFx",
+      "original_path": "originals/l17_kenkou-original.wav",
+      "final_path": "l17_kenkou.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 0.744
+      },
+      "duration_sec": 0.74,
+      "non_silent": true
+    },
+    {
+      "key": "l17_ren_ai",
+      "text": "恋爱",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/1qNZidiX2w",
+      "original_path": "originals/l17_ren_ai-original.wav",
+      "final_path": "l17_ren_ai.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 0.684
+      },
+      "duration_sec": 0.68,
+      "non_silent": true
+    },
+    {
+      "key": "l17_dorama",
+      "text": "电视剧",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/ukNWKG8ZVj",
+      "original_path": "originals/l17_dorama-original.wav",
+      "final_path": "l17_dorama.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 0.974
+      },
+      "duration_sec": 0.97,
+      "non_silent": true
+    },
+    {
+      "key": "l17_aite",
+      "text": "对方，对象",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/jW0xUUp9Ay",
+      "original_path": "originals/l17_aite-original.wav",
+      "final_path": "l17_aite.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 1.882
+      },
+      "duration_sec": 1.88,
+      "non_silent": true
+    },
+    {
+      "key": "l17_koibito",
+      "text": "恋人",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/6Z2B7SZJFH",
+      "original_path": "originals/l17_koibito-original.wav",
+      "final_path": "l17_koibito.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 0.799
+      },
+      "duration_sec": 0.8,
+      "non_silent": true,
+      "replaced": true,
+      "source_history": [
+        {
+          "url": "https://aka.doubaocdn.com/s/C6IMJIwr7r",
+          "note": "v1，ASR 未能识别为恋人，已替换"
+        },
+        {
+          "url": "https://aka.doubaocdn.com/s/z87ponzj6F",
+          "note": "v2，第二音节仍被误识，已替换"
+        }
+      ]
+    },
+    {
+      "key": "l17_senpai",
+      "text": "前辈",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/5JcRe4ZFrd",
+      "original_path": "originals/l17_senpai-original.wav",
+      "final_path": "l17_senpai.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 0.704
+      },
+      "duration_sec": 0.7,
+      "non_silent": true
+    },
+    {
+      "key": "l17_dansei",
+      "text": "男性",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/CL9FjXVHUR",
+      "original_path": "originals/l17_dansei-original.wav",
+      "final_path": "l17_dansei.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 0.88
+      },
+      "duration_sec": 0.88,
+      "non_silent": true
+    },
+    {
+      "key": "l17_gaikogujin",
+      "text": "外国人",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/SqPqtVa1o8",
+      "original_path": "originals/l17_gaikogujin-original.wav",
+      "final_path": "l17_gaikogujin.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 0.986
+      },
+      "duration_sec": 0.99,
+      "non_silent": true
+    },
+    {
+      "key": "l17_natsu",
+      "text": "夏天",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/xsAYovmzEY",
+      "original_path": "originals/l17_natsu-original.wav",
+      "final_path": "l17_natsu.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 0.758
+      },
+      "duration_sec": 0.76,
+      "non_silent": true
+    },
+    {
+      "key": "l17_kotoshi",
+      "text": "今年",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/MfbTNyNNFG",
+      "original_path": "originals/l17_kotoshi-original.wav",
+      "final_path": "l17_kotoshi.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 0.758
+      },
+      "duration_sec": 0.76,
+      "non_silent": true
+    },
+    {
+      "key": "l17_hajimemasu",
+      "text": "开始",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/re9PSG221B",
+      "original_path": "originals/l17_hajimemasu-original.wav",
+      "final_path": "l17_hajimemasu.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 1.071
+      },
+      "duration_sec": 1.07,
+      "non_silent": true
+    },
+    {
+      "key": "l17_renrakushimasu",
+      "text": "联系",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/ndBgnZ6U2X",
+      "original_path": "originals/l17_renrakushimasu-original.wav",
+      "final_path": "l17_renrakushimasu.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 0.709
+      },
+      "duration_sec": 0.71,
+      "non_silent": true
+    },
+    {
+      "key": "l17_hoshii",
+      "text": "想要",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/2Qaczfc7UQ",
+      "original_path": "originals/l17_hoshii-original.wav",
+      "final_path": "l17_hoshii.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 0.878
+      },
+      "duration_sec": 0.88,
+      "non_silent": true
+    },
+    {
+      "key": "l17_rippa",
+      "text": "出色，气派",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/b08QIbCPIU",
+      "original_path": "originals/l17_rippa-original.wav",
+      "final_path": "l17_rippa.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 1.954
+      },
+      "duration_sec": 1.95,
+      "non_silent": true
+    },
+    {
+      "key": "l17_kondo",
+      "text": "这次，下次",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/6rzsGNHtlS",
+      "original_path": "originals/l17_kondo-original.wav",
+      "final_path": "l17_kondo.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 1.722
+      },
+      "duration_sec": 1.72,
+      "non_silent": true
+    },
+    {
+      "key": "l17_zehi",
+      "text": "一定，务必",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/p0qyXil0Ar",
+      "original_path": "originals/l17_zehi-original.wav",
+      "final_path": "l17_zehi.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 1.782
+      },
+      "duration_sec": 1.78,
+      "non_silent": true
+    },
+    {
+      "key": "l17_sorosoro",
+      "text": "快要，差不多该做某件事了",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/1JhsUa8FRI",
+      "native_url": "https://aka.doubaocdn.com/s/ELcHcoqm8V",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson17-zh/originals/l17_sorosoro-original.wav",
+      "final_path": "l17_sorosoro.wav",
+      "split_range": null,
+      "duration_sec": 2.31,
+      "non_silent": true,
+      "original_absolute_path": "/Users/bytedance/Library/Application Support/Doubao/Default/.doubao/agent_mode/workspace/.sessions/38462861988460802/agents/m_0cwraVWSkmW/originals/l17_sorosoro-original.wav",
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 3.193,
+        "rms": 3719.6,
+        "peak": 21490,
+        "non_silent": true,
+        "voiced_bursts": 6,
+        "leading_silence_ms": 40,
+        "trailing_silence_ms": 60,
+        "sha256": "fb266a1dd7f59984b08f956a4ebd8bcc0b3d5e769ab52bf4b539801e1d7441a1"
+      },
+      "asr": {
+        "lang": "zh",
+        "expected": "快要，差不多该做某件事了",
+        "models": {
+          "whisper-large-v3-turbo": "快要,差不多该做某件事了。",
+          "whisper-small-mlx": "快要,差不多该做某件事了。"
+        },
+        "primary": "快要,差不多该做某件事了。",
+        "match": true,
+        "condition_on_previous_text": false,
+        "answer_fed_to_model": false
+      },
+      "source": "doubao native audio_to_audio_plus; no other TTS/service; no music, no intro, no prompt words; body read once at normal speed",
+      "previous_focused_source": {
+        "native_url": "https://aka.doubaocdn.com/s/USp8jBe7Jz",
+        "text": "快要，差不多该了",
+        "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson17-zh/originals/before-final-correction/l17_sorosoro-original.wav"
+      },
+      "focused_original_sha256": "fb266a1dd7f59984b08f956a4ebd8bcc0b3d5e769ab52bf4b539801e1d7441a1"
+    },
+    {
+      "key": "l17_mazu",
+      "text": "先，首先",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/IBxsylUewt",
+      "original_path": "originals/l17_mazu-original.wav",
+      "final_path": "l17_mazu.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 1.639
+      },
+      "duration_sec": 1.64,
+      "non_silent": true
+    },
+    {
+      "key": "l17_beetooben",
+      "text": "贝多芬",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/h2QWttwYuE",
+      "original_path": "originals/l17_beetooben-original.wav",
+      "final_path": "l17_beetooben.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 0.949
+      },
+      "duration_sec": 0.95,
+      "non_silent": true
+    },
+    {
+      "key": "l17_shopan",
+      "text": "肖邦",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/ryW7HmyXGP",
+      "original_path": "originals/l17_shopan-original.wav",
+      "final_path": "l17_shopan.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 0.81
+      },
+      "duration_sec": 0.81,
+      "non_silent": true
+    },
+    {
+      "key": "l17_gokyuu",
+      "text": "故宫",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/xKZOqlaSqL",
+      "original_path": "originals/l17_gokyuu-original.wav",
+      "final_path": "l17_gokyuu.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 0.624
+      },
+      "duration_sec": 0.62,
+      "non_silent": true
+    },
+    {
+      "key": "l17_yooroppa",
+      "text": "欧洲",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/XMEnCogUVa",
+      "original_path": "originals/l17_yooroppa-original.wav",
+      "final_path": "l17_yooroppa.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 0.751
+      },
+      "duration_sec": 0.75,
+      "non_silent": true
+    },
+    {
+      "key": "l17_honkon",
+      "text": "香港",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/ySSxdV9XWd",
+      "original_path": "originals/l17_honkon-original.wav",
+      "final_path": "l17_honkon.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 0.871
+      },
+      "duration_sec": 0.87,
+      "non_silent": true
+    },
+    {
+      "key": "l17_suisu",
+      "text": "瑞士",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/ebGPiiubur",
+      "original_path": "originals/l17_suisu-original.wav",
+      "final_path": "l17_suisu.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 0.751
+      },
+      "duration_sec": 0.75,
+      "non_silent": true
+    },
+    {
+      "key": "l17_juuni",
+      "text": "在某个时间之内，在某个时间结束之前",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/uHotyYycii",
+      "original_path": "originals/l17_juuni-original.wav",
+      "final_path": "l17_juuni.wav",
+      "split_range": {
+        "start": 0.0,
+        "end": 4.013
+      },
+      "duration_sec": 4.01,
+      "non_silent": true
+    }
+  ]
+}

@@ -1,0 +1,483 @@
+{
+  "lesson": "lesson23",
+  "count": 20,
+  "model": "mlx-community/whisper-large-v3-turbo",
+  "review_prompt": "普通话词语，请使用简体中文",
+  "note": "每条原件转写3轮，取出现次数最多的规范化文本为共识；短clip重复乱码按包络段数与多轮一致性判为幻觉。",
+  "items": [
+    {
+      "key": "l23_shuumatsu",
+      "expected": "周末",
+      "asr_passes": [
+        "周末",
+        "周末",
+        "周末"
+      ],
+      "asr_consensus": "周末",
+      "expected_norm": "周末",
+      "asr_norm": "周末",
+      "exact": true,
+      "verdict": "exact",
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 0.675,
+        "rms": 4644.4,
+        "peak": 24559,
+        "non_silent": true,
+        "voiced_bursts": 1
+      }
+    },
+    {
+      "key": "l23_sukeeto",
+      "expected": "滑冰",
+      "asr_passes": [
+        "滑冰",
+        "滑冰",
+        "滑冰"
+      ],
+      "asr_consensus": "滑冰",
+      "expected_norm": "滑冰",
+      "asr_norm": "滑冰",
+      "exact": true,
+      "verdict": "exact",
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 0.89,
+        "rms": 4049.0,
+        "peak": 20919,
+        "non_silent": true,
+        "voiced_bursts": 2
+      }
+    },
+    {
+      "key": "l23_aji",
+      "expected": "味道",
+      "asr_passes": [
+        "味道",
+        "味道",
+        "味道"
+      ],
+      "asr_consensus": "味道",
+      "expected_norm": "味道",
+      "asr_norm": "味道",
+      "exact": true,
+      "verdict": "exact",
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 0.704,
+        "rms": 4545.1,
+        "peak": 25382,
+        "non_silent": true,
+        "voiced_bursts": 2
+      }
+    },
+    {
+      "key": "l23_maikai",
+      "expected": "每次",
+      "asr_passes": [
+        "每次",
+        "每次",
+        "每次"
+      ],
+      "asr_consensus": "每次",
+      "expected_norm": "每次",
+      "asr_norm": "每次",
+      "exact": true,
+      "verdict": "exact",
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 0.947,
+        "rms": 3913.1,
+        "peak": 20512,
+        "non_silent": true,
+        "voiced_bursts": 2
+      }
+    },
+    {
+      "key": "l23_tsuukin",
+      "expected": "上下班，通勤",
+      "asr_passes": [
+        "上下班 通勤",
+        "上下班 通勤",
+        "上下班 通勤"
+      ],
+      "asr_consensus": "上下班 通勤",
+      "expected_norm": "上下班通勤",
+      "asr_norm": "上下班通勤",
+      "exact": true,
+      "verdict": "exact",
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 2.069,
+        "rms": 3699.1,
+        "peak": 29057,
+        "non_silent": true,
+        "voiced_bursts": 5
+      }
+    },
+    {
+      "key": "l23_fune",
+      "expected": "船",
+      "asr_passes": [
+        "船",
+        "船",
+        "船"
+      ],
+      "asr_consensus": "船",
+      "expected_norm": "船",
+      "asr_norm": "船",
+      "exact": true,
+      "verdict": "exact",
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 0.666,
+        "rms": 4320.8,
+        "peak": 21882,
+        "non_silent": true,
+        "voiced_bursts": 1
+      }
+    },
+    {
+      "key": "l23_kiji",
+      "expected": "布料",
+      "asr_passes": [
+        "布料",
+        "布料",
+        "布料"
+      ],
+      "asr_consensus": "布料",
+      "expected_norm": "布料",
+      "asr_norm": "布料",
+      "exact": true,
+      "verdict": "exact",
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 0.644,
+        "rms": 4711.5,
+        "peak": 17918,
+        "non_silent": true,
+        "voiced_bursts": 1
+      }
+    },
+    {
+      "key": "l23_heitenjikoku",
+      "expected": "打烊时间",
+      "asr_passes": [
+        "打样时间。",
+        "打样时间。",
+        "打样时间。"
+      ],
+      "asr_consensus": "打样时间。",
+      "expected_norm": "打烊时间",
+      "asr_norm": "打样时间",
+      "exact": false,
+      "verdict": "homophone: 烊(yàng)→样(yàng)，同音误字，保留",
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 1.129,
+        "rms": 4005.2,
+        "peak": 31978,
+        "non_silent": true,
+        "voiced_bursts": 2
+      }
+    },
+    {
+      "key": "l23_sotsugyoushiki",
+      "expected": "毕业典礼",
+      "asr_passes": [
+        "毕业典礼",
+        "毕业典礼",
+        "毕业典礼"
+      ],
+      "asr_consensus": "毕业典礼",
+      "expected_norm": "毕业典礼",
+      "asr_norm": "毕业典礼",
+      "exact": true,
+      "verdict": "exact",
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 1.056,
+        "rms": 4165.1,
+        "peak": 16201,
+        "non_silent": true,
+        "voiced_bursts": 2
+      }
+    },
+    {
+      "key": "l23_chigaimasu",
+      "expected": "不同，不一样",
+      "asr_passes": [
+        "不同、不一样。",
+        "不同、不一样。",
+        "不同、不一样。"
+      ],
+      "asr_consensus": "不同、不一样。",
+      "expected_norm": "不同不一样",
+      "asr_norm": "不同不一样",
+      "exact": true,
+      "verdict": "exact",
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 1.883,
+        "rms": 3816.0,
+        "peak": 20860,
+        "non_silent": true,
+        "voiced_bursts": 4
+      }
+    },
+    {
+      "key": "l23_komimasu",
+      "expected": "拥挤",
+      "asr_passes": [
+        "用截请不吝点赞 订阅 转发 打赏支持明镜与点点栏目",
+        "用截请不吝点赞 订阅 转发 打赏支持明镜与点点栏目",
+        "用截请不吝点赞 订阅 转发 打赏支持明镜与点点栏目"
+      ],
+      "asr_consensus": "用截请不吝点赞 订阅 转发 打赏支持明镜与点点栏目",
+      "expected_norm": "拥挤",
+      "asr_norm": "用截请不吝点赞订阅转发打赏支持明镜与点点栏目",
+      "exact": false,
+      "verdict": "near-sound/ASR不稳定：挤(jǐ)第二音节偏弱，多轮识别在擁擠/擁起/幻觉间摇摆；两次重做更差，保留原件",
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 0.71,
+        "rms": 4512.3,
+        "peak": 27127,
+        "non_silent": true,
+        "voiced_bursts": 2
+      },
+      "stability": "unstable",
+      "observation_note": "多轮真实转写依次出现：拥挤 / 擁擠 / 擁起 / 促销文案幻觉句；包络2段、双音节、非漏词，第二音节能量偏弱。两次同参考重做结果更差（用指；擁堅堅堅），按不循环重做原则保留原始件。",
+      "regeneration_attempts": [
+        {
+          "native_url": "https://aka.doubaocdn.com/s/UY6MtZfKtu",
+          "asr": "用指",
+          "retained": false
+        },
+        {
+          "native_url": "https://aka.doubaocdn.com/s/xHUyoJUsK3",
+          "asr": "擁堅堅堅",
+          "retained": false
+        }
+      ]
+    },
+    {
+      "key": "l23_kimarimasu",
+      "expected": "定下来",
+      "asr_passes": [
+        "定下来",
+        "定下来",
+        "定下来"
+      ],
+      "asr_consensus": "定下来",
+      "expected_norm": "定下来",
+      "asr_norm": "定下来",
+      "exact": true,
+      "verdict": "exact",
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 0.864,
+        "rms": 4359.2,
+        "peak": 24138,
+        "non_silent": true,
+        "voiced_bursts": 2
+      }
+    },
+    {
+      "key": "l23_shirasemasu",
+      "expected": "通知，告诉",
+      "asr_passes": [
+        "通知、告诉",
+        "通知、告诉",
+        "通知、告诉"
+      ],
+      "asr_consensus": "通知、告诉",
+      "expected_norm": "通知告诉",
+      "asr_norm": "通知告诉",
+      "exact": true,
+      "verdict": "exact",
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 1.746,
+        "rms": 3839.9,
+        "peak": 25906,
+        "non_silent": true,
+        "voiced_bursts": 4
+      }
+    },
+    {
+      "key": "l23_tashikamemasu",
+      "expected": "核实，确认",
+      "asr_passes": [
+        "何时确认?",
+        "何时确认?",
+        "何时确认?"
+      ],
+      "asr_consensus": "何时确认?",
+      "expected_norm": "核实确认",
+      "asr_norm": "何时确认",
+      "exact": false,
+      "verdict": "homophone: 核实(héshí)→何时(héshí)，同音误字，后半“确认”在，保留",
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 1.772,
+        "rms": 3811.8,
+        "peak": 18763,
+        "non_silent": true,
+        "voiced_bursts": 2
+      }
+    },
+    {
+      "key": "l23_koi",
+      "expected": "浓，口味重",
+      "asr_passes": [
+        "濃 口味重",
+        "濃 口味重",
+        "濃 口味重"
+      ],
+      "asr_consensus": "濃 口味重",
+      "expected_norm": "浓口味重",
+      "asr_norm": "濃口味重",
+      "exact": false,
+      "verdict": "variant: 濃为“浓”繁体异体，读音正确，保留",
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 1.832,
+        "rms": 3739.2,
+        "peak": 20068,
+        "non_silent": true,
+        "voiced_bursts": 4
+      }
+    },
+    {
+      "key": "l23_usui",
+      "expected": "淡，口味轻",
+      "asr_passes": [
+        "但口味轻",
+        "但口味轻",
+        "但口味轻"
+      ],
+      "asr_consensus": "但口味轻",
+      "expected_norm": "淡口味轻",
+      "asr_norm": "但口味轻",
+      "exact": false,
+      "verdict": "homophone: 淡(dàn)→但(dàn)，同音误字，后半“口味轻”在，保留",
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 2.014,
+        "rms": 3515.5,
+        "peak": 24469,
+        "non_silent": true,
+        "voiced_bursts": 4
+      }
+    },
+    {
+      "key": "l23_hayai",
+      "expected": "早",
+      "asr_passes": [
+        "早",
+        "早",
+        "早"
+      ],
+      "asr_consensus": "早",
+      "expected_norm": "早",
+      "asr_norm": "早",
+      "exact": true,
+      "verdict": "exact",
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 0.621,
+        "rms": 4473.5,
+        "peak": 31556,
+        "non_silent": true,
+        "voiced_bursts": 1
+      }
+    },
+    {
+      "key": "l23_osoi",
+      "expected": "晚，慢",
+      "asr_passes": [
+        "晚慢",
+        "晚慢",
+        "晚慢"
+      ],
+      "asr_consensus": "晚慢",
+      "expected_norm": "晚慢",
+      "asr_norm": "晚慢",
+      "exact": true,
+      "verdict": "exact",
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 1.243,
+        "rms": 3511.1,
+        "peak": 28734,
+        "non_silent": true,
+        "voiced_bursts": 3
+      }
+    },
+    {
+      "key": "l23_tabun",
+      "expected": "大概，可能",
+      "asr_passes": [
+        "大概、可能。",
+        "大概、可能。",
+        "大概、可能。"
+      ],
+      "asr_consensus": "大概、可能。",
+      "expected_norm": "大概可能",
+      "asr_norm": "大概可能",
+      "exact": true,
+      "verdict": "exact",
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 1.712,
+        "rms": 3751.6,
+        "peak": 26413,
+        "non_silent": true,
+        "voiced_bursts": 3
+      }
+    },
+    {
+      "key": "l23_toukyoueki",
+      "expected": "东京站",
+      "asr_passes": [
+        "东京站",
+        "东京站",
+        "东京站"
+      ],
+      "asr_consensus": "东京站",
+      "expected_norm": "东京站",
+      "asr_norm": "东京站",
+      "exact": true,
+      "verdict": "exact",
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 0.986,
+        "rms": 4080.6,
+        "peak": 19022,
+        "non_silent": true,
+        "voiced_bursts": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,777 @@
+{
+  "lesson": "lesson24",
+  "count": 31,
+  "reference_original": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/reference-japanese.wav",
+  "files": [
+    {
+      "key": "l24_haikingu",
+      "text": "徒步郊游",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_haikingu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_haikingu.mp3",
+      "original_sha256": "e1583dc82cc39ff0f2ee0b0836e6c79e8f4cb43ff16e92abf3e2ab7991795cd1",
+      "final_sha256": "8a412f4863df2ddfce322ec5e6081895de33f0db5bbb9191ac11fff369925ef3",
+      "source_trim_seconds": [
+        0,
+        1.3727
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.410612,
+      "peak": 0.48712158203125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l24_owakare",
+      "text": "分别，告别",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_owakare-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_owakare.mp3",
+      "original_sha256": "8ce4a3abf6132546ea1a76ea422e64437dc490d938f958380839226a1d11f152",
+      "final_sha256": "3c04f81467b50bc6acb67fbc8225bb2ddb5e179e4988fe91d5f09b7b36b583ac",
+      "source_trim_seconds": [
+        0.02,
+        1.9914
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.854694,
+      "peak": 0.6888275146484375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l24_hanashi",
+      "text": "说话，谈话",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_hanashi-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_hanashi.mp3",
+      "original_sha256": "1a354d72e46f0e8beda30f8b2996e239d44599102ed26ce772ff3ad65077a09b",
+      "final_sha256": "dfd822635556fe1f8414fd1036e83bf1c26403950a554c2c0a2be269989a8b15",
+      "source_trim_seconds": [
+        0.01,
+        2.0061
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.880816,
+      "peak": 0.7661895751953125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l24_miokuri",
+      "text": "送行",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_miokuri-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_miokuri.mp3",
+      "original_sha256": "dc136fd3ae4eb17542fa4ced8d2fa083a1b6993a4c9e3d389eca7813dd5fa44a",
+      "final_sha256": "cc669804a76bb6ccce5aff40d439fa28dedf69057549cf4bc591586c0cbd000e",
+      "source_trim_seconds": [
+        0.01,
+        0.92
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.044898,
+      "peak": 0.8504638671875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l24_aida",
+      "text": "期间，这段时间",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_aida-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_aida.mp3",
+      "original_sha256": "300f35fa18244fc904035bd98f7bf566da8229c71d97b96b8e101216810041c8",
+      "final_sha256": "97a97786f6fb56aaf0c73d204c2854934e42917372f0a663b347a9556c7b057c",
+      "source_trim_seconds": [
+        0.01,
+        2.5239
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 2.272653,
+      "peak": 0.673858642578125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l24_houritsu",
+      "text": "法律",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_houritsu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_houritsu.mp3",
+      "original_sha256": "3664fc168e3b9511b54e53bcbe81b649e1ad7048978079d6621d9ea339bc8deb",
+      "final_sha256": "54bb039344ca4f23e2ff3ab6627f6d491fcb245913954bba45199bec1a21147e",
+      "source_trim_seconds": [
+        0.03,
+        0.7257
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.888163,
+      "peak": 0.595947265625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l24_omoimasu",
+      "text": "想，认为",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_omoimasu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_omoimasu.mp3",
+      "original_sha256": "b41593de47e15f19bbd253e672b58eeb7e68e5402f3f1da0990771125c8a5bad",
+      "final_sha256": "36d1afb74d7cae866601c90fb5aae6422008c3f4f29e5d72ae7bedee22a239ee",
+      "source_trim_seconds": [
+        0.02,
+        1.8725
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.776327,
+      "peak": 0.83294677734375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l24_iimasu",
+      "text": "说",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_iimasu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_iimasu.mp3",
+      "original_sha256": "184fb7c522c9fb051d99cc6a7b56e4256ff028ea60118fb6e92cff61104ac9da",
+      "final_sha256": "7a7617a3ee797be726978be06305b5ad4722ea08caac046354f125e3352b01b2",
+      "source_trim_seconds": [
+        0.02,
+        0.51
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.731429,
+      "peak": 0.6952972412109375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l24_sagashimasu",
+      "text": "找，寻找",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_sagashimasu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_sagashimasu.mp3",
+      "original_sha256": "17b0526d628a67f6b79c2d34efc868ae6317943a560ebc1eabf846788b069218",
+      "final_sha256": "7eba0e7b11508745696d3cd88d5b9407b39d7dce8b6b74b8dcac9554a35e6943",
+      "source_trim_seconds": [
+        0,
+        1.75
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.697959,
+      "peak": 0.8802642822265625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l24_waraimasu",
+      "text": "笑",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_waraimasu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_waraimasu.mp3",
+      "original_sha256": "7a5685ebefa202bde91eb08dbfa342b35ce907afd4bfce7f8c914aa083a422b5",
+      "final_sha256": "40c4082ee7869ce85f4cfc4d44cb65601d52f35438b8387a47e534bd294af21e",
+      "source_trim_seconds": [
+        0.02,
+        0.54
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.757551,
+      "peak": 0.760162353515625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l24_yamemasu",
+      "text": "停止，放弃",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_yamemasu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_yamemasu.mp3",
+      "original_sha256": "e193f39692e1eeaefcadf4a9768fdd7f8969feb69a5a298668654cd6ce944903",
+      "final_sha256": "551639acfc8b712f8a6cb70f25e47a4fa1bf1a0875b4022204643138359a8f96",
+      "source_trim_seconds": [
+        0.01,
+        2.0369
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.906939,
+      "peak": 0.9661102294921875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l24_kimemasu",
+      "text": "决定",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_kimemasu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_kimemasu.mp3",
+      "original_sha256": "8d40d0f20a546d1f8e93ffa851b5c92a37b1ed1a3cddd9d368f7ddcf71f063db",
+      "final_sha256": "d032656e4ed9fa0a6bf2e0c08b4ed80fa1fd50187ce5d520702a0b35f9446827",
+      "source_trim_seconds": [
+        0.02,
+        0.7
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.862041,
+      "peak": 0.6974029541015625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l24_neboushimasu",
+      "text": "睡懒觉，睡过头",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_neboushimasu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_neboushimasu.mp3",
+      "original_sha256": "5fb451405739a078dd0cde701f6bb7d73069f4d76e1cf8db1322367ad51060b8",
+      "final_sha256": "75faa6b194c036f4fe4568f37bb5bb748d56d2b067e70b31a3059ae38e0323f4",
+      "source_trim_seconds": [
+        0.01,
+        2.5658
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 2.298776,
+      "peak": 0.7906036376953125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l24_gaishutsushimasu",
+      "text": "外出",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_gaishutsushimasu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_gaishutsushimasu.mp3",
+      "original_sha256": "cfbdb7c085c93c3dda40e66a343c5b6171124467070ea5c3dc1cafea9aa3e259",
+      "final_sha256": "cffa3f00ff917cdbbf97a23fac44067d4405afd16e0397c1c08ad215eb61551f",
+      "source_trim_seconds": [
+        0,
+        0.6914
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.888163,
+      "peak": 0.7286376953125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l24_kenkyuushimasu",
+      "text": "研究",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_kenkyuushimasu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_kenkyuushimasu.mp3",
+      "original_sha256": "ca16dedf0501f2df9613305e4c4ab305448faf94688ffe52605815b36a3ec1a5",
+      "final_sha256": "6f39fd03859e70d886720cb7e079023f1761029872e6717d974888180910600f",
+      "source_trim_seconds": [
+        0.01,
+        0.7086
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.888163,
+      "peak": 0.679931640625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l24_okashii",
+      "text": "可笑，滑稽",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_okashii-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_okashii.mp3",
+      "original_sha256": "589893f256f606af75c30f7c83ef35bb1b4150735163fbdbdd10d9cdc1059031",
+      "final_sha256": "0b09cda3d53243eaa9703494ebdb1e1bb1fffed9f5c2cbf788cc196fcd519c0e",
+      "source_trim_seconds": [
+        0,
+        1.9319
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.828571,
+      "peak": 0.8013458251953125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l24_ippai",
+      "text": "满，装满",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_ippai-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_ippai.mp3",
+      "original_sha256": "ba75514f46c7562f2fb8596f8974d49a4611a469ce8e47af0dd6a4b035ef1141",
+      "final_sha256": "89cffbdfe71a263ac3f63fe5be4690c7cdea8fd06fd08f510382068173195479",
+      "source_trim_seconds": [
+        0.01,
+        1.8066
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.724082,
+      "peak": 0.8488311767578125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l24_sugoi",
+      "text": "厉害，了不起",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_sugoi-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_sugoi.mp3",
+      "original_sha256": "a9e6dc3a5c03919f877af584417e1ba19c2d265b0d48e26ed2d06b834c633455",
+      "final_sha256": "7a0a764e7b955af8cd3c5c96f512ba5c898b1f7f0fc7486654cb3caed55da694",
+      "source_trim_seconds": [
+        0.01,
+        2.3329
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 2.142041,
+      "peak": 0.7682342529296875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l24_toutou",
+      "text": "终于",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_toutou-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_toutou.mp3",
+      "original_sha256": "9ef1e58cdace2d60a7d100e9e64bb3c4c459b133735223540c482a26862559df",
+      "final_sha256": "d36f099973c8bd1d1da1e8035c4a78f617ad42333f9ce03f1fa961d85e1d1372",
+      "source_trim_seconds": [
+        0.01,
+        0.7197
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.914286,
+      "peak": 0.6180572509765625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l24_kanarazu",
+      "text": "一定",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_kanarazu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_kanarazu.mp3",
+      "original_sha256": "1a620b3c0e8df70d2f66ac43ef77b949088e0354267de6878f1494fddee8c7c0",
+      "final_sha256": "c00c1d40b4d4ee197c75b7a7be33b6494c21019899ec2ddee59da19ac483464a",
+      "source_trim_seconds": [
+        0.01,
+        0.716
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.888163,
+      "peak": 0.64898681640625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l24_zettaini",
+      "text": "绝对",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_zettaini-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_zettaini.mp3",
+      "original_sha256": "4829e925172a4989ea44b27bf9a02f9993471a6f91b89caf9ea2504dc4a466c5",
+      "final_sha256": "b2b4c6a269d7972e002d7ecaa2dc222f0b1a420b726d3e39b8a1097fee92ca92",
+      "source_trim_seconds": [
+        0.03,
+        0.706
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.862041,
+      "peak": 0.71990966796875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l24_ba",
+      "text": "马",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_ba-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_ba.mp3",
+      "original_sha256": "d779d4a47850d638f2cf409d78871c1badd6eb81c0bc87f7168d7826e72d38a0",
+      "final_sha256": "3158b30887a20d236323665521f68b88c2973618db45c68d9dbb29c8a67aafdb",
+      "source_trim_seconds": [
+        0.01,
+        0.7785
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.940408,
+      "peak": 0.755035400390625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l24_osewaninarimashita",
+      "text": "谢谢您一直以来的照顾",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_osewaninarimashita-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_osewaninarimashita.mp3",
+      "original_sha256": "ec0372d6d282a842b4ac7815d9affcbe36160b6e3e9b7de363e6e1c9d3968734",
+      "final_sha256": "e8b09e7d8942dd350486a3d77994dd924849eae4f3e748d81e67eec30211cd40",
+      "source_trim_seconds": [
+        0.02,
+        2.0929
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.933061,
+      "peak": 0.6022186279296875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l24_yoroshikuotsutaekudasai",
+      "text": "请代我问好",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_yoroshikuotsutaekudasai-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_yoroshikuotsutaekudasai.mp3",
+      "original_sha256": "0c6406e7fdb793af0af611c111806b9b0a28300513bb018fc9808eb835e8646c",
+      "final_sha256": "bf0fa3b9c527b6454fc79c420da349b633a9a53275455b4c07d8588bcafd964c",
+      "source_trim_seconds": [
+        0.02,
+        1.34
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.358367,
+      "peak": 0.5853424072265625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l24_ogenkide",
+      "text": "请多保重",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_ogenkide-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_ogenkide.mp3",
+      "original_sha256": "3df12ed8ac9b3641acf420926a38bfe827d3c818a45e22bb325347c53384b62b",
+      "final_sha256": "4a368864b24bd79ae51ac5f115609eef8b6e98f3db8208fdb6bc1a08083263b2",
+      "source_trim_seconds": [
+        0.36,
+        1.467
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.201633,
+      "peak": 0.6188507080078125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l24_okiwotsukete",
+      "text": "请小心，一路小心",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_okiwotsukete-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_okiwotsukete.mp3",
+      "original_sha256": "b90f5a691cf2f83431cadcaf99384dfeff5fa38456567af6c461950ed45b9ee1",
+      "final_sha256": "6257d61121b00de723b46b563a6bfefa30de20e6bf83239ef10cf0229148353e",
+      "source_trim_seconds": [
+        0.01,
+        2.5214
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 2.272653,
+      "peak": 0.70166015625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l24_sayounara",
+      "text": "再见",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_sayounara-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_sayounara.mp3",
+      "original_sha256": "fe5e4ccfac4414ec7fb6c1760b71d05a854a4fce85965cc6e40b43c19994e513",
+      "final_sha256": "feffc692aa25eff21ca89285cfd768247f5829c7b8b5098d7a6724ff70e33577",
+      "source_trim_seconds": [
+        0.01,
+        0.65
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.835918,
+      "peak": 0.8187713623046875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l24_douyatte",
+      "text": "怎样，用什么方法",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_douyatte-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_douyatte.mp3",
+      "original_sha256": "e320fce3e0b823ca8a49b427cc0808ccb325590ed9b36f4845547fed21ed82c2",
+      "final_sha256": "d20387c4c9bf67dfa56dab2067493a9460ce7c24afdc7104671957e49e23a383",
+      "source_trim_seconds": [
+        0.02,
+        2.3415
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 2.115918,
+      "peak": 0.7527923583984375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l24_yakunitachimasu",
+      "text": "有用，派得上用场",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_yakunitachimasu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_yakunitachimasu.mp3",
+      "original_sha256": "7cd21c1b522db8cc166a6b0a6fb2d464c8852b8c82191a7926812bbfce1bdaae",
+      "final_sha256": "d69f1cc9e82d640fe400da22d042678867b4e8e3ed0dfc1ccd1d9f6111b00ce7",
+      "source_trim_seconds": [
+        0.01,
+        2.3452
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 2.142041,
+      "peak": 0.668670654296875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l24_onakagaippaidesu",
+      "text": "我吃饱了",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_onakagaippaidesu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_onakagaippaidesu.mp3",
+      "original_sha256": "ac9da3af50a14c31009c6974b0b129da910d507b9176567df5c788ef702244b1",
+      "final_sha256": "fa8b6f926d082504ce1fc2ad3d349902668067142ff529b605f707c8b0bb087c",
+      "source_trim_seconds": [
+        0,
+        1.0831
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.17551,
+      "peak": 0.7632598876953125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l24_chuu_nitsuite",
+      "text": "正在做某件事，关于某件事",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_chuu_nitsuite-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/l24_chuu_nitsuite.mp3",
+      "original_sha256": "248d2dc62ae9e66390387ba6aefc9948244f17df6b266387ad295a732dfea64d",
+      "final_sha256": "5dd8a9dad00cd7970c93fb127e5add798ff43f0107f46bc3fd7b6deb32cd3cd9",
+      "source_trim_seconds": [
+        0.01,
+        3.3508
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 2.925714,
+      "peak": 0.8046875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    }
+  ],
+  "added_japanese": [
+    {
+      "key": "l24_chuu_nitsuite",
+      "text": "～ちゅう／～について",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_chuu_nitsuite-ja-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/words/l24-vocab-chuu_nitsuite.mp3",
+      "original_sha256": "a56558a334cb25dc41436e1111bfff83d22b5087d4260bd8d91fc593814ab644",
+      "final_sha256": "15fcbe8ca7457d289460f1a817049b64e7d9ff2f98aff7c6460fca63941320f4",
+      "source_trim_seconds": [
+        0,
+        2.25
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 2.063673,
+      "peak": 0.6246795654296875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    }
+  ]
+}

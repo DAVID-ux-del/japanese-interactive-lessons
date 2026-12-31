@@ -1,0 +1,348 @@
+{
+  "lesson": "lesson12",
+  "model": "mlx-community/whisper-large-v3-turbo",
+  "prompt": "普通话词语，请使用简体中文",
+  "count": 34,
+  "items": [
+    {
+      "key": "l12_kisetsu",
+      "expected": "季节",
+      "recognized": "季节",
+      "status": "asr_match",
+      "note": "",
+      "rms": 4227.6,
+      "duration_sec": 0.816,
+      "non_silent": true
+    },
+    {
+      "key": "l12_fuyu",
+      "expected": "冬天",
+      "recognized": "冬天",
+      "status": "asr_match",
+      "note": "",
+      "rms": 4161.7,
+      "duration_sec": 0.789,
+      "non_silent": true
+    },
+    {
+      "key": "l12_haru",
+      "expected": "春天",
+      "recognized": "春天",
+      "status": "asr_match",
+      "note": "",
+      "rms": 4234.4,
+      "duration_sec": 0.813,
+      "non_silent": true
+    },
+    {
+      "key": "l12_nihonryouri",
+      "expected": "日本菜",
+      "recognized": "日本菜",
+      "status": "asr_match",
+      "note": "",
+      "rms": 4213.5,
+      "duration_sec": 0.958,
+      "non_silent": true
+    },
+    {
+      "key": "l12_sushi",
+      "expected": "寿司",
+      "recognized": "寿司",
+      "status": "asr_match",
+      "note": "",
+      "rms": 4260.7,
+      "duration_sec": 0.804,
+      "non_silent": true
+    },
+    {
+      "key": "l12_nashi",
+      "expected": "梨",
+      "recognized": "离",
+      "status": "reviewed_accepted",
+      "note": "单音节 lí，转写为 离/李，与“梨”同音，判定同音误字，保留。",
+      "rms": 4879.7,
+      "duration_sec": 0.52,
+      "non_silent": true
+    },
+    {
+      "key": "l12_banana",
+      "expected": "香蕉",
+      "recognized": "香蕉",
+      "status": "asr_match",
+      "note": "",
+      "rms": 4048.5,
+      "duration_sec": 0.89,
+      "non_silent": true
+    },
+    {
+      "key": "l12_mikan",
+      "expected": "橘子",
+      "recognized": "橘子",
+      "status": "asr_match",
+      "note": "",
+      "rms": 4697.9,
+      "duration_sec": 0.659,
+      "non_silent": true
+    },
+    {
+      "key": "l12_shouchuu",
+      "expected": "烧酒",
+      "recognized": "烧酒",
+      "status": "asr_match",
+      "note": "",
+      "rms": 4352.3,
+      "duration_sec": 0.77,
+      "non_silent": true
+    },
+    {
+      "key": "l12_nihonshu",
+      "expected": "日本清酒",
+      "recognized": "日本清酒",
+      "status": "asr_match",
+      "note": "",
+      "rms": 3885.2,
+      "duration_sec": 1.242,
+      "non_silent": true
+    },
+    {
+      "key": "l12_koucha",
+      "expected": "红茶",
+      "recognized": "紅茶",
+      "status": "reviewed_accepted",
+      "note": "转写为繁体“紅茶”，仅字形差异，保留。",
+      "rms": 4127.6,
+      "duration_sec": 0.856,
+      "non_silent": true
+    },
+    {
+      "key": "l12_uuroncha",
+      "expected": "乌龙茶",
+      "recognized": "乌龙茶",
+      "status": "asr_match",
+      "note": "",
+      "rms": 4166.2,
+      "duration_sec": 0.953,
+      "non_silent": true
+    },
+    {
+      "key": "l12_jasumincha",
+      "expected": "茉莉花茶",
+      "recognized": "毛利花茶",
+      "status": "reviewed_accepted",
+      "note": "large“毛利花茶”、small“莫理花茶”，声母/韵母近“茉莉 mò lì”，判定 ASR 字形误字，保留。",
+      "rms": 4142.5,
+      "duration_sec": 1.097,
+      "non_silent": true
+    },
+    {
+      "key": "l12_ryokucha",
+      "expected": "绿茶",
+      "recognized": "綠茶",
+      "status": "reviewed_accepted",
+      "note": "转写为繁体“綠茶”，仅字形差异，保留。",
+      "rms": 4347.4,
+      "duration_sec": 0.764,
+      "non_silent": true
+    },
+    {
+      "key": "l12_juusu",
+      "expected": "果汁",
+      "recognized": "果雞",
+      "status": "reviewed_accepted",
+      "note": "large 转写“果雞”，small 转写“过之”支持“汁 zhī”，判定为 ASR 近音误字，保留。",
+      "rms": 4405.4,
+      "duration_sec": 0.746,
+      "non_silent": true
+    },
+    {
+      "key": "l12_ninki",
+      "expected": "人气，受欢迎程度",
+      "recognized": "人气,受欢迎程度。",
+      "status": "corrected_v2",
+      "note": "",
+      "rms": 3585.2,
+      "duration_sec": 2.77,
+      "non_silent": true
+    },
+    {
+      "key": "l12_seki",
+      "expected": "座位",
+      "recognized": "座位",
+      "status": "asr_match",
+      "note": "",
+      "rms": 4643.5,
+      "duration_sec": 0.677,
+      "non_silent": true
+    },
+    {
+      "key": "l12_kurasu",
+      "expected": "班级",
+      "recognized": "班级",
+      "status": "asr_match",
+      "note": "",
+      "rms": 4328.5,
+      "duration_sec": 0.734,
+      "non_silent": true
+    },
+    {
+      "key": "l12_shurui",
+      "expected": "种类",
+      "recognized": "种类",
+      "status": "asr_match",
+      "note": "",
+      "rms": 4610.8,
+      "duration_sec": 0.685,
+      "non_silent": true
+    },
+    {
+      "key": "l12_se",
+      "expected": "个子，身高",
+      "recognized": "个子,身高。",
+      "status": "asr_match",
+      "note": "",
+      "rms": 3793.1,
+      "duration_sec": 2.052,
+      "non_silent": true
+    },
+    {
+      "key": "l12_ani",
+      "expected": "我哥哥",
+      "recognized": "我哥哥",
+      "status": "asr_match",
+      "note": "",
+      "rms": 4273.4,
+      "duration_sec": 0.915,
+      "non_silent": true
+    },
+    {
+      "key": "l12_saikin",
+      "expected": "最近",
+      "recognized": "再鎮",
+      "status": "reviewed_accepted",
+      "note": "三模型转写不稳定（再鎮/再賤/擦一进），第二音节均近 jìn；波形为两音节，无漏词，保留并标注待人工抽听。",
+      "rms": 4116.1,
+      "duration_sec": 0.861,
+      "non_silent": true
+    },
+    {
+      "key": "l12_furimasu",
+      "expected": "下雨，下雪",
+      "recognized": "下雨、下雪",
+      "status": "asr_match",
+      "note": "",
+      "rms": 3780.5,
+      "duration_sec": 2.072,
+      "non_silent": true
+    },
+    {
+      "key": "l12_wakai",
+      "expected": "年轻",
+      "recognized": "年轻",
+      "status": "asr_match",
+      "note": "",
+      "rms": 4228.6,
+      "duration_sec": 0.809,
+      "non_silent": true
+    },
+    {
+      "key": "l12_atatakai",
+      "expected": "暖和",
+      "recognized": "暖和",
+      "status": "asr_match",
+      "note": "",
+      "rms": 4476.5,
+      "duration_sec": 0.724,
+      "non_silent": true
+    },
+    {
+      "key": "l12_suzushii",
+      "expected": "凉爽",
+      "recognized": "凉爽",
+      "status": "asr_match",
+      "note": "",
+      "rms": 4063.7,
+      "duration_sec": 0.88,
+      "non_silent": true
+    },
+    {
+      "key": "l12_hayai",
+      "expected": "快",
+      "recognized": "快",
+      "status": "corrected_v2",
+      "note": "",
+      "rms": 5043.9,
+      "duration_sec": 0.504,
+      "non_silent": true
+    },
+    {
+      "key": "l12_daisuki",
+      "expected": "非常喜欢",
+      "recognized": "非常喜欢。",
+      "status": "asr_match",
+      "note": "",
+      "rms": 3734.1,
+      "duration_sec": 1.354,
+      "non_silent": true
+    },
+    {
+      "key": "l12_ichiban",
+      "expected": "最，第一",
+      "recognized": "最第一",
+      "status": "reviewed_accepted",
+      "note": "",
+      "rms": 4090.5,
+      "duration_sec": 1.641,
+      "non_silent": true
+    },
+    {
+      "key": "l12_zutto",
+      "expected": "得多，用于比较时强调差距",
+      "recognized": "用于比较时强调差距。",
+      "status": "reviewed_accepted",
+      "note": "转写漏读开头 unstressed 的“得多”，但波形包络 0.04–0.44s 存在两段语音，判定为 ASR 漏转，音频完整，保留。",
+      "rms": 3535.6,
+      "duration_sec": 3.491,
+      "non_silent": true
+    },
+    {
+      "key": "l12_yahari",
+      "expected": "还是，果然",
+      "recognized": "还是果然",
+      "status": "reviewed_accepted",
+      "note": "",
+      "rms": 3680.8,
+      "duration_sec": 2.186,
+      "non_silent": true
+    },
+    {
+      "key": "l12_yappari",
+      "expected": "还是，果然",
+      "recognized": "还是果然。",
+      "status": "reviewed_accepted",
+      "note": "",
+      "rms": 3855.9,
+      "duration_sec": 1.991,
+      "non_silent": true
+    },
+    {
+      "key": "l12_chomoranma",
+      "expected": "珠穆朗玛峰",
+      "recognized": "珠木狼马蜂",
+      "status": "reviewed_accepted",
+      "note": "转写 木/狼/蜂 与 穆/朗/峰 为同音或近音，small 转写更接近原文，判定同音误字，保留。",
+      "rms": 3805.8,
+      "duration_sec": 1.422,
+      "non_silent": true
+    },
+    {
+      "key": "l12_ninkigaarimasu",
+      "expected": "受欢迎",
+      "recognized": "受欢迎",
+      "status": "asr_match",
+      "note": "",
+      "rms": 3714.7,
+      "duration_sec": 1.212,
+      "non_silent": true
+    }
+  ]
+}

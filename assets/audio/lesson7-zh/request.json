@@ -1,0 +1,696 @@
+{
+  "lesson": "lesson7",
+  "reference_original": "/Users/bytedance/Doubao/chats/2026-12-27/new-chat-2/work/seg/第七课_1.wav",
+  "items": [
+    {
+      "text": "コーヒー",
+      "reading": "こーひー",
+      "meaning": "咖啡",
+      "slug": "koohii",
+      "romaji": "koohii",
+      "key": "l7_koohii",
+      "chineseText": "咖啡"
+    },
+    {
+      "text": "コーラ",
+      "reading": "こーら",
+      "meaning": "可乐",
+      "slug": "koora",
+      "romaji": "koora",
+      "key": "l7_koora",
+      "chineseText": "可乐"
+    },
+    {
+      "text": "お茶",
+      "reading": "おちゃ",
+      "meaning": "茶",
+      "slug": "ocha",
+      "romaji": "ocha",
+      "rubyParts": [
+        {
+          "text": "お"
+        },
+        {
+          "text": "茶",
+          "reading": "ちゃ"
+        }
+      ],
+      "key": "l7_ocha",
+      "chineseText": "茶"
+    },
+    {
+      "text": "ワイン",
+      "reading": "わいん",
+      "meaning": "葡萄酒",
+      "slug": "wain",
+      "romaji": "wain",
+      "key": "l7_wain",
+      "chineseText": "葡萄酒"
+    },
+    {
+      "text": "パン",
+      "reading": "ぱん",
+      "meaning": "面包",
+      "slug": "pan",
+      "romaji": "pan",
+      "key": "l7_pan",
+      "chineseText": "面包"
+    },
+    {
+      "text": "ケーキ",
+      "reading": "けーき",
+      "meaning": "蛋糕",
+      "slug": "keeki",
+      "romaji": "keeki",
+      "key": "l7_keeki",
+      "chineseText": "蛋糕"
+    },
+    {
+      "text": "お粥",
+      "reading": "おかゆ",
+      "meaning": "粥",
+      "slug": "okayu",
+      "romaji": "okayu",
+      "rubyParts": [
+        {
+          "text": "お"
+        },
+        {
+          "text": "粥",
+          "reading": "かゆ"
+        }
+      ],
+      "key": "l7_okayu",
+      "chineseText": "粥"
+    },
+    {
+      "text": "昼ご飯",
+      "reading": "ひるごはん",
+      "meaning": "午饭",
+      "slug": "hirugohan",
+      "romaji": "hirugohan",
+      "rubyParts": [
+        {
+          "text": "昼",
+          "reading": "ひる"
+        },
+        {
+          "text": "ご"
+        },
+        {
+          "text": "飯",
+          "reading": "はん"
+        }
+      ],
+      "key": "l7_hirugohan",
+      "chineseText": "午饭"
+    },
+    {
+      "text": "お弁当",
+      "reading": "おべんとう",
+      "meaning": "便当；盒饭",
+      "slug": "obentou",
+      "romaji": "obentou",
+      "rubyParts": [
+        {
+          "text": "お"
+        },
+        {
+          "text": "弁当",
+          "reading": "べんとう"
+        }
+      ],
+      "key": "l7_obentou",
+      "chineseText": "便当，盒饭"
+    },
+    {
+      "text": "そば",
+      "reading": "そば",
+      "meaning": "荞麦面",
+      "slug": "soba",
+      "romaji": "soba",
+      "key": "l7_soba",
+      "chineseText": "荞麦面"
+    },
+    {
+      "text": "うどん",
+      "reading": "うどん",
+      "meaning": "乌冬面",
+      "slug": "udon",
+      "romaji": "udon",
+      "key": "l7_udon",
+      "chineseText": "乌冬面"
+    },
+    {
+      "text": "親子丼",
+      "reading": "おやこどん",
+      "meaning": "鸡肉鸡蛋盖饭",
+      "slug": "oyakodon",
+      "romaji": "oyakodon",
+      "key": "l7_oyakodon",
+      "chineseText": "鸡肉鸡蛋盖饭"
+    },
+    {
+      "text": "カレー",
+      "reading": "かれー",
+      "meaning": "咖喱；咖喱饭",
+      "slug": "karee",
+      "romaji": "karee",
+      "key": "l7_karee",
+      "chineseText": "咖喱，咖喱饭"
+    },
+    {
+      "text": "卵",
+      "reading": "たまご",
+      "meaning": "蛋；鸡蛋",
+      "slug": "tamago",
+      "romaji": "tamago",
+      "key": "l7_tamago",
+      "chineseText": "蛋，鸡蛋"
+    },
+    {
+      "text": "チーズ",
+      "reading": "ちーず",
+      "meaning": "奶酪",
+      "slug": "chiizu",
+      "romaji": "chiizu",
+      "key": "l7_chiizu",
+      "chineseText": "奶酪"
+    },
+    {
+      "text": "リンゴ",
+      "reading": "りんご",
+      "meaning": "苹果",
+      "slug": "ringo",
+      "romaji": "ringo",
+      "key": "l7_ringo",
+      "chineseText": "苹果"
+    },
+    {
+      "text": "イチゴ",
+      "reading": "いちご",
+      "meaning": "草莓",
+      "slug": "ichigo",
+      "romaji": "ichigo",
+      "key": "l7_ichigo",
+      "chineseText": "草莓"
+    },
+    {
+      "text": "そば屋",
+      "reading": "そばや",
+      "meaning": "荞麦面馆",
+      "slug": "sobaya",
+      "romaji": "sobaya",
+      "rubyParts": [
+        {
+          "text": "そば"
+        },
+        {
+          "text": "屋",
+          "reading": "や"
+        }
+      ],
+      "key": "l7_sobaya",
+      "chineseText": "荞麦面馆"
+    },
+    {
+      "text": "テニス",
+      "reading": "てにす",
+      "meaning": "网球",
+      "slug": "tenisu",
+      "romaji": "tenisu",
+      "key": "l7_tenisu",
+      "chineseText": "网球"
+    },
+    {
+      "text": "ジョギング",
+      "reading": "じょぎんぐ",
+      "meaning": "慢跑",
+      "slug": "jogingu",
+      "romaji": "jogingu",
+      "key": "l7_jogingu",
+      "chineseText": "慢跑"
+    },
+    {
+      "text": "サッカー",
+      "reading": "さっかー",
+      "meaning": "足球",
+      "slug": "sakkaa",
+      "romaji": "sakkaa",
+      "key": "l7_sakkaa",
+      "chineseText": "足球"
+    },
+    {
+      "text": "野球",
+      "reading": "やきゅう",
+      "meaning": "棒球",
+      "slug": "yakyuu",
+      "romaji": "yakyuu",
+      "key": "l7_yakyuu",
+      "chineseText": "棒球"
+    },
+    {
+      "text": "申込書",
+      "reading": "もうしこみしょ",
+      "meaning": "申请表",
+      "slug": "moushikomisho",
+      "romaji": "moushikomisho",
+      "key": "l7_moushikomisho",
+      "chineseText": "申请表"
+    },
+    {
+      "text": "手紙",
+      "reading": "てがみ",
+      "meaning": "信；书信",
+      "slug": "tegami",
+      "romaji": "tegami",
+      "key": "l7_tegami",
+      "chineseText": "信，书信"
+    },
+    {
+      "text": "CD",
+      "reading": "しーでぃー",
+      "meaning": "光盘",
+      "slug": "shiidii",
+      "romaji": "shiidii",
+      "rubyParts": [
+        {
+          "text": "CD"
+        }
+      ],
+      "key": "l7_shiidii",
+      "chineseText": "光盘"
+    },
+    {
+      "text": "音楽",
+      "reading": "おんがく",
+      "meaning": "音乐",
+      "slug": "ongaku",
+      "romaji": "ongaku",
+      "key": "l7_ongaku",
+      "chineseText": "音乐"
+    },
+    {
+      "text": "映画",
+      "reading": "えいが",
+      "meaning": "电影",
+      "slug": "eiga",
+      "romaji": "eiga",
+      "key": "l7_eiga",
+      "chineseText": "电影"
+    },
+    {
+      "text": "動物園",
+      "reading": "どうぶつえん",
+      "meaning": "动物园",
+      "slug": "doubutsuen",
+      "romaji": "doubutsuen",
+      "key": "l7_doubutsuen",
+      "chineseText": "动物园"
+    },
+    {
+      "text": "パンダ",
+      "reading": "ぱんだ",
+      "meaning": "熊猫",
+      "slug": "panda",
+      "romaji": "panda",
+      "key": "l7_panda",
+      "chineseText": "熊猫"
+    },
+    {
+      "text": "飲みます",
+      "reading": "のみます",
+      "meaning": "喝",
+      "slug": "nomimasu",
+      "romaji": "nomimasu",
+      "rubyParts": [
+        {
+          "text": "飲",
+          "reading": "の"
+        },
+        {
+          "text": "みます"
+        }
+      ],
+      "key": "l7_nomimasu",
+      "chineseText": "喝"
+    },
+    {
+      "text": "買います",
+      "reading": "かいます",
+      "meaning": "买",
+      "slug": "kaimasu",
+      "romaji": "kaimasu",
+      "rubyParts": [
+        {
+          "text": "買",
+          "reading": "か"
+        },
+        {
+          "text": "います"
+        }
+      ],
+      "key": "l7_kaimasu",
+      "chineseText": "买"
+    },
+    {
+      "text": "撮ります",
+      "reading": "とります",
+      "meaning": "拍照；拍摄",
+      "slug": "torimasu",
+      "romaji": "torimasu",
+      "rubyParts": [
+        {
+          "text": "撮",
+          "reading": "と"
+        },
+        {
+          "text": "ります"
+        }
+      ],
+      "key": "l7_torimasu",
+      "chineseText": "拍照，拍摄"
+    },
+    {
+      "text": "書きます",
+      "reading": "かきます",
+      "meaning": "写",
+      "slug": "kakimasu",
+      "romaji": "kakimasu",
+      "rubyParts": [
+        {
+          "text": "書",
+          "reading": "か"
+        },
+        {
+          "text": "きます"
+        }
+      ],
+      "key": "l7_kakimasu",
+      "chineseText": "写"
+    },
+    {
+      "text": "読みます",
+      "reading": "よみます",
+      "meaning": "读；阅读",
+      "slug": "yomimasu",
+      "romaji": "yomimasu",
+      "rubyParts": [
+        {
+          "text": "読",
+          "reading": "よ"
+        },
+        {
+          "text": "みます"
+        }
+      ],
+      "key": "l7_yomimasu",
+      "chineseText": "读，阅读"
+    },
+    {
+      "text": "聞きます",
+      "reading": "ききます",
+      "meaning": "听",
+      "slug": "kikimasu",
+      "romaji": "kikimasu",
+      "rubyParts": [
+        {
+          "text": "聞",
+          "reading": "き"
+        },
+        {
+          "text": "きます"
+        }
+      ],
+      "key": "l7_kikimasu",
+      "chineseText": "听"
+    },
+    {
+      "text": "食べます",
+      "reading": "たべます",
+      "meaning": "吃",
+      "slug": "tabemasu",
+      "romaji": "tabemasu",
+      "rubyParts": [
+        {
+          "text": "食",
+          "reading": "た"
+        },
+        {
+          "text": "べます"
+        }
+      ],
+      "key": "l7_tabemasu",
+      "chineseText": "吃"
+    },
+    {
+      "text": "見ます",
+      "reading": "みます",
+      "meaning": "看",
+      "slug": "mimasu",
+      "romaji": "mimasu",
+      "rubyParts": [
+        {
+          "text": "見",
+          "reading": "み"
+        },
+        {
+          "text": "ます"
+        }
+      ],
+      "key": "l7_mimasu",
+      "chineseText": "看"
+    },
+    {
+      "text": "します",
+      "reading": "します",
+      "meaning": "做",
+      "slug": "shimasu",
+      "romaji": "shimasu",
+      "key": "l7_shimasu",
+      "chineseText": "做"
+    },
+    {
+      "text": "掃除します",
+      "reading": "そうじします",
+      "meaning": "打扫",
+      "slug": "soujishimasu",
+      "romaji": "soujishimasu",
+      "rubyParts": [
+        {
+          "text": "掃除",
+          "reading": "そうじ"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l7_soujishimasu",
+      "chineseText": "打扫"
+    },
+    {
+      "text": "これから",
+      "reading": "これから",
+      "meaning": "从现在起；接下来",
+      "slug": "korekara",
+      "romaji": "korekara",
+      "key": "l7_korekara",
+      "chineseText": "从现在起，接下来"
+    },
+    {
+      "text": "じゃあ",
+      "reading": "じゃあ",
+      "meaning": "那么",
+      "slug": "jaa",
+      "romaji": "jaa",
+      "key": "l7_jaa",
+      "chineseText": "那么"
+    },
+    {
+      "text": "では",
+      "reading": "では",
+      "meaning": "那么",
+      "slug": "deha",
+      "romaji": "deha",
+      "key": "l7_deha",
+      "chineseText": "那么"
+    },
+    {
+      "text": "いらっしゃいませ",
+      "reading": "いらっしゃいませ",
+      "meaning": "欢迎光临",
+      "slug": "irasshaimase",
+      "romaji": "irasshaimase",
+      "key": "l7_irasshaimase",
+      "chineseText": "欢迎光临"
+    },
+    {
+      "text": "失礼します",
+      "reading": "しつれいします",
+      "meaning": "打扰了；告辞了",
+      "slug": "shitsureishimasu",
+      "romaji": "shitsureishimasu",
+      "rubyParts": [
+        {
+          "text": "失礼",
+          "reading": "しつれい"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l7_shitsureishimasu",
+      "chineseText": "打扰了，告辞了"
+    },
+    {
+      "text": "失礼しました",
+      "reading": "しつれいしました",
+      "meaning": "刚才失礼了",
+      "slug": "shitsureishimashita",
+      "romaji": "shitsureishimashita",
+      "rubyParts": [
+        {
+          "text": "失礼",
+          "reading": "しつれい"
+        },
+        {
+          "text": "しました"
+        }
+      ],
+      "key": "l7_shitsureishimashita",
+      "chineseText": "刚才失礼了"
+    },
+    {
+      "text": "行ってまいります",
+      "reading": "いってまいります",
+      "meaning": "我出门了（郑重说法）",
+      "slug": "ittemairimasu",
+      "romaji": "ittemairimasu",
+      "rubyParts": [
+        {
+          "text": "行",
+          "reading": "い"
+        },
+        {
+          "text": "ってまいります"
+        }
+      ],
+      "key": "l7_ittemairimasu",
+      "chineseText": "我出门了"
+    },
+    {
+      "text": "行ってきます",
+      "reading": "いってきます",
+      "meaning": "我出门了",
+      "slug": "ittekimasu",
+      "romaji": "ittekimasu",
+      "rubyParts": [
+        {
+          "text": "行",
+          "reading": "い"
+        },
+        {
+          "text": "ってきます"
+        }
+      ],
+      "key": "l7_ittekimasu",
+      "chineseText": "我出门了"
+    },
+    {
+      "text": "行ってらっしゃい",
+      "reading": "いってらっしゃい",
+      "meaning": "路上小心（送人出门时说）",
+      "slug": "itterasshai",
+      "romaji": "itterasshai",
+      "rubyParts": [
+        {
+          "text": "行",
+          "reading": "い"
+        },
+        {
+          "text": "ってらっしゃい"
+        }
+      ],
+      "key": "l7_itterasshai",
+      "chineseText": "路上小心"
+    },
+    {
+      "text": "ただいま",
+      "reading": "ただいま",
+      "meaning": "我回来了",
+      "slug": "tadaima",
+      "romaji": "tadaima",
+      "key": "l7_tadaima",
+      "chineseText": "我回来了"
+    },
+    {
+      "text": "お帰りなさい",
+      "reading": "おかえりなさい",
+      "meaning": "欢迎回来",
+      "slug": "okaerinasai",
+      "romaji": "okaerinasai",
+      "rubyParts": [
+        {
+          "text": "お"
+        },
+        {
+          "text": "帰",
+          "reading": "かえ"
+        },
+        {
+          "text": "りなさい"
+        }
+      ],
+      "key": "l7_okaerinasai",
+      "chineseText": "欢迎回来"
+    },
+    {
+      "text": "かしこまりました",
+      "reading": "かしこまりました",
+      "meaning": "好的，我明白了（郑重答复）",
+      "slug": "kashikomarimashita",
+      "romaji": "kashikomarimashita",
+      "key": "l7_kashikomarimashita",
+      "chineseText": "好的，我明白了"
+    },
+    {
+      "text": "お邪魔します",
+      "reading": "おじゃまします",
+      "meaning": "打扰了（进别人家时说）",
+      "slug": "ojamashimasu",
+      "romaji": "ojamashimasu",
+      "rubyParts": [
+        {
+          "text": "お"
+        },
+        {
+          "text": "邪魔",
+          "reading": "じゃま"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l7_ojamashimasu",
+      "chineseText": "打扰了"
+    },
+    {
+      "text": "ください",
+      "reading": "ください",
+      "meaning": "请给我；请……",
+      "slug": "kudasai",
+      "romaji": "kudasai",
+      "key": "l7_kudasai",
+      "chineseText": "请给我"
+    },
+    {
+      "text": "午前中",
+      "reading": "ごぜんちゅう",
+      "meaning": "上午",
+      "slug": "gozenchuu",
+      "romaji": "gozenchuu",
+      "key": "l7_gozenchuu",
+      "chineseText": "上午"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "verifiedAt": "2026-12-30T14:21:47.314239",
+  "service": "local Doubao desktop app",
+  "sentences": 5,
+  "words": 30,
+  "nativeFiles": 35,
+  "nativeTextMappingsAndHashesVerified": true,
+  "image": {
+    "originalUnmodified": true,
+    "desktopAndMobileFit": true
+  },
+  "audio": {
+    "wordSpeedFromOriginal": 1.3,
+    "sentenceSpeedFromOriginal": 1,
+    "browserPlaybackRate": 1,
+    "originalsRetained": true
+  },
+  "browser": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "played": 68,
+      "maxLatencyMs": 108.20000000298023,
+      "errors": []
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "played": 68,
+      "maxLatencyMs": 34.400000005960464,
+      "errors": []
+    }
+  ],
+  "sentenceTranscripts": [
+    {
+      "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments-02/sentences/c01-original.wav",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.0,
+          "text": "男でも吐けますか?"
+        }
+      ],
+      "text": "男でも吐けますか?"
+    },
+    {
+      "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments-02/sentences/c02-original.wav",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.84,
+          "text": "いけるけど、モモ毛がはみ出るぜ?"
+        }
+      ],
+      "text": "いけるけど、モモ毛がはみ出るぜ?"
+    },
+    {
+      "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments-02/sentences/c03-original.wav",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.7600000000000002,
+          "text": "正確も可愛いのがほんと好き"
+        }
+      ],
+      "text": "正確も可愛いのがほんと好き"
+    },
+    {
+      "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments-02/sentences/c04-original.wav",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.8,
+          "text": "今度からは半身のサトテルが遺跡した、カブスのキャップでお願いい。"
+        }
+      ],
+      "text": "今度からは半身のサトテルが遺跡した、カブスのキャップでお願いい。"
+    },
+    {
+      "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments-02/sentences/c05-original.wav",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.0,
+          "text": "ずっと見てられる"
+        },
+        {
+          "start": 2.0,
+          "end": 4.0,
+          "text": "彼これ3時間見てる"
+        }
+      ],
+      "text": "ずっと見てられる彼これ3時間見てる"
+    }
+  ],
+  "focusedTranscripts": [
+    {
+      "lesson": 2,
+      "group": "words",
+      "key": "hakemasuka",
+      "text": "はけますか"
+    },
+    {
+      "lesson": 2,
+      "group": "words",
+      "key": "momoge",
+      "text": "ももげ"
+    }
+  ],
+  "asrNote": "ASR is supporting evidence; short words, homophones, and Korean transliteration may be misrecognized. No claim of human listening or speaker-ID locking."
+}

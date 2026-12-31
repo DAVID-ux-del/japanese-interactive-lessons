@@ -1,0 +1,488 @@
+{
+  "lesson": "lesson23",
+  "count": 20,
+  "reference_original": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/reference-japanese.wav",
+  "files": [
+    {
+      "key": "l23_shuumatsu",
+      "text": "周末",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/originals/l23_shuumatsu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/l23_shuumatsu.mp3",
+      "original_sha256": "68670afd13c5c822c956dbdb9436e868924e822640915771477cdf3b0e68a943",
+      "final_sha256": "42c29c62ddab3bfae2e55852aa3bd5817fb42bb0a6ed36379d9c0f451a592a58",
+      "source_trim_seconds": [
+        0.01,
+        0.66
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.862041,
+      "peak": 0.74993896484375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l23_sukeeto",
+      "text": "滑冰",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/originals/l23_sukeeto-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/l23_sukeeto.mp3",
+      "original_sha256": "ab98c944e50428da1cf4ad7a11ba3f819235067efb70eaa47904eeef62916c5a",
+      "final_sha256": "ee6a39e5783c637db56328211d45b1509f0064f00d5ef35a20c94a49b03ccc0d",
+      "source_trim_seconds": [
+        0.03,
+        0.89
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.018776,
+      "peak": 0.638458251953125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l23_aji",
+      "text": "味道",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/originals/l23_aji-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/l23_aji.mp3",
+      "original_sha256": "a1b3e537c9dc44107e9b00eac5c196a5056879d54a5a932e2c216a6dc7962634",
+      "final_sha256": "e776b3c42baf081c5fb11cca3b6cd8b91bc344a1412ba6f16b89e663d5ebbc98",
+      "source_trim_seconds": [
+        0.01,
+        0.67
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.862041,
+      "peak": 0.7744903564453125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l23_maikai",
+      "text": "每次",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/originals/l23_maikai-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/l23_maikai.mp3",
+      "original_sha256": "ea6b103847adb06d13a76b487125b9d8a64177412cc272197108cc357c597b82",
+      "final_sha256": "ae84609c6de6879ef1556e5072b698719888fe59ef7b0c0ade1190445fcf1cf7",
+      "source_trim_seconds": [
+        0.01,
+        0.92
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.044898,
+      "peak": 0.6258544921875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l23_tsuukin",
+      "text": "上下班，通勤",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/originals/l23_tsuukin-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/l23_tsuukin.mp3",
+      "original_sha256": "b737b4db3f7eec508b9312785609b533188ffeca3948513a819b0648befd2333",
+      "final_sha256": "93f14b773b8e14f33ca01dd0f74f5338bf1c3676cfe3c9b0d4cc67a7d721a49e",
+      "source_trim_seconds": [
+        0.02,
+        2.04
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.906939,
+      "peak": 0.8869476318359375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l23_fune",
+      "text": "船",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/originals/l23_fune-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/l23_fune.mp3",
+      "original_sha256": "47211221e493742437a5e58997122c7d8b727b2c5f2ffadc5a6f6c9a6174a4a2",
+      "final_sha256": "93c368cca80eb84ee9c9bc1f97744934a75cbb9cb1b0153bd449cea12e586e7d",
+      "source_trim_seconds": [
+        0,
+        0.6655
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.862041,
+      "peak": 0.6679840087890625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l23_kiji",
+      "text": "布料",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/originals/l23_kiji-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/l23_kiji.mp3",
+      "original_sha256": "3d5dae6cfa19e7d0680995671219f259e2affd5fc6f3178e583fcd0d3b9060d3",
+      "final_sha256": "eb8c14b68cbad81b71b631414f7f796b0cb10f285079bbf327e23841a8629554",
+      "source_trim_seconds": [
+        0,
+        0.64
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.862041,
+      "peak": 0.546966552734375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l23_heitenjikoku",
+      "text": "打烊时间",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/originals/l23_heitenjikoku-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/l23_heitenjikoku.mp3",
+      "original_sha256": "2ef9a6f676b22dccb1e692431878ba5487ea7ad6fc982b4b607d4e2a4d4bcc31",
+      "final_sha256": "5a61f4553e975039007aeccae652a43f25b28a3c44a4eec630be107ba8788ad2",
+      "source_trim_seconds": [
+        0.01,
+        1.11
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.201633,
+      "peak": 0.9760589599609375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l23_sotsugyoushiki",
+      "text": "毕业典礼",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/originals/l23_sotsugyoushiki-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/l23_sotsugyoushiki.mp3",
+      "original_sha256": "c144d31307d54fcd860bbe0b7a01d27ecbc2708f6a7678e20e3696378d767fbb",
+      "final_sha256": "9b7a326ef2f192e5f0bdaf4af681c852523accba61cbbf878571283705c43284",
+      "source_trim_seconds": [
+        0.01,
+        1.0564
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.149388,
+      "peak": 0.4944000244140625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l23_chigaimasu",
+      "text": "不同，不一样",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/originals/l23_chigaimasu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/l23_chigaimasu.mp3",
+      "original_sha256": "3dfbb35e711f663682eb81cbdbb7fb2c1bdf8762cfb61e99e3f1b5c4217443b8",
+      "final_sha256": "6144c1c939a29fe400a71174a04d7fc31c9968baca5409675676961d224e2bb2",
+      "source_trim_seconds": [
+        0,
+        1.88
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.802449,
+      "peak": 0.6369476318359375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l23_komimasu",
+      "text": "拥挤",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/originals/l23_komimasu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/l23_komimasu.mp3",
+      "original_sha256": "7ee2b98ed3682999f7e4f6a85eee898d938289e115684a6ce84e00d1ff60108e",
+      "final_sha256": "98f466ebf8a0fc181fb9036f109f835ba2c714757b38dfe036cdc4d844374f5c",
+      "source_trim_seconds": [
+        0.01,
+        0.7098
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.888163,
+      "peak": 0.828277587890625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l23_kimarimasu",
+      "text": "定下来",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/originals/l23_kimarimasu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/l23_kimarimasu.mp3",
+      "original_sha256": "54d54d5d7bbc6dee92ce1e4db3808fbb05b4101cd1594b6ce9bcc1af68d0a77a",
+      "final_sha256": "1261ba5fbf10a8bb2b024b2a5ee344723efc5510ea1791b0fe516e7d05deeb78",
+      "source_trim_seconds": [
+        0,
+        0.86
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.018776,
+      "peak": 0.736358642578125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l23_shirasemasu",
+      "text": "通知，告诉",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/originals/l23_shirasemasu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/l23_shirasemasu.mp3",
+      "original_sha256": "6a6f89ff36417c0457c9317190cbc774ed93d28411d7b0a33a5c0cd5587824c0",
+      "final_sha256": "e5d87f628c611cce16ed747292f1e5eb4cab31756347d0c08ff177d238197684",
+      "source_trim_seconds": [
+        0,
+        1.73
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.671837,
+      "peak": 0.791168212890625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l23_tashikamemasu",
+      "text": "核实，确认",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/originals/l23_tashikamemasu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/l23_tashikamemasu.mp3",
+      "original_sha256": "ba6145bdaab32af0a6539ca470be24fb466d9f6a8a64434fb185571387825508",
+      "final_sha256": "04058de11f5952133e7c3f9c72799d5c470405d9513036315a928fc4236ecbe6",
+      "source_trim_seconds": [
+        0.02,
+        1.76
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.671837,
+      "peak": 0.5723724365234375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l23_koi",
+      "text": "浓，口味重",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/originals/l23_koi-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/l23_koi.mp3",
+      "original_sha256": "b78347ef8c2070932218c1a6753fb2269d37c439c5a90f310a93e6c1c1100c13",
+      "final_sha256": "a2c9eaf6425764a44275a99f761b7c8739c9927b8747e8695d67109d4b3a0cef",
+      "source_trim_seconds": [
+        0.01,
+        1.81
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.750204,
+      "peak": 0.6125335693359375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l23_usui",
+      "text": "淡，口味轻",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/originals/l23_usui-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/l23_usui.mp3",
+      "original_sha256": "979ffe1242818191d7de4f10e0feee91a4930059bf8e43e3dc8d30309e416b30",
+      "final_sha256": "d3534c4313b9cea0717411f75f8fb22142033258c1bb6e9183f079303d5b93b1",
+      "source_trim_seconds": [
+        0.01,
+        2.0142
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.880816,
+      "peak": 0.745941162109375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l23_hayai",
+      "text": "早",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/originals/l23_hayai-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/l23_hayai.mp3",
+      "original_sha256": "b052ea6935afcb7237c23c59c6f3f33a316b5b75542440fe991972204d7123a2",
+      "final_sha256": "1c137b5e418c68a8cfd41ff1688c0c3d790b4ca6e455bff59167c18cd553b7bb",
+      "source_trim_seconds": [
+        0.01,
+        0.61
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.809796,
+      "peak": 0.9634246826171875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l23_osoi",
+      "text": "晚，慢",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/originals/l23_osoi-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/l23_osoi.mp3",
+      "original_sha256": "7f7bca9d6b1dbe8936bed823b7ecdf66f58485d05009b5b668939d0cdda7a5da",
+      "final_sha256": "91ec6028768b72ebd3b68aa4a5c9d50114fe36f03aa232bd39655f5870f627be",
+      "source_trim_seconds": [
+        0,
+        1.24
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.306122,
+      "peak": 0.8766632080078125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l23_tabun",
+      "text": "大概，可能",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/originals/l23_tabun-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/l23_tabun.mp3",
+      "original_sha256": "3d037b7dc3878a397b1eb12721e9876c9d2b512ff5444d22ca05e4e0154af744",
+      "final_sha256": "6c9452f00866698e3a6719941fd8473ffdd7c602d4ef6a667315b2b58682cde4",
+      "source_trim_seconds": [
+        0,
+        1.7
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.671837,
+      "peak": 0.8062744140625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l23_toukyoueki",
+      "text": "东京站",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/originals/l23_toukyoueki-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/l23_toukyoueki.mp3",
+      "original_sha256": "bbaaec0f6003c1bfb3b46320a767bee2ef9c03730025c6524315897c521049ee",
+      "final_sha256": "657260dae935dac6201eb7c1ebd3357e9247717ef915de4de9b0afbc2c3e3c6c",
+      "source_trim_seconds": [
+        0.01,
+        0.97
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.097143,
+      "peak": 0.5810089111328125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    }
+  ],
+  "added_japanese": []
+}

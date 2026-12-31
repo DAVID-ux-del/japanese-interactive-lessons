@@ -1,0 +1,108 @@
+{
+  "verifiedAt": "2026-12-30T14:21:47.456778",
+  "service": "local Doubao desktop app",
+  "sentences": 3,
+  "words": 28,
+  "nativeFiles": 31,
+  "nativeTextMappingsAndHashesVerified": true,
+  "image": {
+    "originalUnmodified": true,
+    "desktopAndMobileFit": true
+  },
+  "audio": {
+    "wordSpeedFromOriginal": 1.3,
+    "sentenceSpeedFromOriginal": 1,
+    "browserPlaybackRate": 1,
+    "originalsRetained": true
+  },
+  "browser": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "played": 62,
+      "maxLatencyMs": 8.799999997019768,
+      "errors": []
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "played": 62,
+      "maxLatencyMs": 25.299999997019768,
+      "errors": []
+    }
+  ],
+  "sentenceTranscripts": [
+    {
+      "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments-04/sentences/c01-original.wav",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.24,
+          "text": "あなただから似合うのよ"
+        },
+        {
+          "start": 2.24,
+          "end": 5.24,
+          "text": "100キロとか食べるよくぼうに負けて"
+        },
+        {
+          "start": 5.24,
+          "end": 8.0,
+          "text": "食べまくっている人には似合わない"
+        },
+        {
+          "start": 8.0,
+          "end": 10.040000000000001,
+          "text": "いろいろ自分で制限して"
+        },
+        {
+          "start": 10.040000000000001,
+          "end": 12.24,
+          "text": "頑張っているからこそ似合うのね"
+        }
+      ],
+      "text": "あなただから似合うのよ100キロとか食べるよくぼうに負けて食べまくっている人には似合わないいろいろ自分で制限して頑張っているからこそ似合うのね"
+    },
+    {
+      "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments-04/sentences/c02-original.wav",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.96,
+          "text": "リリちゃんカジュアルコーでめっちゃ可愛い"
+        }
+      ],
+      "text": "リリちゃんカジュアルコーでめっちゃ可愛い"
+    },
+    {
+      "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments-04/sentences/c03-original.wav",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.0,
+          "text": "セタイイよねー"
+        }
+      ],
+      "text": "セタイイよねー"
+    }
+  ],
+  "focusedTranscripts": [
+    {
+      "lesson": 4,
+      "group": "words",
+      "key": "satur",
+      "text": "せーたー"
+    },
+    {
+      "lesson": 4,
+      "group": "sentences",
+      "key": "c03",
+      "text": "せたー、いいよねー"
+    }
+  ],
+  "asrNote": "ASR is supporting evidence; short words, homophones, and Korean transliteration may be misrecognized. No claim of human listening or speaker-ID locking."
+}

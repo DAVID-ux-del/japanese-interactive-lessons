@@ -1,0 +1,104 @@
+{
+  "lesson": "lesson12",
+  "key": "l12_zutto",
+  "language": "zh",
+  "prompt": "普通话词语，请使用简体中文",
+  "expected": "得多，用于比较时强调差距",
+  "tool": "audio_to_audio_plus",
+  "reference_url": "https://aka.doubaocdn.com/s/VW2cMqXzcd",
+  "reference_local_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson12-zh/reference-japanese.wav",
+  "native_url": "https://aka.doubaocdn.com/s/GRPE2P8V90",
+  "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson12-zh/originals/l12_zutto-original.wav",
+  "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson12-zh/l12_zutto.wav",
+  "before_correction_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson12-zh/originals/before-focused-correction/l12_zutto-original.wav",
+  "previous_native_url": "https://aka.doubaocdn.com/s/wRFsHVUpi2",
+  "previous_sha256": "b02edea7ea3fdcc4a888f1ec53ed91dc2ec2023a34884ccf7d1b97ecbbd928e1",
+  "sha256": "89ce71bb1b4f25be88d4ebeede54388393abd6d7f763f9e1765792f8817cca6d",
+  "stats": {
+    "channels": 2,
+    "sample_rate": 44100,
+    "bit_depth": 16,
+    "duration_sec": 3.509,
+    "rms": 3574.8,
+    "peak": 21350,
+    "non_silent": true,
+    "lead_silence_sec": 0.039,
+    "tail_silence_sec": 0.066,
+    "bytes": 640504
+  },
+  "full_clip_asr": {
+    "large-v3-turbo": {
+      "model": "mlx-community/whisper-large-v3-turbo",
+      "recognized": "用于比较时强调差距。",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.42,
+          "text": "用于比较时强调差距。"
+        }
+      ]
+    },
+    "small-mlx": {
+      "model": "mlx-community/whisper-small-mlx",
+      "recognized": "用于比较时强调差距。",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.0,
+          "text": "用于比较时强调差距。"
+        }
+      ]
+    }
+  },
+  "split_evidence": {
+    "head_0.00-0.55s": {
+      "large-v3-turbo": {
+        "model": "mlx-community/whisper-large-v3-turbo",
+        "recognized": "得多",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 0.46,
+            "text": "得多"
+          }
+        ]
+      },
+      "small-mlx": {
+        "model": "mlx-community/whisper-small-mlx",
+        "recognized": "的多",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 0.72,
+            "text": "的多"
+          }
+        ]
+      }
+    },
+    "tail_1.15-3.51s": {
+      "large-v3-turbo": {
+        "model": "mlx-community/whisper-large-v3-turbo",
+        "recognized": "用于比较时强调差距。",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 2.28,
+            "text": "用于比较时强调差距。"
+          }
+        ]
+      },
+      "small-mlx": {
+        "model": "mlx-community/whisper-small-mlx",
+        "recognized": "用于比较时强调差距。",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 2.4,
+            "text": "用于比较时强调差距。"
+          }
+        ]
+      }
+    }
+  },
+  "assessment": "整段转写两模型均只得到后半句“用于比较时强调差距”，开头短词组“得多”被整段分段时漏掉；按静音边界切出开头 0.00–0.55s 单独转写，large-v3-turbo 识别为“得多”，small-mlx 识别为近音“的多”；后半句切分后两模型均完整识别“用于比较时强调差距”。波形开头 0.00–0.45s 有清晰语音包络，0.50–1.15s 为停顿，首尾未截音，非静音。"
+}

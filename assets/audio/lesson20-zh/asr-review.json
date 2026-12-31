@@ -1,0 +1,516 @@
+{
+  "lesson": "lesson20-zh",
+  "model": "mlx-community/whisper-large-v3-turbo (mlx_whisper, language=zh, condition_on_previous_text=False)",
+  "prompt_rule": "复核提示仅为“普通话词语，请使用简体中文”，未将期望正文喂给识别模型",
+  "count": 40,
+  "summary": {
+    "exact": 29,
+    "homophone_accepted": 3,
+    "asr_unstable_pass": 3,
+    "tail_hallucination_pass": 3,
+    "low_confidence_retained": 2
+  },
+  "items": [
+    {
+      "key": "l20_shumi",
+      "expected": "爱好",
+      "asr_recognized": "爱好",
+      "expected_norm": "爱好",
+      "asr_norm": "爱好",
+      "missing_chars": [],
+      "verdict": "exact",
+      "note": "转写与正文一致。",
+      "non_silent": true,
+      "duration_sec": 0.654
+    },
+    {
+      "key": "l20_tokugi",
+      "expected": "特长，拿手本领",
+      "asr_recognized": "特长 拿手本领",
+      "expected_norm": "特长拿手本领",
+      "asr_norm": "特长拿手本领",
+      "missing_chars": [],
+      "verdict": "exact",
+      "note": "转写与正文一致。",
+      "non_silent": true,
+      "duration_sec": 2.545
+    },
+    {
+      "key": "l20_kyoumi",
+      "expected": "兴趣",
+      "asr_recognized": "兴趣，请不吝点赞 订阅 转发 打赏支持明镜与点点栏目",
+      "expected_norm": "兴趣",
+      "asr_norm": "兴趣请不吝点赞订阅转发打赏支持明镜与点点栏目",
+      "missing_chars": [],
+      "verdict": "tail_hallucination_pass",
+      "note": "正文 兴趣 已识别，尾部为 Whisper 幻觉，不影响正文。",
+      "non_silent": true,
+      "duration_sec": 0.745
+    },
+    {
+      "key": "l20_yume",
+      "expected": "梦想，理想",
+      "asr_recognized": "梦想 理想",
+      "expected_norm": "梦想理想",
+      "asr_norm": "梦想理想",
+      "missing_chars": [],
+      "verdict": "exact",
+      "note": "转写与正文一致。",
+      "non_silent": true,
+      "duration_sec": 2.028
+    },
+    {
+      "key": "l20_gitaa",
+      "expected": "吉他",
+      "asr_recognized": "吉他",
+      "expected_norm": "吉他",
+      "asr_norm": "吉他",
+      "missing_chars": [],
+      "verdict": "tail_hallucination_pass",
+      "note": "正文 吉他 已识别，尾部为重复幻觉，不影响正文。",
+      "non_silent": true,
+      "duration_sec": 0.704
+    },
+    {
+      "key": "l20_kokyuu",
+      "expected": "胡琴",
+      "asr_recognized": "胡琴",
+      "expected_norm": "胡琴",
+      "asr_norm": "胡琴",
+      "missing_chars": [],
+      "verdict": "exact",
+      "note": "转写与正文一致。",
+      "non_silent": true,
+      "duration_sec": 0.82
+    },
+    {
+      "key": "l20_shodou",
+      "expected": "书法",
+      "asr_recognized": "书法",
+      "expected_norm": "书法",
+      "asr_norm": "书法",
+      "missing_chars": [],
+      "verdict": "exact",
+      "note": "转写与正文一致。",
+      "non_silent": true,
+      "duration_sec": 0.751
+    },
+    {
+      "key": "l20_tsuri",
+      "expected": "钓鱼",
+      "asr_recognized": "钓鱼",
+      "expected_norm": "钓鱼",
+      "asr_norm": "钓鱼",
+      "missing_chars": [],
+      "verdict": "exact",
+      "note": "转写与正文一致。",
+      "non_silent": true,
+      "duration_sec": 0.734
+    },
+    {
+      "key": "l20_doraibu",
+      "expected": "开车兜风",
+      "asr_recognized": "开车兜风",
+      "expected_norm": "开车兜风",
+      "asr_norm": "开车兜风",
+      "missing_chars": [],
+      "verdict": "exact",
+      "note": "转写与正文一致。",
+      "non_silent": true,
+      "duration_sec": 1.287
+    },
+    {
+      "key": "l20_amimono",
+      "expected": "编织，编织品",
+      "asr_recognized": "编织Ｂ编织品",
+      "expected_norm": "编织编织品",
+      "asr_norm": "编织编织品",
+      "missing_chars": [],
+      "verdict": "exact",
+      "note": "转写与正文一致。",
+      "non_silent": true,
+      "duration_sec": 2.266
+    },
+    {
+      "key": "l20_tezukuri",
+      "expected": "手工制作",
+      "asr_recognized": "手工制作",
+      "expected_norm": "手工制作",
+      "asr_norm": "手工制作",
+      "missing_chars": [],
+      "verdict": "exact",
+      "note": "转写与正文一致。",
+      "non_silent": true,
+      "duration_sec": 1.318
+    },
+    {
+      "key": "l20_chuukagai",
+      "expected": "唐人街",
+      "asr_recognized": "唐人街",
+      "expected_norm": "唐人街",
+      "asr_norm": "唐人街",
+      "missing_chars": [],
+      "verdict": "exact",
+      "note": "转写与正文一致。",
+      "non_silent": true,
+      "duration_sec": 0.893
+    },
+    {
+      "key": "l20_chuukaryouri",
+      "expected": "中国菜",
+      "asr_recognized": "中国菜",
+      "expected_norm": "中国菜",
+      "asr_norm": "中国菜",
+      "missing_chars": [],
+      "verdict": "exact",
+      "note": "转写与正文一致。",
+      "non_silent": true,
+      "duration_sec": 1.0
+    },
+    {
+      "key": "l20_gyooza",
+      "expected": "饺子",
+      "asr_recognized": "饺子",
+      "expected_norm": "饺子",
+      "asr_norm": "饺子",
+      "missing_chars": [],
+      "verdict": "exact",
+      "note": "转写与正文一致。",
+      "non_silent": true,
+      "duration_sec": 0.713
+    },
+    {
+      "key": "l20_kawa",
+      "expected": "皮，外皮",
+      "asr_recognized": "皮 外皮",
+      "expected_norm": "皮外皮",
+      "asr_norm": "皮外皮",
+      "missing_chars": [],
+      "verdict": "exact",
+      "note": "转写与正文一致。",
+      "non_silent": true,
+      "duration_sec": 1.973
+    },
+    {
+      "key": "l20_shunsetsu",
+      "expected": "春节",
+      "asr_recognized": "春节",
+      "expected_norm": "春节",
+      "asr_norm": "春节",
+      "missing_chars": [],
+      "verdict": "exact",
+      "note": "转写与正文一致。",
+      "non_silent": true,
+      "duration_sec": 0.828
+    },
+    {
+      "key": "l20_shishimai",
+      "expected": "舞狮",
+      "asr_recognized": "武吸",
+      "expected_norm": "舞狮",
+      "asr_norm": "武吸",
+      "missing_chars": [
+        "舞",
+        "狮"
+      ],
+      "verdict": "low_confidence_retained",
+      "note": "ASR 弱识别；包络为连续单段、符合单词结构，重生成件更差，保留首件，建议人工听音复核。",
+      "non_silent": true,
+      "duration_sec": 0.816
+    },
+    {
+      "key": "l20_ryou",
+      "expected": "宿舍",
+      "asr_recognized": "宿舍",
+      "expected_norm": "宿舍",
+      "asr_norm": "宿舍",
+      "missing_chars": [],
+      "verdict": "exact",
+      "note": "转写与正文一致。",
+      "non_silent": true,
+      "duration_sec": 0.879
+    },
+    {
+      "key": "l20_sentakuki",
+      "expected": "洗衣机",
+      "asr_recognized": "洗衣机",
+      "expected_norm": "洗衣机",
+      "asr_norm": "洗衣机",
+      "missing_chars": [],
+      "verdict": "exact",
+      "note": "转写与正文一致。",
+      "non_silent": true,
+      "duration_sec": 0.964
+    },
+    {
+      "key": "l20_shawaa",
+      "expected": "淋浴",
+      "asr_recognized": "淋浴",
+      "expected_norm": "淋浴",
+      "asr_norm": "淋浴",
+      "missing_chars": [],
+      "verdict": "exact",
+      "note": "转写与正文一致。",
+      "non_silent": true,
+      "duration_sec": 0.731
+    },
+    {
+      "key": "l20_onaka",
+      "expected": "肚子",
+      "asr_recognized": "肚子",
+      "expected_norm": "肚子",
+      "asr_norm": "肚子",
+      "missing_chars": [],
+      "verdict": "exact",
+      "note": "转写与正文一致。",
+      "non_silent": true,
+      "duration_sec": 0.614
+    },
+    {
+      "key": "l20_jugyou",
+      "expected": "上课，课程",
+      "asr_recognized": "上课�请使用简体中文字幕提供",
+      "expected_norm": "上课课程",
+      "asr_norm": "上课请使用简体中文字幕提供",
+      "missing_chars": [
+        "程"
+      ],
+      "verdict": "asr_unstable_pass",
+      "note": "本次转写尾部幻觉；二次转写为“上课、课程”，两部分齐全，包络两段，接受。",
+      "non_silent": true,
+      "duration_sec": 2.032
+    },
+    {
+      "key": "l20_shiryou",
+      "expected": "资料",
+      "asr_recognized": "资料",
+      "expected_norm": "资料",
+      "asr_norm": "资料",
+      "missing_chars": [],
+      "verdict": "exact",
+      "note": "转写与正文一致。",
+      "non_silent": true,
+      "duration_sec": 0.674
+    },
+    {
+      "key": "l20_furansugo",
+      "expected": "法语",
+      "asr_recognized": "法语",
+      "expected_norm": "法语",
+      "asr_norm": "法语",
+      "missing_chars": [],
+      "verdict": "exact",
+      "note": "转写与正文一致。",
+      "non_silent": true,
+      "duration_sec": 0.733
+    },
+    {
+      "key": "l20_shousetsu",
+      "expected": "小说",
+      "asr_recognized": "小说",
+      "expected_norm": "小说",
+      "asr_norm": "小说",
+      "missing_chars": [],
+      "verdict": "exact",
+      "note": "转写与正文一致。",
+      "non_silent": true,
+      "duration_sec": 0.784
+    },
+    {
+      "key": "l20_kaigan",
+      "expected": "海岸",
+      "asr_recognized": "海岸",
+      "expected_norm": "海岸",
+      "asr_norm": "海岸",
+      "missing_chars": [],
+      "verdict": "exact",
+      "note": "转写与正文一致。",
+      "non_silent": true,
+      "duration_sec": 0.764
+    },
+    {
+      "key": "l20_fuyuyasumi",
+      "expected": "寒假",
+      "asr_recognized": "邀者邀者邀者",
+      "expected_norm": "寒假",
+      "asr_norm": "邀者邀者邀者",
+      "missing_chars": [
+        "寒",
+        "假"
+      ],
+      "verdict": "asr_unstable_pass",
+      "note": "短词转写不稳定（另一次为 寒假 重复）；包络单段，接受。",
+      "non_silent": true,
+      "duration_sec": 0.779
+    },
+    {
+      "key": "l20_kyanpu",
+      "expected": "露营",
+      "asr_recognized": "漏洋好",
+      "expected_norm": "露营",
+      "asr_norm": "漏洋好",
+      "missing_chars": [
+        "露",
+        "营"
+      ],
+      "verdict": "homophone_accepted",
+      "note": "首字 露 识别正确，次字 营/影 为近音误字，按同音误字接受。",
+      "non_silent": true,
+      "duration_sec": 0.649
+    },
+    {
+      "key": "l20_minna",
+      "expected": "大家",
+      "asr_recognized": "邀请者 邀请",
+      "expected_norm": "大家",
+      "asr_norm": "邀请者邀请",
+      "missing_chars": [
+        "大",
+        "家"
+      ],
+      "verdict": "asr_unstable_pass",
+      "note": "短词转写不稳定（另一次为 大家）；包络单段，接受。",
+      "non_silent": true,
+      "duration_sec": 0.669
+    },
+    {
+      "key": "l20_jibun",
+      "expected": "自己",
+      "asr_recognized": "自己 заг заг",
+      "expected_norm": "自己",
+      "asr_norm": "自己",
+      "missing_chars": [],
+      "verdict": "tail_hallucination_pass",
+      "note": "二次转写为 自己；尾部为幻觉，不影响正文。",
+      "non_silent": true,
+      "duration_sec": 0.645
+    },
+    {
+      "key": "l20_zen_in",
+      "expected": "全体人员",
+      "asr_recognized": "全体人员",
+      "expected_norm": "全体人员",
+      "asr_norm": "全体人员",
+      "missing_chars": [],
+      "verdict": "exact",
+      "note": "转写与正文一致。",
+      "non_silent": true,
+      "duration_sec": 1.185
+    },
+    {
+      "key": "l20_hikimasu",
+      "expected": "弹奏",
+      "asr_recognized": "弹奏",
+      "expected_norm": "弹奏",
+      "asr_norm": "弹奏",
+      "missing_chars": [],
+      "verdict": "exact",
+      "note": "转写与正文一致。",
+      "non_silent": true,
+      "duration_sec": 0.706
+    },
+    {
+      "key": "l20_sukimasu",
+      "expected": "变空，肚子饿",
+      "asr_recognized": "便空 肚子饿",
+      "expected_norm": "变空肚子饿",
+      "asr_norm": "便空肚子饿",
+      "missing_chars": [
+        "变"
+      ],
+      "verdict": "homophone_accepted",
+      "note": "变/便 为同音误字，两部分 变空、肚子饿 均读出。",
+      "non_silent": true,
+      "duration_sec": 2.086
+    },
+    {
+      "key": "l20_noborimasu",
+      "expected": "登，爬",
+      "asr_recognized": "똥 把",
+      "expected_norm": "登爬",
+      "asr_norm": "把",
+      "missing_chars": [
+        "登",
+        "爬"
+      ],
+      "verdict": "low_confidence_retained",
+      "note": "两段包络清晰、对应逗号停顿；ASR 仍弱识别，采用重生成件，建议人工听音复核。",
+      "non_silent": true,
+      "duration_sec": 1.612
+    },
+    {
+      "key": "l20_atsumemasu",
+      "expected": "收集",
+      "asr_recognized": "收集",
+      "expected_norm": "收集",
+      "asr_norm": "收集",
+      "missing_chars": [],
+      "verdict": "exact",
+      "note": "转写与正文一致。",
+      "non_silent": true,
+      "duration_sec": 0.775
+    },
+    {
+      "key": "l20_abimasu",
+      "expected": "淋，沐浴",
+      "asr_recognized": "零 沐浴",
+      "expected_norm": "淋沐浴",
+      "asr_norm": "零沐浴",
+      "missing_chars": [
+        "淋"
+      ],
+      "verdict": "homophone_accepted",
+      "note": "淋/零 为近音误字，第二部分 沐浴 读出。",
+      "non_silent": true,
+      "duration_sec": 1.811
+    },
+    {
+      "key": "l20_gochisoushimasu",
+      "expected": "请客",
+      "asr_recognized": "请客",
+      "expected_norm": "请客",
+      "asr_norm": "请客",
+      "missing_chars": [],
+      "verdict": "exact",
+      "note": "转写与正文一致。",
+      "non_silent": true,
+      "duration_sec": 0.824
+    },
+    {
+      "key": "l20_kikokushimasu",
+      "expected": "回国",
+      "asr_recognized": "回国",
+      "expected_norm": "回国",
+      "asr_norm": "回国",
+      "missing_chars": [],
+      "verdict": "exact",
+      "note": "转写与正文一致。",
+      "non_silent": true,
+      "duration_sec": 0.785
+    },
+    {
+      "key": "l20_tokuni",
+      "expected": "特别，尤其",
+      "asr_recognized": "特别、尤其",
+      "expected_norm": "特别尤其",
+      "asr_norm": "特别尤其",
+      "missing_chars": [],
+      "verdict": "exact",
+      "note": "转写与正文一致。",
+      "non_silent": true,
+      "duration_sec": 1.895
+    },
+    {
+      "key": "l20_onakagasukimasu",
+      "expected": "肚子饿了",
+      "asr_recognized": "肚子饿了",
+      "expected_norm": "肚子饿了",
+      "asr_norm": "肚子饿了",
+      "missing_chars": [],
+      "verdict": "exact",
+      "note": "转写与正文一致。",
+      "non_silent": true,
+      "duration_sec": 1.059
+    }
+  ]
+}

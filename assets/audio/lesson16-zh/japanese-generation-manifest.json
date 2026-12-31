@@ -1,0 +1,23 @@
+{
+ "lesson": "lesson16-zh",
+ "kind": "missing_japanese",
+ "reference": {
+  "local": "/Users/bytedance/Documents/日语互动/assets/audio/lesson16-zh/reference-japanese.wav",
+  "accepted_url": "https://aka.doubaocdn.com/s/23GmARSMUK"
+ },
+ "tool": "audio_to_audio_plus",
+ "items": [
+  {
+   "key": "l16_sei_ryou_hi_dai",
+   "text": "～せい／～りょう／～ひ／～だい",
+   "tool": "audio_to_audio_plus",
+   "reference_url": "https://aka.doubaocdn.com/s/23GmARSMUK",
+   "native_url": "https://aka.doubaocdn.com/s/DtoNN3yZwY",
+   "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson16-zh/originals/l16_sei_ryou_hi_dai-ja-original.wav",
+   "sample_rate": 44100,
+   "channels": 2,
+   "duration_sec": 2.989,
+   "non_silent": true
+  }
+ ]
+}

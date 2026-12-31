@@ -1,0 +1,29 @@
+{
+ "lesson": "lesson24",
+ "generated_at": "2026-12-30T23:13:05",
+ "tool": "audio_to_audio_plus",
+ "language": "ja-JP 标准日语",
+ "reference_url": "https://aka.doubaocdn.com/s/Mrqb70gPRN",
+ "reference_local": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/reference-japanese.wav",
+ "items": [
+  {
+   "key": "l24_chuu_nitsuite",
+   "text": "～ちゅう／～について",
+   "tool": "audio_to_audio_plus",
+   "reference_url": "https://aka.doubaocdn.com/s/Mrqb70gPRN",
+   "native_url": "https://aka.doubaocdn.com/s/D1ObBZ32CV",
+   "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/originals/l24_chuu_nitsuite-ja-original.wav",
+   "split_range": "single",
+   "source": "individual_native_generation",
+   "duration_sec": 2.25,
+   "rms": 3755.4,
+   "non_silent": true,
+   "asr": {
+    "asr_text": "宙について",
+    "assessment": "ok",
+    "note": "ちゅう 被转写成同音汉字（宙/中）属正常识别差异"
+   }
+  }
+ ],
+ "note": "仅补齐缺失日文 WAV，未改动现有日文 MP3 与 MP3 映射。"
+}

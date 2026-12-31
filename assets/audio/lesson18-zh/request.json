@@ -1,0 +1,456 @@
+{
+  "lesson": "lesson18",
+  "number": 18,
+  "count": 40,
+  "reference_original": "/Users/bytedance/Documents/日语互动/assets/audio/lesson18-zh/reference-japanese.wav",
+  "reference_source": "Concatenation of first 12 currently used Japanese word MP3s, without voice synthesis",
+  "items": [
+    {
+      "text": "音",
+      "reading": "おと",
+      "meaning": "声音；响声",
+      "slug": "oto",
+      "romaji": "oto",
+      "key": "l18_oto",
+      "chineseText": "声音，响声"
+    },
+    {
+      "text": "声",
+      "reading": "こえ",
+      "meaning": "人声；嗓音",
+      "slug": "koe",
+      "romaji": "koe",
+      "key": "l18_koe",
+      "chineseText": "人声，嗓音"
+    },
+    {
+      "text": "空気",
+      "reading": "くうき",
+      "meaning": "空气",
+      "slug": "kuuki",
+      "romaji": "kuuki",
+      "key": "l18_kuuki",
+      "chineseText": "空气"
+    },
+    {
+      "text": "息子",
+      "reading": "むすこ",
+      "meaning": "儿子",
+      "slug": "musuko",
+      "romaji": "musuko",
+      "key": "l18_musuko",
+      "chineseText": "儿子"
+    },
+    {
+      "text": "医者",
+      "reading": "いしゃ",
+      "meaning": "医生",
+      "slug": "isha",
+      "romaji": "isha",
+      "key": "l18_isha",
+      "chineseText": "医生"
+    },
+    {
+      "text": "お嬢さん",
+      "reading": "おじょうさん",
+      "meaning": "别人家的女儿；年轻女士、小姐",
+      "slug": "ojousan",
+      "romaji": "ojousan",
+      "rubyParts": [
+        {
+          "text": "お"
+        },
+        {
+          "text": "嬢",
+          "reading": "じょう"
+        },
+        {
+          "text": "さん"
+        }
+      ],
+      "key": "l18_ojousan",
+      "chineseText": "别人家的女儿，年轻女士、小姐"
+    },
+    {
+      "text": "社会人",
+      "reading": "しゃかいじん",
+      "meaning": "已走上工作岗位的人",
+      "slug": "shakaijin",
+      "romaji": "shakaijin",
+      "key": "l18_shakaijin",
+      "chineseText": "已走上工作岗位的人"
+    },
+    {
+      "text": "旅行ガイド",
+      "reading": "りょこうがいど",
+      "meaning": "旅行导游",
+      "slug": "ryokougaido",
+      "romaji": "ryokougaido",
+      "rubyParts": [
+        {
+          "text": "旅行",
+          "reading": "りょこう"
+        },
+        {
+          "text": "ガイド",
+          "reading": "がいど"
+        }
+      ],
+      "key": "l18_ryokougaido",
+      "chineseText": "旅行导游"
+    },
+    {
+      "text": "学者",
+      "reading": "がくしゃ",
+      "meaning": "学者",
+      "slug": "gakusha",
+      "romaji": "gakusha",
+      "key": "l18_gakusha",
+      "chineseText": "学者"
+    },
+    {
+      "text": "パイロット",
+      "reading": "ぱいろっと",
+      "meaning": "飞行员",
+      "slug": "pairotto",
+      "romaji": "pairotto",
+      "key": "l18_pairotto",
+      "chineseText": "飞行员"
+    },
+    {
+      "text": "デザイナー",
+      "reading": "でざいなー",
+      "meaning": "设计者；设计师",
+      "slug": "dezainaa",
+      "romaji": "dezainaa",
+      "key": "l18_dezainaa",
+      "chineseText": "设计者，设计师"
+    },
+    {
+      "text": "タイムサービス",
+      "reading": "たいむさーびす",
+      "meaning": "限时特价",
+      "slug": "taimusaabisu",
+      "romaji": "taimusaabisu",
+      "key": "l18_taimusaabisu",
+      "chineseText": "限时特价"
+    },
+    {
+      "text": "新春セール",
+      "reading": "しんしゅんせーる",
+      "meaning": "新年大甩卖",
+      "slug": "shinshunseeru",
+      "romaji": "shinshunseeru",
+      "rubyParts": [
+        {
+          "text": "新春",
+          "reading": "しんしゅん"
+        },
+        {
+          "text": "セール",
+          "reading": "せーる"
+        }
+      ],
+      "key": "l18_shinshunseeru",
+      "chineseText": "新年大甩卖"
+    },
+    {
+      "text": "3割引",
+      "reading": "さんわりびき",
+      "meaning": "七折",
+      "slug": "sanwaribiki",
+      "romaji": "sanwaribiki",
+      "rubyParts": [
+        {
+          "text": "3"
+        },
+        {
+          "text": "割引",
+          "reading": "さんわりびき"
+        }
+      ],
+      "key": "l18_sanwaribiki",
+      "chineseText": "七折"
+    },
+    {
+      "text": "定価",
+      "reading": "ていか",
+      "meaning": "定价",
+      "slug": "teika",
+      "romaji": "teika",
+      "key": "l18_teika",
+      "chineseText": "定价"
+    },
+    {
+      "text": "半額",
+      "reading": "はんがく",
+      "meaning": "半价",
+      "slug": "hangaku",
+      "romaji": "hangaku",
+      "key": "l18_hangaku",
+      "chineseText": "半价"
+    },
+    {
+      "text": "値段",
+      "reading": "ねだん",
+      "meaning": "价格",
+      "slug": "nedan",
+      "romaji": "nedan",
+      "key": "l18_nedan",
+      "chineseText": "价格"
+    },
+    {
+      "text": "シャツ",
+      "reading": "しゃつ",
+      "meaning": "衬衫",
+      "slug": "shatsu",
+      "romaji": "shatsu",
+      "key": "l18_shatsu",
+      "chineseText": "衬衫"
+    },
+    {
+      "text": "スカート",
+      "reading": "すかーと",
+      "meaning": "裙子",
+      "slug": "sukaato",
+      "romaji": "sukaato",
+      "key": "l18_sukaato",
+      "chineseText": "裙子"
+    },
+    {
+      "text": "色",
+      "reading": "いろ",
+      "meaning": "颜色",
+      "slug": "iro",
+      "romaji": "iro",
+      "key": "l18_iro",
+      "chineseText": "颜色"
+    },
+    {
+      "text": "赤",
+      "reading": "あか",
+      "meaning": "红色",
+      "slug": "aka",
+      "romaji": "aka",
+      "key": "l18_aka",
+      "chineseText": "红色"
+    },
+    {
+      "text": "青",
+      "reading": "あお",
+      "meaning": "蓝色",
+      "slug": "ao",
+      "romaji": "ao",
+      "key": "l18_ao",
+      "chineseText": "蓝色"
+    },
+    {
+      "text": "お正月",
+      "reading": "おしょうがつ",
+      "meaning": "过年；新年",
+      "slug": "oshougatsu",
+      "romaji": "oshougatsu",
+      "rubyParts": [
+        {
+          "text": "お"
+        },
+        {
+          "text": "正月",
+          "reading": "しょうがつ"
+        }
+      ],
+      "key": "l18_oshougatsu",
+      "chineseText": "过年，新年"
+    },
+    {
+      "text": "時間",
+      "reading": "じかん",
+      "meaning": "时间",
+      "slug": "jikan",
+      "romaji": "jikan",
+      "key": "l18_jikan",
+      "chineseText": "时间"
+    },
+    {
+      "text": "将来",
+      "reading": "しょうらい",
+      "meaning": "将来",
+      "slug": "shourai",
+      "romaji": "shourai",
+      "key": "l18_shourai",
+      "chineseText": "将来"
+    },
+    {
+      "text": "準備",
+      "reading": "じゅんび",
+      "meaning": "准备",
+      "slug": "junbi",
+      "romaji": "junbi",
+      "key": "l18_junbi",
+      "chineseText": "准备"
+    },
+    {
+      "text": "病気",
+      "reading": "びょうき",
+      "meaning": "疾病",
+      "slug": "byouki",
+      "romaji": "byouki",
+      "key": "l18_byouki",
+      "chineseText": "疾病"
+    },
+    {
+      "text": "なります",
+      "reading": "なります",
+      "meaning": "变；当；变成；成为",
+      "slug": "narimasu",
+      "romaji": "narimasu",
+      "key": "l18_narimasu",
+      "chineseText": "变，当，变成，成为"
+    },
+    {
+      "text": "開きます",
+      "reading": "あきます",
+      "meaning": "开业；开始营业",
+      "slug": "akimasu",
+      "romaji": "akimasu",
+      "rubyParts": [
+        {
+          "text": "開",
+          "reading": "あ"
+        },
+        {
+          "text": "きます"
+        }
+      ],
+      "key": "l18_akimasu",
+      "chineseText": "开业，开始营业"
+    },
+    {
+      "text": "似合います",
+      "reading": "にあいます",
+      "meaning": "适合；相称",
+      "slug": "niaimasu",
+      "romaji": "niaimasu",
+      "rubyParts": [
+        {
+          "text": "似合",
+          "reading": "にあ"
+        },
+        {
+          "text": "います"
+        }
+      ],
+      "key": "l18_niaimasu",
+      "chineseText": "适合，相称"
+    },
+    {
+      "text": "うるさい",
+      "reading": "うるさい",
+      "meaning": "吵闹；使人心烦",
+      "slug": "urusai",
+      "romaji": "urusai",
+      "key": "l18_urusai",
+      "chineseText": "吵闹，使人心烦"
+    },
+    {
+      "text": "シンプル",
+      "reading": "しんぷる",
+      "meaning": "单纯；简洁",
+      "slug": "shinpuru",
+      "romaji": "shinpuru",
+      "key": "l18_shinpuru",
+      "chineseText": "单纯，简洁"
+    },
+    {
+      "text": "間もなく",
+      "reading": "まもなく",
+      "meaning": "马上；一会儿；不久",
+      "slug": "mamonaku",
+      "romaji": "mamonaku",
+      "rubyParts": [
+        {
+          "text": "間",
+          "reading": "ま"
+        },
+        {
+          "text": "もなく"
+        }
+      ],
+      "key": "l18_mamonaku",
+      "chineseText": "马上，一会儿，不久"
+    },
+    {
+      "text": "もうすぐ",
+      "reading": "もうすぐ",
+      "meaning": "马上",
+      "slug": "mousugu",
+      "romaji": "mousugu",
+      "key": "l18_mousugu",
+      "chineseText": "马上"
+    },
+    {
+      "text": "さらに",
+      "reading": "さらに",
+      "meaning": "更加；更",
+      "slug": "sarani",
+      "romaji": "sarani",
+      "key": "l18_sarani",
+      "chineseText": "更加，更"
+    },
+    {
+      "text": "もっと",
+      "reading": "もっと",
+      "meaning": "更加；更",
+      "slug": "motto",
+      "romaji": "motto",
+      "key": "l18_motto",
+      "chineseText": "更加，更"
+    },
+    {
+      "text": "さあ",
+      "reading": "さあ",
+      "meaning": "啊；喂",
+      "slug": "saa",
+      "romaji": "saa",
+      "key": "l18_saa",
+      "chineseText": "啊，喂"
+    },
+    {
+      "text": "できるだけ",
+      "reading": "できるだけ",
+      "meaning": "尽量；尽可能",
+      "slug": "dekirudake",
+      "romaji": "dekirudake",
+      "key": "l18_dekirudake",
+      "chineseText": "尽量，尽可能"
+    },
+    {
+      "text": "まとめて",
+      "reading": "まとめて",
+      "meaning": "一起；集中起来",
+      "slug": "matomete",
+      "romaji": "matomete",
+      "key": "l18_matomete",
+      "chineseText": "一起，集中起来"
+    },
+    {
+      "text": "今から",
+      "reading": "いまから",
+      "meaning": "从现在起",
+      "slug": "imakara",
+      "romaji": "imakara",
+      "rubyParts": [
+        {
+          "text": "今",
+          "reading": "いま"
+        },
+        {
+          "text": "から"
+        }
+      ],
+      "key": "l18_imakara",
+      "chineseText": "从现在起"
+    }
+  ],
+  "missing_japanese": []
+}

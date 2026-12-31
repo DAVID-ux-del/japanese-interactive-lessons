@@ -1,0 +1,68 @@
+{
+  "session": "focused10",
+  "lesson": "lesson10-zh",
+  "generated_at": "2026-12-30T23:28:25+08:00",
+  "tool": "audio_to_audio_plus (豆包原生参考音色文生音频)",
+  "fallback_tool": null,
+  "language": "zh-CN 标准普通话",
+  "constraints": {
+    "no_music": true,
+    "no_opening": true,
+    "no_prompt_words": true,
+    "read_body_once": true,
+    "normal_speed": true,
+    "no_other_service_or_tts": true,
+    "scope": "仅写入本会话工作目录；未修改课程网页、课程原文件、其他课或 MP3"
+  },
+  "reference": {
+    "type": "timbre_reference",
+    "voice": "与本课真实日文原声同一位成年女性，仅模仿音色/声线/音高，不模仿日文口音与发音方式",
+    "reference_local": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/reference-japanese.wav",
+    "reference_url": "https://aka.doubaocdn.com/s/IZyUilnJaT",
+    "reference_sha256": "6c746b8f0ba541d83f4f6917fd7967db1dd3554902d32fa78ae2edd70c59551d",
+    "reference_duration_sec": 9.273,
+    "reference_size_bytes": 817970,
+    "reference_format": "WAV PCM 16bit mono 44100Hz",
+    "verified": "上传后从 reference_url 下载回文件，SHA256 与本地真实参考原件逐字节一致，确认真实参考被接受；工具未返回可复用 speaker/voice ID，音色仅通过 @音频1 参考音频约束"
+  },
+  "item": {
+    "key": "l10_nara",
+    "japanese": "奈良",
+    "text": "奈良",
+    "expected_pinyin": "nài liáng",
+    "forbidden_readings": ["日语 nara", "拼音 nài liáng"],
+    "tool": "audio_to_audio_plus",
+    "reference_url": "https://aka.doubaocdn.com/s/IZyUilnJaT",
+    "native_url": "https://aka.doubaocdn.com/s/2M5UrNfpPm",
+    "original_path": "/tmp/lessons8-24/focused10/originals/l10_nara-original.wav",
+    "source": "individual_native_generation",
+    "split_range": "single",
+    "split_range_detail": "single-native-full-clip (逐条原生生成，未做批次切分，整条即原件)",
+    "format": "WAV",
+    "sample_rate": 44100,
+    "channels": 2,
+    "bit_depth": 16,
+    "duration_sec": 0.859,
+    "rms": 4117.6,
+    "peak": 27674.0,
+    "non_silent": true,
+    "lead_silence_sec": 0.041,
+    "tail_silence_sec": 0.05,
+    "voiced_bursts": 1,
+    "bytes": 173052,
+    "sha256": "f1d267156b94f949f46403f8f663a7f2704399df1667f63d083cb98b76b6d073"
+  },
+  "secondary_take": {
+    "note": "按允许的一次同参考重做用于比对，未采用；未写入本会话交付目录",
+    "native_url": "https://aka.doubaocdn.com/s/YwESCGm0Dx",
+    "temp_path": "/tmp/l10_nara-take2.wav",
+    "duration_sec": 0.886,
+    "rms": 4047.5,
+    "peak": 24926.0,
+    "asr": {
+      "mlx-community/whisper-large-v3-turbo": "耐良",
+      "mlx-community/whisper-small-mlx": "耐量"
+    },
+    "reject_reason": "small-mlx 第二字识别为「量」liàng（四声），与目标 liáng（二声）声调不符；take1 两模型拼音均为 nài liáng，故采用 take1"
+  }
+}

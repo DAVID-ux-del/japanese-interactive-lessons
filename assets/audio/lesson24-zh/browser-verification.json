@@ -1,0 +1,17 @@
+{
+  "lesson": "lesson24",
+  "words": 31,
+  "naturalFullSequence": {
+    "playing": 124,
+    "ended": 124,
+    "order": "JP JP JP ZH for each word",
+    "playbackRate": 1
+  },
+  "allIndividualJapaneseAndChineseButtons": 31,
+  "stopRestart": true,
+  "manualClickStops": true,
+  "lessonSwitchStops": true,
+  "missingChineseAudioStops": true,
+  "searchDoesNotShortenLesson": true,
+  "pageErrors": []
+}

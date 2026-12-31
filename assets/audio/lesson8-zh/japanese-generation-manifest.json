@@ -1,0 +1,29 @@
+{
+  "lesson": "lesson8-zh",
+  "tool": "audio_to_audio_plus",
+  "reference_url": "https://aka.doubaocdn.com/s/7IpYBEyl2m",
+  "reference_local": "/Users/bytedance/Documents/日语互动/assets/audio/lesson8-zh/reference-japanese.wav",
+  "items": [
+    {
+      "key": "l8_sama",
+      "text": "～さま",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/7IpYBEyl2m",
+      "native_url": "https://aka.doubaocdn.com/s/ar7cFb5T7K",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson8-zh/originals/l8_sama-ja-original.wav",
+      "format": "WAV",
+      "sample_rate": 44100,
+      "channels": 2,
+      "bit_depth": 16,
+      "duration_sec": 0.604,
+      "rms": 4771.2,
+      "peak": 23161.0,
+      "non_silent": true,
+      "lead_silence_sec": 0.068,
+      "tail_silence_sec": 0.515,
+      "bytes": 128048,
+      "asr_recognized_no_prompt": "様",
+      "note": "同一参考音色、标准日语，假名只读一次，正常语速；未改动现有日文 MP3 与映射。"
+    }
+  ]
+}

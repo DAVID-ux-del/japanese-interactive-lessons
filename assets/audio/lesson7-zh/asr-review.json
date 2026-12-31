@@ -1,0 +1,107 @@
+{
+  "model": "mlx-community/whisper-large-v3-turbo",
+  "items": [
+    {
+      "key": "l7_ocha",
+      "expected": "茶",
+      "first_recognized": "查",
+      "recognized": "蘿ene蘿ene"
+    },
+    {
+      "key": "l7_okayu",
+      "expected": "粥",
+      "first_recognized": "周",
+      "recognized": "周，"
+    },
+    {
+      "key": "l7_obentou",
+      "expected": "便当，盒饭",
+      "first_recognized": "便当",
+      "recognized": "便当。"
+    },
+    {
+      "key": "l7_soba",
+      "expected": "荞麦面",
+      "first_recognized": "今日前面",
+      "recognized": "今日前面。"
+    },
+    {
+      "key": "l7_udon",
+      "expected": "乌冬面",
+      "first_recognized": "互动面",
+      "recognized": "右蘿覬蘿覬"
+    },
+    {
+      "key": "l7_oyakodon",
+      "expected": "鸡肉鸡蛋盖饭",
+      "first_recognized": "七楼 鸡蛋 开饭",
+      "recognized": "鸡肉鸡蛋盖饭。"
+    },
+    {
+      "key": "l7_karee",
+      "expected": "咖喱，咖喱饭",
+      "first_recognized": "。",
+      "recognized": "咖哩 咖哩饭。"
+    },
+    {
+      "key": "l7_chiizu",
+      "expected": "奶酪",
+      "first_recognized": "耐露",
+      "recognized": "奶酪。"
+    },
+    {
+      "key": "l7_ringo",
+      "expected": "苹果",
+      "first_recognized": "Pingo",
+      "recognized": "Bingo"
+    },
+    {
+      "key": "l7_sobaya",
+      "expected": "荞麦面馆",
+      "first_recognized": "桥麦面馆",
+      "recognized": "乔麦面馆"
+    },
+    {
+      "key": "l7_tegami",
+      "expected": "信，书信",
+      "first_recognized": "。",
+      "recognized": "シン。"
+    },
+    {
+      "key": "l7_kaimasu",
+      "expected": "买",
+      "first_recognized": "凯",
+      "recognized": "开。"
+    },
+    {
+      "key": "l7_torimasu",
+      "expected": "拍照，拍摄",
+      "first_recognized": "拍照。",
+      "recognized": "拍照。"
+    },
+    {
+      "key": "l7_yomimasu",
+      "expected": "读，阅读",
+      "first_recognized": "阅读",
+      "recognized": "阅读�请使用简体中文。"
+    },
+    {
+      "key": "l7_soujishimasu",
+      "expected": "打扫",
+      "first_recognized": "That's all.",
+      "recognized": "打扫。"
+    },
+    {
+      "key": "l7_ittemairimasu",
+      "expected": "我出门了",
+      "first_recognized": "我出门啦!",
+      "recognized": "我出门了。"
+    },
+    {
+      "key": "l7_ittekimasu",
+      "expected": "我出门了",
+      "first_recognized": "我出门啦!",
+      "recognized": "我出门了。"
+    }
+  ]
+}

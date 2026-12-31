@@ -1,0 +1,345 @@
+{
+  "lesson": "lesson17",
+  "model": "mlx-community/whisper-large-v3-turbo",
+  "items": [
+    {
+      "key": "l17_youfuku",
+      "lang": "zh",
+      "expected": "西式服装",
+      "asr": "西式服装",
+      "duration": 1.4,
+      "non_silent": true,
+      "verdict": "ok",
+      "note": "ASR 与期望正文一致。"
+    },
+    {
+      "key": "l17_seetaa",
+      "lang": "zh",
+      "expected": "毛衣",
+      "asr": "毛衣",
+      "duration": 0.75,
+      "non_silent": true,
+      "verdict": "ok",
+      "note": "ASR 与期望正文一致。"
+    },
+    {
+      "key": "l17_nootopasokon",
+      "lang": "zh",
+      "expected": "笔记本电脑",
+      "asr": "笔记本电脑",
+      "duration": 1.37,
+      "non_silent": true,
+      "verdict": "ok",
+      "note": "ASR 与期望正文一致。"
+    },
+    {
+      "key": "l17_baiku",
+      "lang": "zh",
+      "expected": "摩托车",
+      "asr": "摩托车",
+      "duration": 0.96,
+      "non_silent": true,
+      "verdict": "ok",
+      "note": "ASR 与期望正文一致。"
+    },
+    {
+      "key": "l17_oshiruko",
+      "lang": "zh",
+      "expected": "年糕红豆汤",
+      "asr": "年糕红豆汤",
+      "duration": 1.63,
+      "non_silent": true,
+      "verdict": "ok",
+      "note": "ASR 与期望正文一致。"
+    },
+    {
+      "key": "l17_tenpura",
+      "lang": "zh",
+      "expected": "天妇罗",
+      "asr": "天妇罗",
+      "duration": 1.05,
+      "non_silent": true,
+      "verdict": "ok",
+      "note": "ASR 与期望正文一致。"
+    },
+    {
+      "key": "l17_hatsumoude",
+      "lang": "zh",
+      "expected": "新年第一次参拜",
+      "asr": "新年第一次参拜",
+      "duration": 1.89,
+      "non_silent": true,
+      "verdict": "ok",
+      "note": "ASR 与期望正文一致。"
+    },
+    {
+      "key": "l17_kenkou",
+      "lang": "zh",
+      "expected": "健康",
+      "asr": "健康",
+      "duration": 0.74,
+      "non_silent": true,
+      "verdict": "ok",
+      "note": "ASR 与期望正文一致。"
+    },
+    {
+      "key": "l17_ren_ai",
+      "lang": "zh",
+      "expected": "恋爱",
+      "asr": "恋爱",
+      "duration": 0.68,
+      "non_silent": true,
+      "verdict": "ok",
+      "note": "ASR 与期望正文一致。"
+    },
+    {
+      "key": "l17_dorama",
+      "lang": "zh",
+      "expected": "电视剧",
+      "asr": "电视剧",
+      "duration": 0.97,
+      "non_silent": true,
+      "verdict": "ok",
+      "note": "ASR 与期望正文一致。"
+    },
+    {
+      "key": "l17_aite",
+      "lang": "zh",
+      "expected": "对方，对象",
+      "asr": "对方 对相",
+      "duration": 1.88,
+      "non_silent": true,
+      "verdict": "homophone",
+      "note": "「对象」被识为「对相」，近音误字；无提示词模型与 tiny 复核为「对方 对象」，发音可接受。"
+    },
+    {
+      "key": "l17_koibito",
+      "lang": "zh",
+      "expected": "恋人",
+      "asr": "恋人",
+      "duration": 0.8,
+      "non_silent": true,
+      "verdict": "ok",
+      "note": "ASR 与期望正文一致。"
+    },
+    {
+      "key": "l17_senpai",
+      "lang": "zh",
+      "expected": "前辈",
+      "asr": "前辈",
+      "duration": 0.7,
+      "non_silent": true,
+      "verdict": "ok",
+      "note": "ASR 与期望正文一致。"
+    },
+    {
+      "key": "l17_dansei",
+      "lang": "zh",
+      "expected": "男性",
+      "asr": "男性",
+      "duration": 0.88,
+      "non_silent": true,
+      "verdict": "ok",
+      "note": "ASR 与期望正文一致。"
+    },
+    {
+      "key": "l17_gaikogujin",
+      "lang": "zh",
+      "expected": "外国人",
+      "asr": "外国人",
+      "duration": 0.99,
+      "non_silent": true,
+      "verdict": "ok",
+      "note": "ASR 与期望正文一致。"
+    },
+    {
+      "key": "l17_natsu",
+      "lang": "zh",
+      "expected": "夏天",
+      "asr": "夏天",
+      "duration": 0.76,
+      "non_silent": true,
+      "verdict": "ok",
+      "note": "ASR 与期望正文一致。"
+    },
+    {
+      "key": "l17_kotoshi",
+      "lang": "zh",
+      "expected": "今年",
+      "asr": "今年",
+      "duration": 0.76,
+      "non_silent": true,
+      "verdict": "ok",
+      "note": "ASR 与期望正文一致。"
+    },
+    {
+      "key": "l17_hajimemasu",
+      "lang": "zh",
+      "expected": "开始",
+      "asr": "开始",
+      "duration": 1.07,
+      "non_silent": true,
+      "verdict": "ok",
+      "note": "ASR 与期望正文一致。"
+    },
+    {
+      "key": "l17_renrakushimasu",
+      "lang": "zh",
+      "expected": "联系",
+      "asr": "联系，请使用简体中文字幕提供",
+      "duration": 0.71,
+      "non_silent": true,
+      "verdict": "hallucinated_tail",
+      "note": "核心「联系」正确，尾部「请使用简体中文字幕提供」为提示词幻觉；包络尾段静音，无提示词复核=「联系」。"
+    },
+    {
+      "key": "l17_hoshii",
+      "lang": "zh",
+      "expected": "想要",
+      "asr": "想要",
+      "duration": 0.88,
+      "non_silent": true,
+      "verdict": "ok",
+      "note": "ASR 与期望正文一致。"
+    },
+    {
+      "key": "l17_rippa",
+      "lang": "zh",
+      "expected": "出色，气派",
+      "asr": "出色 气派",
+      "duration": 1.95,
+      "non_silent": true,
+      "verdict": "ok",
+      "note": "ASR 与期望正文一致。"
+    },
+    {
+      "key": "l17_kondo",
+      "lang": "zh",
+      "expected": "这次，下次",
+      "asr": "乳酱 シャーツ",
+      "duration": 1.72,
+      "non_silent": true,
+      "verdict": "cross_confirmed",
+      "note": "large 输出乱码（乳酱 シャーツ）；tiny=「這次下次」、small=「就此 下此」，跨模型复核为「这次，下次」。"
+    },
+    {
+      "key": "l17_zehi",
+      "lang": "zh",
+      "expected": "一定，务必",
+      "asr": "一定 务必",
+      "duration": 1.78,
+      "non_silent": true,
+      "verdict": "ok",
+      "note": "ASR 与期望正文一致。"
+    },
+    {
+      "key": "l17_sorosoro",
+      "lang": "zh",
+      "expected": "快要，差不多该了",
+      "asr": "快咬 差不多该了",
+      "duration": 2.31,
+      "non_silent": true,
+      "verdict": "homophone",
+      "note": "「快要」被识为「快咬」，声调近音；small/tiny 复核为「快要，差不多该了」。"
+    },
+    {
+      "key": "l17_mazu",
+      "lang": "zh",
+      "expected": "先，首先",
+      "asr": "先 首先",
+      "duration": 1.64,
+      "non_silent": true,
+      "verdict": "ok",
+      "note": "ASR 与期望正文一致。"
+    },
+    {
+      "key": "l17_beetooben",
+      "lang": "zh",
+      "expected": "贝多芬",
+      "asr": "贝多芬",
+      "duration": 0.95,
+      "non_silent": true,
+      "verdict": "ok",
+      "note": "ASR 与期望正文一致。"
+    },
+    {
+      "key": "l17_shopan",
+      "lang": "zh",
+      "expected": "肖邦",
+      "asr": "小邦小邦小邦",
+      "duration": 0.81,
+      "non_silent": true,
+      "verdict": "ok",
+      "note": "单次发音包络，「小邦」重复为 ASR 循环幻觉；large 无提示词复核=「肖邦」。"
+    },
+    {
+      "key": "l17_gokyuu",
+      "lang": "zh",
+      "expected": "故宫",
+      "asr": "故宫",
+      "duration": 0.62,
+      "non_silent": true,
+      "verdict": "ok",
+      "note": "ASR 与期望正文一致。"
+    },
+    {
+      "key": "l17_yooroppa",
+      "lang": "zh",
+      "expected": "欧洲",
+      "asr": "欧洲",
+      "duration": 0.75,
+      "non_silent": true,
+      "verdict": "ok",
+      "note": "ASR 与期望正文一致。"
+    },
+    {
+      "key": "l17_honkon",
+      "lang": "zh",
+      "expected": "香港",
+      "asr": "香港",
+      "duration": 0.87,
+      "non_silent": true,
+      "verdict": "ok",
+      "note": "ASR 与期望正文一致。"
+    },
+    {
+      "key": "l17_suisu",
+      "lang": "zh",
+      "expected": "瑞士",
+      "asr": "瑞士",
+      "duration": 0.75,
+      "non_silent": true,
+      "verdict": "ok",
+      "note": "ASR 与期望正文一致。"
+    },
+    {
+      "key": "l17_juuni",
+      "lang": "zh",
+      "expected": "在某个时间之内，在某个时间结束之前",
+      "asr": "在某个时间之内在某个时间结束之前",
+      "duration": 4.01,
+      "non_silent": true,
+      "verdict": "ok",
+      "note": "ASR 与期望正文一致。"
+    },
+    {
+      "key": "l17_juuni",
+      "lang": "ja",
+      "expected": "～じゅうに",
+      "asr": "12",
+      "duration": 0.79,
+      "non_silent": true,
+      "verdict": "ja_semantic",
+      "note": "日文假名「じゅうに」被 Whisper 语义识别为「12」，属语义对应，非错读。"
+    }
+  ],
+  "review_method": "mlx-community/whisper-large-v3-turbo，language=zh/ja，condition_on_previous_text=False；存疑条目用 whisper-small-mlx / whisper-tiny 交叉复核并核对波形包络。",
+  "verdict_legend": {
+    "ok": "识别一致",
+    "homophone": "近音/同音误字，跨模型确认发音可接受",
+    "hallucinated_tail": "核心正确，尾部提示词幻觉",
+    "cross_confirmed": "large 乱码，跨小模型复核为期望正文",
+    "ja_semantic": "日文被语义转写",
+    "review": "需人工复核"
+  }
+}

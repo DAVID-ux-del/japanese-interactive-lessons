@@ -1,0 +1,811 @@
+{
+  "sourceService": "doubao",
+  "count": 35,
+  "items": [
+    {
+      "key": "c01",
+      "group": "sentences",
+      "reading": "おとこでもはけますか？",
+      "source": "sentences/c01-original.wav",
+      "sourceSha256": "8e234a3947992e73cb7424908f4d34dbd7eae5d22b6b2a925ff0bbbab06c8df8",
+      "output": "sentences/c01.mp3",
+      "duration": 2.168163,
+      "speedFromOriginal": 1.0,
+      "trimStart": 0,
+      "trimEnd": 2.1356009070294784,
+      "voiceSpansDb": {
+        "-48": [
+          0.04,
+          2.06
+        ],
+        "-42": [
+          0.04,
+          2.04
+        ]
+      },
+      "peak": 0.491485595703125
+    },
+    {
+      "key": "c02",
+      "group": "sentences",
+      "reading": "いけるけど、ももげがはみでるぜっ。",
+      "source": "sentences/c02-original.wav",
+      "sourceSha256": "99f0b9fbc01b1205b2866c90d8d35e1ef1fb3faaf35a52d362480b1c2a873231",
+      "output": "sentences/c02.mp3",
+      "duration": 2.847347,
+      "speedFromOriginal": 1.0,
+      "trimStart": 0,
+      "trimEnd": 2.8148979591836736,
+      "voiceSpansDb": {
+        "-48": [
+          0.03,
+          2.75
+        ],
+        "-42": [
+          0.03,
+          2.74
+        ]
+      },
+      "peak": 0.794921875
+    },
+    {
+      "key": "c03",
+      "group": "sentences",
+      "reading": "せいかくもかわいいのがほんとすき。",
+      "source": "sentences/c03-original.wav",
+      "sourceSha256": "39c8e3d114647909cc0c16aae1176395c31c25932983cc3d27bef09d9b3cc0a7",
+      "output": "sentences/c03.mp3",
+      "duration": 2.821224,
+      "speedFromOriginal": 1.0,
+      "trimStart": 0,
+      "trimEnd": 2.7792290249433105,
+      "voiceSpansDb": {
+        "-48": [
+          0.04,
+          2.7
+        ],
+        "-42": [
+          0.05,
+          2.69
+        ]
+      },
+      "peak": 0.686859130859375
+    },
+    {
+      "key": "c04",
+      "group": "sentences",
+      "reading": "こんどからはんしんのさとてるがいせきしたかぶすのきゃっぷでおねがい。",
+      "source": "sentences/c04-original.wav",
+      "sourceSha256": "2291d200c699fce2799dd76da6e086b7549b6dcb62a308a3a99084907f0a0800",
+      "output": "sentences/c04.mp3",
+      "duration": 5.668571,
+      "speedFromOriginal": 1.0,
+      "trimStart": 0,
+      "trimEnd": 5.627437641723356,
+      "voiceSpansDb": {
+        "-48": [
+          0.04,
+          5.57
+        ],
+        "-42": [
+          0.06,
+          5.5600000000000005
+        ]
+      },
+      "peak": 0.88946533203125
+    },
+    {
+      "key": "c05",
+      "group": "sentences",
+      "reading": "ずっとみてられる、かれこれさんじかんみてる！",
+      "source": "sentences/c05-original.wav",
+      "sourceSha256": "45c6c31b8c2ac1f3410fa1326c688520ecb6aab9aa919ddffc53f6ff2b2229a5",
+      "output": "sentences/c05.mp3",
+      "duration": 3.84,
+      "speedFromOriginal": 1.0,
+      "trimStart": 0,
+      "trimEnd": 3.809909297052154,
+      "voiceSpansDb": {
+        "-48": [
+          0.07,
+          3.74
+        ],
+        "-42": [
+          0.08,
+          3.73
+        ]
+      },
+      "peak": 0.503814697265625
+    },
+    {
+      "key": "otoko",
+      "group": "words",
+      "reading": "おとこ",
+      "source": "words/otoko-original.wav",
+      "sourceSha256": "9b6f7797747540b73b9f265b99078acd023800561d07eb6967e03bd63eec35c1",
+      "output": "words/otoko.mp3",
+      "duration": 0.679184,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 0.8292290249433106,
+      "voiceSpansDb": {
+        "-48": [
+          0.03,
+          0.76
+        ],
+        "-42": [
+          0.03,
+          0.75
+        ]
+      },
+      "peak": 0.5804443359375
+    },
+    {
+      "key": "demo",
+      "group": "words",
+      "reading": "でも",
+      "source": "words/demo-original.wav",
+      "sourceSha256": "a43df573f2e5cc0decf54608e7072871538e379cbd4f03188e80eab8aa42efe7",
+      "output": "words/demo.mp3",
+      "duration": 0.626939,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 0.7490249433106576,
+      "voiceSpansDb": {
+        "-48": [
+          0.04,
+          0.67
+        ],
+        "-42": [
+          0.04,
+          0.67
+        ]
+      },
+      "peak": 0.51763916015625
+    },
+    {
+      "key": "hakemasuka",
+      "group": "words",
+      "reading": "はけますか",
+      "source": "words/hakemasuka-original.wav",
+      "sourceSha256": "1226b07715477fdf204937b5c3e41cc2c19903181d8cf611e0b0e543ec8ea0a3",
+      "output": "words/hakemasuka.mp3",
+      "duration": 1.044898,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 1.302925170068027,
+      "voiceSpansDb": {
+        "-48": [
+          0.05,
+          1.23
+        ],
+        "-42": [
+          0.06,
+          1.22
+        ]
+      },
+      "peak": 0.628662109375
+    },
+    {
+      "key": "ikeru",
+      "group": "words",
+      "reading": "いける",
+      "source": "words/ikeru-original.wav",
+      "sourceSha256": "5882790f7a5b542ed30cdde022ad800486ec8ccfa00e586f5d9a49e28f5939a5",
+      "output": "words/ikeru.mp3",
+      "duration": 0.679184,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 0.8057596371882086,
+      "voiceSpansDb": {
+        "-48": [
+          0.04,
+          0.72
+        ],
+        "-42": [
+          0.04,
+          0.72
+        ]
+      },
+      "peak": 0.46044921875
+    },
+    {
+      "key": "kedo",
+      "group": "words",
+      "reading": "けど",
+      "source": "words/kedo-original.wav",
+      "sourceSha256": "8dfe5b3ff1b78cf8018ab42e30bee7f968779bbf012447ee6da75e23d01bdb4e",
+      "output": "words/kedo.mp3",
+      "duration": 0.496327,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 0.5776643990929705,
+      "voiceSpansDb": {
+        "-48": [
+          0.04,
+          0.51
+        ],
+        "-42": [
+          0.04,
+          0.49
+        ]
+      },
+      "peak": 0.66522216796875
+    },
+    {
+      "key": "momoge",
+      "group": "words",
+      "reading": "ももげ",
+      "source": "words/momoge-original.wav",
+      "sourceSha256": "ce23192ccf88d428031e8c75df2abfc1069aae3199ef8395d5da27a1e71c5be8",
+      "output": "words/momoge.mp3",
+      "duration": 0.757551,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 0.9261224489795918,
+      "voiceSpansDb": {
+        "-48": [
+          0.04,
+          0.86
+        ],
+        "-42": [
+          0.04,
+          0.85
+        ]
+      },
+      "peak": 0.49334716796875
+    },
+    {
+      "key": "ga",
+      "group": "words",
+      "reading": "が",
+      "source": "words/ga-original.wav",
+      "sourceSha256": "e1bb266f3b6ccc049028c2644c9e4a95a3c7e7e964df3aa8e0c41b1c476ef5eb",
+      "output": "words/ga.mp3",
+      "duration": 0.391837,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0.64,
+      "trimEnd": 1.0780272108843538,
+      "voiceSpansDb": {
+        "-48": [
+          0.72,
+          0.98
+        ],
+        "-42": [
+          0.72,
+          0.96
+        ]
+      },
+      "peak": 0.96905517578125
+    },
+    {
+      "key": "hamideru",
+      "group": "words",
+      "reading": "はみでる",
+      "source": "words/hamideru-original.wav",
+      "sourceSha256": "3054b3dc5eb18b57d4088e9607ec25869cee638b5f714d8ebcde180c090133a2",
+      "output": "words/hamideru.mp3",
+      "duration": 0.862041,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 1.067845804988662,
+      "voiceSpansDb": {
+        "-48": [
+          0.05,
+          1.01
+        ],
+        "-42": [
+          0.06,
+          0.99
+        ]
+      },
+      "peak": 0.403900146484375
+    },
+    {
+      "key": "ze",
+      "group": "words",
+      "reading": "ぜっ",
+      "source": "words/ze-original.wav",
+      "sourceSha256": "5c47fecc11a947847c1d6b0df44417f958fde5b74e78d8b62852dd677a2a71bd",
+      "output": "words/ze.mp3",
+      "duration": 0.653061,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 0.7802040816326531,
+      "voiceSpansDb": {
+        "-48": [
+          0.06,
+          0.72
+        ],
+        "-42": [
+          0.06,
+          0.7000000000000001
+        ]
+      },
+      "peak": 0.72039794921875
+    },
+    {
+      "key": "seikaku",
+      "group": "words",
+      "reading": "せいかく",
+      "source": "words/seikaku-original.wav",
+      "sourceSha256": "9a70162c9d767c83696d932fbd82efcd4ae4f4056d194081668e72166a1d69c5",
+      "output": "words/seikaku.mp3",
+      "duration": 0.992653,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 1.2306122448979593,
+      "voiceSpansDb": {
+        "-48": [
+          0.06,
+          1.12
+        ],
+        "-42": [
+          0.08,
+          1.12
+        ]
+      },
+      "peak": 0.5377197265625
+    },
+    {
+      "key": "mo",
+      "group": "words",
+      "reading": "も",
+      "source": "words/mo-original.wav",
+      "sourceSha256": "9ec79afe414c7468394a40f3d6e8fef65e3698bfde1903a579d448de13336122",
+      "output": "words/mo.mp3",
+      "duration": 0.391837,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 0.45310657596371884,
+      "voiceSpansDb": {
+        "-48": [
+          0.04,
+          0.39
+        ],
+        "-42": [
+          0.04,
+          0.37
+        ]
+      },
+      "peak": 0.657135009765625
+    },
+    {
+      "key": "kawaii",
+      "group": "words",
+      "reading": "かわいい",
+      "source": "words/kawaii-original.wav",
+      "sourceSha256": "71a7ca48e6955d81aab1967045ee500daec3cfb800a7bb3e049edf801345af30",
+      "output": "words/kawaii.mp3",
+      "duration": 1.044898,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 1.322312925170068,
+      "voiceSpansDb": {
+        "-48": [
+          0.05,
+          1.26
+        ],
+        "-42": [
+          0.06,
+          1.24
+        ]
+      },
+      "peak": 0.54443359375
+    },
+    {
+      "key": "noga",
+      "group": "words",
+      "reading": "のが",
+      "source": "words/noga-original.wav",
+      "sourceSha256": "f3a4c5b13626bb8e85678e2325f34645fbe19c34a4d86129693cd977ab6cb962",
+      "output": "words/noga.mp3",
+      "duration": 0.600816,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 0.699092970521542,
+      "voiceSpansDb": {
+        "-48": [
+          0.05,
+          0.62
+        ],
+        "-42": [
+          0.05,
+          0.62
+        ]
+      },
+      "peak": 0.564697265625
+    },
+    {
+      "key": "honto",
+      "group": "words",
+      "reading": "ほんと",
+      "source": "words/honto-original.wav",
+      "sourceSha256": "449177a43e8426fcc9a692a7bf01d1e35020041132e00376f5140f9d069ca80b",
+      "output": "words/honto.mp3",
+      "duration": 0.705306,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 0.8733786848072562,
+      "voiceSpansDb": {
+        "-48": [
+          0.05,
+          0.8
+        ],
+        "-42": [
+          0.07,
+          0.78
+        ]
+      },
+      "peak": 0.62158203125
+    },
+    {
+      "key": "suki",
+      "group": "words",
+      "reading": "すき",
+      "source": "words/suki-original.wav",
+      "sourceSha256": "d75a70d18c7e53756da6832c3b89130dcbda825473c431f3a600101913efe677",
+      "output": "words/suki.mp3",
+      "duration": 0.705306,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 0.8645124716553289,
+      "voiceSpansDb": {
+        "-48": [
+          0.05,
+          0.77
+        ],
+        "-42": [
+          0.06,
+          0.74
+        ]
+      },
+      "peak": 0.680633544921875
+    },
+    {
+      "key": "kondo",
+      "group": "words",
+      "reading": "こんど",
+      "source": "words/kondo-original.wav",
+      "sourceSha256": "bf8ab81cc25f433afcb33d3f6cbbb32cbe08f82094c956edabf7dc560c81ca61",
+      "output": "words/kondo.mp3",
+      "duration": 0.653061,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 0.7788208616780046,
+      "voiceSpansDb": {
+        "-48": [
+          0.03,
+          0.71
+        ],
+        "-42": [
+          0.05,
+          0.6900000000000001
+        ]
+      },
+      "peak": 0.579437255859375
+    },
+    {
+      "key": "kara",
+      "group": "words",
+      "reading": "から",
+      "source": "words/kara-original.wav",
+      "sourceSha256": "6dc5e1fbb3b5624bda539f3199f9c5fbed659ef72f3a62af1b2b9c71e2962fe1",
+      "output": "words/kara.mp3",
+      "duration": 0.444082,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 0.4946938775510204,
+      "voiceSpansDb": {
+        "-48": [
+          0.04,
+          0.42
+        ],
+        "-42": [
+          0.04,
+          0.41000000000000003
+        ]
+      },
+      "peak": 0.858001708984375
+    },
+    {
+      "key": "hanshin",
+      "group": "words",
+      "reading": "はんしん",
+      "source": "words/hanshin-original.wav",
+      "sourceSha256": "c5c44e137e3ce78a0a7bc2575537350e67e970650acaafa845a6dd59f45fed34",
+      "output": "words/hanshin.mp3",
+      "duration": 0.888163,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 1.1156916099773242,
+      "voiceSpansDb": {
+        "-48": [
+          0.05,
+          1.05
+        ],
+        "-42": [
+          0.06,
+          1.04
+        ]
+      },
+      "peak": 0.766265869140625
+    },
+    {
+      "key": "no",
+      "group": "words",
+      "reading": "の",
+      "source": "words/no-original.wav",
+      "sourceSha256": "e17ec869a844e743abb96a8aafb2d9e35ccb3b920d357122ff516967aa41d0f5",
+      "output": "words/no.mp3",
+      "duration": 0.391837,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 0.4412471655328798,
+      "voiceSpansDb": {
+        "-48": [
+          0.04,
+          0.36
+        ],
+        "-42": [
+          0.05,
+          0.33
+        ]
+      },
+      "peak": 0.708984375
+    },
+    {
+      "key": "satoteru",
+      "group": "words",
+      "reading": "さとてる",
+      "source": "words/satoteru-original.wav",
+      "sourceSha256": "c79608cb760371e588ed4f909c3bc74ca5d527e1a2ea6ce45170fa4db6df9b76",
+      "output": "words/satoteru.mp3",
+      "duration": 1.07102,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 1.3176417233560092,
+      "voiceSpansDb": {
+        "-48": [
+          0.06,
+          1.24
+        ],
+        "-42": [
+          0.07,
+          1.21
+        ]
+      },
+      "peak": 0.5059814453125
+    },
+    {
+      "key": "isekishita",
+      "group": "words",
+      "reading": "いせきした",
+      "source": "words/isekishita-original.wav",
+      "sourceSha256": "270d13aeb7d729eeff890471e6678a12902dfef4bb274f663d4d2b5903437fdf",
+      "output": "words/isekishita.mp3",
+      "duration": 1.201633,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 1.5068253968253968,
+      "voiceSpansDb": {
+        "-48": [
+          0.04,
+          1.44
+        ],
+        "-42": [
+          0.04,
+          1.43
+        ]
+      },
+      "peak": 0.616424560546875
+    },
+    {
+      "key": "kabusu",
+      "group": "words",
+      "reading": "かぶす",
+      "source": "words/kabusu-original.wav",
+      "sourceSha256": "872f8233b5b3c3205e2bc4c2758773fa853be6d36c3535292ff6cd8514f6845d",
+      "output": "words/kabusu.mp3",
+      "duration": 0.626939,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 0.768843537414966,
+      "voiceSpansDb": {
+        "-48": [
+          0.03,
+          0.7000000000000001
+        ],
+        "-42": [
+          0.03,
+          0.7000000000000001
+        ]
+      },
+      "peak": 0.72003173828125
+    },
+    {
+      "key": "kyappu",
+      "group": "words",
+      "reading": "きゃっぷ",
+      "source": "words/kyappu-original.wav",
+      "sourceSha256": "b54bba09255f3e244e890ab35d02ff7fa89456178009dfc041749e8ad6d5ba9e",
+      "output": "words/kyappu.mp3",
+      "duration": 0.653061,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 0.8158730158730159,
+      "voiceSpansDb": {
+        "-48": [
+          0.03,
+          0.76
+        ],
+        "-42": [
+          0.03,
+          0.75
+        ]
+      },
+      "peak": 0.78131103515625
+    },
+    {
+      "key": "de",
+      "group": "words",
+      "reading": "で",
+      "source": "words/de-original.wav",
+      "sourceSha256": "c82ef5d50d0ca5b12a83d4e510e043eee17ed30084897707962e97665226fb52",
+      "output": "words/de.mp3",
+      "duration": 0.391837,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 0.4556689342403628,
+      "voiceSpansDb": {
+        "-48": [
+          0.04,
+          0.38
+        ],
+        "-42": [
+          0.04,
+          0.36
+        ]
+      },
+      "peak": 0.781585693359375
+    },
+    {
+      "key": "onegai",
+      "group": "words",
+      "reading": "おねがい",
+      "source": "words/onegai-original.wav",
+      "sourceSha256": "49e1edd030b9fc358b6005f5beed535ca9f2bc92140032c7bb7f8e6d977a723d",
+      "output": "words/onegai.mp3",
+      "duration": 1.097143,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 1.3587301587301588,
+      "voiceSpansDb": {
+        "-48": [
+          0.04,
+          1.3
+        ],
+        "-42": [
+          0.04,
+          1.29
+        ]
+      },
+      "peak": 0.4736328125
+    },
+    {
+      "key": "zutto",
+      "group": "words",
+      "reading": "ずっと",
+      "source": "words/zutto-original.wav",
+      "sourceSha256": "ffe59d35e461dd18efcbca0e5c1d6e80b27a14000b6edec9f5641ffe7d01f1c7",
+      "output": "words/zutto.mp3",
+      "duration": 0.992653,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 1.2585487528344672,
+      "voiceSpansDb": {
+        "-48": [
+          0.04,
+          1.2
+        ],
+        "-42": [
+          0.05,
+          1.18
+        ]
+      },
+      "peak": 0.42352294921875
+    },
+    {
+      "key": "miterareru",
+      "group": "words",
+      "reading": "みてられる",
+      "source": "words/miterareru-original.wav",
+      "sourceSha256": "2480e1fca923ce975fdc19c10c553afb03e6183aae831261f255c2e02524abfc",
+      "output": "words/miterareru.mp3",
+      "duration": 1.149388,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 1.4372108843537414,
+      "voiceSpansDb": {
+        "-48": [
+          0.04,
+          1.37
+        ],
+        "-42": [
+          0.04,
+          1.35
+        ]
+      },
+      "peak": 0.523529052734375
+    },
+    {
+      "key": "karekore",
+      "group": "words",
+      "reading": "かれこれ",
+      "source": "words/karekore-original.wav",
+      "sourceSha256": "f77424d57078cddbc368cfa2616795185593f09da0895d600cfd1e7934ae832e",
+      "output": "words/karekore.mp3",
+      "duration": 0.966531,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 1.1958503401360545,
+      "voiceSpansDb": {
+        "-48": [
+          0.04,
+          1.12
+        ],
+        "-42": [
+          0.04,
+          1.11
+        ]
+      },
+      "peak": 0.480255126953125
+    },
+    {
+      "key": "sanjikan",
+      "group": "words",
+      "reading": "さんじかん",
+      "source": "words/sanjikan-original.wav",
+      "sourceSha256": "864b2ee58a1e1698331477531fd5a4499164730696f3e98203b7212dfe78db36",
+      "output": "words/sanjikan.mp3",
+      "duration": 0.966531,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 1.1986167800453515,
+      "voiceSpansDb": {
+        "-48": [
+          0.05,
+          1.1500000000000001
+        ],
+        "-42": [
+          0.06,
+          1.1300000000000001
+        ]
+      },
+      "peak": 0.65631103515625
+    },
+    {
+      "key": "miteru",
+      "group": "words",
+      "reading": "みてる",
+      "source": "words/miteru-original.wav",
+      "sourceSha256": "97360be2696c34d176d8a8324bc756a17a6e43263bbaf72813f99876ef1d85f0",
+      "output": "words/miteru.mp3",
+      "duration": 0.992653,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 1.252267573696145,
+      "voiceSpansDb": {
+        "-48": [
+          0.01,
+          1.2
+        ],
+        "-42": [
+          0.02,
+          1.17
+        ]
+      },
+      "peak": 0.363494873046875
+    }
+  ]
+}

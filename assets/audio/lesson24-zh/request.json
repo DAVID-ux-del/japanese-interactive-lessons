@@ -1,0 +1,483 @@
+{
+  "lesson": "lesson24",
+  "number": 24,
+  "count": 31,
+  "reference_original": "/Users/bytedance/Documents/日语互动/assets/audio/lesson24-zh/reference-japanese.wav",
+  "reference_source": "Concatenation of first 12 currently used Japanese word MP3s, without voice synthesis",
+  "items": [
+    {
+      "text": "ハイキング",
+      "reading": "はいきんぐ",
+      "meaning": "徒步郊游",
+      "slug": "haikingu",
+      "romaji": "haikingu",
+      "key": "l24_haikingu",
+      "chineseText": "徒步郊游"
+    },
+    {
+      "text": "お別れ",
+      "reading": "おわかれ",
+      "meaning": "分别；告别",
+      "slug": "owakare",
+      "romaji": "owakare",
+      "rubyParts": [
+        {
+          "text": "お"
+        },
+        {
+          "text": "別",
+          "reading": "わか"
+        },
+        {
+          "text": "れ"
+        }
+      ],
+      "key": "l24_owakare",
+      "chineseText": "分别，告别"
+    },
+    {
+      "text": "話",
+      "reading": "はなし",
+      "meaning": "说话；谈话",
+      "slug": "hanashi",
+      "romaji": "hanashi",
+      "key": "l24_hanashi",
+      "chineseText": "说话，谈话"
+    },
+    {
+      "text": "見送り",
+      "reading": "みおくり",
+      "meaning": "送行",
+      "slug": "miokuri",
+      "romaji": "miokuri",
+      "rubyParts": [
+        {
+          "text": "見送",
+          "reading": "みおく"
+        },
+        {
+          "text": "り"
+        }
+      ],
+      "key": "l24_miokuri",
+      "chineseText": "送行"
+    },
+    {
+      "text": "間",
+      "reading": "あいだ",
+      "meaning": "期间；这段时间",
+      "slug": "aida",
+      "romaji": "aida",
+      "key": "l24_aida",
+      "chineseText": "期间，这段时间"
+    },
+    {
+      "text": "法律",
+      "reading": "ほうりつ",
+      "meaning": "法律",
+      "slug": "houritsu",
+      "romaji": "houritsu",
+      "key": "l24_houritsu",
+      "chineseText": "法律"
+    },
+    {
+      "text": "思います",
+      "reading": "おもいます",
+      "meaning": "想；认为",
+      "slug": "omoimasu",
+      "romaji": "omoimasu",
+      "rubyParts": [
+        {
+          "text": "思",
+          "reading": "おも"
+        },
+        {
+          "text": "います"
+        }
+      ],
+      "key": "l24_omoimasu",
+      "chineseText": "想，认为"
+    },
+    {
+      "text": "言います",
+      "reading": "いいます",
+      "meaning": "说",
+      "slug": "iimasu",
+      "romaji": "iimasu",
+      "rubyParts": [
+        {
+          "text": "言",
+          "reading": "い"
+        },
+        {
+          "text": "います"
+        }
+      ],
+      "key": "l24_iimasu",
+      "chineseText": "说"
+    },
+    {
+      "text": "探します",
+      "reading": "さがします",
+      "meaning": "找；寻找",
+      "slug": "sagashimasu",
+      "romaji": "sagashimasu",
+      "rubyParts": [
+        {
+          "text": "探",
+          "reading": "さが"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l24_sagashimasu",
+      "chineseText": "找，寻找"
+    },
+    {
+      "text": "笑います",
+      "reading": "わらいます",
+      "meaning": "笑",
+      "slug": "waraimasu",
+      "romaji": "waraimasu",
+      "rubyParts": [
+        {
+          "text": "笑",
+          "reading": "わら"
+        },
+        {
+          "text": "います"
+        }
+      ],
+      "key": "l24_waraimasu",
+      "chineseText": "笑"
+    },
+    {
+      "text": "やめます",
+      "reading": "やめます",
+      "meaning": "停止；放弃",
+      "slug": "yamemasu",
+      "romaji": "yamemasu",
+      "key": "l24_yamemasu",
+      "chineseText": "停止，放弃"
+    },
+    {
+      "text": "決めます",
+      "reading": "きめます",
+      "meaning": "决定",
+      "slug": "kimemasu",
+      "romaji": "kimemasu",
+      "rubyParts": [
+        {
+          "text": "決",
+          "reading": "き"
+        },
+        {
+          "text": "めます"
+        }
+      ],
+      "key": "l24_kimemasu",
+      "chineseText": "决定"
+    },
+    {
+      "text": "寝坊します",
+      "reading": "ねぼうします",
+      "meaning": "睡懒觉；睡过头",
+      "slug": "neboushimasu",
+      "romaji": "neboushimasu",
+      "rubyParts": [
+        {
+          "text": "寝坊",
+          "reading": "ねぼう"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l24_neboushimasu",
+      "chineseText": "睡懒觉，睡过头"
+    },
+    {
+      "text": "外出します",
+      "reading": "がいしゅつします",
+      "meaning": "外出",
+      "slug": "gaishutsushimasu",
+      "romaji": "gaishutsushimasu",
+      "rubyParts": [
+        {
+          "text": "外出",
+          "reading": "がいしゅつ"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l24_gaishutsushimasu",
+      "chineseText": "外出"
+    },
+    {
+      "text": "研究します",
+      "reading": "けんきゅうします",
+      "meaning": "研究",
+      "slug": "kenkyuushimasu",
+      "romaji": "kenkyuushimasu",
+      "rubyParts": [
+        {
+          "text": "研究",
+          "reading": "けんきゅう"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l24_kenkyuushimasu",
+      "chineseText": "研究"
+    },
+    {
+      "text": "おかしい",
+      "reading": "おかしい",
+      "meaning": "可笑；滑稽",
+      "slug": "okashii",
+      "romaji": "okashii",
+      "key": "l24_okashii",
+      "chineseText": "可笑，滑稽"
+    },
+    {
+      "text": "いっぱい",
+      "reading": "いっぱい",
+      "meaning": "满；装满",
+      "slug": "ippai",
+      "romaji": "ippai",
+      "key": "l24_ippai",
+      "chineseText": "满，装满"
+    },
+    {
+      "text": "すごい",
+      "reading": "すごい",
+      "meaning": "厉害；了不起",
+      "slug": "sugoi",
+      "romaji": "sugoi",
+      "key": "l24_sugoi",
+      "chineseText": "厉害，了不起"
+    },
+    {
+      "text": "とうとう",
+      "reading": "とうとう",
+      "meaning": "终于",
+      "slug": "toutou",
+      "romaji": "toutou",
+      "key": "l24_toutou",
+      "chineseText": "终于"
+    },
+    {
+      "text": "必ず",
+      "reading": "かならず",
+      "meaning": "一定",
+      "slug": "kanarazu",
+      "romaji": "kanarazu",
+      "rubyParts": [
+        {
+          "text": "必",
+          "reading": "かなら"
+        },
+        {
+          "text": "ず"
+        }
+      ],
+      "key": "l24_kanarazu",
+      "chineseText": "一定"
+    },
+    {
+      "text": "絶対に",
+      "reading": "ぜったいに",
+      "meaning": "绝对",
+      "slug": "zettaini",
+      "romaji": "zettaini",
+      "rubyParts": [
+        {
+          "text": "絶対",
+          "reading": "ぜったい"
+        },
+        {
+          "text": "に"
+        }
+      ],
+      "key": "l24_zettaini",
+      "chineseText": "绝对"
+    },
+    {
+      "text": "馬",
+      "reading": "ば",
+      "meaning": "马（姓氏）",
+      "slug": "ba",
+      "romaji": "ba",
+      "key": "l24_ba",
+      "chineseText": "马"
+    },
+    {
+      "text": "お世話になりました",
+      "reading": "おせわになりました",
+      "meaning": "谢谢您一直以来的照顾",
+      "slug": "osewaninarimashita",
+      "romaji": "osewaninarimashita",
+      "rubyParts": [
+        {
+          "text": "お"
+        },
+        {
+          "text": "世話",
+          "reading": "せわ"
+        },
+        {
+          "text": "になりました"
+        }
+      ],
+      "key": "l24_osewaninarimashita",
+      "chineseText": "谢谢您一直以来的照顾"
+    },
+    {
+      "text": "よろしくお伝えください",
+      "reading": "よろしくおつたえください",
+      "meaning": "请代我问好",
+      "slug": "yoroshikuotsutaekudasai",
+      "romaji": "yoroshiku otsutae kudasai",
+      "rubyParts": [
+        {
+          "text": "よろしくお"
+        },
+        {
+          "text": "伝",
+          "reading": "つた"
+        },
+        {
+          "text": "えください"
+        }
+      ],
+      "key": "l24_yoroshikuotsutaekudasai",
+      "chineseText": "请代我问好"
+    },
+    {
+      "text": "お元気で",
+      "reading": "おげんきで",
+      "meaning": "请多保重",
+      "slug": "ogenkide",
+      "romaji": "ogenkide",
+      "rubyParts": [
+        {
+          "text": "お"
+        },
+        {
+          "text": "元気",
+          "reading": "げんき"
+        },
+        {
+          "text": "で"
+        }
+      ],
+      "key": "l24_ogenkide",
+      "chineseText": "请多保重"
+    },
+    {
+      "text": "お気をつけて",
+      "reading": "おきをつけて",
+      "meaning": "请小心；一路小心",
+      "slug": "okiwotsukete",
+      "romaji": "okiwotsukete",
+      "rubyParts": [
+        {
+          "text": "お"
+        },
+        {
+          "text": "気",
+          "reading": "き"
+        },
+        {
+          "text": "をつけて"
+        }
+      ],
+      "key": "l24_okiwotsukete",
+      "chineseText": "请小心，一路小心"
+    },
+    {
+      "text": "さようなら",
+      "reading": "さようなら",
+      "meaning": "再见",
+      "slug": "sayounara",
+      "romaji": "sayounara",
+      "key": "l24_sayounara",
+      "chineseText": "再见"
+    },
+    {
+      "text": "どうやって",
+      "reading": "どうやって",
+      "meaning": "怎样；用什么方法",
+      "slug": "douyatte",
+      "romaji": "douyatte",
+      "key": "l24_douyatte",
+      "chineseText": "怎样，用什么方法"
+    },
+    {
+      "text": "役に立ちます",
+      "reading": "やくにたちます",
+      "meaning": "有用；派得上用场",
+      "slug": "yakunitachimasu",
+      "romaji": "yakunitachimasu",
+      "rubyParts": [
+        {
+          "text": "役",
+          "reading": "やく"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "立",
+          "reading": "た"
+        },
+        {
+          "text": "ちます"
+        }
+      ],
+      "key": "l24_yakunitachimasu",
+      "chineseText": "有用，派得上用场"
+    },
+    {
+      "text": "おなかがいっぱいです",
+      "reading": "おなかがいっぱいです",
+      "meaning": "我吃饱了",
+      "slug": "onakagaippaidesu",
+      "romaji": "onakagaippaidesu",
+      "key": "l24_onakagaippaidesu",
+      "chineseText": "我吃饱了"
+    },
+    {
+      "text": "～中／～について",
+      "reading": "～ちゅう／～について",
+      "meaning": "～中：正在……；～について：关于……",
+      "slug": "chuu_nitsuite",
+      "romaji": "~ chū / ~ ni tsuite",
+      "rubyParts": [
+        {
+          "text": "～"
+        },
+        {
+          "text": "中",
+          "reading": "ちゅう"
+        },
+        {
+          "text": "／～について"
+        }
+      ],
+      "key": "l24_chuu_nitsuite",
+      "chineseText": "正在做某件事，关于某件事"
+    }
+  ],
+  "missing_japanese": [
+    {
+      "key": "l24_chuu_nitsuite",
+      "text": "～中／～について",
+      "reading": "～ちゅう／～について",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/words/l24-vocab-chuu_nitsuite.mp3"
+    }
+  ]
+}

@@ -253,6 +253,7 @@
     .section-desc { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
     .study-settings {
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
       gap: 20px;
     }
@@ -296,6 +297,16 @@
     }
     .toggle-switch[aria-checked="true"]::before { transform: translateX(18px); }
     .toggle-switch:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+    .repeat-select {
+      padding: 4px 6px;
+      border: 1px solid var(--teal);
+      border-radius: 6px;
+      background: var(--paper, #fffdf8);
+      color: var(--teal);
+      font: inherit;
+      cursor: pointer;
+    }
+    .repeat-select:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
     .sentence-list { display: grid; gap: 10px; }
     .sentence-card {
       position: relative;
@@ -460,7 +471,6 @@
     .vocabulary-card .japanese { display: block; font-size: 22px; line-height: 1.9; }
     .vocabulary-romaji { display: block; margin-top: 2px; color: var(--muted); font-size: 12px; }
     .vocabulary-card .translation-preview { display: block; line-height: 1.5; }
-    .vocabulary-empty { grid-column: 1 / -1; margin: 0; }
     main.kana-mode { padding: 20px 26px 24px; }
     .kana-mode .topbar { margin-bottom: 14px; }
     .kana-mode h1 { font-size: 32px; }
@@ -650,6 +660,7 @@
       font-size: 13px;
       line-height: 1.65;
     }
+    #detailNote { white-space: pre-line; }
     .word-note-editor {
       margin-top: 24px;
       padding-top: 20px;
@@ -927,14 +938,66 @@
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
     }
+    .collection-picker { max-width:calc(100% - 30px); width:fit-content; padding:5px 3px; margin-bottom:14px; border:0; border-bottom:1px solid #636e65; color:#fff; background:var(--black); font:inherit; font-weight:700; cursor:pointer; }
+    .collection-picker:focus-visible { outline:2px solid var(--mustard); }
+    .corpus-title { margin:0 0 12px; font-size:14px; color:#dfe4e0; }
+    .travel-dialogue { cursor:pointer; }
+    .travel-dialogue .speaker { display:flex; align-items:center; gap:8px; }
+    .travel-dialogue .speaker::after { content:"▶"; color:var(--teal); font-size:10px; }
+    .phrase-audio { display:flex;align-items:baseline;gap:.35em .8em;flex-wrap:wrap;margin-top:8px;color:var(--teal);font-size:13px; }
+    main.image-lesson .study-settings .setting-row:last-child { display:none; }
+    main.image-view { padding:16px 24px 12px; }
+    main.image-view .topbar { margin-bottom:12px; }
+    main.image-view h1 { font-size:24px; line-height:1.25; }
+    main.image-view .section-heading { margin-bottom:8px; }
+    main.image-view .section-desc { display:none; }
+    main.image-view .image-toolbar { margin-bottom:4px; }
+    .image-study { margin:0; }
+    .image-study-layout { display:grid; grid-template-columns:minmax(0,var(--image-column-width,45%)) minmax(0,1fr); gap:24px; align-items:start; }
+    .image-study-layout > * { min-width:0; }
+    .image-toolbar { display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin:0 0 14px; color:var(--muted); font-size:13px; }
+    .image-toolbar label { display:flex; align-items:center; gap:6px; }
+    .image-toolbar input[type=range] { width:110px; accent-color:var(--teal); }
+    .image-fit-button { padding:5px 9px; border:1px solid var(--line); border-radius:5px; background:var(--surface); cursor:pointer; }
+    .image-viewport { overflow:auto; border:1px solid var(--line); border-radius:10px; background:#fff; max-width:960px; }
+    .image-stage { position:relative; width:100%; }
+    .image-stage img { display:block; width:100%; height:auto; }
+    .image-hotspot { position:absolute; display:block; margin:0; padding:0; border:0; border-radius:2px; background:transparent; cursor:pointer; }
+    .image-hotspot:hover,.image-hotspot:focus-visible { outline:2px solid var(--teal); background:rgba(23,125,121,.12); z-index:2; }
+    .image-hotspot.active { outline:2px solid var(--teal); background:rgba(23,125,121,.16); z-index:1; }
+    .image-stage.show-hotspots .image-hotspot { box-shadow:inset 0 -2px var(--teal); }
+    .image-comments { margin:0; min-width:0; overflow-wrap:anywhere; }
+    .image-comments details { padding:12px 0; border-bottom:1px solid var(--line); }
+    .image-comments summary { cursor:pointer; line-height:1.7; }
+    .image-comment-word { border-bottom-style:solid; }
+    .image-comment-word.active { background:var(--teal-soft); }
+    .image-comments p { margin:10px 0 0; color:var(--muted); line-height:1.7; }
+    .image-comments details:first-child { padding-top:0; }
+    .lesson-reading { position:sticky; top:8px; z-index:3; display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin:0 0 20px; padding:12px; border:1px solid var(--line); background:var(--surface); }
+    .lesson-reading[hidden] { display:none; }
+    .lesson-reading-actions { display:flex; align-items:center; gap:8px; flex-shrink:0; }
+    .lesson-reading-reset { width:36px; height:36px; padding:0; border:1px solid var(--line); background:var(--surface); color:var(--teal); font-size:24px; cursor:pointer; }
+    .lesson-reading-reset:hover { background:var(--teal-soft); }
+    .lesson-reading-reset:disabled { opacity:.45; cursor:default; }
+    .lesson-reading-reset:focus-visible { outline:2px solid var(--teal); outline-offset:2px; }
+    .lesson-reading-status { color:var(--muted); font-size:13px; line-height:1.6; }
+    .vocabulary-card.reading-now { outline:2px solid var(--teal); outline-offset:2px; }
+    .detail-actions:has(#speakChineseDetail:not([hidden])) { grid-template-columns:1fr 1fr auto; }
+    @media(max-width:760px) { html:has(#lessonReading:not([hidden])), body:has(#lessonReading:not([hidden])), .app-shell:has(#lessonReading:not([hidden])) { overflow-x:clip; } }
+    @media(max-width:760px) { main.image-view { padding:12px 16px; } .image-study-layout { grid-template-columns:minmax(0,1fr); gap:20px; } }
   </style>
 </head>
 <body>
   <div class="app-shell">
     <aside class="sidebar">
       <button class="pin-window-button" id="pinWindow" type="button" title="打开置顶窗口" aria-label="打开置顶窗口">↗</button>
-      <h2 class="sidebar-title">全部课程</h2>
-      <nav class="lesson-list" id="lessonList" aria-label="全部课程"></nav>
+      <select class="collection-picker" id="collectionPicker" aria-label="切换语料类型">
+        <option value="textbook">新标日初级上册</option>
+        <option value="other">其他类型语料</option>
+        <option value="tiktok">TikTok评论区</option>
+      </select>
+      <h2 id="corpusTitle" class="corpus-title" hidden></h2>
+      <nav class="lesson-list" id="lessonList" aria-label="当前分类的课程"></nav>
       <div class="nav-label">课程内容</div>
       <nav class="nav-list" id="navList" aria-label="课程章节"></nav>
     </aside>
@@ -961,8 +1024,20 @@
             <div class="setting-row">
               <span>洗脑模式</span>
               <button class="toggle-switch" id="brainwashToggle" type="button" role="switch" aria-checked="false" aria-label="洗脑模式，连续播放五遍"></button>
+              <select class="repeat-select" id="brainwashRepeat" aria-label="洗脑模式重复次数">
+                <option value="5">5次</option>
+                <option value="10">10次</option>
+                <option value="20">20次</option>
+              </select>
             </div>
           </div>
+        </div>
+        <div class="lesson-reading" id="lessonReading" hidden>
+          <div class="lesson-reading-actions">
+            <button class="speak-button" id="readLessonWords" type="button" aria-pressed="false">▶ 开始朗读</button>
+            <button class="lesson-reading-reset" id="restartLessonWords" type="button" title="重新朗读，从第一个词开始" aria-label="重新朗读，从第一个词开始">↻</button>
+          </div>
+          <span class="lesson-reading-status" id="lessonReadingStatus" role="status">每词日文 3 遍 · 中文 1 遍</span>
         </div>
         <div class="sentence-list" id="sentenceList"></div>
       </section>
@@ -1016,14 +1091,22 @@
         </div>
         <div class="detail-actions">
           <button class="speak-button" id="speakDetail">▶ 原声朗读</button>
+          <button class="speak-button" id="speakChineseDetail" type="button" hidden>▶ 中文释义</button>
           <button class="close-detail" id="closeDetail" aria-label="关闭详情">×</button>
         </div>
       </div>
     </aside>
   </div>
 
+  <script src="./assets/tokyo-day1.js"></script>
+  <script src="./assets/tokyo-scene-vocabulary.js"></script>
   <script src="./assets/lesson-audio-vocabulary.js?v=20261214"></script>
   <script src="./assets/image-vocabulary.js?v=20261227-glosses-1"></script>
+  <script src="./assets/lesson7-chinese-audio.js?v=20261230-2"></script>
+  <script src="./assets/lesson-chinese-audio.js?v=20261230-2"></script>
+  <script src="./assets/tiktok-comments.js?v=20261230-2"></script>
+  <script src="./assets/tiktok-comments-extra.js?v=20261230-3"></script>
+  <script src="./assets/tiktok-comments-more.js?v=20261230-4"></script>
   <script>
     const W = (text, reading, romaji, meaning, note = "") => ({ text, reading, romaji, meaning, note });
     const words = {
@@ -3869,14 +3952,6 @@
         []
       ]);
     });
-    const vocabularyAudioOmissions = new Set([
-      "lesson8:～様",
-      "lesson16:～製／～料／～費／～代",
-      "lesson17:～中に",
-      "lesson21:～過ぎ",
-      "lesson22:～以外／～方",
-      "lesson24:～中／～について"
-    ]);
     const baseWords = Object.values(words);
     const audioMeaningOverrides = {
       "きれい": "漂亮；干净",
@@ -4092,11 +4167,7 @@
             : imageEntry?.rubyParts,
           key: wordKey,
           audio: imageEntry
-            ? (
-              vocabularyAudioOmissions.has(`${lessonKey}:${text}`)
-                ? undefined
-                : `${wordAudioBase}/l${lessonNumber}-vocab-${slug}.mp3?v=20261227-6`
-            )
+            ? `${wordAudioBase}/l${lessonNumber}-vocab-${slug}.mp3?v=20261230-zh1`
             : `${wordAudioBase}/${wordKey}.mp3`,
           audioAliases: aliases
         };
@@ -4333,7 +4404,7 @@ const renderParts = parts => parts.map(part => {
       const hasAudio = Boolean(part.word.audio);
       const isEmphasis = Boolean(part.word.emphasis);
       const encodedWord = encodeURIComponent(JSON.stringify(part.word)).replace(/'/g, "%27");
-      return `<button class="word${hasAudio ? " has-audio" : ""}${isEmphasis ? " number-focus" : ""}"${hasAudio ? ' title="点击发音"' : ""} data-word='${encodedWord}'>${renderWordText(part.word)}</button>${part.suffix || ""}`;
+      return `<button class="word${hasAudio ? " has-audio" : ""}${isEmphasis ? " number-focus" : ""}" title="${hasAudio ? "点击发音" : part.word.grammar ? "点击查看简单解释" : "点击查看释义"}" data-word='${encodedWord}'>${renderWordText(part.word)}</button>${part.suffix || ""}`;
     }).join("");
 
     const lesson2Sentences = [
@@ -4454,6 +4525,28 @@ const renderParts = parts => parts.map(part => {
       S("l4-e15", "story", "大阪に妹がいます。", "おおさかに いもうとが います。", "Ōsaka ni imōto ga imasu.", "妹妹在大阪。", [p("l4_oosaka", "に"), p("l4_imouto", "が"), p("l4_imasu", "。")], { speaker: "小野" })
     ];
 
+    const weatherPlaceVocabularyData = [
+      ["haru", "春", "はる", "haru", "春天"],
+      ["natsu", "夏", "なつ", "natsu", "夏天"],
+      ["aki", "秋", "あき", "aki", "秋天"],
+      ["fuyu", "冬", "ふゆ", "fuyu", "冬天"],
+      ["fukuoka", "福岡", "ふくおか", "Fukuoka", "福冈（日本地名）"],
+      ["kobe", "神戸", "こうべ", "Kōbe", "神户（日本地名）"],
+      ["okinawa", "沖縄", "おきなわ", "Okinawa", "冲绳（日本地名）"],
+      ["nara", "奈良", "なら", "Nara", "奈良（日本地名）"],
+      ["kamakura", "鎌倉", "かまくら", "Kamakura", "镰仓（日本地名）"],
+      ["akihabara", "秋葉原", "あきはばら", "Akihabara", "秋叶原（东京地区名）"],
+      ["ikebukuro", "池袋", "いけぶくろ", "Ikebukuro", "池袋（东京地区名）"]
+    ];
+    const weatherPlaceVocabularyItems = weatherPlaceVocabularyData.map(([slug, text, reading, romaji, meaning]) => {
+      const word = {
+        ...W(text, reading, romaji, meaning),
+        key: `weather-place-${slug}`,
+        audio: `${wordAudioBase}/weather-place-${slug}.mp3?v=20261229`
+      };
+      return { ...word, id: word.key, group: "vocabulary", vocabularyWord: word };
+    });
+
     const lesson4VocabularyItems = lesson4Vocabulary.map(word => ({
       ...word,
       id: word.key,
@@ -4489,6 +4582,15 @@ const renderParts = parts => parts.map(part => {
         ];
       })
     );
+    for (const items of Object.values(lessonImageVocabularyItems)) {
+      for (const item of items) {
+        const chinese = window.lessonChineseAudio?.[item.id] || window.lesson7ChineseAudio?.[item.id];
+        if (chinese) {
+          Object.assign(item.vocabularyWord, { chineseAudio:chinese.audio, chineseText:chinese.text });
+          Object.assign(item, { chineseAudio:chinese.audio, chineseText:chinese.text });
+        }
+      }
+    }
 
     const lesson5Sentences = [
       S("l5-p1", "patterns", "今4時です。", "いま よじです。", "Ima yo-ji desu.", "现在四点。", [p("l5_ima"), t("4", "よ"), p("l5_ji"), p("desu", "。")]),
@@ -5435,15 +5537,21 @@ const renderParts = parts => parts.map(part => {
       },
       numbers: {
         number: "1-10",
-        label: "数字与五十音",
+        label: "数字、五十音与天气地名",
         title: "一から億まで",
         titleHtml: "<ruby><rb>一</rb><rt>いち</rt></ruby>から<ruby><rb>億</rb><rt>おく</rt></ruby>まで",
-        eyebrow: "基础扩展 · 数字、星期、月份与五十音",
-        sentences: [...numberSentences, ...kanaSentences],
+        eyebrow: "基础扩展 · 数字、星期、月份、五十音与天气地名",
+        sentences: [...numberSentences, ...kanaSentences, ...weatherPlaceVocabularyItems],
         defaultGroup: "story",
-        groupOrder: ["story", "kana"],
+        groupOrder: ["story", "kana", "vocabulary"],
         groups: {
           story: { label: "数字读音", desc: "数字、星期与月份连续读音合并展示；红色内容是需要重点记忆的读音。" },
+          vocabulary: {
+            label: "天气和地名",
+            title: "天气和地名",
+            titleHtml: "天气和地名",
+            desc: "四季与日本地名 · 11 个词 · 点击词卡听朗读，查看假名、罗马音和中文释义。"
+          },
           kana: {
             label: "五十音速记",
             title: "五十音を覚えよう",
@@ -5724,10 +5832,292 @@ const renderParts = parts => parts.map(part => {
       }
     };
 
+    // Match complete source tokens, including their contextual readings.
+    function bindSceneAudio(sentence, vocabulary) {
+      const parts = sentence.parts, matches = [];
+      for (let start=0; start<parts.length; start++) {
+        let surface="", reading="";
+        let candidates=vocabulary.filter(w=>w.audio);
+        for (let end=start; end<parts.length && candidates.length; end++) {
+          surface+=parts[end].text;
+          reading+=parts[end].reading || parts[end].text;
+          candidates=candidates.filter(w=>w.text.startsWith(surface) && w.reading.startsWith(reading));
+          for (const word of candidates) if (word.text===surface && word.reading===reading)
+            matches.push({start,end:end+1,word});
+        }
+      }
+      // Keep individual words tappable in the line. Longer overlapping expressions
+      // have their own controls so tapping a word never plays a different recording.
+      const taken=new Set(), inline=new Map(), extra=new Set();
+      for (const hit of matches.sort((a,b)=>a.word.text.length-b.word.text.length || a.start-b.start)) {
+        let overlaps=false;
+        for(let i=hit.start;i<hit.end;i++) if(taken.has(i)) overlaps=true;
+        if(overlaps){extra.add(hit.word);continue;}
+        inline.set(hit.start,hit);
+        for(let i=hit.start;i<hit.end;i++) taken.add(i);
+      }
+      const bound=[];
+      for(let i=0;i<parts.length;) {
+        const hit=inline.get(i);
+        if(hit){bound.push({word:hit.word});extra.delete(hit.word);i=hit.end;}
+        else bound.push(parts[i++]);
+      }
+      return {...sentence,group:"story",parts:bound,phraseAudio:[...extra].map(word=>({word}))};
+    }
+    const tokyoSceneKeys = {};
+    for (const [i,scene] of window.tokyoDayOne.groupOrder.entries()) {
+      const source = window.tokyoDayOne, number = i+1;
+      const key = number === 1 ? "tokyoDay1" : `tokyoDay1-${number}`;
+      tokyoSceneKeys[scene] = key;
+      const title = source.groups[scene].label;
+      lessons[key] = {
+        collection:"other", corpus:source.title, number:String(number), title, titleHtml:title,
+        label:`第 ${number} 课`, eyebrow:`${source.title} · 第 ${number} 课 · N5–N4`,
+        defaultGroup:"story", groupOrder:["story","vocabulary"],
+        groups:{story:{label:"课文",desc:"点带下划线的词听单词，点说话人或卡片空白处听整句。"},
+          vocabulary:{label:"单词",desc:"点击带发音下划线的词条听朗读，并查看读音与释义。"}},
+        sentences:[...source.sentences.filter(s=>s.group===scene).map(s=>bindSceneAudio(s,window.tokyoSceneVocabulary[scene])),
+          ...window.tokyoSceneVocabulary[scene].map((vocabularyWord,n)=>({
+            id:`${key}-v${n+1}`,group:"vocabulary",vocabularyWord}))]
+      };
+    }
+    const tiktokSource = window.tiktokCommentLesson;
+    lessons.tiktokComments1 = {
+      collection:"tiktok", corpus:"TikTok评论区", number:"01", title:"穿搭与舞步评论", titleHtml:"穿搭与舞步评论",
+      label:"截图 01", eyebrow:"TikTok评论区 · 截图 01 · 日常口语", defaultGroup:"image", groupOrder:["image","vocabulary"],
+      groups:{image:{label:"原图点词",desc:"点击词语听豆包日语朗读，查看读音、中文释义与口语说明。可放大图片。"},vocabulary:{label:"单词",desc:"来自这张截图的词语与表达；点击词卡听豆包朗读并查看详情。"}},
+      imageStudy:tiktokSource,
+      sentences:[{id:"tiktok-image-1",group:"image",text:"TikTok评论截图",parts:[]},...tiktokSource.words.map((vocabularyWord,n)=>({id:`tiktok-v${n+1}`,group:"vocabulary",vocabularyWord}))]
+    };
+    for (const source of window.tiktokCommentExtraLessons) {
+      const number=String(source.number).padStart(2,"0"),key=`tiktokComments${source.number}`;
+      lessons[key]={...lessons.tiktokComments1,number,title:source.title,titleHtml:source.title,
+        label:`截图 ${number}`,eyebrow:`TikTok评论区 · 截图 ${number} · 日常口语`,imageStudy:source,
+        sentences:[{id:`${key}-image`,group:"image",text:"TikTok评论截图",parts:[]},
+          ...source.words.map((vocabularyWord,n)=>({id:`${key}-v${n+1}`,group:"vocabulary",vocabularyWord}))]};
+    }
+    // Grammar stays silent. Explain each occurrence in its own sentence, rather
+    // than borrowing a same-spelling particle's meaning from another lesson.
+    const beginnerGrammar = {
+      "は": ["wa", "说到……；把前面的内容作为话题", "先提出要说的人或事，再说明它怎么样。作助词时读「わ」。"],
+      "も": ["mo", "也", "表示前面的对象也有同样的情况。"],
+      "の": ["no", "的；连接两个名词", "把前后两个名词连起来，说明是谁的、哪里的或哪一种。"],
+      "に": ["ni", "在……；向……", "放在时间、地点或人的后面，具体意思要看后面的动作。"],
+      "へ": ["e", "向……；往……", "前面是要去的地方，后面是去、来或返回等动作。作助词时读「え」。"],
+      "で": ["de", "在……；用……", "说明动作在哪里发生，或用什么工具、方式完成。"],
+      "と": ["to", "和；跟", "可以表示一起做事的人，也可以把两个对象并列起来。"],
+      "が": ["ga", "指出是谁、什么，或说明对象", "常放在要说明的人或事后面；在「好き」「分かる」等前面，也说明喜欢或懂的对象。"],
+      "を": ["o", "标出动作涉及的对象", "前面是要吃、喝、买、看等的东西，后面是动作；读「お」。"],
+      "か": ["ka", "吗？；或", "句末用来提问；放在两个选项之间时表示「或」。"],
+      "ね": ["ne", "……呢；……吧", "想得到对方的认同或确认，语气比较亲切。"],
+      "よ": ["yo", "……哦；……啊", "告诉对方一件事，或提醒对方注意。"],
+      "よね": ["yo ne", "……对吧", "说出自己的判断，再向对方确认。"],
+      "から": ["kara", "从……开始；因为……", "时间或地点后通常表示起点；一句话后通常表示原因。"],
+      "まで": ["made", "到……为止", "说明时间或地点的终点。"],
+      "や": ["ya", "……和……等", "列举几个例子，表示还有其他的，没有全部说完。"],
+      "など": ["nado", "等等", "放在例子后面，表示还有类似的东西。"],
+      "より": ["yori", "比……", "前面是拿来比较的对象。"],
+      "ほど": ["hodo", "像……那么；达到……的程度", "比较时常和否定一起用，表示「没有……那么……」。"],
+      "くらい": ["kurai", "大约；左右", "放在数量或时长后，表示大概的程度。"],
+      "ぐらい": ["gurai", "大约；左右", "和「くらい」意思一样，常用于大概的数量或时长。"],
+      "ごろ": ["goro", "……左右（时间点）", "放在几点等时间后，如「7時ごろ」是「七点左右」。"],
+      "だけ": ["dake", "只；仅仅", "把范围限定在前面的内容。"],
+      "しか": ["shika", "只有……", "后面接否定，但整句表示「只有这些，没有更多」。"],
+      "でも": ["demo", "但是；即使……也……", "单独放在句首通常是「但是」；接在名词后要结合整句理解。"],
+      "けど": ["kedo", "不过；但是", "连接前后两句话，也可以先说明情况，再委婉地提出问题。"],
+      "けれど": ["keredo", "不过；但是", "意思和「けど」相近，用来转折或引出下文。"],
+      "って": ["tte", "说……；叫作……", "口语中用来引用说的话，或说明名称。"],
+      "な": ["na", "连接描述词和名词", "如「きれいな花」是「漂亮的花」，「な」把描述和后面的名词连起来。"],
+      "だ": ["da", "是（随和的说法）", "和「です」意思相近，常用于熟人之间。"],
+      "です": ["desu", "是……；让句子更礼貌", "名词后通常表示「是」；形容词后主要让语气礼貌，不必硬译成「是」。"],
+      "でした": ["deshita", "过去是……", "「です」的过去说法，用来说明以前的情况。"],
+      "ですか": ["desu ka", "是……吗？", "「です」让语气礼貌，「か」表示提问。"],
+      "ですから": ["desu kara", "因为……，所以……", "「です」加表示原因的「から」，前面是原因。"],
+      "ですが": ["desu ga", "是……，不过……", "先说明情况，再接不同的内容；也常用来委婉地引出请求。"],
+      "でしたが": ["deshita ga", "过去是……，不过……", "先说过去的情况，再接转折。"],
+      "じゃ": ["ja", "不是……（否定表达的一部分）", "这里是「では」的口语形式，常和「ありません」「ない」一起表示「不是」。"],
+      "ではありません": ["de wa arimasen", "不是……", "用礼貌的方式否定身份或判断。"],
+      "じゃありません": ["ja arimasen", "不是……", "和「ではありません」意思一样，更常用于口语。"],
+      "じゃない": ["ja nai", "不是……", "比较随和的否定说法。"],
+      "ます": ["masu", "礼貌地说一个动作", "接在动词后，表示现在、平时或将来做某事。"],
+      "ました": ["mashita", "已经做了……", "动词的礼貌过去说法，表示动作已经发生。"],
+      "ません": ["masen", "不做……", "动词的礼貌否定说法。"],
+      "ませんでした": ["masen deshita", "没有做……（过去）", "表示过去没有做某个动作。"],
+      "ましょう": ["mashō", "一起……吧", "用来提议一起做某事。"],
+      "ませんか": ["masen ka", "要不要一起……？", "虽然形式上是否定，通常是在礼貌地邀请对方。"],
+      "ない": ["nai", "不……；没有……", "表示否定；接在动词后表示不做，接在形容词后表示不是那样。"],
+      "ないです": ["nai desu", "不……；没有……（礼貌说法）", "「ない」表示否定，「です」让语气更礼貌。"],
+      "なかったです": ["nakatta desu", "过去不……", "说明过去没有或不是那样。"],
+      "んです": ["n desu", "是在说明情况或原因", "不只是说一件事，还带有向对方解释的意思。"],
+      "のです": ["no desu", "是在说明情况或原因", "和「んです」意思相近，用来补充解释。"],
+      "んですが": ["n desu ga", "先说明情况，再引出问题", "常用于求助或请求，比直接提出要求更委婉。"],
+      "たり": ["tari", "做做……之类的事", "列举动作或情况，如「读读书、看看电视」，没有列出全部。"],
+      "こそ": ["koso", "正是……；才……", "强调前面的对象，如「こちらこそ」是「我才要这样说」。"],
+      "て": ["te", "把动作连接到后面", "后面可接另一个动作、请求或状态；要连着后面的表达一起看。"],
+      "た": ["ta", "做了……；过去……", "接在动词等后面，表示已经发生或过去的情况。"],
+      "ん": ["n", "补充说明（口语）", "常和「です」一起成为「んです」，用来说明情况或原因。"],
+      "わ": ["wa", "……呀（句末语气）", "句末让语气带上感叹或个人感受，通常不用逐字翻译。"]
+    };
+    const grammarKeys = Object.keys(beginnerGrammar).sort((a, b) => b.length - a.length);
+    function splitGrammarText(text) {
+      const chunks = []; let offset = 0;
+      while (offset < text.length) {
+        const punctuation = text.slice(offset).match(/^[\s。、！？?!…「」・]+/);
+        if (punctuation) { chunks.push({ text: punctuation[0] }); offset += punctuation[0].length; continue; }
+        const key = grammarKeys.find(candidate => text.startsWith(candidate, offset));
+        // Only split a span if ALL its non-punctuation text is known grammar.
+        // This prevents turning kana inside an ordinary word into a particle.
+        if (!key) return null;
+        chunks.push({ grammarKey: key }); offset += key.length;
+      }
+      return chunks;
+    }
+    function explainGrammar(key, sentence, before, after) {
+      const [romaji, defaultMeaning, defaultNote] = beginnerGrammar[key];
+      let meaning = defaultMeaning, note = defaultNote;
+      const previous = before.match(/[^\s。、！？「」]+$/)?.[0] || "";
+      if (key === "に") {
+        if (/(?:日|週|週間|月|か月|年)$/.test(previous) && /^\d|^[一二三四五六七八九十]+(?:回|度|人|個|本|枚)/.test(after)) {
+          meaning = "每……（次数或数量的单位）"; note = "如「1日に3回」是「一天三次」，前面是统计的时间范围。";
+        } else if (/^(?:行|いき|いく|来|きます)/.test(after) && /(?:買い|食べ|飲み|遊び|見|出し|勉強|散歩)$/.test(previous)) {
+          meaning = "为了……；去做……"; note = "前面是去做的事，如「買いに行きます」是「去买」，「勉強に来ます」是「来学习」。";
+        } else if (/(?:時|分|月|日|年|曜日|ごろ|頃|朝|晩|週末|誕生日|休み)$/.test(previous)) {
+          meaning = "在……（时间）"; note = "前面是动作发生的时间，如「10月に行きます」就是「在十月去」。";
+        } else if (/^(?:なり|なっ|する|します|して)/.test(after)) {
+          meaning = "变成……；选定……"; note = "前面是变化的结果或选定的东西，如「医者になる」是「成为医生」。";
+        } else if (/^(?:会|あい|あう|あっ|あげ|もら|渡|電話|借|貸|教)/.test(after) || /(?:さん|先生|友達|友だち|母|父|人|だれ|誰)$/.test(previous)) {
+          meaning = "向……；给……；和……（对象）"; note = "前面是动作涉及的人，如「友達に会います」是「见朋友」，「母にあげます」是「给妈妈」。";
+        } else if (/^(?:行|いき|いく|来|きます|帰|かえ|戻|もど|入|はい|着|つき|乗|のり)/.test(after)) {
+          meaning = "到……；往……"; note = "前面是目的地或到达的位置，如「学校に行きます」是「去学校」。";
+        } else if (/^(?:あります|います|ある|いる|住|すみ|すん)/.test(after)) {
+          meaning = "在……（所在位置）"; note = "前面是人或东西所在的地方，如「部屋にいます」是「在房间里」。";
+        }
+      } else if (key === "で") {
+        if (/(?:時間|分|秒|日|週間|か月|年)$/.test(previous)) {
+          meaning = "用……时间（完成）"; note = "前面是完成事情所需的时间，如「1時間でできます」是「一个小时就能完成」。";
+        } else if (/(?:個|本|枚|人|つ)$/.test(previous) && /^\d|^[一二三四五六七八九十]+円/.test(after)) {
+          meaning = "合计……（数量和价格）"; note = "如「3個で500円」是「三个一共五百日元」。";
+        } else if (/(?:車|バス|電車|地下鉄|タクシー|飛行機|新幹線|船|自転車|何|フェリー)$/.test(previous)) {
+          meaning = "乘……；用……（交通方式）"; note = "前面是交通工具，如「自転車で行きます」是「骑自行车去」，「何で」是在问怎么去。";
+        } else if (/(?:語|箸|はし|ペン|電話|メール|カード|現金|スマホ|パソコン|手)$/.test(previous)) {
+          meaning = "用……（工具或方式）"; note = "前面是使用的工具、语言或方式，如「日本語で話します」是「用日语说」。";
+        } else if (/^(?:[、，]|は)/.test(after) || /(?:静か|きれい|綺麗|にぎやか|便利|元気|有名|親切|好き)$/.test(previous)) {
+          meaning = "……，而且……（连接描述）"; note = "这里把前后两种描述连接起来，如「きれいで静か」是「漂亮而且安静」。";
+        } else if (/(?:病気|事故|風邪|かぜ)$/.test(previous)) {
+          meaning = "因为……"; note = "前面是事情发生的原因，如「病気で休みます」是「因为生病而休息」。";
+        } else { meaning = "在……（做事的地点）"; note = "前面是动作发生的地方，如「図書館で勉強します」是「在图书馆学习」。"; }
+      } else if (key === "と") {
+        if (/^(?:思|おも|言|いいます|いう|聞|きき|考)/.test(after)) {
+          meaning = "把前面的内容作为想法或话语"; note = "前面是想的或说的内容，如「いいと思います」是「我觉得不错」。这里不用译成「和」。";
+        } else if (/(?:行|来|帰|会|一緒|いっしょ|話|食|遊|散歩)/.test(after)) {
+          meaning = "和……一起；跟……"; note = "前面是一起做事的人，如「友達と行きます」是「和朋友一起去」，「だれと」是「和谁」。";
+        } else { meaning = "……和……（并列）"; note = "把前后两个对象并列起来，如「パンと卵」是「面包和鸡蛋」。"; }
+      } else if (key === "から") {
+        if (/(?:です|ます|ません|ない|だ|ある|いる|かった|いい|悪い|忙しい|寒い|暑い|高い|安い|遠い|近い|難しい|おいしい)$/.test(previous) || /^[、，]/.test(after)) {
+          meaning = "因为……"; note = "前面说明原因，后面接结果或建议。可以理解为「因为……，所以……」。";
+        } else { meaning = "从……开始；从……来"; note = "前面是时间、地点或来源，如「9時から」是「从九点开始」。"; }
+      } else if (key === "が") {
+        if (/(?:です|ます|でした|ました|ません|ない|だ|ある|いる|かった)$/.test(previous)) {
+          meaning = "不过……；但是……"; note = "连接前后两句话，也可以先说明情况，再委婉地引出请求。";
+        } else if (/^(?:好き|嫌い|すき|きらい|分か|わか|でき|上手|下手|欲|ほし)/.test(after)) {
+          meaning = "标出喜欢、懂、会或想要的对象"; note = "如「日本語が分かります」是「懂日语」，「猫が好きです」是「喜欢猫」。";
+        }
+      } else if (key === "か" && /(?:いつ|だれ|誰|何|どこ|どれ|どちら)$/.test(previous)) {
+        meaning = "某个……；不确定的……"; note = "接在疑问词后，表示不确定，如「いつか」是「总有一天」，「何か」是「某个东西」。";
+      } else if (key === "か" && /[^\s。、！？?]/.test(after)) {
+        meaning = "或；还是（选择）"; note = "放在两个选项之间，表示选择其中一个；句末的「か」则是提问。";
+      } else if (key === "も" && /(?:だれ|誰|何|どこ)$/.test(previous) && /(?:ない|ません)/.test(after)) {
+        meaning = "谁也不……；什么也不……"; note = "和疑问词、否定一起使用，如「何も食べません」是「什么也不吃」。";
+      } else if (key === "な" && !/[^\s。、！？?!]/.test(after)) {
+        if (/(?:る|く|ぐ|す|む|ぬ|ぶ|つ|う)$/.test(previous)) {
+          meaning = "不要……（强烈禁止）"; note = "接在动词原形后，强烈地要求对方别做某事，语气很直接。";
+        } else { meaning = "……啊（感叹）"; note = "这里在句末表达感受，不是连接名词的「な」。"; }
+      } else if (key === "の" && /^(?:です|だ|か|[。！？?])/.test(after)) {
+        const explanation = /(?:る|く|ぐ|す|む|ぬ|ぶ|つ|う|た|ない|な)$/.test(previous);
+        meaning = explanation ? "补充说明情况；也可用于提问" : "……的（省略后面的东西）";
+        note = explanation ? "放在完整的动作或描述后，带有解释的意思；句末提问时可理解为「是这样吗」。" : "后面的名词省略了，如「私のです」是「是我的（东西）」。";
+      } else if (key === "を" && /^(?:出|でます|通|とお|渡|わた|歩|ある|飛|とび)/.test(after)) {
+        meaning = "从……离开；经过……"; note = "这里前面是离开的地方或经过的路线，如「家を出ます」是「出门」，「橋を渡ります」是「过桥」。";
+      } else if (key === "でも" && before.trim()) {
+        meaning = "即使……也……；……之类"; note = "接在前面的词后面，可能表示「即使……也……」或举例；请结合下方本句理解。";
+      }
+      return { text: key, reading: { "は": "わ", "へ": "え", "を": "お" }[key] || key, romaji, meaning, note: `${note}\n本句：${sentence.text}\n意思：${sentence.meaning}`, grammar: true };
+    }
+    function addBeginnerGrammar(sentence) {
+      if (!sentence.parts || sentence.kanaRow) return;
+      const expanded = [];
+      const appendText = text => {
+        if (!text) return;
+        const chunks = splitGrammarText(text);
+        if (chunks) expanded.push(...chunks);
+        else expanded.push({ text });
+      };
+      for (let i = 0; i < sentence.parts.length; i++) {
+        const part = sentence.parts[i];
+        if (part.word) {
+          // Preserve authorized vocabulary audio and its exact clickable span.
+          const key = part.word.text;
+          if (beginnerGrammar[key]) expanded.push({ grammarKey: key });
+          else if (!part.word.audio && /^(これ|それ|あれ|ここ|そこ|あそこ)は$/.test(key)) {
+            expanded.push({ word: { ...part.word, text: key.slice(0, -1), reading: key.slice(0, -1), romaji: part.word.romaji.replace(/\s*wa$/, ""), meaning: { "これ": "这个", "それ": "那个", "あれ": "那个（离双方较远）", "ここ": "这里", "そこ": "那里", "あそこ": "那里（离双方较远）" }[key.slice(0, -1)] } });
+            expanded.push({ grammarKey: "は" });
+          } else expanded.push({ ...part, suffix: "" });
+          appendText(part.suffix);
+        } else {
+          if (part.suffix) { appendText((part.text || "") + part.suffix); continue; }
+          let text = part.text || "";
+          // Scene transcripts sometimes separate conjugation pieces: まし + た.
+          while (i + 1 < sentence.parts.length && !sentence.parts[i + 1].word && !part.reading && !sentence.parts[i + 1].reading && splitGrammarText(text + (sentence.parts[i + 1].text || ""))) text += sentence.parts[++i].text || "";
+          if (part.reading) expanded.push({ ...part, text });
+          else if (/^(ここ|そこ|あそこ|これ|それ|あれ)(は|も)[。？?]?$/.test(text)) {
+            const match = text.match(/^(ここ|そこ|あそこ|これ|それ|あれ)(.*)$/);
+            expanded.push({ text: match[1] }); appendText(match[2]);
+          } else appendText(text);
+        }
+      }
+      const surfaces = expanded.map(part => part.grammarKey || part.word?.text || part.text || "");
+      sentence.parts = expanded.map((part, i) => part.grammarKey
+        ? { word: explainGrammar(part.grammarKey, sentence, surfaces.slice(0, i).join(""), surfaces.slice(i + 1).join("")) }
+        : part);
+    }
+    for (const lesson of Object.values(lessons)) lesson.sentences.forEach(addBeginnerGrammar);
+
+    // Share existing recordings across textbook units without replacing the
+    // contextual meaning, reading, token boundaries, or lesson-specific audio.
+    const sharedWordAudio = new Map();
+    const sharedAudioKey = word => JSON.stringify([
+      word.text, (word.reading || "").replace(/\s+/g, "")
+    ]);
+    const textbookLessons = Object.entries(lessons)
+      .filter(([key]) => /^lesson\d+$/.test(key)).map(([, lesson]) => lesson);
+    const textbookWords = textbookLessons.flatMap(lesson => lesson.sentences.flatMap(sentence => [
+      ...(sentence.vocabularyWord ? [sentence.vocabularyWord] : []),
+      ...(sentence.parts || []).filter(part => part.word).map(part => part.word)
+    ]));
+    for (const word of [...Object.values(words), ...textbookWords]) {
+      if (!word.audio || word.grammar) continue;
+      const key = sharedAudioKey(word);
+      if (!sharedWordAudio.has(key)) sharedWordAudio.set(key, []);
+      sharedWordAudio.get(key).push(word);
+    }
+    for (const word of textbookWords) {
+      if (word.audio || word.grammar) continue;
+      const source = sharedWordAudio.get(sharedAudioKey(word))?.find(candidate => {
+        // あれ can be a demonstrative or an interjection; keep those separate.
+        if (word.text !== "あれ") return true;
+        const demonstrative = meaning => /那个|那一/.test(meaning || "");
+        return demonstrative(word.meaning) === demonstrative(candidate.meaning);
+      });
+      if (!source) continue;
+      word.audio = source.audio;
+      if (source.audioSource) word.audioSource = source.audioSource;
+    }
+
     const pageParams = new URLSearchParams(location.search);
     const requestedLesson = window.__initialLesson || pageParams.get("lesson");
     const requestedGroup = window.__initialGroup || pageParams.get("group");
-    const initialLessonKey = lessons[requestedLesson] ? requestedLesson : "lesson1";
+    const initialLessonKey = (requestedLesson === "tokyoDay1" && tokyoSceneKeys[requestedGroup])
+      || (lessons[requestedLesson] ? requestedLesson : "lesson1");
     const initialGroupOrder = lessons[initialLessonKey].groupOrder || ["story", "dialogues", "patterns"];
     const state = {
       lesson: initialLessonKey,
@@ -5742,6 +6132,7 @@ const renderParts = parts => parts.map(part => {
       brainwashMode: typeof window.__initialBrainwash === "boolean"
         ? window.__initialBrainwash
         : false,
+      brainwashRepeat: [5, 10, 20].includes(window.__initialBrainwashRepeat) ? window.__initialBrainwashRepeat : 5,
       selectedId: null
     };
 
@@ -5793,6 +6184,18 @@ const renderParts = parts => parts.map(part => {
     const activeLesson = () => lessons[state.lesson];
     const activeSentences = () => activeLesson().sentences;
     const activeGroups = () => activeLesson().groups;
+    const collectionOf = lesson => lesson.collection || "textbook";
+    const collectionPicker = document.getElementById("collectionPicker");
+    const chapterMemory = {};
+    const lastLesson = { textbook:"lesson1", other:"tokyoDay1", tiktok:"tiktokComments1" };
+    collectionPicker.addEventListener("change", () => switchLesson(lastLesson[collectionPicker.value]));
+    function syncCourseUrl() {
+      if (window.__pinnedView) return;
+      const url = new URL(location.href);
+      url.searchParams.set("lesson",state.lesson);
+      url.searchParams.set("group",state.group);
+      try { history.replaceState(null,"",url); } catch (_) {}
+    }
 
     const lessonRank = key =>
       key === "numbers" ? Number.MAX_SAFE_INTEGER : Number(key.replace("lesson", ""));
@@ -5802,7 +6205,14 @@ const renderParts = parts => parts.map(part => {
 
     function buildLessonList() {
       lessonList.innerHTML = "";
-      sortedLessons().forEach(([key, lesson]) => {
+      const collection = collectionOf(activeLesson());
+      lastLesson[collection] = state.lesson;
+      collectionPicker.value = collection;
+      const corpusTitle = document.getElementById("corpusTitle");
+      corpusTitle.hidden = !activeLesson().corpus;
+      corpusTitle.textContent = activeLesson().corpus || "";
+      const entries = collection === "other" ? Object.entries(lessons) : sortedLessons();
+      entries.filter(([,lesson]) => collectionOf(lesson) === collection).forEach(([key, lesson]) => {
         const button = document.createElement("button");
         button.className = `lesson-button${state.lesson === key ? " active" : ""}`;
         button.type = "button";
@@ -5818,10 +6228,14 @@ const renderParts = parts => parts.map(part => {
     function switchLesson(key) {
       if (!lessons[key] || state.lesson === key) return;
       stopPlayback();
+      chapterMemory[state.lesson] = state.group;
       state.lesson = key;
-      state.group = lessons[key].defaultGroup || "story";
+      state.group = (lessons[key].corpus ? null : chapterMemory[key]) || lessons[key].defaultGroup || "story";
       state.selectedId = null;
       closeDetailPanel();
+      detailContent.hidden = true;
+      placeholder.hidden = false;
+      syncCourseUrl();
       applyLessonMeta();
       buildLessonList();
       buildNav();
@@ -5852,6 +6266,9 @@ const renderParts = parts => parts.map(part => {
           state.group = key;
           state.selectedId = null;
           closeDetailPanel();
+          detailContent.hidden = true;
+          placeholder.hidden = false;
+          syncCourseUrl();
           buildNav();
           renderSentences();
         });
@@ -5864,10 +6281,90 @@ const renderParts = parts => parts.map(part => {
       return sentences.filter(sentence => sentence.group === state.group);
     }
 
+    let stopImageFit = null;
+    function renderImageStudy(source) {
+      const imageWidth=source.imageWidth||1080,imageHeight=source.imageHeight||2345;
+      const layout=document.createElement("div");layout.className="image-study-layout";
+      const figure=document.createElement("figure");figure.className="image-study";
+      const toolbar=document.createElement("div");toolbar.className="image-toolbar";
+      const zoomLabel=document.createElement("label");zoomLabel.textContent="图片大小";
+      const zoom=document.createElement("input");zoom.type="range";zoom.min="50";zoom.max="300";zoom.step="25";zoom.value="100";zoom.setAttribute("aria-label","图片放大比例");
+      const zoomValue=document.createElement("output");zoomValue.textContent="一屏适配";zoomLabel.append(zoom,zoomValue);
+      const fitButton=document.createElement("button");fitButton.type="button";fitButton.className="image-fit-button";fitButton.textContent="一屏看全";
+      const spotLabel=document.createElement("label");const toggle=document.createElement("input");toggle.type="checkbox";toggle.setAttribute("aria-label","显示词语位置");spotLabel.append(toggle,document.createTextNode("显示词语位置"));toolbar.append(zoomLabel,fitButton,spotLabel);
+      const viewport=document.createElement("div");viewport.className="image-viewport";
+      const stage=document.createElement("div");stage.className="image-stage";
+      const img=document.createElement("img");img.src=source.image;img.width=imageWidth;img.height=imageHeight;img.alt=`TikTok日语评论原截图：${source.title||"穿搭与热身舞步"}，共${source.comments.length}条评论`;stage.appendChild(img);
+      const wordMap=new Map(source.words.map(w=>[w.key,w]));
+      const selectImageWord=word=>{
+        if(word.audio)speak(word.text,word.audio);
+        layout.querySelectorAll("[data-word-key]").forEach(button=>button.classList.toggle("active",button.dataset.wordKey===word.key));
+        showWord(word);
+      };
+      source.hotspots.forEach((spot,index)=>{
+        const word=wordMap.get(spot.key),button=document.createElement("button");button.type="button";button.className="image-hotspot";button.dataset.wordKey=word.key;
+        button.style.cssText=`left:${spot.x*100}%;top:${spot.y*100}%;width:${spot.w*100}%;height:${spot.h*100}%;`;
+        button.title=`${word.text} · ${word.audio ? "点击发音" : "查看读音与释义"}`;button.setAttribute("aria-label",`图片词语：${word.text}，第${index+1}处${word.audio ? "，点击发音" : ""}`);
+        prepareOnApproach(button,word.audio);
+        button.addEventListener("click",event=>{event.stopPropagation();selectImageWord(word);});stage.appendChild(button);
+      });
+      let fitWidth=0,availableHeight=0;
+      const columnBudget=()=>Math.min(960,Math.floor(layout.clientWidth*(window.innerWidth<=760?1:.5)));
+      const applyZoom=()=>{
+        const width=fitWidth*Number(zoom.value)/100,height=width*imageHeight/imageWidth;
+        layout.style.setProperty("--image-column-width",`${Math.min(width+2,columnBudget())}px`);
+        stage.style.width=`${width}px`;
+        viewport.style.width=`${Math.min(width+2,columnBudget())}px`;
+        viewport.style.height=`${Math.min(Math.ceil(height)+2,availableHeight)}px`;
+        zoomValue.textContent=zoom.value==="100"?"一屏适配":`${zoom.value}%`;
+      };
+      const fitToScreen=()=>{
+        if(!figure.isConnected)return;
+        const top=Math.max(0,viewport.getBoundingClientRect().top);
+        availableHeight=Math.max(80,Math.floor(window.innerHeight-top-12));
+        fitWidth=Math.max(24,Math.floor(Math.min(columnBudget()-2,(availableHeight-2)*imageWidth/imageHeight)));
+        applyZoom();
+      };
+      zoom.addEventListener("input",applyZoom);
+      fitButton.addEventListener("click",()=>{zoom.value="100";viewport.scrollTo(0,0);fitToScreen();});
+      toggle.addEventListener("change",()=>stage.classList.toggle("show-hotspots",toggle.checked));
+      viewport.append(stage);figure.append(viewport);layout.append(figure);list.append(toolbar,layout);
+      const comments=document.createElement("div");comments.className="image-comments";
+      const vocabulary=[...source.words].filter(word=>word.text).sort((a,b)=>b.text.length-a.text.length);
+      const appendCommentWords=(container,jp)=>{
+        let index=0,plainText="";
+        const flush=()=>{if(plainText){container.append(document.createTextNode(plainText));plainText="";}};
+        while(index<jp.length){
+          const word=vocabulary.find(candidate=>jp.startsWith(candidate.text,index));
+          if(!word){plainText+=jp[index++];continue;}
+          flush();
+          const button=document.createElement("button");button.type="button";button.className=`word image-comment-word${word.audio?" has-audio":""}`;
+          button.dataset.wordKey=word.key;button.innerHTML=renderWordText(word);
+          button.title=`${word.text} · ${word.audio?"点击发音":"查看读音与释义"}`;
+          button.setAttribute("aria-label",`评论词语：${word.text}，${word.audio?"点击发音并查看释义":"查看读音与释义"}`);
+          prepareOnApproach(button,word.audio);
+          button.addEventListener("click",event=>{event.preventDefault();event.stopPropagation();selectImageWord(word);});
+          container.append(button);index+=word.text.length;
+        }
+        flush();
+      };
+      source.comments.forEach(([jp,zh],index)=>{
+        const d=document.createElement("details"),summary=document.createElement("summary"),p=document.createElement("p"),japanese=document.createElement("span");d.open=true;japanese.className="comment-japanese";appendCommentWords(japanese,jp);summary.append(japanese);p.textContent=zh;
+        const src=source.commentAudios?.[index];
+        if(src){const play=document.createElement("button");play.type="button";play.className="chapter-button";play.style.marginLeft="8px";play.textContent="▶ 豆包朗读";play.setAttribute("aria-label",`播放第${index+1}条评论的豆包日语朗读`);prepareOnApproach(play,src);play.addEventListener("click",event=>{event.preventDefault();event.stopPropagation();speak(jp,src);});summary.append(play);}
+        d.append(summary,p);comments.append(d);
+      });layout.append(comments);
+      fitToScreen();window.addEventListener("resize",fitToScreen);
+      stopImageFit=()=>window.removeEventListener("resize",fitToScreen);
+    }
+
     function renderSentences() {
+      stopImageFit?.();stopImageFit=null;
       const groups = activeGroups();
       const meta = groups[state.group];
       const lesson = activeLesson();
+      document.querySelector("main").classList.toggle("image-lesson",Boolean(lesson.imageStudy));
+      document.querySelector("main").classList.toggle("image-view",Boolean(lesson.imageStudy && state.group === "image"));
       const isKana = state.lesson === "numbers" && state.group === "kana";
       document.querySelector("main").classList.toggle("kana-mode", isKana);
       document.querySelector("main").classList.toggle("vocabulary-mode", state.group === "vocabulary");
@@ -5879,12 +6376,15 @@ const renderParts = parts => parts.map(part => {
       document.getElementById("sectionTitle").textContent = meta.label;
       document.getElementById("sectionDesc").textContent = meta.desc;
       document.getElementById("sectionDesc").hidden = !meta.desc;
+      updateLessonReadingControls();
       const data = sectionSentences();
       list.innerHTML = "";
       wordObserver?.disconnect();
 
+      if (lesson.imageStudy && state.group === "image") { renderImageStudy(lesson.imageStudy); return; }
+
       if (!data.length) {
-        list.innerHTML = `<div class="empty-state">没有找到匹配内容</div>`;
+        if (state.group !== "vocabulary") list.innerHTML = `<div class="empty-state">没有找到匹配内容</div>`;
         return;
       }
 
@@ -5898,6 +6398,21 @@ const renderParts = parts => parts.map(part => {
         card.className = `sentence-card${state.selectedId === sentence.id ? " selected" : ""}${sentence.emphasis ? " number-emphasis" : ""}${sentence.kanaRow ? " kana-card" : ""}`;
         card.tabIndex = 0;
         card.dataset.id = sentence.id;
+        const travel = lesson.collection === "other";
+        if (travel) {
+          card.classList.add("travel-dialogue");
+          card.title = "点击播放这句原声";
+          prepareOnApproach(card, sentence.audio);
+        }
+        const playCard = () => {
+          speak(sentence.text, sentence.audio);
+          if (travel) {
+            state.selectedId = sentence.id;
+            list.querySelector(".selected")?.classList.remove("selected");
+            card.classList.add("selected");
+            openDetail(sentence, "整句");
+          }
+        };
 
         const content = sentence.kanaRow
           ? `<div class="kana-row-title">${sentence.rowLabel}</div><div class="kana-grid">${sentence.parts.map(part => {
@@ -5914,18 +6429,19 @@ const renderParts = parts => parts.map(part => {
             ${sentence.speaker ? `<div class="speaker">${renderSpeaker(sentence.speaker)}</div>` : ""}
             <div class="${sentence.kanaRow ? "kana-content" : "japanese"}">${content}</div>
             ${sentence.kanaRow ? "" : `<div class="translation-preview">${sentence.meaning}</div>`}
+            ${sentence.phraseAudio?.length ? `<div class="phrase-audio"><span>表达</span>${renderParts(sentence.phraseAudio)}</div>` : ""}
           </div>`;
 
         card.addEventListener("click", event => {
           if (event.target.closest(".word") || event.target.closest(".sentence-index")) return;
           if (sentence.kanaRow) { showSentence(sentence); return; }
-          speak(sentence.text, sentence.audio);
+          playCard();
         });
         card.addEventListener("keydown", event => {
           if ((event.key === "Enter" || event.key === " ") && event.target === card) {
             event.preventDefault();
             if (sentence.kanaRow) { showSentence(sentence); return; }
-            speak(sentence.text, sentence.audio);
+            playCard();
           }
         });
         card.querySelectorAll(".word").forEach(button => {
@@ -5960,7 +6476,8 @@ const search = document.createElement("input");
       count.className = "vocabulary-count";
       count.setAttribute("aria-live", "polite");
       toolbar.append(search, count);
-      list.appendChild(toolbar);
+      const sceneVocabulary = !!activeLesson().corpus;
+      if (!sceneVocabulary) list.appendChild(toolbar);
 
       const cards = data.map((item, index) => {
         const word = item.vocabularyWord;
@@ -5977,14 +6494,14 @@ const search = document.createElement("input");
         card.innerHTML = `
           <span class="vocabulary-index">${String(index + 1).padStart(2, "0")}</span>
           <span class="vocabulary-content">
-            <span class="japanese"><span class="word${hasAudio ? " has-audio" : ""}" title="查看读音与释义">${renderWordText(word)}</span></span>
+            <span class="japanese"><span class="word${hasAudio ? " has-audio" : ""}" title="${hasAudio ? "点击发音" : "查看读音与释义"}">${renderWordText(word)}</span></span>
             <span class="vocabulary-romaji">${word.romaji}</span>
             <span class="translation-preview">${word.meaning}</span>
           </span>`;
         prepareOnApproach(card, word.audio);
         card.addEventListener("click", event => {
           speak(word.text, word.audio);
-          if (event.target.closest(".word")) {
+          if (sceneVocabulary || event.target.closest(".word")) {
             showWord(word, item.id);
             list.querySelector(`[data-id="${item.id}"]`)?.focus({ preventScroll: true });
           } else {
@@ -5997,10 +6514,6 @@ const search = document.createElement("input");
         list.appendChild(card);
         return card;
       });
-      const empty = document.createElement("p");
-      empty.className = "empty-state vocabulary-empty";
-      empty.textContent = "没有找到匹配单词";
-      list.appendChild(empty);
       const normalize = value => value.normalize("NFKC").toLocaleLowerCase();
       const filter = () => {
         const query = normalize(state.vocabularyQuery.trim());
@@ -6011,13 +6524,12 @@ const search = document.createElement("input");
           if (!card.hidden) visible += 1;
         });
         count.textContent = `${visible} / ${data.length} 词`;
-        empty.hidden = visible > 0;
       };
       search.addEventListener("input", () => {
         state.vocabularyQuery = search.value;
         filter();
       });
-      filter();
+      if (!sceneVocabulary) filter();
     }
 
     const sentenceInsightRules = [
@@ -6143,7 +6655,7 @@ const search = document.createElement("input");
       detailContent.hidden = false;
       document.getElementById("detailType").textContent = type;
       document.getElementById("detailJp").innerHTML = data.parts
-        ? data.parts.filter(part => !part.kanaSpacer).map(part => part.text || `${renderWordText(part.word)}${part.suffix || ""}`).join(data.kanaRow ? "、" : "")
+        ? data.parts.filter(part => !part.kanaSpacer).map(part => part.text ? renderRubyPart(part) : `${renderWordText(part.word)}${part.suffix || ""}`).join(data.kanaRow ? "、" : "")
         : renderWordText(data);
       document.getElementById("detailReading").textContent = data.reading;
       document.getElementById("detailRomaji").textContent = data.romaji;
@@ -6153,8 +6665,8 @@ const search = document.createElement("input");
       note.textContent = data.note || "";
       const speakButton = document.getElementById("speakDetail");
       const isSentence = type === "整句";
-      detailLabel.textContent = data.kana || data.kanaRow ? "假名读音与记忆提示" : isSentence ? "句子学习解析" : "读音与释义";
-      meaningBlock.hidden = isSentence;
+      detailLabel.textContent = data.kana || data.kanaRow ? "假名读音与记忆提示" : isSentence ? "句子学习解析" : data.grammar ? "简单解释" : "读音与释义";
+      meaningBlock.hidden = isSentence && (activeLesson().collection !== "other" || !state.showTranslation);
       sentenceStudy.hidden = !isSentence;
       if (isSentence) {
         const insights = buildSentenceInsights(data);
@@ -6163,8 +6675,13 @@ const search = document.createElement("input");
         renderStudyList(sentenceCollocations, insights.collocations);
         sentenceCollocationSection.hidden = !insights.collocations.length;
       }
-      speakButton.hidden = !isSentence || !data.audio;
-      speakButton.onclick = isSentence && data.audio ? () => speak(data.text, data.audio) : null;
+      const canReplay = isSentence || data.audioSource === "doubao";
+      speakButton.textContent = data.audioSource === "doubao" ? "▶ 豆包朗读" : "▶ 原声朗读";
+      speakButton.hidden = !canReplay || !data.audio;
+      speakButton.onclick = canReplay && data.audio ? () => speak(data.text, data.audio) : null;
+      const chineseButton = document.getElementById("speakChineseDetail");
+      chineseButton.hidden = isSentence || !data.chineseAudio;
+      chineseButton.onclick = !isSentence && data.chineseAudio ? () => speak(data.chineseText, data.chineseAudio) : null;
       activeWordNoteKey = isSentence ? null : `${state.lesson}:${data.key || `${data.text}:${data.reading}`}`;
       wordNoteEditor.hidden = isSentence;
       wordNoteInput.value = activeWordNoteKey ? wordNotes[activeWordNoteKey] || "" : "";
@@ -6183,7 +6700,7 @@ const search = document.createElement("input");
       state.selectedId = selectedId;
       list.querySelector(".selected")?.classList.remove("selected");
       if (selectedId) list.querySelector(`[data-id="${CSS.escape(selectedId)}"]`)?.classList.add("selected");
-      openDetail(word, word.kana ? "平假名 / 片假名" : "单词 / 表达");
+      openDetail(word, word.kana ? "平假名 / 片假名" : word.grammar ? "助词 / 语法表达" : "单词 / 表达");
     }
 
     const audioCache = new Set();
@@ -6248,22 +6765,136 @@ const search = document.createElement("input");
     playbackAudio.preload = "auto";
     let currentAudio = null;
     let playbackRun = 0;
+    let lessonReadingActive = false;
+    let lessonReadingTimer = null;
+    let lessonReadingSession = null;
+    const readLessonButton = document.getElementById("readLessonWords");
+    const restartLessonButton = document.getElementById("restartLessonWords");
+    const lessonReadingStatus = document.getElementById("lessonReadingStatus");
+    function updateLessonReadingControls() {
+      const items = lessonImageVocabularyItems[state.lesson] || [];
+      document.getElementById("lessonReading").hidden = !items.length || state.group !== "vocabulary";
+      const ready = items.length > 0 && items.every(item => item.audio && item.chineseAudio);
+      readLessonButton.disabled = !ready;
+      restartLessonButton.disabled = !ready;
+      if (!lessonReadingActive) lessonReadingStatus.textContent = ready ? "每词日文 3 遍 · 中文 1 遍" : "中文音频准备中";
+    }
     function stopPlayback() {
       playbackRun += 1;
+      clearTimeout(lessonReadingTimer);
+      lessonReadingTimer = null;
+      if (lessonReadingActive) lessonReadingStatus.textContent = "已停止 · 每词日文 3 遍 · 中文 1 遍";
+      lessonReadingActive = false;
+      lessonReadingSession = null;
+      readLessonButton.textContent = "▶ 开始朗读";
+      readLessonButton.setAttribute("aria-pressed", "false");
+      list.querySelectorAll(".reading-now").forEach(card => card.classList.remove("reading-now"));
       if (currentAudio) {
         currentAudio.onended = null;
         currentAudio.onerror = null;
+        currentAudio.onplaying = null;
         currentAudio.pause();
       }
       currentAudio = null;
     }
+    function toggleLessonReading() {
+      const session = lessonReadingSession;
+      if (!lessonReadingActive || !session) { readLessonWords(); return; }
+      if (!session.paused) {
+        session.paused = true;
+        if (session.waiting) {
+          session.remaining = Math.max(0, session.due - performance.now());
+          clearTimeout(lessonReadingTimer);
+          lessonReadingTimer = null;
+        }
+        currentAudio?.pause();
+        readLessonButton.textContent = "▶ 继续朗读";
+        readLessonButton.setAttribute("aria-pressed", "false");
+        lessonReadingStatus.textContent = `已暂停 · ${session.status}`;
+      } else {
+        session.paused = false;
+        readLessonButton.textContent = "Ⅱ 暂停朗读";
+        readLessonButton.setAttribute("aria-pressed", "true");
+        lessonReadingStatus.textContent = session.status;
+        if (session.waiting) session.schedule(session.remaining);
+        else currentAudio?.play().catch(error => { if (error.name !== "AbortError") session.fail(); });
+      }
+    }
+    function readLessonWords() {
+      stopPlayback();
+      const items = lessonImageVocabularyItems[state.lesson] || [];
+      if (!items.length || state.group !== "vocabulary" || items.some(item => !item.audio || !item.chineseAudio)) return;
+      lessonReadingActive = true;
+      readLessonButton.textContent = "Ⅱ 暂停朗读";
+      readLessonButton.setAttribute("aria-pressed", "true");
+      const run = playbackRun;
+      const audio = playbackAudio;
+      currentAudio = audio;
+      let index = 0;
+      let stage = 0;
+      const session = { paused:false, waiting:false, remaining:0, due:0, status:"" };
+      lessonReadingSession = session;
+      const fail = () => {
+        if (run !== playbackRun) return;
+        stopPlayback();
+        lessonReadingStatus.textContent = "音频未能播放，请重新开始";
+      };
+      const playNext = () => {
+        if (run !== playbackRun || !lessonReadingActive || session.paused) return;
+        lessonReadingTimer = null;
+        session.waiting = false;
+        const item = items[index];
+        const src = stage < 3 ? item.audio : item.chineseAudio;
+        const url = new URL(src, document.baseURI).href;
+        if (audio.src !== url) { audio.src = url; audio.load(); }
+        else if (audio.currentTime !== 0) audio.currentTime = 0;
+        audio.playbackRate = state.rate;
+        audio.preservesPitch = true;
+        session.status = `${index + 1} / ${items.length} · ${item.text} · ${stage < 3 ? `日文 ${stage + 1} / 3` : "中文 1 / 1"}`;
+        lessonReadingStatus.textContent = session.status;
+        list.querySelectorAll(".reading-now").forEach(card => card.classList.remove("reading-now"));
+        const card = list.querySelector(`[data-id="${item.id}"]`);
+        if (card && !card.hidden) {
+          card.classList.add("reading-now");
+          if (stage === 0) card.scrollIntoView({ block:"nearest", behavior:"smooth" });
+        }
+        // One unlocked media element plays the complete sequence, including on Safari.
+        audio.play().catch(error => { if (error.name !== "AbortError") fail(); });
+        if (index + 1 < items.length) {
+          preloadAudio(items[index + 1].audio);
+          preloadAudio(items[index + 1].chineseAudio);
+        }
+      };
+      session.fail = fail;
+      session.schedule = gap => {
+        session.waiting = true;
+        session.remaining = gap;
+        session.due = performance.now() + gap;
+        if (!session.paused) lessonReadingTimer = setTimeout(playNext, gap);
+      };
+      audio.onerror = fail;
+      audio.onended = () => {
+        if (run !== playbackRun || !lessonReadingActive || !audio.ended) return;
+        stage += 1;
+        let gap = 120;
+        if (stage === 4) { stage = 0; index += 1; gap = 250; }
+        if (index === items.length) {
+          stopPlayback();
+          lessonReadingStatus.textContent = `已读完 ${items.length} 个词 · 日文 3 遍 · 中文 1 遍`;
+          return;
+        }
+        session.schedule(gap);
+      };
+      playNext();
+    }
+    readLessonButton.addEventListener("click", toggleLessonReading);
+    restartLessonButton.addEventListener("click", readLessonWords);
     function speak(_text, audioSrc) {
       stopPlayback();
       if (!audioSrc) return;
       const run = playbackRun;
       const audio = warmPlayers.get(audioSrc) || playbackAudio;
       currentAudio = audio;
-      const repeatCount = state.brainwashMode ? 5 : 1;
       let playCount = 0;
       const alternateAudioSrc = audioSrc.startsWith("./assets/")
         ? audioSrc.replace("./assets/", "./")
@@ -6297,7 +6928,7 @@ const search = document.createElement("input");
       };
       audio.onended = () => {
         if (run !== playbackRun || currentAudio !== audio || !audio.ended) return;
-        if (playCount < repeatCount) playOnce();
+        if (playCount < (state.brainwashMode ? state.brainwashRepeat : 1)) playOnce();
         else currentAudio = null;
       };
       playOnce();
@@ -6305,12 +6936,22 @@ const search = document.createElement("input");
 
     const translationToggle = document.getElementById("translationToggle");
     const brainwashToggle = document.getElementById("brainwashToggle");
+    const brainwashRepeat = document.getElementById("brainwashRepeat");
+    brainwashRepeat.value = String(state.brainwashRepeat);
+    const updateBrainwashLabel = () => brainwashToggle.setAttribute("aria-label", `洗脑模式，连续播放${state.brainwashRepeat}遍`);
+    updateBrainwashLabel();
+    brainwashRepeat.addEventListener("change", () => {
+      const repeat = Number(brainwashRepeat.value);
+      state.brainwashRepeat = [5, 10, 20].includes(repeat) ? repeat : 5;
+      updateBrainwashLabel();
+    });
     translationToggle.setAttribute("aria-checked", String(state.showTranslation));
     brainwashToggle.setAttribute("aria-checked", String(state.brainwashMode));
     translationToggle.addEventListener("click", () => {
       state.showTranslation = !state.showTranslation;
       translationToggle.setAttribute("aria-checked", String(state.showTranslation));
       list.classList.toggle("translations-hidden", !state.showTranslation);
+      if (activeLesson().collection === "other") meaningBlock.hidden = !state.showTranslation;
     });
     brainwashToggle.addEventListener("click", () => {
       state.brainwashMode = !state.brainwashMode;
@@ -6357,7 +6998,7 @@ const search = document.createElement("input");
 
           const frame = pinnedDocument.createElement("iframe");
           const baseUrl = new URL(".", location.href).href;
-          const pinnedState = `<script>window.__pinnedView=true;window.__initialLesson=${JSON.stringify(state.lesson)};window.__initialGroup=${JSON.stringify(state.group)};window.__initialTranslation=${JSON.stringify(state.showTranslation)};window.__initialBrainwash=${JSON.stringify(state.brainwashMode)};<\/script>`;
+          const pinnedState = `<script>window.__pinnedView=true;window.__initialLesson=${JSON.stringify(state.lesson)};window.__initialGroup=${JSON.stringify(state.group)};window.__initialTranslation=${JSON.stringify(state.showTranslation)};window.__initialBrainwash=${JSON.stringify(state.brainwashMode)};window.__initialBrainwashRepeat=${JSON.stringify(state.brainwashRepeat)};<\/script>`;
           frame.srcdoc = document.documentElement.outerHTML.replace(
             "<head>",
             `<head><base href="${baseUrl}">${pinnedState}`

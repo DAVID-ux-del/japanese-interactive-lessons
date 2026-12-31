@@ -1,0 +1,772 @@
+{
+  "lesson": "lesson14",
+  "number": 14,
+  "count": 54,
+  "reference_original": "/Users/bytedance/Documents/日语互动/assets/audio/lesson14-zh/reference-japanese.wav",
+  "reference_source": "Concatenation of first 12 currently used Japanese word MP3s, without voice synthesis",
+  "items": [
+    {
+      "text": "船便",
+      "reading": "ふなびん",
+      "meaning": "海运；船运邮件",
+      "slug": "funabin",
+      "romaji": "funabin",
+      "key": "l14_funabin",
+      "chineseText": "海运，船运邮件"
+    },
+    {
+      "text": "書類",
+      "reading": "しょるい",
+      "meaning": "文件；文稿",
+      "slug": "shorui",
+      "romaji": "shorui",
+      "key": "l14_shorui",
+      "chineseText": "文件，文稿"
+    },
+    {
+      "text": "原稿",
+      "reading": "げんこう",
+      "meaning": "稿子；原稿",
+      "slug": "genkou",
+      "romaji": "genkou",
+      "key": "l14_genkou",
+      "chineseText": "稿子，原稿"
+    },
+    {
+      "text": "記事",
+      "reading": "きじ",
+      "meaning": "报道",
+      "slug": "kiji",
+      "romaji": "kiji",
+      "key": "l14_kiji",
+      "chineseText": "报道"
+    },
+    {
+      "text": "メモ",
+      "reading": "めも",
+      "meaning": "记录",
+      "slug": "memo",
+      "romaji": "memo",
+      "key": "l14_memo",
+      "chineseText": "记录"
+    },
+    {
+      "text": "駅前",
+      "reading": "えきまえ",
+      "meaning": "车站一带；站前",
+      "slug": "ekimae",
+      "romaji": "ekimae",
+      "key": "l14_ekimae",
+      "chineseText": "车站一带，站前"
+    },
+    {
+      "text": "橋",
+      "reading": "はし",
+      "meaning": "桥；桥梁",
+      "slug": "hashi",
+      "romaji": "hashi",
+      "key": "l14_hashi",
+      "chineseText": "桥，桥梁"
+    },
+    {
+      "text": "角",
+      "reading": "かど",
+      "meaning": "拐角",
+      "slug": "kado",
+      "romaji": "kado",
+      "key": "l14_kado",
+      "chineseText": "拐角"
+    },
+    {
+      "text": "横断歩道",
+      "reading": "おうだんほどう",
+      "meaning": "人行横道",
+      "slug": "oudanhodou",
+      "romaji": "oudanhodou",
+      "key": "l14_oudanhodou",
+      "chineseText": "人行横道"
+    },
+    {
+      "text": "右",
+      "reading": "みぎ",
+      "meaning": "右；右边",
+      "slug": "migi",
+      "romaji": "migi",
+      "key": "l14_migi",
+      "chineseText": "右，右边"
+    },
+    {
+      "text": "左",
+      "reading": "ひだり",
+      "meaning": "左；左边",
+      "slug": "hidari",
+      "romaji": "hidari",
+      "key": "l14_hidari",
+      "chineseText": "左，左边"
+    },
+    {
+      "text": "交差点",
+      "reading": "こうさてん",
+      "meaning": "十字路口",
+      "slug": "kousaten",
+      "romaji": "kousaten",
+      "key": "l14_kousaten",
+      "chineseText": "十字路口"
+    },
+    {
+      "text": "道",
+      "reading": "みち",
+      "meaning": "路；道路",
+      "slug": "michi",
+      "romaji": "michi",
+      "key": "l14_michi",
+      "chineseText": "路，道路"
+    },
+    {
+      "text": "ドア",
+      "reading": "どあ",
+      "meaning": "门",
+      "slug": "doa",
+      "romaji": "doa",
+      "key": "l14_doa",
+      "chineseText": "门"
+    },
+    {
+      "text": "電気",
+      "reading": "でんき",
+      "meaning": "电；电力",
+      "slug": "denki",
+      "romaji": "denki",
+      "key": "l14_denki",
+      "chineseText": "电，电力"
+    },
+    {
+      "text": "太極拳",
+      "reading": "たいきょくけん",
+      "meaning": "太极拳",
+      "slug": "taikyokuken",
+      "romaji": "taikyokuken",
+      "key": "l14_taikyokuken",
+      "chineseText": "太极拳"
+    },
+    {
+      "text": "朝ご飯",
+      "reading": "あさごはん",
+      "meaning": "早饭",
+      "slug": "asagohan",
+      "romaji": "asagohan",
+      "rubyParts": [
+        {
+          "text": "朝",
+          "reading": "あさ"
+        },
+        {
+          "text": "ご"
+        },
+        {
+          "text": "飯",
+          "reading": "はん"
+        }
+      ],
+      "key": "l14_asagohan",
+      "chineseText": "早饭"
+    },
+    {
+      "text": "晩ご飯",
+      "reading": "ばんごはん",
+      "meaning": "晚饭",
+      "slug": "bangohan",
+      "romaji": "bangohan",
+      "rubyParts": [
+        {
+          "text": "晩",
+          "reading": "ばん"
+        },
+        {
+          "text": "ご"
+        },
+        {
+          "text": "飯",
+          "reading": "はん"
+        }
+      ],
+      "key": "l14_bangohan",
+      "chineseText": "晚饭"
+    },
+    {
+      "text": "バーベキュー",
+      "reading": "ばーべきゅー",
+      "meaning": "户外烧烤",
+      "slug": "baabekyuu",
+      "romaji": "baabekyuu",
+      "key": "l14_baabekyuu",
+      "chineseText": "户外烧烤"
+    },
+    {
+      "text": "通ります",
+      "reading": "とおります",
+      "meaning": "通过；经过",
+      "slug": "toorimasu",
+      "romaji": "toorimasu",
+      "rubyParts": [
+        {
+          "text": "通",
+          "reading": "とお"
+        },
+        {
+          "text": "ります"
+        }
+      ],
+      "key": "l14_toorimasu",
+      "chineseText": "通过，经过"
+    },
+    {
+      "text": "急ぎます",
+      "reading": "いそぎます",
+      "meaning": "急；匆忙",
+      "slug": "isogimasu",
+      "romaji": "isogimasu",
+      "rubyParts": [
+        {
+          "text": "急",
+          "reading": "いそ"
+        },
+        {
+          "text": "ぎます"
+        }
+      ],
+      "key": "l14_isogimasu",
+      "chineseText": "急，匆忙"
+    },
+    {
+      "text": "飛びます",
+      "reading": "とびます",
+      "meaning": "飞；飞行",
+      "slug": "tobimasu",
+      "romaji": "tobimasu",
+      "rubyParts": [
+        {
+          "text": "飛",
+          "reading": "と"
+        },
+        {
+          "text": "びます"
+        }
+      ],
+      "key": "l14_tobimasu",
+      "chineseText": "飞，飞行"
+    },
+    {
+      "text": "死にます",
+      "reading": "しにます",
+      "meaning": "死；死亡",
+      "slug": "shinimasu",
+      "romaji": "shinimasu",
+      "rubyParts": [
+        {
+          "text": "死",
+          "reading": "し"
+        },
+        {
+          "text": "にます"
+        }
+      ],
+      "key": "l14_shinimasu",
+      "chineseText": "死，死亡"
+    },
+    {
+      "text": "待ちます",
+      "reading": "まちます",
+      "meaning": "等待；等候",
+      "slug": "machimasu",
+      "romaji": "machimasu",
+      "rubyParts": [
+        {
+          "text": "待",
+          "reading": "ま"
+        },
+        {
+          "text": "ちます"
+        }
+      ],
+      "key": "l14_machimasu",
+      "chineseText": "等待，等候"
+    },
+    {
+      "text": "売ります",
+      "reading": "うります",
+      "meaning": "卖；销售",
+      "slug": "urimasu",
+      "romaji": "urimasu",
+      "rubyParts": [
+        {
+          "text": "売",
+          "reading": "う"
+        },
+        {
+          "text": "ります"
+        }
+      ],
+      "key": "l14_urimasu",
+      "chineseText": "卖，销售"
+    },
+    {
+      "text": "話します",
+      "reading": "はなします",
+      "meaning": "说话；说",
+      "slug": "hanashimasu",
+      "romaji": "hanashimasu",
+      "rubyParts": [
+        {
+          "text": "話",
+          "reading": "はな"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l14_hanashimasu",
+      "chineseText": "说话，说"
+    },
+    {
+      "text": "渡ります",
+      "reading": "わたります",
+      "meaning": "渡过；过桥、过河或穿过马路",
+      "slug": "watarimasu",
+      "romaji": "watarimasu",
+      "rubyParts": [
+        {
+          "text": "渡",
+          "reading": "わた"
+        },
+        {
+          "text": "ります"
+        }
+      ],
+      "key": "l14_watarimasu",
+      "chineseText": "渡过，过桥、过河或穿过马路"
+    },
+    {
+      "text": "下ろします",
+      "reading": "おろします",
+      "meaning": "取（钱）；卸下（货物）",
+      "slug": "oroshimasu",
+      "romaji": "oroshimasu",
+      "rubyParts": [
+        {
+          "text": "下",
+          "reading": "お"
+        },
+        {
+          "text": "ろします"
+        }
+      ],
+      "key": "l14_oroshimasu",
+      "chineseText": "取钱，卸货"
+    },
+    {
+      "text": "選びます",
+      "reading": "えらびます",
+      "meaning": "挑选；选择",
+      "slug": "erabimasu",
+      "romaji": "erabimasu",
+      "rubyParts": [
+        {
+          "text": "選",
+          "reading": "えら"
+        },
+        {
+          "text": "びます"
+        }
+      ],
+      "key": "l14_erabimasu",
+      "chineseText": "挑选，选择"
+    },
+    {
+      "text": "消します",
+      "reading": "けします",
+      "meaning": "关灯；消除；去除",
+      "slug": "keshimasu",
+      "romaji": "keshimasu",
+      "rubyParts": [
+        {
+          "text": "消",
+          "reading": "け"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l14_keshimasu",
+      "chineseText": "关灯，消除，去除"
+    },
+    {
+      "text": "歩きます",
+      "reading": "あるきます",
+      "meaning": "步行；行走",
+      "slug": "arukimasu",
+      "romaji": "arukimasu",
+      "rubyParts": [
+        {
+          "text": "歩",
+          "reading": "ある"
+        },
+        {
+          "text": "きます"
+        }
+      ],
+      "key": "l14_arukimasu",
+      "chineseText": "步行，行走"
+    },
+    {
+      "text": "曲がります",
+      "reading": "まがります",
+      "meaning": "拐弯；转弯",
+      "slug": "magarimasu",
+      "romaji": "magarimasu",
+      "rubyParts": [
+        {
+          "text": "曲",
+          "reading": "ま"
+        },
+        {
+          "text": "がります"
+        }
+      ],
+      "key": "l14_magarimasu",
+      "chineseText": "拐弯，转弯"
+    },
+    {
+      "text": "洗います",
+      "reading": "あらいます",
+      "meaning": "洗；洗涤",
+      "slug": "araimasu",
+      "romaji": "araimasu",
+      "rubyParts": [
+        {
+          "text": "洗",
+          "reading": "あら"
+        },
+        {
+          "text": "います"
+        }
+      ],
+      "key": "l14_araimasu",
+      "chineseText": "洗，洗涤"
+    },
+    {
+      "text": "出ます",
+      "reading": "でます",
+      "meaning": "离开；出去",
+      "slug": "demasu",
+      "romaji": "demasu",
+      "rubyParts": [
+        {
+          "text": "出",
+          "reading": "で"
+        },
+        {
+          "text": "ます"
+        }
+      ],
+      "key": "l14_demasu",
+      "chineseText": "离开，出去"
+    },
+    {
+      "text": "出かけます",
+      "reading": "でかけます",
+      "meaning": "外出；出门",
+      "slug": "dekakemasu",
+      "romaji": "dekakemasu",
+      "rubyParts": [
+        {
+          "text": "出",
+          "reading": "で"
+        },
+        {
+          "text": "かけます"
+        }
+      ],
+      "key": "l14_dekakemasu",
+      "chineseText": "外出，出门"
+    },
+    {
+      "text": "開けます",
+      "reading": "あけます",
+      "meaning": "打开；开启",
+      "slug": "akemasu",
+      "romaji": "akemasu",
+      "rubyParts": [
+        {
+          "text": "開",
+          "reading": "あ"
+        },
+        {
+          "text": "けます"
+        }
+      ],
+      "key": "l14_akemasu",
+      "chineseText": "打开，开启"
+    },
+    {
+      "text": "過ぎます",
+      "reading": "すぎます",
+      "meaning": "经过；超过",
+      "slug": "sugimasu",
+      "romaji": "sugimasu",
+      "rubyParts": [
+        {
+          "text": "過",
+          "reading": "す"
+        },
+        {
+          "text": "ぎます"
+        }
+      ],
+      "key": "l14_sugimasu",
+      "chineseText": "经过，超过"
+    },
+    {
+      "text": "見せます",
+      "reading": "みせます",
+      "meaning": "给……看；出示",
+      "slug": "misemasu",
+      "romaji": "misemasu",
+      "rubyParts": [
+        {
+          "text": "見",
+          "reading": "み"
+        },
+        {
+          "text": "せます"
+        }
+      ],
+      "key": "l14_misemasu",
+      "chineseText": "给人看，出示"
+    },
+    {
+      "text": "つけます",
+      "reading": "つけます",
+      "meaning": "开灯",
+      "slug": "tsukemasu",
+      "romaji": "tsukemasu",
+      "key": "l14_tsukemasu",
+      "chineseText": "开灯"
+    },
+    {
+      "text": "降ります",
+      "reading": "おります",
+      "meaning": "下车；下山",
+      "slug": "orimasu",
+      "romaji": "orimasu",
+      "rubyParts": [
+        {
+          "text": "降",
+          "reading": "お"
+        },
+        {
+          "text": "ります"
+        }
+      ],
+      "key": "l14_orimasu",
+      "chineseText": "下车，下山"
+    },
+    {
+      "text": "買い物します",
+      "reading": "かいものします",
+      "meaning": "买东西",
+      "slug": "kaimonoshimasu",
+      "romaji": "kaimonoshimasu",
+      "rubyParts": [
+        {
+          "text": "買",
+          "reading": "か"
+        },
+        {
+          "text": "い"
+        },
+        {
+          "text": "物",
+          "reading": "もの"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l14_kaimonoshimasu",
+      "chineseText": "买东西"
+    },
+    {
+      "text": "卒業します",
+      "reading": "そつぎょうします",
+      "meaning": "毕业",
+      "slug": "sotsugyoushimasu",
+      "romaji": "sotsugyoushimasu",
+      "rubyParts": [
+        {
+          "text": "卒業",
+          "reading": "そつぎょう"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l14_sotsugyoushimasu",
+      "chineseText": "毕业"
+    },
+    {
+      "text": "食事します",
+      "reading": "しょくじします",
+      "meaning": "吃饭；用餐",
+      "slug": "shokujishimasu",
+      "romaji": "shokujishimasu",
+      "rubyParts": [
+        {
+          "text": "食事",
+          "reading": "しょくじ"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l14_shokujishimasu",
+      "chineseText": "吃饭，用餐"
+    },
+    {
+      "text": "整理します",
+      "reading": "せいりします",
+      "meaning": "整理",
+      "slug": "seirishimasu",
+      "romaji": "seirishimasu",
+      "rubyParts": [
+        {
+          "text": "整理",
+          "reading": "せいり"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l14_seirishimasu",
+      "chineseText": "整理"
+    },
+    {
+      "text": "コピーします",
+      "reading": "こぴーします",
+      "meaning": "复印",
+      "slug": "kopiishimasu",
+      "romaji": "kopiishimasu",
+      "rubyParts": [
+        {
+          "text": "コピー",
+          "reading": "こぴー"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l14_kopiishimasu",
+      "chineseText": "复印"
+    },
+    {
+      "text": "暗い",
+      "reading": "くらい",
+      "meaning": "黑暗；昏暗",
+      "slug": "kurai",
+      "romaji": "kurai",
+      "rubyParts": [
+        {
+          "text": "暗",
+          "reading": "くら"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l14_kurai",
+      "chineseText": "黑暗，昏暗"
+    },
+    {
+      "text": "大変",
+      "reading": "たいへん",
+      "meaning": "辛苦；不容易",
+      "slug": "taihen",
+      "romaji": "taihen",
+      "key": "l14_taihen",
+      "chineseText": "辛苦，不容易"
+    },
+    {
+      "text": "なかなか",
+      "reading": "なかなか",
+      "meaning": "相当；很；非常",
+      "slug": "nakanaka",
+      "romaji": "nakanaka",
+      "key": "l14_nakanaka",
+      "chineseText": "相当，很，非常"
+    },
+    {
+      "text": "こう",
+      "reading": "こう",
+      "meaning": "这样；如此",
+      "slug": "kou",
+      "romaji": "kou",
+      "key": "l14_kou",
+      "chineseText": "这样，如此"
+    },
+    {
+      "text": "そう",
+      "reading": "そう",
+      "meaning": "那样",
+      "slug": "sou",
+      "romaji": "sou",
+      "key": "l14_sou",
+      "chineseText": "那样"
+    },
+    {
+      "text": "ああ",
+      "reading": "ああ",
+      "meaning": "那样（指离双方都远的事物或情形）",
+      "slug": "aa",
+      "romaji": "aa",
+      "key": "l14_aa",
+      "chineseText": "那样"
+    },
+    {
+      "text": "後で",
+      "reading": "あとで",
+      "meaning": "过会儿；之后",
+      "slug": "atode",
+      "romaji": "atode",
+      "rubyParts": [
+        {
+          "text": "後",
+          "reading": "あと"
+        },
+        {
+          "text": "で"
+        }
+      ],
+      "key": "l14_atode",
+      "chineseText": "过会儿，之后"
+    },
+    {
+      "text": "それから",
+      "reading": "それから",
+      "meaning": "然后；另外",
+      "slug": "sorekara",
+      "romaji": "sorekara",
+      "key": "l14_sorekara",
+      "chineseText": "然后，另外"
+    },
+    {
+      "text": "すみませんが",
+      "reading": "すみませんが",
+      "meaning": "对不起……；不好意思……",
+      "slug": "sumimasenga",
+      "romaji": "sumimasenga",
+      "key": "l14_sumimasenga",
+      "chineseText": "对不起，不好意思"
+    }
+  ],
+  "missing_japanese": []
+}

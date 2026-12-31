@@ -1,0 +1,3030 @@
+{
+  "playing": 216,
+  "ended": 216,
+  "evidence": [
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-purezento.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "1 / 54 · プレゼント · 日文 1 / 3",
+      "time": 370.60000002384186
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-purezento.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "1 / 54 · プレゼント · 日文 1 / 3",
+      "time": 1265.7000000178814
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-purezento.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "1 / 54 · プレゼント · 日文 2 / 3",
+      "time": 1388
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-purezento.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "1 / 54 · プレゼント · 日文 2 / 3",
+      "time": 2268.4000000059605
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-purezento.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "1 / 54 · プレゼント · 日文 3 / 3",
+      "time": 2389.4000000059605
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-purezento.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "1 / 54 · プレゼント · 日文 3 / 3",
+      "time": 3271
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_purezento.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "1 / 54 · プレゼント · 中文 1 / 1",
+      "time": 3401.600000023842
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_purezento.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "1 / 54 · プレゼント · 中文 1 / 1",
+      "time": 4316.300000011921
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-chiketto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "2 / 54 · チケット · 日文 1 / 3",
+      "time": 4574.9000000059605
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-chiketto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "2 / 54 · チケット · 日文 1 / 3",
+      "time": 5340.4000000059605
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-chiketto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "2 / 54 · チケット · 日文 2 / 3",
+      "time": 5462.200000017881
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-chiketto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "2 / 54 · チケット · 日文 2 / 3",
+      "time": 6236.200000017881
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-chiketto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "2 / 54 · チケット · 日文 3 / 3",
+      "time": 6357.200000017881
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-chiketto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "2 / 54 · チケット · 日文 3 / 3",
+      "time": 7132.100000023842
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_chiketto.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "2 / 54 · チケット · 中文 1 / 1",
+      "time": 7261.9000000059605
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_chiketto.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "2 / 54 · チケット · 中文 1 / 1",
+      "time": 7985.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-panfuretto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "3 / 54 · パンフレット · 日文 1 / 3",
+      "time": 8242.700000017881
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-panfuretto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "3 / 54 · パンフレット · 日文 1 / 3",
+      "time": 9222.800000011921
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-panfuretto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "3 / 54 · パンフレット · 日文 2 / 3",
+      "time": 9344.800000011921
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-panfuretto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "3 / 54 · パンフレット · 日文 2 / 3",
+      "time": 10332.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-panfuretto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "3 / 54 · パンフレット · 日文 3 / 3",
+      "time": 10454.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-panfuretto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "3 / 54 · パンフレット · 日文 3 / 3",
+      "time": 11441.600000023842
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_panfuretto.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "3 / 54 · パンフレット · 中文 1 / 1",
+      "time": 11571.700000017881
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_panfuretto.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "3 / 54 · パンフレット · 中文 1 / 1",
+      "time": 12636.300000011921
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kinenhin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "4 / 54 · 記念品 · 日文 1 / 3",
+      "time": 12893.600000023842
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kinenhin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "4 / 54 · 記念品 · 日文 1 / 3",
+      "time": 13895
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kinenhin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "4 / 54 · 記念品 · 日文 2 / 3",
+      "time": 14015.800000011921
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kinenhin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "4 / 54 · 記念品 · 日文 2 / 3",
+      "time": 15025.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kinenhin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "4 / 54 · 記念品 · 日文 3 / 3",
+      "time": 15148
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kinenhin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "4 / 54 · 記念品 · 日文 3 / 3",
+      "time": 16156.300000011921
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_kinenhin.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "4 / 54 · 記念品 · 中文 1 / 1",
+      "time": 16286.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_kinenhin.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "4 / 54 · 記念品 · 中文 1 / 1",
+      "time": 17372.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-sukejuuruhyou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "5 / 54 · スケジュール表 · 日文 1 / 3",
+      "time": 17632.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-sukejuuruhyou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "5 / 54 · スケジュール表 · 日文 1 / 3",
+      "time": 18929.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-sukejuuruhyou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "5 / 54 · スケジュール表 · 日文 2 / 3",
+      "time": 19051.100000023842
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-sukejuuruhyou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "5 / 54 · スケジュール表 · 日文 2 / 3",
+      "time": 20358.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-sukejuuruhyou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "5 / 54 · スケジュール表 · 日文 3 / 3",
+      "time": 20481.600000023842
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-sukejuuruhyou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "5 / 54 · スケジュール表 · 日文 3 / 3",
+      "time": 21788.20000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_sukejuuruhyou.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "5 / 54 · スケジュール表 · 中文 1 / 1",
+      "time": 21918
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_sukejuuruhyou.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "5 / 54 · スケジュール表 · 中文 1 / 1",
+      "time": 23046.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-shashinshuu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "6 / 54 · 写真集 · 日文 1 / 3",
+      "time": 23305.70000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-shashinshuu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "6 / 54 · 写真集 · 日文 1 / 3",
+      "time": 24412.20000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-shashinshuu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "6 / 54 · 写真集 · 日文 2 / 3",
+      "time": 24533
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-shashinshuu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "6 / 54 · 写真集 · 日文 2 / 3",
+      "time": 25649.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-shashinshuu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "6 / 54 · 写真集 · 日文 3 / 3",
+      "time": 25771.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-shashinshuu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "6 / 54 · 写真集 · 日文 3 / 3",
+      "time": 26886.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_shashinshuu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "6 / 54 · 写真集 · 中文 1 / 1",
+      "time": 27018.100000023842
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_shashinshuu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "6 / 54 · 写真集 · 中文 1 / 1",
+      "time": 29148.20000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-hana.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "7 / 54 · 花 · 日文 1 / 3",
+      "time": 29407.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-hana.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "7 / 54 · 花 · 日文 1 / 3",
+      "time": 29980.600000023842
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-hana.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "7 / 54 · 花 · 日文 2 / 3",
+      "time": 30102
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-hana.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "7 / 54 · 花 · 日文 2 / 3",
+      "time": 30684.20000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-hana.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "7 / 54 · 花 · 日文 3 / 3",
+      "time": 30805.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-hana.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "7 / 54 · 花 · 日文 3 / 3",
+      "time": 31388.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_hana.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "7 / 54 · 花 · 中文 1 / 1",
+      "time": 31519.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_hana.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "7 / 54 · 花 · 中文 1 / 1",
+      "time": 32241.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-okane.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "8 / 54 · お金 · 日文 1 / 3",
+      "time": 32498.600000023842
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-okane.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "8 / 54 · お金 · 日文 1 / 3",
+      "time": 33201.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-okane.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "8 / 54 · お金 · 日文 2 / 3",
+      "time": 33322.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-okane.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "8 / 54 · お金 · 日文 2 / 3",
+      "time": 34033.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-okane.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "8 / 54 · お金 · 日文 3 / 3",
+      "time": 34155.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-okane.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "8 / 54 · お金 · 日文 3 / 3",
+      "time": 34865.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_okane.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "8 / 54 · お金 · 中文 1 / 1",
+      "time": 34996.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_okane.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "8 / 54 · お金 · 中文 1 / 1",
+      "time": 35782.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-boorupen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "9 / 54 · ボールペン · 日文 1 / 3",
+      "time": 36040.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-boorupen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "9 / 54 · ボールペン · 日文 1 / 3",
+      "time": 36998.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-boorupen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "9 / 54 · ボールペン · 日文 2 / 3",
+      "time": 37119.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-boorupen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "9 / 54 · ボールペン · 日文 2 / 3",
+      "time": 38086.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-boorupen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "9 / 54 · ボールペン · 日文 3 / 3",
+      "time": 38208.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-boorupen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "9 / 54 · ボールペン · 日文 3 / 3",
+      "time": 39174.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_boorupen.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "9 / 54 · ボールペン · 中文 1 / 1",
+      "time": 39304.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_boorupen.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "9 / 54 · ボールペン · 中文 1 / 1",
+      "time": 40390.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-shukudai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "10 / 54 · 宿題 · 日文 1 / 3",
+      "time": 40648.70000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-shukudai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "10 / 54 · 宿題 · 日文 1 / 3",
+      "time": 41478.60000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-shukudai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "10 / 54 · 宿題 · 日文 2 / 3",
+      "time": 41599.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-shukudai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "10 / 54 · 宿題 · 日文 2 / 3",
+      "time": 42438.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-shukudai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "10 / 54 · 宿題 · 日文 3 / 3",
+      "time": 42560
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-shukudai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "10 / 54 · 宿題 · 日文 3 / 3",
+      "time": 43398.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_shukudai.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "10 / 54 · 宿題 · 中文 1 / 1",
+      "time": 43528.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_shukudai.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "10 / 54 · 宿題 · 中文 1 / 1",
+      "time": 44358.60000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-koukuubin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "11 / 54 · 航空便 · 日文 1 / 3",
+      "time": 44616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-koukuubin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "11 / 54 · 航空便 · 日文 1 / 3",
+      "time": 45745.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-koukuubin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "11 / 54 · 航空便 · 日文 2 / 3",
+      "time": 45868.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-koukuubin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "11 / 54 · 航空便 · 日文 2 / 3",
+      "time": 47004
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-koukuubin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "11 / 54 · 航空便 · 日文 3 / 3",
+      "time": 47127.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-koukuubin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "11 / 54 · 航空便 · 日文 3 / 3",
+      "time": 48262.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_koukuubin.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "11 / 54 · 航空便 · 中文 1 / 1",
+      "time": 48393.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_koukuubin.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "11 / 54 · 航空便 · 中文 1 / 1",
+      "time": 49649.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-sokutatsu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "12 / 54 · 速達 · 日文 1 / 3",
+      "time": 49907.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-sokutatsu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "12 / 54 · 速達 · 日文 1 / 3",
+      "time": 50822.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-sokutatsu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "12 / 54 · 速達 · 日文 2 / 3",
+      "time": 50943.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-sokutatsu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "12 / 54 · 速達 · 日文 2 / 3",
+      "time": 51868.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-sokutatsu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "12 / 54 · 速達 · 日文 3 / 3",
+      "time": 51989.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-sokutatsu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "12 / 54 · 速達 · 日文 3 / 3",
+      "time": 52913.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_sokutatsu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "12 / 54 · 速達 · 中文 1 / 1",
+      "time": 53044.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_sokutatsu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "12 / 54 · 速達 · 中文 1 / 1",
+      "time": 54982.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-fakkusu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "13 / 54 · ファックス · 日文 1 / 3",
+      "time": 55240.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-fakkusu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "13 / 54 · ファックス · 日文 1 / 3",
+      "time": 56049.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-fakkusu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "13 / 54 · ファックス · 日文 2 / 3",
+      "time": 56170.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-fakkusu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "13 / 54 · ファックス · 日文 2 / 3",
+      "time": 56988
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-fakkusu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "13 / 54 · ファックス · 日文 3 / 3",
+      "time": 57109.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-fakkusu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "13 / 54 · ファックス · 日文 3 / 3",
+      "time": 57926.60000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_fakkusu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "13 / 54 · ファックス · 中文 1 / 1",
+      "time": 58056.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_fakkusu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "13 / 54 · ファックス · 中文 1 / 1",
+      "time": 59014.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-meeru.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "14 / 54 · メール · 日文 1 / 3",
+      "time": 59272.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-meeru.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "14 / 54 · メール · 日文 1 / 3",
+      "time": 60038.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-meeru.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "14 / 54 · メール · 日文 2 / 3",
+      "time": 60160.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-meeru.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "14 / 54 · メール · 日文 2 / 3",
+      "time": 60934.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-meeru.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "14 / 54 · メール · 日文 3 / 3",
+      "time": 61056.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-meeru.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "14 / 54 · メール · 日文 3 / 3",
+      "time": 61830.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_meeru.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "14 / 54 · メール · 中文 1 / 1",
+      "time": 61960.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_meeru.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "14 / 54 · メール · 中文 1 / 1",
+      "time": 63174.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-denwabangou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "15 / 54 · 電話番号 · 日文 1 / 3",
+      "time": 63431.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-denwabangou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "15 / 54 · 電話番号 · 日文 1 / 3",
+      "time": 64710.60000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-denwabangou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "15 / 54 · 電話番号 · 日文 2 / 3",
+      "time": 64832.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-denwabangou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "15 / 54 · 電話番号 · 日文 2 / 3",
+      "time": 66118.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-denwabangou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "15 / 54 · 電話番号 · 日文 3 / 3",
+      "time": 66240.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-denwabangou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "15 / 54 · 電話番号 · 日文 3 / 3",
+      "time": 67526.60000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_denwabangou.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "15 / 54 · 電話番号 · 中文 1 / 1",
+      "time": 67657.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_denwabangou.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "15 / 54 · 電話番号 · 中文 1 / 1",
+      "time": 69020
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-juusho.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "16 / 54 · 住所 · 日文 1 / 3",
+      "time": 69279.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-juusho.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "16 / 54 · 住所 · 日文 1 / 3",
+      "time": 70086.60000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-juusho.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "16 / 54 · 住所 · 日文 2 / 3",
+      "time": 70207.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-juusho.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "16 / 54 · 住所 · 日文 2 / 3",
+      "time": 71025.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-juusho.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "16 / 54 · 住所 · 日文 3 / 3",
+      "time": 71146.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-juusho.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "16 / 54 · 住所 · 日文 3 / 3",
+      "time": 71963.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_juusho.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "16 / 54 · 住所 · 中文 1 / 1",
+      "time": 72094.70000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_juusho.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "16 / 54 · 住所 · 中文 1 / 1",
+      "time": 72945.20000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-namae.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "17 / 54 · 名前 · 日文 1 / 3",
+      "time": 73203.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-namae.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "17 / 54 · 名前 · 日文 1 / 3",
+      "time": 73969.20000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-namae.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "17 / 54 · 名前 · 日文 2 / 3",
+      "time": 74091
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-namae.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "17 / 54 · 名前 · 日文 2 / 3",
+      "time": 74865.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-namae.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "17 / 54 · 名前 · 日文 3 / 3",
+      "time": 74987
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-namae.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "17 / 54 · 名前 · 日文 3 / 3",
+      "time": 75761.20000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_namae.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "17 / 54 · 名前 · 中文 1 / 1",
+      "time": 75890.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_namae.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "17 / 54 · 名前 · 中文 1 / 1",
+      "time": 76827.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-ken.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "18 / 54 · 件 · 日文 1 / 3",
+      "time": 77085.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-ken.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "18 / 54 · 件 · 日文 1 / 3",
+      "time": 77851.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-ken.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "18 / 54 · 件 · 日文 2 / 3",
+      "time": 77973.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-ken.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "18 / 54 · 件 · 日文 2 / 3",
+      "time": 78747.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-ken.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "18 / 54 · 件 · 日文 3 / 3",
+      "time": 78869.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-ken.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "18 / 54 · 件 · 日文 3 / 3",
+      "time": 79643.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_ken.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "18 / 54 · 件 · 中文 1 / 1",
+      "time": 79773
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_ken.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "18 / 54 · 件 · 中文 1 / 1",
+      "time": 81734.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-shinbunshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "19 / 54 · 新聞紙 · 日文 1 / 3",
+      "time": 81995.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-shinbunshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "19 / 54 · 新聞紙 · 日文 1 / 3",
+      "time": 83078.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-shinbunshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "19 / 54 · 新聞紙 · 日文 2 / 3",
+      "time": 83201.70000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-shinbunshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "19 / 54 · 新聞紙 · 日文 2 / 3",
+      "time": 84294.60000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-shinbunshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "19 / 54 · 新聞紙 · 日文 3 / 3",
+      "time": 84416.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-shinbunshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "19 / 54 · 新聞紙 · 日文 3 / 3",
+      "time": 85510.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_shinbunshi.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "19 / 54 · 新聞紙 · 中文 1 / 1",
+      "time": 85639.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_shinbunshi.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "19 / 54 · 新聞紙 · 中文 1 / 1",
+      "time": 86491.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kamihikouki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "20 / 54 · 紙飛行機 · 日文 1 / 3",
+      "time": 86749.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kamihikouki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "20 / 54 · 紙飛行機 · 日文 1 / 3",
+      "time": 87814.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kamihikouki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "20 / 54 · 紙飛行機 · 日文 2 / 3",
+      "time": 87934.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kamihikouki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "20 / 54 · 紙飛行機 · 日文 2 / 3",
+      "time": 89009.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kamihikouki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "20 / 54 · 紙飛行機 · 日文 3 / 3",
+      "time": 89130.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kamihikouki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "20 / 54 · 紙飛行機 · 日文 3 / 3",
+      "time": 90203.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_kamihikouki.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "20 / 54 · 紙飛行機 · 中文 1 / 1",
+      "time": 90333.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_kamihikouki.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "20 / 54 · 紙飛行機 · 中文 1 / 1",
+      "time": 91505.20000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-chokoreeto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "21 / 54 · チョコレート · 日文 1 / 3",
+      "time": 91762.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-chokoreeto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "21 / 54 · チョコレート · 日文 1 / 3",
+      "time": 92742.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-chokoreeto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "21 / 54 · チョコレート · 日文 2 / 3",
+      "time": 92863.70000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-chokoreeto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "21 / 54 · チョコレート · 日文 2 / 3",
+      "time": 93851.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-chokoreeto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "21 / 54 · チョコレート · 日文 3 / 3",
+      "time": 93972.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-chokoreeto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "21 / 54 · チョコレート · 日文 3 / 3",
+      "time": 94961.20000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_chokoreeto.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "21 / 54 · チョコレート · 中文 1 / 1",
+      "time": 95090.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_chokoreeto.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "21 / 54 · チョコレート · 中文 1 / 1",
+      "time": 96134.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-aisukuriimu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "22 / 54 · アイスクリーム · 日文 1 / 3",
+      "time": 96392.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-aisukuriimu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "22 / 54 · アイスクリーム · 日文 1 / 3",
+      "time": 97521.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-aisukuriimu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "22 / 54 · アイスクリーム · 日文 2 / 3",
+      "time": 97642.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-aisukuriimu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "22 / 54 · アイスクリーム · 日文 2 / 3",
+      "time": 98779.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-aisukuriimu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "22 / 54 · アイスクリーム · 日文 3 / 3",
+      "time": 98901.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-aisukuriimu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "22 / 54 · アイスクリーム · 日文 3 / 3",
+      "time": 100038.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_aisukuriimu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "22 / 54 · アイスクリーム · 中文 1 / 1",
+      "time": 100167.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_aisukuriimu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "22 / 54 · アイスクリーム · 中文 1 / 1",
+      "time": 101297.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-komugiko.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "23 / 54 · 小麦粉 · 日文 1 / 3",
+      "time": 101555.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-komugiko.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "23 / 54 · 小麦粉 · 日文 1 / 3",
+      "time": 102427.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-komugiko.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "23 / 54 · 小麦粉 · 日文 2 / 3",
+      "time": 102549.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-komugiko.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "23 / 54 · 小麦粉 · 日文 2 / 3",
+      "time": 103430.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-komugiko.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "23 / 54 · 小麦粉 · 日文 3 / 3",
+      "time": 103551.70000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-komugiko.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "23 / 54 · 小麦粉 · 日文 3 / 3",
+      "time": 104433.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_komugiko.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "23 / 54 · 小麦粉 · 中文 1 / 1",
+      "time": 104564.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_komugiko.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "23 / 54 · 小麦粉 · 中文 1 / 1",
+      "time": 105542.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-hashi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "24 / 54 · はし · 日文 1 / 3",
+      "time": 105801.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-hashi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "24 / 54 · はし · 日文 1 / 3",
+      "time": 106438.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-hashi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "24 / 54 · はし · 日文 2 / 3",
+      "time": 106559.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-hashi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "24 / 54 · はし · 日文 2 / 3",
+      "time": 107206.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-hashi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "24 / 54 · はし · 日文 3 / 3",
+      "time": 107328.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-hashi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "24 / 54 · はし · 日文 3 / 3",
+      "time": 107974.60000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_hashi.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "24 / 54 · はし · 中文 1 / 1",
+      "time": 108107
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_hashi.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "24 / 54 · はし · 中文 1 / 1",
+      "time": 108998.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-supuun.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "25 / 54 · スプーン · 日文 1 / 3",
+      "time": 109256.70000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-supuun.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "25 / 54 · スプーン · 日文 1 / 3",
+      "time": 110129.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-supuun.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "25 / 54 · スプーン · 日文 2 / 3",
+      "time": 110250.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-supuun.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "25 / 54 · スプーン · 日文 2 / 3",
+      "time": 111131.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-supuun.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "25 / 54 · スプーン · 日文 3 / 3",
+      "time": 111253.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-supuun.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "25 / 54 · スプーン · 日文 3 / 3",
+      "time": 112134.60000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_supuun.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "25 / 54 · スプーン · 中文 1 / 1",
+      "time": 112265
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_supuun.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "25 / 54 · スプーン · 中文 1 / 1",
+      "time": 113180.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-oniisan.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "26 / 54 · お兄さん · 日文 1 / 3",
+      "time": 113437.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-oniisan.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "26 / 54 · お兄さん · 日文 1 / 3",
+      "time": 114439.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-oniisan.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "26 / 54 · お兄さん · 日文 2 / 3",
+      "time": 114561
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-oniisan.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "26 / 54 · お兄さん · 日文 2 / 3",
+      "time": 115569.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-oniisan.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "26 / 54 · お兄さん · 日文 3 / 3",
+      "time": 115690.70000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-oniisan.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "26 / 54 · お兄さん · 日文 3 / 3",
+      "time": 116699.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_oniisan.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "26 / 54 · お兄さん · 中文 1 / 1",
+      "time": 116830.70000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_oniisan.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "26 / 54 · お兄さん · 中文 1 / 1",
+      "time": 117659.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kankokugo.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "27 / 54 · 韓国語 · 日文 1 / 3",
+      "time": 117917.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kankokugo.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "27 / 54 · 韓国語 · 日文 1 / 3",
+      "time": 119003.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kankokugo.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "27 / 54 · 韓国語 · 日文 2 / 3",
+      "time": 119125.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kankokugo.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "27 / 54 · 韓国語 · 日文 2 / 3",
+      "time": 120219.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kankokugo.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "27 / 54 · 韓国語 · 日文 3 / 3",
+      "time": 120341.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kankokugo.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "27 / 54 · 韓国語 · 日文 3 / 3",
+      "time": 121436
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_kankokugo.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "27 / 54 · 韓国語 · 中文 1 / 1",
+      "time": 121565.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_kankokugo.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "27 / 54 · 韓国語 · 中文 1 / 1",
+      "time": 122459.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-yuugata.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "28 / 54 · 夕方 · 日文 1 / 3",
+      "time": 122719.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-yuugata.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "28 / 54 · 夕方 · 日文 1 / 3",
+      "time": 123611.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-yuugata.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "28 / 54 · 夕方 · 日文 2 / 3",
+      "time": 123733.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-yuugata.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "28 / 54 · 夕方 · 日文 2 / 3",
+      "time": 124635.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-yuugata.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "28 / 54 · 夕方 · 日文 3 / 3",
+      "time": 124757.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-yuugata.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "28 / 54 · 夕方 · 日文 3 / 3",
+      "time": 125659.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_yuugata.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "28 / 54 · 夕方 · 中文 1 / 1",
+      "time": 125792.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_yuugata.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "28 / 54 · 夕方 · 中文 1 / 1",
+      "time": 126706
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-hiruyasumi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "29 / 54 · 昼休み · 日文 1 / 3",
+      "time": 126966
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-hiruyasumi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "29 / 54 · 昼休み · 日文 1 / 3",
+      "time": 127942.60000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-hiruyasumi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "29 / 54 · 昼休み · 日文 2 / 3",
+      "time": 128064.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-hiruyasumi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "29 / 54 · 昼休み · 日文 2 / 3",
+      "time": 129051.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-hiruyasumi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "29 / 54 · 昼休み · 日文 3 / 3",
+      "time": 129173.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-hiruyasumi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "29 / 54 · 昼休み · 日文 3 / 3",
+      "time": 130161.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_hiruyasumi.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "29 / 54 · 昼休み · 中文 1 / 1",
+      "time": 130292.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_hiruyasumi.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "29 / 54 · 昼休み · 中文 1 / 1",
+      "time": 131206.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-moraimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "30 / 54 · もらいます · 日文 1 / 3",
+      "time": 131464.70000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-moraimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "30 / 54 · もらいます · 日文 1 / 3",
+      "time": 132486.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-moraimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "30 / 54 · もらいます · 日文 2 / 3",
+      "time": 132607.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-moraimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "30 / 54 · もらいます · 日文 2 / 3",
+      "time": 133638.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-moraimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "30 / 54 · もらいます · 日文 3 / 3",
+      "time": 133759.70000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-moraimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "30 / 54 · もらいます · 日文 3 / 3",
+      "time": 134790.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_moraimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "30 / 54 · もらいます · 中文 1 / 1",
+      "time": 134919.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_moraimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "30 / 54 · もらいます · 中文 1 / 1",
+      "time": 136731.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-aimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "31 / 54 · 会います · 日文 1 / 3",
+      "time": 136989
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-aimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "31 / 54 · 会います · 日文 1 / 3",
+      "time": 137926.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-aimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "31 / 54 · 会います · 日文 2 / 3",
+      "time": 138047.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-aimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "31 / 54 · 会います · 日文 2 / 3",
+      "time": 138993.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-aimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "31 / 54 · 会います · 日文 3 / 3",
+      "time": 139114.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-aimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "31 / 54 · 会います · 日文 3 / 3",
+      "time": 140059.60000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_aimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "31 / 54 · 会います · 中文 1 / 1",
+      "time": 140190.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_aimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "31 / 54 · 会います · 中文 1 / 1",
+      "time": 141105
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-okurimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "32 / 54 · 送ります · 日文 1 / 3",
+      "time": 141364.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-okurimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "32 / 54 · 送ります · 日文 1 / 3",
+      "time": 142449.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-okurimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "32 / 54 · 送ります · 日文 2 / 3",
+      "time": 142572.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-okurimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "32 / 54 · 送ります · 日文 2 / 3",
+      "time": 143665.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-okurimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "32 / 54 · 送ります · 日文 3 / 3",
+      "time": 143787
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-okurimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "32 / 54 · 送ります · 日文 3 / 3",
+      "time": 144880.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_okurimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "32 / 54 · 送ります · 中文 1 / 1",
+      "time": 145010.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_okurimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "32 / 54 · 送ります · 中文 1 / 1",
+      "time": 146758.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-tsukurimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "33 / 54 · 作ります · 日文 1 / 3",
+      "time": 147034.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-tsukurimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "33 / 54 · 作ります · 日文 1 / 3",
+      "time": 148123.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-tsukurimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "33 / 54 · 作ります · 日文 2 / 3",
+      "time": 148245
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-tsukurimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "33 / 54 · 作ります · 日文 2 / 3",
+      "time": 149318.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-tsukurimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "33 / 54 · 作ります · 日文 3 / 3",
+      "time": 149439.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-tsukurimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "33 / 54 · 作ります · 日文 3 / 3",
+      "time": 150513.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_tsukurimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "33 / 54 · 作ります · 中文 1 / 1",
+      "time": 150642.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_tsukurimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "33 / 54 · 作ります · 中文 1 / 1",
+      "time": 152326.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-futorimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "34 / 54 · 太ります · 日文 1 / 3",
+      "time": 152584.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-futorimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "34 / 54 · 太ります · 日文 1 / 3",
+      "time": 153606.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-futorimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "34 / 54 · 太ります · 日文 2 / 3",
+      "time": 153728.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-futorimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "34 / 54 · 太ります · 日文 2 / 3",
+      "time": 154758.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-futorimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "34 / 54 · 太ります · 日文 3 / 3",
+      "time": 154881.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-futorimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "34 / 54 · 太ります · 日文 3 / 3",
+      "time": 155910.60000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_futorimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "34 / 54 · 太ります · 中文 1 / 1",
+      "time": 156041
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_futorimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "34 / 54 · 太ります · 中文 1 / 1",
+      "time": 157041.20000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-dashimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "35 / 54 · 出します · 日文 1 / 3",
+      "time": 157300.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-dashimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "35 / 54 · 出します · 日文 1 / 3",
+      "time": 158278.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-dashimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "35 / 54 · 出します · 日文 2 / 3",
+      "time": 158399.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-dashimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "35 / 54 · 出します · 日文 2 / 3",
+      "time": 159389
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-dashimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "35 / 54 · 出します · 日文 3 / 3",
+      "time": 159510.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-dashimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "35 / 54 · 出します · 日文 3 / 3",
+      "time": 160497
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_dashimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "35 / 54 · 出します · 中文 1 / 1",
+      "time": 160628.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_dashimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "35 / 54 · 出します · 中文 1 / 1",
+      "time": 161564.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-todokimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "36 / 54 · 届きます · 日文 1 / 3",
+      "time": 161823.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-todokimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "36 / 54 · 届きます · 日文 1 / 3",
+      "time": 162694.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-todokimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "36 / 54 · 届きます · 日文 2 / 3",
+      "time": 162815.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-todokimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "36 / 54 · 届きます · 日文 2 / 3",
+      "time": 163697.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-todokimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "36 / 54 · 届きます · 日文 3 / 3",
+      "time": 163818.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-todokimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "36 / 54 · 届きます · 日文 3 / 3",
+      "time": 164699.60000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_todokimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "36 / 54 · 届きます · 中文 1 / 1",
+      "time": 164830.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_todokimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "36 / 54 · 届きます · 中文 1 / 1",
+      "time": 166683.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kakimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "37 / 54 · かきます · 日文 1 / 3",
+      "time": 166943.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kakimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "37 / 54 · かきます · 日文 1 / 3",
+      "time": 167814.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kakimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "37 / 54 · かきます · 日文 2 / 3",
+      "time": 167936.70000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kakimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "37 / 54 · かきます · 日文 2 / 3",
+      "time": 168817.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kakimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "37 / 54 · かきます · 日文 3 / 3",
+      "time": 168939.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kakimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "37 / 54 · かきます · 日文 3 / 3",
+      "time": 169819.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_kakimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "37 / 54 · かきます · 中文 1 / 1",
+      "time": 169953.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_kakimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "37 / 54 · かきます · 中文 1 / 1",
+      "time": 170715.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kashimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "38 / 54 · 貸します · 日文 1 / 3",
+      "time": 170973.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kashimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "38 / 54 · 貸します · 日文 1 / 3",
+      "time": 171931.60000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kashimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "38 / 54 · 貸します · 日文 2 / 3",
+      "time": 172055.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kashimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "38 / 54 · 貸します · 日文 2 / 3",
+      "time": 173019.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kashimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "38 / 54 · 貸します · 日文 3 / 3",
+      "time": 173141.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kashimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "38 / 54 · 貸します · 日文 3 / 3",
+      "time": 174107.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_kashimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "38 / 54 · 貸します · 中文 1 / 1",
+      "time": 174237.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_kashimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "38 / 54 · 貸します · 中文 1 / 1",
+      "time": 176454.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-naraimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "39 / 54 · 習います · 日文 1 / 3",
+      "time": 176711.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-naraimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "39 / 54 · 習います · 日文 1 / 3",
+      "time": 177734.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-naraimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "39 / 54 · 習います · 日文 2 / 3",
+      "time": 177856.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-naraimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "39 / 54 · 習います · 日文 2 / 3",
+      "time": 178886.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-naraimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "39 / 54 · 習います · 日文 3 / 3",
+      "time": 179007.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-naraimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "39 / 54 · 習います · 日文 3 / 3",
+      "time": 180038.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_naraimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "39 / 54 · 習います · 中文 1 / 1",
+      "time": 180168.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_naraimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "39 / 54 · 習います · 中文 1 / 1",
+      "time": 181254.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-agemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "40 / 54 · あげます · 日文 1 / 3",
+      "time": 181512.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-agemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "40 / 54 · あげます · 日文 1 / 3",
+      "time": 182448.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-agemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "40 / 54 · あげます · 日文 2 / 3",
+      "time": 182571.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-agemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "40 / 54 · あげます · 日文 2 / 3",
+      "time": 183515.60000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-agemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "40 / 54 · あげます · 日文 3 / 3",
+      "time": 183637.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-agemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "40 / 54 · あげます · 日文 3 / 3",
+      "time": 184582.20000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_agemasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "40 / 54 · あげます · 中文 1 / 1",
+      "time": 184712.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_agemasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "40 / 54 · あげます · 中文 1 / 1",
+      "time": 185819.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kakemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "41 / 54 · かけます · 日文 1 / 3",
+      "time": 186077.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kakemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "41 / 54 · かけます · 日文 1 / 3",
+      "time": 187078
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kakemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "41 / 54 · かけます · 日文 2 / 3",
+      "time": 187200
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kakemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "41 / 54 · かけます · 日文 2 / 3",
+      "time": 188208.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kakemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "41 / 54 · かけます · 日文 3 / 3",
+      "time": 188329.70000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-kakemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "41 / 54 · かけます · 日文 3 / 3",
+      "time": 189339.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_kakemasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "41 / 54 · かけます · 中文 1 / 1",
+      "time": 189469.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_kakemasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "41 / 54 · かけます · 中文 1 / 1",
+      "time": 190491.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-karimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "42 / 54 · 借ります · 日文 1 / 3",
+      "time": 190749.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-karimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "42 / 54 · 借ります · 日文 1 / 3",
+      "time": 191729
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-karimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "42 / 54 · 借ります · 日文 2 / 3",
+      "time": 191850.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-karimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "42 / 54 · 借ります · 日文 2 / 3",
+      "time": 192838
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-karimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "42 / 54 · 借ります · 日文 3 / 3",
+      "time": 192959.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-karimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "42 / 54 · 借ります · 日文 3 / 3",
+      "time": 193947.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_karimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "42 / 54 · 借ります · 中文 1 / 1",
+      "time": 194076.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_karimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "42 / 54 · 借ります · 中文 1 / 1",
+      "time": 196272.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-oshiemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "43 / 54 · 教えます · 日文 1 / 3",
+      "time": 196530.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-oshiemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "43 / 54 · 教えます · 日文 1 / 3",
+      "time": 197638
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-oshiemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "43 / 54 · 教えます · 日文 2 / 3",
+      "time": 197759.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-oshiemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "43 / 54 · 教えます · 日文 2 / 3",
+      "time": 198875.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-oshiemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "43 / 54 · 教えます · 日文 3 / 3",
+      "time": 198996.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-oshiemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "43 / 54 · 教えます · 日文 3 / 3",
+      "time": 200113.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_oshiemasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "43 / 54 · 教えます · 中文 1 / 1",
+      "time": 200244.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_oshiemasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "43 / 54 · 教えます · 中文 1 / 1",
+      "time": 201883.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-mou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "44 / 54 · もう · 日文 1 / 3",
+      "time": 202141.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-mou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "44 / 54 · もう · 日文 1 / 3",
+      "time": 202779.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-mou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "44 / 54 · もう · 日文 2 / 3",
+      "time": 202900.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-mou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "44 / 54 · もう · 日文 2 / 3",
+      "time": 203547.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-mou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "44 / 54 · もう · 日文 3 / 3",
+      "time": 203667.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-mou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "44 / 54 · もう · 日文 3 / 3",
+      "time": 204315.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_mou.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "44 / 54 · もう · 中文 1 / 1",
+      "time": 204445.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_mou.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "44 / 54 · もう · 中文 1 / 1",
+      "time": 205360.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-sakki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "45 / 54 · さっき · 日文 1 / 3",
+      "time": 205617.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-sakki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "45 / 54 · さっき · 日文 1 / 3",
+      "time": 206235.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-sakki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "45 / 54 · さっき · 日文 2 / 3",
+      "time": 206356.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-sakki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "45 / 54 · さっき · 日文 2 / 3",
+      "time": 206982
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-sakki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "45 / 54 · さっき · 日文 3 / 3",
+      "time": 207104.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-sakki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "45 / 54 · さっき · 日文 3 / 3",
+      "time": 207750.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_sakki.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "45 / 54 · さっき · 中文 1 / 1",
+      "time": 207879.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_sakki.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "45 / 54 · さっき · 中文 1 / 1",
+      "time": 208859.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-tattaima.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "46 / 54 · たった今 · 日文 1 / 3",
+      "time": 209117.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-tattaima.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "46 / 54 · たった今 · 日文 1 / 3",
+      "time": 210011.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-tattaima.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "46 / 54 · たった今 · 日文 2 / 3",
+      "time": 210133.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-tattaima.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "46 / 54 · たった今 · 日文 2 / 3",
+      "time": 211035.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-tattaima.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "46 / 54 · たった今 · 日文 3 / 3",
+      "time": 211157.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-tattaima.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "46 / 54 · たった今 · 日文 3 / 3",
+      "time": 212059.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_tattaima.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "46 / 54 · たった今 · 中文 1 / 1",
+      "time": 212189.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_tattaima.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "46 / 54 · たった今 · 中文 1 / 1",
+      "time": 214342
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-mouichido.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "47 / 54 · もう一度 · 日文 1 / 3",
+      "time": 214600.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-mouichido.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "47 / 54 · もう一度 · 日文 1 / 3",
+      "time": 215792.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-mouichido.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "47 / 54 · もう一度 · 日文 2 / 3",
+      "time": 215914.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-mouichido.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "47 / 54 · もう一度 · 日文 2 / 3",
+      "time": 217116.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-mouichido.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "47 / 54 · もう一度 · 日文 3 / 3",
+      "time": 217238.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-mouichido.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "47 / 54 · もう一度 · 日文 3 / 3",
+      "time": 218438
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_mouichido.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "47 / 54 · もう一度 · 中文 1 / 1",
+      "time": 218569
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_mouichido.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "47 / 54 · もう一度 · 中文 1 / 1",
+      "time": 219590
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-maeni.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "48 / 54 · 前に · 日文 1 / 3",
+      "time": 219848.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-maeni.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "48 / 54 · 前に · 日文 1 / 3",
+      "time": 220763.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-maeni.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "48 / 54 · 前に · 日文 2 / 3",
+      "time": 220884.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-maeni.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "48 / 54 · 前に · 日文 2 / 3",
+      "time": 221808.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-maeni.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "48 / 54 · 前に · 日文 3 / 3",
+      "time": 221929.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-maeni.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "48 / 54 · 前に · 日文 3 / 3",
+      "time": 222853.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_maeni.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "48 / 54 · 前に · 中文 1 / 1",
+      "time": 222983
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_maeni.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "48 / 54 · 前に · 中文 1 / 1",
+      "time": 223941.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-chin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "49 / 54 · 陳 · 日文 1 / 3",
+      "time": 224199.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-chin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "49 / 54 · 陳 · 日文 1 / 3",
+      "time": 224816.60000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-chin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "49 / 54 · 陳 · 日文 2 / 3",
+      "time": 224937.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-chin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "49 / 54 · 陳 · 日文 2 / 3",
+      "time": 225563.20000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-chin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "49 / 54 · 陳 · 日文 3 / 3",
+      "time": 225684.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-chin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "49 / 54 · 陳 · 日文 3 / 3",
+      "time": 226310
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_chin.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "49 / 54 · 陳 · 中文 1 / 1",
+      "time": 226440.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_chin.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "49 / 54 · 陳 · 中文 1 / 1",
+      "time": 227291.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-doudesuka.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "50 / 54 · どうですか · 日文 1 / 3",
+      "time": 227549.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-doudesuka.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "50 / 54 · どうですか · 日文 1 / 3",
+      "time": 228549.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-doudesuka.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "50 / 54 · どうですか · 日文 2 / 3",
+      "time": 228671.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-doudesuka.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "50 / 54 · どうですか · 日文 2 / 3",
+      "time": 229680.60000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-doudesuka.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "50 / 54 · どうですか · 日文 3 / 3",
+      "time": 229802.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-doudesuka.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "50 / 54 · どうですか · 日文 3 / 3",
+      "time": 230811.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_doudesuka.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "50 / 54 · どうですか · 中文 1 / 1",
+      "time": 230941.70000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_doudesuka.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "50 / 54 · どうですか · 中文 1 / 1",
+      "time": 231814
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-onegaishimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "51 / 54 · お願いします · 日文 1 / 3",
+      "time": 232072.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-onegaishimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "51 / 54 · お願いします · 日文 1 / 3",
+      "time": 233349.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-onegaishimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "51 / 54 · お願いします · 日文 2 / 3",
+      "time": 233470.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-onegaishimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "51 / 54 · お願いします · 日文 2 / 3",
+      "time": 234757.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-onegaishimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "51 / 54 · お願いします · 日文 3 / 3",
+      "time": 234878.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-onegaishimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "51 / 54 · お願いします · 日文 3 / 3",
+      "time": 236165.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_onegaishimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "51 / 54 · お願いします · 中文 1 / 1",
+      "time": 236296.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_onegaishimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "51 / 54 · お願いします · 中文 1 / 1",
+      "time": 238363.20000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-wakarimashita.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "52 / 54 · 分かりました · 日文 1 / 3",
+      "time": 238622.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-wakarimashita.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "52 / 54 · 分かりました · 日文 1 / 3",
+      "time": 239771.20000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-wakarimashita.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "52 / 54 · 分かりました · 日文 2 / 3",
+      "time": 239892.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-wakarimashita.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "52 / 54 · 分かりました · 日文 2 / 3",
+      "time": 241051.20000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-wakarimashita.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "52 / 54 · 分かりました · 日文 3 / 3",
+      "time": 241172.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-wakarimashita.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "52 / 54 · 分かりました · 日文 3 / 3",
+      "time": 242331.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_wakarimashita.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "52 / 54 · 分かりました · 中文 1 / 1",
+      "time": 242462.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_wakarimashita.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "52 / 54 · 分かりました · 中文 1 / 1",
+      "time": 243462
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-yokattadesu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "53 / 54 · よかったです · 日文 1 / 3",
+      "time": 243720.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-yokattadesu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "53 / 54 · よかったです · 日文 1 / 3",
+      "time": 245232.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-yokattadesu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "53 / 54 · よかったです · 日文 2 / 3",
+      "time": 245354.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-yokattadesu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "53 / 54 · よかったです · 日文 2 / 3",
+      "time": 246875.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-yokattadesu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "53 / 54 · よかったです · 日文 3 / 3",
+      "time": 246995.70000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-yokattadesu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "53 / 54 · よかったです · 日文 3 / 3",
+      "time": 248517.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_yokattadesu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "53 / 54 · よかったです · 中文 1 / 1",
+      "time": 248647.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_yokattadesu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "53 / 54 · よかったです · 中文 1 / 1",
+      "time": 249670
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-sama.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "54 / 54 · ～様 · 日文 1 / 3",
+      "time": 249928.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-sama.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "54 / 54 · ～様 · 日文 1 / 3",
+      "time": 250715.20000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-sama.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "54 / 54 · ～様 · 日文 2 / 3",
+      "time": 250837.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-sama.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "54 / 54 · ～様 · 日文 2 / 3",
+      "time": 251632.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-sama.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "54 / 54 · ～様 · 日文 3 / 3",
+      "time": 251755.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l8-vocab-sama.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "54 / 54 · ～様 · 日文 3 / 3",
+      "time": 252549.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_sama.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "54 / 54 · ～様 · 中文 1 / 1",
+      "time": 252680.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson8-zh/l8_sama.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "已读完 54 个词 · 日文 3 遍 · 中文 1 遍",
+      "time": 256305
+    }
+  ]
+}

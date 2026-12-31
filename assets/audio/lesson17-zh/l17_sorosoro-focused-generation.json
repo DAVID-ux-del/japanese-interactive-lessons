@@ -1,0 +1,51 @@
+{
+  "lesson": "lesson17",
+  "count": 1,
+  "tool": "audio_to_audio_plus",
+  "reference": {
+    "local": "/Users/bytedance/Documents/日语互动/assets/audio/lesson17-zh/reference-japanese.wav",
+    "url": "https://aka.doubaocdn.com/s/1JhsUa8FRI",
+    "sha256": "6c89d9b6d46c2a8bdea780516186f1575ffea856de5a01b6cb35c70d032fcc17",
+    "duration_sec": 9.869,
+    "upload_roundtrip_sha_match": true,
+    "accepted": true,
+    "use": "仅参考成年女性音色、声线、音高与自然语气；不模仿日语口音"
+  },
+  "items": [
+    {
+      "key": "l17_sorosoro",
+      "text": "快要，差不多该做某件事了",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/1JhsUa8FRI",
+      "native_url": "https://aka.doubaocdn.com/s/ELcHcoqm8V",
+      "original_path": "originals/l17_sorosoro-original.wav",
+      "original_absolute_path": "/Users/bytedance/Library/Application Support/Doubao/Default/.doubao/agent_mode/workspace/.sessions/38462861988460802/agents/m_0cwraVWSkmW/originals/l17_sorosoro-original.wav",
+      "split_range": null,
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 3.193,
+        "rms": 3719.6,
+        "peak": 21490,
+        "non_silent": true,
+        "voiced_bursts": 6,
+        "leading_silence_ms": 40,
+        "trailing_silence_ms": 60,
+        "sha256": "fb266a1dd7f59984b08f956a4ebd8bcc0b3d5e769ab52bf4b539801e1d7441a1"
+      },
+      "asr": {
+        "lang": "zh",
+        "expected": "快要，差不多该做某件事了",
+        "models": {
+          "whisper-large-v3-turbo": "快要,差不多该做某件事了。",
+          "whisper-small-mlx": "快要,差不多该做某件事了。"
+        },
+        "primary": "快要,差不多该做某件事了。",
+        "match": true,
+        "condition_on_previous_text": false,
+        "answer_fed_to_model": false
+      },
+      "source": "doubao native audio_to_audio_plus; no other TTS/service; no music, no intro, no prompt words; body read once at normal speed"
+    }
+  ]
+}

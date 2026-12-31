@@ -1,0 +1,31 @@
+{
+  "l21_watashimasu": {
+    "model": "mlx-community/whisper-small-mlx",
+    "recognized": "交给第一个",
+    "transcription": {
+      "text": "交给第一个",
+      "segments": [
+        {
+          "id": 0,
+          "seek": 0,
+          "start": 0.0,
+          "end": 2.0,
+          "text": "交给第一个",
+          "tokens": [
+            50364,
+            28455,
+            23197,
+            18049,
+            7549,
+            50464
+          ],
+          "temperature": 0.0,
+          "avg_logprob": -0.592541013445173,
+          "compression_ratio": 0.625,
+          "no_speech_prob": 0.10002901405096054
+        }
+      ],
+      "language": "zh"
+    }
+  }
+}

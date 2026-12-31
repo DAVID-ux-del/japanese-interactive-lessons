@@ -1,0 +1,141 @@
+{
+  "verifiedAt": "2026-12-30T14:58:56.334209",
+  "service": "local Doubao desktop app",
+  "sentences": 3,
+  "words": 25,
+  "nativeFiles": 28,
+  "nativeTextMappingsAndHashesVerified": true,
+  "image": {
+    "originalUnmodified": true,
+    "desktopAndMobileFit": true
+  },
+  "audio": {
+    "wordSpeedFromOriginal": 1.3,
+    "sentenceSpeedFromOriginal": 1,
+    "browserPlaybackRate": 1,
+    "originalsRetained": true
+  },
+  "browser": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "played": 57,
+      "maxLatencyMs": 20.799999997019768,
+      "errors": []
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "played": 57,
+      "maxLatencyMs": 8.900000005960464,
+      "errors": []
+    }
+  ],
+  "sentenceTranscripts": [
+    {
+      "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments-07/sentences/c01-original.wav",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.6000000000000005,
+          "text": "シーンのクリップ 品番教えてほしいです"
+        }
+      ],
+      "text": "シーンのクリップ 品番教えてほしいです"
+    },
+    {
+      "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments-07/sentences/c02-original.wav",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 7.82,
+          "text": "見失った でもこれ人気なやつやから探したらすぐ見つかるはず"
+        }
+      ],
+      "text": "見失った でもこれ人気なやつやから探したらすぐ見つかるはず"
+    },
+    {
+      "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments-07/sentences/c03-original.wav",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.12,
+          "text": "これ見て練習してたから動画出してくれて嬉しい"
+        }
+      ],
+      "text": "これ見て練習してたから動画出してくれて嬉しい"
+    }
+  ],
+  "wordReviewTranscripts": [
+    {
+      "file": "/tmp/tiktok-doubao-audio/more-words-7-1.wav",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.6000000000000005,
+          "text": "シーンの クリップ"
+        },
+        {
+          "start": 5.6000000000000005,
+          "end": 10.0,
+          "text": "品番 教えて"
+        },
+        {
+          "start": 10.0,
+          "end": 15.84,
+          "text": "欲しい です 見失った"
+        },
+        {
+          "start": 15.84,
+          "end": 19.84,
+          "text": "でも これ"
+        }
+      ],
+      "text": "シーンの クリップ品番 教えて欲しい です 見失ったでも これ"
+    },
+    {
+      "file": "/tmp/tiktok-doubao-audio/more-words-7-2.wav",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 19.86,
+          "text": "人気な やつ いやから 探したら すぐ 見つかる はず 見て 練習 してた"
+        }
+      ],
+      "text": "人気な やつ いやから 探したら すぐ 見つかる はず 見て 練習 してた"
+    },
+    {
+      "file": "/tmp/tiktok-doubao-audio/more-words-7-3.wav",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 10.200000000000001,
+          "text": "から どうが出してくれてうれしいわら"
+        }
+      ],
+      "text": "から どうが出してくれてうれしいわら"
+    }
+  ],
+  "asrNote": "ASR supports pronunciation review; short words and homophones can be misrecognized. No claim of human listening or speaker-ID locking.",
+  "focusedTranscripts": [
+    {
+      "model": "base",
+      "lesson": 7,
+      "group": "words",
+      "key": "yakara",
+      "text": "やっかだ"
+    },
+    {
+      "model": "small",
+      "lesson": 7,
+      "group": "words",
+      "key": "yakara",
+      "text": "やから"
+    }
+  ],
+  "pronunciationReviewNote": "ASR preserves sentence content in general; SHEIN and Senacure remain uncertain in automatic transcripts. Native requested readings are retained; no claim of complete pronunciation accuracy."
+}

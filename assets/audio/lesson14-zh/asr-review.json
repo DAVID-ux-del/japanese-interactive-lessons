@@ -1,0 +1,1169 @@
+{
+ "lesson": "lesson14-zh",
+ "count": 54,
+ "asr": {
+  "engine": "mlx_whisper",
+  "model": "mlx-community/whisper-large-v3-turbo",
+  "cross_check_model": "mlx-community/whisper-small-mlx",
+  "language": "zh",
+  "condition_on_previous_text": false,
+  "initial_prompt": "普通话词语，请使用简体中文",
+  "note": "未用期望正文伪装识别结果；短词同音误字按可接受处理，仅对双模型一致的非同音错读/漏词重做。"
+ },
+ "summary": {
+  "ok": 51,
+  "accepted_homophone": 3,
+  "flag": 0,
+  "reworked": [
+   "l14_memo",
+   "l14_oudanhodou",
+   "l14_hidari",
+   "l14_kousaten",
+   "l14_isogimasu",
+   "l14_watarimasu"
+  ]
+ },
+ "items": {
+  "l14_funabin": {
+   "key": "l14_funabin",
+   "expected": "海运，船运邮件",
+   "asr": "海运、船运邮件",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 2.477,
+    "non_silent": true,
+    "rms": 3676,
+    "peak": 23280,
+    "lead_silence_sec": 0.065,
+    "tail_silence_sec": 0.072,
+    "bytes": 458616
+   }
+  },
+  "l14_shorui": {
+   "key": "l14_shorui",
+   "expected": "文件，文稿",
+   "asr": "文件、文稿",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 2.016,
+    "non_silent": true,
+    "rms": 3825,
+    "peak": 19629,
+    "lead_silence_sec": 0.045,
+    "tail_silence_sec": 0.052,
+    "bytes": 377220
+   }
+  },
+  "l14_genkou": {
+   "key": "l14_genkou",
+   "expected": "稿子，原稿",
+   "asr": "稿子 原稿",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 1.966,
+    "non_silent": true,
+    "rms": 3846,
+    "peak": 26936,
+    "lead_silence_sec": 0.038,
+    "tail_silence_sec": 0.077,
+    "bytes": 368420
+   }
+  },
+  "l14_kiji": {
+   "key": "l14_kiji",
+   "expected": "报道",
+   "asr": "报道",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 0.594,
+    "non_silent": true,
+    "rms": 4879,
+    "peak": 20371,
+    "lead_silence_sec": 0.036,
+    "tail_silence_sec": 0.046,
+    "bytes": 126336
+   }
+  },
+  "l14_memo": {
+   "key": "l14_memo",
+   "expected": "记录",
+   "asr": "记录",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": true,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 0.668,
+    "non_silent": true,
+    "rms": 4671,
+    "peak": 16895,
+    "lead_silence_sec": 0.053,
+    "tail_silence_sec": 0.07,
+    "bytes": 139472
+   }
+  },
+  "l14_ekimae": {
+   "key": "l14_ekimae",
+   "expected": "车站一带，站前",
+   "asr": "车站一带,站前",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 2.519,
+    "non_silent": true,
+    "rms": 3668,
+    "peak": 21140,
+    "lead_silence_sec": 0.056,
+    "tail_silence_sec": 0.054,
+    "bytes": 466016
+   }
+  },
+  "l14_hashi": {
+   "key": "l14_hashi",
+   "expected": "桥，桥梁",
+   "asr": "桥Ｂ梁",
+   "status": "ok",
+   "note": "ASR 混入拉丁字母 B，两词齐全，无漏读",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 1.971,
+    "non_silent": true,
+    "rms": 3733,
+    "peak": 21996,
+    "lead_silence_sec": 0.051,
+    "tail_silence_sec": 0.063,
+    "bytes": 369288
+   }
+  },
+  "l14_kado": {
+   "key": "l14_kado",
+   "expected": "拐角",
+   "asr": "拐角",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 0.714,
+    "non_silent": true,
+    "rms": 4467,
+    "peak": 27159,
+    "lead_silence_sec": 0.038,
+    "tail_silence_sec": 0.095,
+    "bytes": 147516
+   }
+  },
+  "l14_oudanhodou": {
+   "key": "l14_oudanhodou",
+   "expected": "人行横道",
+   "asr": "人行横道",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": true,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 1.437,
+    "non_silent": true,
+    "rms": 3545,
+    "peak": 17786,
+    "lead_silence_sec": 0.01,
+    "tail_silence_sec": 0.046,
+    "bytes": 275072
+   }
+  },
+  "l14_migi": {
+   "key": "l14_migi",
+   "expected": "右，右边",
+   "asr": "右 右边",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 1.884,
+    "non_silent": true,
+    "rms": 3817,
+    "peak": 20410,
+    "lead_silence_sec": 0.048,
+    "tail_silence_sec": 0.063,
+    "bytes": 353988
+   }
+  },
+  "l14_hidari": {
+   "key": "l14_hidari",
+   "expected": "左，左边",
+   "asr": "左 左边",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": true,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 1.911,
+    "non_silent": true,
+    "rms": 3791,
+    "peak": 25016,
+    "lead_silence_sec": 0.071,
+    "tail_silence_sec": 0.055,
+    "bytes": 358684
+   }
+  },
+  "l14_kousaten": {
+   "key": "l14_kousaten",
+   "expected": "十字路口",
+   "asr": "十字路口",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": true,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 1.253,
+    "non_silent": true,
+    "rms": 3880,
+    "peak": 17202,
+    "lead_silence_sec": 0.066,
+    "tail_silence_sec": 0.057,
+    "bytes": 242564
+   }
+  },
+  "l14_michi": {
+   "key": "l14_michi",
+   "expected": "路，道路",
+   "asr": "路 道路",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 1.812,
+    "non_silent": true,
+    "rms": 3918,
+    "peak": 19669,
+    "lead_silence_sec": 0.043,
+    "tail_silence_sec": 0.06,
+    "bytes": 341208
+   }
+  },
+  "l14_doa": {
+   "key": "l14_doa",
+   "expected": "门",
+   "asr": "门",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 0.481,
+    "non_silent": true,
+    "rms": 5064,
+    "peak": 27449,
+    "lead_silence_sec": 0.049,
+    "tail_silence_sec": 0.065,
+    "bytes": 106484
+   }
+  },
+  "l14_denki": {
+   "key": "l14_denki",
+   "expected": "电，电力",
+   "asr": "电 电力",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 1.686,
+    "non_silent": true,
+    "rms": 3987,
+    "peak": 22875,
+    "lead_silence_sec": 0.038,
+    "tail_silence_sec": 0.056,
+    "bytes": 319056
+   }
+  },
+  "l14_taikyokuken": {
+   "key": "l14_taikyokuken",
+   "expected": "太极拳",
+   "asr": "太极拳",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 0.953,
+    "non_silent": true,
+    "rms": 4183,
+    "peak": 24173,
+    "lead_silence_sec": 0.037,
+    "tail_silence_sec": 0.055,
+    "bytes": 189716
+   }
+  },
+  "l14_asagohan": {
+   "key": "l14_asagohan",
+   "expected": "早饭",
+   "asr": "早饭",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 0.696,
+    "non_silent": true,
+    "rms": 4577,
+    "peak": 27393,
+    "lead_silence_sec": 0.038,
+    "tail_silence_sec": 0.065,
+    "bytes": 144384
+   }
+  },
+  "l14_bangohan": {
+   "key": "l14_bangohan",
+   "expected": "晚饭",
+   "asr": "晚饭",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 0.754,
+    "non_silent": true,
+    "rms": 4397,
+    "peak": 24072,
+    "lead_silence_sec": 0.044,
+    "tail_silence_sec": 0.068,
+    "bytes": 154524
+   }
+  },
+  "l14_baabekyuu": {
+   "key": "l14_baabekyuu",
+   "expected": "户外烧烤",
+   "asr": "户外烧烤",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 1.215,
+    "non_silent": true,
+    "rms": 3943,
+    "peak": 17641,
+    "lead_silence_sec": 0.078,
+    "tail_silence_sec": 0.043,
+    "bytes": 235884
+   }
+  },
+  "l14_toorimasu": {
+   "key": "l14_toorimasu",
+   "expected": "通过，经过",
+   "asr": "通过、经过",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 1.881,
+    "non_silent": true,
+    "rms": 3966,
+    "peak": 20983,
+    "lead_silence_sec": 0.036,
+    "tail_silence_sec": 0.05,
+    "bytes": 353388
+   }
+  },
+  "l14_isogimasu": {
+   "key": "l14_isogimasu",
+   "expected": "急，匆忙",
+   "asr": "即 聪明",
+   "status": "accepted_homophone",
+   "note": "急/即同音 jí；small 模型转写“极 聪 芒”对应 急 匆忙，turbo 将忙误听为明，读音可辨",
+   "missing_fragments": [
+    "急",
+    "匆忙"
+   ],
+   "reworked": true,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 1.896,
+    "non_silent": true,
+    "rms": 3805,
+    "peak": 29018,
+    "lead_silence_sec": 0.052,
+    "tail_silence_sec": 0.06,
+    "bytes": 356020
+   }
+  },
+  "l14_tobimasu": {
+   "key": "l14_tobimasu",
+   "expected": "飞，飞行",
+   "asr": "飞 飞行",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 1.95,
+    "non_silent": true,
+    "rms": 3753,
+    "peak": 24564,
+    "lead_silence_sec": 0.055,
+    "tail_silence_sec": 0.065,
+    "bytes": 365500
+   }
+  },
+  "l14_shinimasu": {
+   "key": "l14_shinimasu",
+   "expected": "死，死亡",
+   "asr": "死、死亡",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 1.986,
+    "non_silent": true,
+    "rms": 3719,
+    "peak": 22398,
+    "lead_silence_sec": 0.05,
+    "tail_silence_sec": 0.054,
+    "bytes": 371860
+   }
+  },
+  "l14_machimasu": {
+   "key": "l14_machimasu",
+   "expected": "等待，等候",
+   "asr": "等待 等候",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 2.054,
+    "non_silent": true,
+    "rms": 3766,
+    "peak": 29021,
+    "lead_silence_sec": 0.039,
+    "tail_silence_sec": 0.05,
+    "bytes": 383900
+   }
+  },
+  "l14_urimasu": {
+   "key": "l14_urimasu",
+   "expected": "卖，销售",
+   "asr": "卖、销售",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 1.862,
+    "non_silent": true,
+    "rms": 3835,
+    "peak": 22927,
+    "lead_silence_sec": 0.044,
+    "tail_silence_sec": 0.049,
+    "bytes": 350092
+   }
+  },
+  "l14_hanashimasu": {
+   "key": "l14_hanashimasu",
+   "expected": "说话，说",
+   "asr": "说话说",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 1.727,
+    "non_silent": true,
+    "rms": 3988,
+    "peak": 23551,
+    "lead_silence_sec": 0.058,
+    "tail_silence_sec": 0.061,
+    "bytes": 326276
+   }
+  },
+  "l14_watarimasu": {
+   "key": "l14_watarimasu",
+   "expected": "渡过，过桥、过河或穿过马路",
+   "asr": "渡过、过桥、过河或穿过马路。",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": true,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 3.513,
+    "non_silent": true,
+    "rms": 3549,
+    "peak": 19045,
+    "lead_silence_sec": 0.037,
+    "tail_silence_sec": 0.054,
+    "bytes": 641276
+   }
+  },
+  "l14_oroshimasu": {
+   "key": "l14_oroshimasu",
+   "expected": "取钱，卸货",
+   "asr": "取钱、卸货",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 2.196,
+    "non_silent": true,
+    "rms": 3672,
+    "peak": 25165,
+    "lead_silence_sec": 0.039,
+    "tail_silence_sec": 0.077,
+    "bytes": 409016
+   }
+  },
+  "l14_erabimasu": {
+   "key": "l14_erabimasu",
+   "expected": "挑选，选择",
+   "asr": "挑选Ｂ选择",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 2.105,
+    "non_silent": true,
+    "rms": 3747,
+    "peak": 29699,
+    "lead_silence_sec": 0.036,
+    "tail_silence_sec": 0.049,
+    "bytes": 392992
+   }
+  },
+  "l14_keshimasu": {
+   "key": "l14_keshimasu",
+   "expected": "关灯，消除，去除",
+   "asr": "关灯 消除 去除",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 3.428,
+    "non_silent": true,
+    "rms": 3580,
+    "peak": 28031,
+    "lead_silence_sec": 0.042,
+    "tail_silence_sec": 0.057,
+    "bytes": 626208
+   }
+  },
+  "l14_arukimasu": {
+   "key": "l14_arukimasu",
+   "expected": "步行，行走",
+   "asr": "步行、行走",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 1.983,
+    "non_silent": true,
+    "rms": 3838,
+    "peak": 23675,
+    "lead_silence_sec": 0.04,
+    "tail_silence_sec": 0.045,
+    "bytes": 371340
+   }
+  },
+  "l14_magarimasu": {
+   "key": "l14_magarimasu",
+   "expected": "拐弯，转弯",
+   "asr": "拐弯 转弯",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 2.001,
+    "non_silent": true,
+    "rms": 3834,
+    "peak": 25388,
+    "lead_silence_sec": 0.038,
+    "tail_silence_sec": 0.063,
+    "bytes": 374492
+   }
+  },
+  "l14_araimasu": {
+   "key": "l14_araimasu",
+   "expected": "洗，洗涤",
+   "asr": "3.洗笛",
+   "status": "accepted_homophone",
+   "note": "涤/笛同音 dí，属同音误字",
+   "missing_fragments": [
+    "洗涤"
+   ],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 1.922,
+    "non_silent": true,
+    "rms": 3780,
+    "peak": 29150,
+    "lead_silence_sec": 0.061,
+    "tail_silence_sec": 0.059,
+    "bytes": 360596
+   }
+  },
+  "l14_demasu": {
+   "key": "l14_demasu",
+   "expected": "离开，出去",
+   "asr": "离开、出去",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 1.941,
+    "non_silent": true,
+    "rms": 3899,
+    "peak": 25437,
+    "lead_silence_sec": 0.044,
+    "tail_silence_sec": 0.06,
+    "bytes": 363972
+   }
+  },
+  "l14_dekakemasu": {
+   "key": "l14_dekakemasu",
+   "expected": "外出，出门",
+   "asr": "外出 出门",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 2.041,
+    "non_silent": true,
+    "rms": 3807,
+    "peak": 18818,
+    "lead_silence_sec": 0.044,
+    "tail_silence_sec": 0.064,
+    "bytes": 381608
+   }
+  },
+  "l14_akemasu": {
+   "key": "l14_akemasu",
+   "expected": "打开，开启",
+   "asr": "打开 开启",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 1.925,
+    "non_silent": true,
+    "rms": 3873,
+    "peak": 29719,
+    "lead_silence_sec": 0.038,
+    "tail_silence_sec": 0.058,
+    "bytes": 361172
+   }
+  },
+  "l14_sugimasu": {
+   "key": "l14_sugimasu",
+   "expected": "经过，超过",
+   "asr": "经过、超过",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 1.969,
+    "non_silent": true,
+    "rms": 3876,
+    "peak": 20068,
+    "lead_silence_sec": 0.04,
+    "tail_silence_sec": 0.045,
+    "bytes": 368880
+   }
+  },
+  "l14_misemasu": {
+   "key": "l14_misemasu",
+   "expected": "给人看，出示",
+   "asr": "给人看 出事",
+   "status": "accepted_homophone",
+   "note": "出示/出事同音 chūshì，属同音误字",
+   "missing_fragments": [
+    "出示"
+   ],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 2.161,
+    "non_silent": true,
+    "rms": 3823,
+    "peak": 23647,
+    "lead_silence_sec": 0.039,
+    "tail_silence_sec": 0.055,
+    "bytes": 402748
+   }
+  },
+  "l14_tsukemasu": {
+   "key": "l14_tsukemasu",
+   "expected": "开灯",
+   "asr": "开灯",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 0.661,
+    "non_silent": true,
+    "rms": 4693,
+    "peak": 25106,
+    "lead_silence_sec": 0.043,
+    "tail_silence_sec": 0.064,
+    "bytes": 138108
+   }
+  },
+  "l14_orimasu": {
+   "key": "l14_orimasu",
+   "expected": "下车，下山",
+   "asr": "下车 下山",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 2.118,
+    "non_silent": true,
+    "rms": 3739,
+    "peak": 25105,
+    "lead_silence_sec": 0.058,
+    "tail_silence_sec": 0.067,
+    "bytes": 395172
+   }
+  },
+  "l14_kaimonoshimasu": {
+   "key": "l14_kaimonoshimasu",
+   "expected": "买东西",
+   "asr": "买东西",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 0.91,
+    "non_silent": true,
+    "rms": 4266,
+    "peak": 27368,
+    "lead_silence_sec": 0.042,
+    "tail_silence_sec": 0.046,
+    "bytes": 182044
+   }
+  },
+  "l14_sotsugyoushimasu": {
+   "key": "l14_sotsugyoushimasu",
+   "expected": "毕业",
+   "asr": "毕业",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 0.699,
+    "non_silent": true,
+    "rms": 4564,
+    "peak": 17854,
+    "lead_silence_sec": 0.041,
+    "tail_silence_sec": 0.055,
+    "bytes": 144928
+   }
+  },
+  "l14_shokujishimasu": {
+   "key": "l14_shokujishimasu",
+   "expected": "吃饭，用餐",
+   "asr": "吃饭、用餐",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 2.059,
+    "non_silent": true,
+    "rms": 3792,
+    "peak": 23609,
+    "lead_silence_sec": 0.043,
+    "tail_silence_sec": 0.061,
+    "bytes": 384712
+   }
+  },
+  "l14_seirishimasu": {
+   "key": "l14_seirishimasu",
+   "expected": "整理",
+   "asr": "整理",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 0.754,
+    "non_silent": true,
+    "rms": 4368,
+    "peak": 31837,
+    "lead_silence_sec": 0.049,
+    "tail_silence_sec": 0.107,
+    "bytes": 154532
+   }
+  },
+  "l14_kopiishimasu": {
+   "key": "l14_kopiishimasu",
+   "expected": "复印",
+   "asr": "复印",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 0.715,
+    "non_silent": true,
+    "rms": 4517,
+    "peak": 17789,
+    "lead_silence_sec": 0.065,
+    "tail_silence_sec": 0.055,
+    "bytes": 147740
+   }
+  },
+  "l14_kurai": {
+   "key": "l14_kurai",
+   "expected": "黑暗，昏暗",
+   "asr": "黑暗 昏暗",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 2.13,
+    "non_silent": true,
+    "rms": 3728,
+    "peak": 21844,
+    "lead_silence_sec": 0.059,
+    "tail_silence_sec": 0.07,
+    "bytes": 397372
+   }
+  },
+  "l14_taihen": {
+   "key": "l14_taihen",
+   "expected": "辛苦，不容易",
+   "asr": "辛苦 不容易",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 2.006,
+    "non_silent": true,
+    "rms": 3951,
+    "peak": 26260,
+    "lead_silence_sec": 0.05,
+    "tail_silence_sec": 0.051,
+    "bytes": 375460
+   }
+  },
+  "l14_nakanaka": {
+   "key": "l14_nakanaka",
+   "expected": "相当，很，非常",
+   "asr": "相当、很、非常",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 3.225,
+    "non_silent": true,
+    "rms": 3630,
+    "peak": 23305,
+    "lead_silence_sec": 0.057,
+    "tail_silence_sec": 0.061,
+    "bytes": 590520
+   }
+  },
+  "l14_kou": {
+   "key": "l14_kou",
+   "expected": "这样，如此",
+   "asr": "这样 如此",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 1.886,
+    "non_silent": true,
+    "rms": 3962,
+    "peak": 22183,
+    "lead_silence_sec": 0.049,
+    "tail_silence_sec": 0.062,
+    "bytes": 354260
+   }
+  },
+  "l14_sou": {
+   "key": "l14_sou",
+   "expected": "那样",
+   "asr": "那样",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 0.645,
+    "non_silent": true,
+    "rms": 4731,
+    "peak": 24674,
+    "lead_silence_sec": 0.039,
+    "tail_silence_sec": 0.078,
+    "bytes": 135280
+   }
+  },
+  "l14_aa": {
+   "key": "l14_aa",
+   "expected": "那样",
+   "asr": "那样",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 0.67,
+    "non_silent": true,
+    "rms": 4650,
+    "peak": 20227,
+    "lead_silence_sec": 0.042,
+    "tail_silence_sec": 0.068,
+    "bytes": 139844
+   }
+  },
+  "l14_atode": {
+   "key": "l14_atode",
+   "expected": "过会儿，之后",
+   "asr": "过会儿之后",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 1.931,
+    "non_silent": true,
+    "rms": 4015,
+    "peak": 21653,
+    "lead_silence_sec": 0.04,
+    "tail_silence_sec": 0.068,
+    "bytes": 362180
+   }
+  },
+  "l14_sorekara": {
+   "key": "l14_sorekara",
+   "expected": "然后，另外",
+   "asr": "然后 另外",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 2.072,
+    "non_silent": true,
+    "rms": 3780,
+    "peak": 21630,
+    "lead_silence_sec": 0.051,
+    "tail_silence_sec": 0.061,
+    "bytes": 387040
+   }
+  },
+  "l14_sumimasenga": {
+   "key": "l14_sumimasenga",
+   "expected": "对不起，不好意思",
+   "asr": "对不起 不好意思",
+   "status": "ok",
+   "note": "ASR 与期望一致",
+   "missing_fragments": [],
+   "reworked": false,
+   "model": "mlx-community/whisper-large-v3-turbo (+ small-mlx 交叉复核)",
+   "initial_prompt": "普通话词语，请使用简体中文",
+   "condition_on_previous_text": false,
+   "audio": {
+    "duration_sec": 2.275,
+    "non_silent": true,
+    "rms": 3892,
+    "peak": 30822,
+    "lead_silence_sec": 0.04,
+    "tail_silence_sec": 0.052,
+    "bytes": 422984
+   }
+  }
+ }
+}

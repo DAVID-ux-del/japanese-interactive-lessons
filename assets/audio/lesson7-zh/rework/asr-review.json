@@ -1,0 +1,46 @@
+{
+  "model": "mlx-community/whisper-large-v3-turbo",
+  "note": "Automatic transcript assistance, not manual listening. Short clips may trigger Whisper repetition loop; yomimasu clean single-segment transcription confirmed as 读、阅读.",
+  "items": [
+    {
+      "key": "l7_obentou",
+      "expected": "便当，盒饭",
+      "recognized": "便当、盒饭。"
+    },
+    {
+      "key": "l7_soba",
+      "expected": "荞麦面",
+      "recognized": "蕎麦面。"
+    },
+    {
+      "key": "l7_udon",
+      "expected": "乌冬面",
+      "recognized": "乌冬面。"
+    },
+    {
+      "key": "l7_ringo",
+      "expected": "苹果",
+      "recognized": "苹果"
+    },
+    {
+      "key": "l7_tegami",
+      "expected": "信，书信",
+      "recognized": "信、书信。"
+    },
+    {
+      "key": "l7_kaimasu",
+      "expected": "买",
+      "recognized": "买。"
+    },
+    {
+      "key": "l7_torimasu",
+      "expected": "拍照，拍摄",
+      "recognized": "拍照，拍摄。"
+    },
+    {
+      "key": "l7_yomimasu",
+      "expected": "读，阅读",
+      "recognized": "读、阅读。"
+    }
+  ]
+}

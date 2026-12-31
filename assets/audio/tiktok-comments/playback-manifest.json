@@ -1,0 +1,622 @@
+{
+  "sourceService": "doubao",
+  "count": 28,
+  "items": [
+    {
+      "key": "c01",
+      "group": "sentences",
+      "source": "sentences/c01-original.wav",
+      "sourceSha256": "6aedf3274706ccb380220a3c99cbd992cd51ebc0fd7ecd1c18c3dd6b4176a24e",
+      "output": "sentences/c01.mp3",
+      "duration": 3.657143,
+      "speedFromOriginal": 1.0,
+      "trimStart": 0,
+      "trimEnd": 3.6219954648526076,
+      "voiceSpansDb": {
+        "-48": [
+          0.04,
+          3.5500000000000003
+        ],
+        "-42": [
+          0.04,
+          3.5
+        ]
+      },
+      "peak": 0.7220458984375
+    },
+    {
+      "key": "c02",
+      "group": "sentences",
+      "source": "sentences/c02-original.wav",
+      "sourceSha256": "636939cb818d03a3d2ca3238a8ad577791fe631c64791115d02e85c895432b5e",
+      "output": "sentences/c02.mp3",
+      "duration": 1.541224,
+      "speedFromOriginal": 1.0,
+      "trimStart": 0,
+      "trimEnd": 1.512857142857143,
+      "voiceSpansDb": {
+        "-48": [
+          0.03,
+          1.45
+        ],
+        "-42": [
+          0.04,
+          1.37
+        ]
+      },
+      "peak": 0.468597412109375
+    },
+    {
+      "key": "c03",
+      "group": "sentences",
+      "source": "sentences/c03-original.wav",
+      "sourceSha256": "0cfe71ac300d89a219eea6ec1c69a155ca7ca44c50f84d1addd10a41d1476f9a",
+      "output": "sentences/c03.mp3",
+      "duration": 2.76898,
+      "speedFromOriginal": 1.0,
+      "trimStart": 0,
+      "trimEnd": 2.7192743764172334,
+      "voiceSpansDb": {
+        "-48": [
+          0.05,
+          2.64
+        ],
+        "-42": [
+          0.06,
+          2.63
+        ]
+      },
+      "peak": 0.57171630859375
+    },
+    {
+      "key": "c04",
+      "group": "sentences",
+      "source": "sentences/c04-original.wav",
+      "sourceSha256": "6237c64fe7b4b1e535a981f566f1714ccf9b3e108e1f612f4ec675e1e1cd0cf0",
+      "output": "sentences/c04.mp3",
+      "duration": 4.04898,
+      "speedFromOriginal": 1.0,
+      "trimStart": 0,
+      "trimEnd": 4.000680272108844,
+      "voiceSpansDb": {
+        "-48": [
+          0.04,
+          3.92
+        ],
+        "-42": [
+          0.05,
+          3.91
+        ]
+      },
+      "peak": 0.757354736328125
+    },
+    {
+      "key": "c05",
+      "group": "sentences",
+      "source": "sentences/c05-original.wav",
+      "sourceSha256": "0e5d2caa657ffb2778a7a28b8c613b10c4528ed2dc97940fa3d2b5fffde85438",
+      "output": "sentences/c05.mp3",
+      "duration": 5.041633,
+      "speedFromOriginal": 1.0,
+      "trimStart": 0,
+      "trimEnd": 5.010045351473923,
+      "voiceSpansDb": {
+        "-48": [
+          0.06,
+          4.93
+        ],
+        "-42": [
+          0.07,
+          4.93
+        ]
+      },
+      "peak": 0.66070556640625
+    },
+    {
+      "key": "kono",
+      "group": "words",
+      "source": "words/kono-original.wav",
+      "sourceSha256": "66814bcb585bf0decf97b08417d323759445f4b6081fffa36c6be66118ae0c52",
+      "output": "words/kono.mp3",
+      "duration": 0.600816,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 0.733514739229025,
+      "voiceSpansDb": {
+        "-48": [
+          0.04,
+          0.66
+        ],
+        "-42": [
+          0.04,
+          0.64
+        ]
+      },
+      "peak": 0.763916015625
+    },
+    {
+      "key": "oyofuku",
+      "group": "words",
+      "source": "words/oyofuku-original.wav",
+      "sourceSha256": "10afbdc38f62dd8d3c213ddb98bb029d67e1f4b1d41b9fdc1534cf964e271eff",
+      "output": "words/oyofuku.mp3",
+      "duration": 1.018776,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 1.2547165532879818,
+      "voiceSpansDb": {
+        "-48": [
+          0.04,
+          1.18
+        ],
+        "-42": [
+          0.04,
+          1.18
+        ]
+      },
+      "peak": 0.574676513671875
+    },
+    {
+      "key": "ga",
+      "group": "words",
+      "source": "words/ga-original.wav",
+      "sourceSha256": "334dac03f2dd2793e12b9b37cfc0fe8727db2f2c957932563c641e20b2fcbd58",
+      "output": "words/ga.mp3",
+      "duration": 0.417959,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 0.4853514739229025,
+      "voiceSpansDb": {
+        "-48": [
+          0.04,
+          0.43
+        ],
+        "-42": [
+          0.04,
+          0.42
+        ]
+      },
+      "peak": 0.715667724609375
+    },
+    {
+      "key": "tondemonaku",
+      "group": "words",
+      "source": "words/tondemonaku-original.wav",
+      "sourceSha256": "83464c2fa7249b0a6e79ac5bc96b4beba8f5a3a669da35b0ebb073e9f7ac22ca",
+      "output": "words/tondemonaku.mp3",
+      "duration": 1.28,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 1.5766439909297052,
+      "voiceSpansDb": {
+        "-48": [
+          0.03,
+          1.52
+        ],
+        "-42": [
+          0.04,
+          1.51
+        ]
+      },
+      "peak": 0.511688232421875
+    },
+    {
+      "key": "suki",
+      "group": "words",
+      "source": "words/suki-original.wav",
+      "sourceSha256": "3ac6a859f998437804fd6b568d973a26be836301cdc9994f2bac720a2c83ee4f",
+      "output": "words/suki.mp3",
+      "duration": 0.757551,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 0.9285941043083901,
+      "voiceSpansDb": {
+        "-48": [
+          0.05,
+          0.87
+        ],
+        "-42": [
+          0.06,
+          0.84
+        ]
+      },
+      "peak": 0.881591796875
+    },
+    {
+      "key": "dee",
+      "group": "words",
+      "source": "words/dee-original.wav",
+      "sourceSha256": "1408ba988bfea5b5ae3caa486d27e47b1520c521da02afdf6ab6d564220df78d",
+      "output": "words/dee.mp3",
+      "duration": 0.522449,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 0.6540816326530612,
+      "voiceSpansDb": {
+        "-48": [
+          0.04,
+          0.58
+        ],
+        "-42": [
+          0.04,
+          0.58
+        ]
+      },
+      "peak": 0.4888916015625
+    },
+    {
+      "key": "ore",
+      "group": "words",
+      "source": "words/ore-original.wav",
+      "sourceSha256": "14bae55fbc5e516f04ff12d02abeac224207ddf04d883f4954a7fd80f8412725",
+      "output": "words/ore.mp3",
+      "duration": 0.444082,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 0.5404761904761904,
+      "voiceSpansDb": {
+        "-48": [
+          0.03,
+          0.46
+        ],
+        "-42": [
+          0.04,
+          0.45
+        ]
+      },
+      "peak": 0.55902099609375
+    },
+    {
+      "key": "mo",
+      "group": "words",
+      "source": "words/mo-original.wav",
+      "sourceSha256": "4860a95bc2eef2310d529157fcb2c951fc9c0e3fe817c97ca676ea6d87c8b739",
+      "output": "words/mo.mp3",
+      "duration": 0.365714,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 0.41290249433106574,
+      "voiceSpansDb": {
+        "-48": [
+          0.05,
+          0.35000000000000003
+        ],
+        "-42": [
+          0.05,
+          0.34
+        ]
+      },
+      "peak": 0.661865234375
+    },
+    {
+      "key": "konoko",
+      "group": "words",
+      "source": "words/konoko-original.wav",
+      "sourceSha256": "27a73780f0b4333940141509260b7166dde28e1e22575e15cabb6a25cc98a28a",
+      "output": "words/konoko.mp3",
+      "duration": 0.914286,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 1.127981859410431,
+      "voiceSpansDb": {
+        "-48": [
+          0.03,
+          1.05
+        ],
+        "-42": [
+          0.04,
+          1.02
+        ]
+      },
+      "peak": 0.584228515625
+    },
+    {
+      "key": "no",
+      "group": "words",
+      "source": "words/no-original.wav",
+      "sourceSha256": "a19961c6988da1453782ae2932a7388c2bc7c8a8d6bb0cd21f3b19c1d2e40e7b",
+      "output": "words/no.mp3",
+      "duration": 0.391837,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 0.4635827664399093,
+      "voiceSpansDb": {
+        "-48": [
+          0.04,
+          0.38
+        ],
+        "-42": [
+          0.04,
+          0.37
+        ]
+      },
+      "peak": 0.643157958984375
+    },
+    {
+      "key": "fukuso",
+      "group": "words",
+      "source": "words/fukuso-original.wav",
+      "sourceSha256": "fe33089df34e4c974032a10b68917e771c6548c341518155ea81f460e1d49648",
+      "output": "words/fukuso.mp3",
+      "duration": 1.018776,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 1.277845804988662,
+      "voiceSpansDb": {
+        "-48": [
+          0.06,
+          1.23
+        ],
+        "-42": [
+          0.07,
+          1.23
+        ]
+      },
+      "peak": 0.460418701171875
+    },
+    {
+      "key": "daissuki",
+      "group": "words",
+      "source": "words/daissuki-original.wav",
+      "sourceSha256": "a55b6aedeb45609bfa82c54f566cbbbfd2b0ae3aa906c55feb08b142898e1532",
+      "output": "words/daissuki.mp3",
+      "duration": 0.914286,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 1.144716553287982,
+      "voiceSpansDb": {
+        "-48": [
+          0.03,
+          1.05
+        ],
+        "-42": [
+          0.03,
+          1.04
+        ]
+      },
+      "peak": 0.9410400390625
+    },
+    {
+      "key": "doga",
+      "group": "words",
+      "source": "words/doga-original.wav",
+      "sourceSha256": "0aeaffd15b2771c3b893220860f77e3087ab440906d3c941fbc6870538e63f6b",
+      "output": "words/doga.mp3",
+      "duration": 0.783673,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 0.9580952380952381,
+      "voiceSpansDb": {
+        "-48": [
+          0.01,
+          0.9
+        ],
+        "-42": [
+          0.02,
+          0.88
+        ]
+      },
+      "peak": 0.49652099609375
+    },
+    {
+      "key": "de",
+      "group": "words",
+      "source": "words/de-original.wav",
+      "sourceSha256": "a86bd04e24aaa32ea81c93c7a9d57e60e16917bedf8adae9ce78df8d646a89ac",
+      "output": "words/de.mp3",
+      "duration": 0.417959,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 0.48575963718820864,
+      "voiceSpansDb": {
+        "-48": [
+          0.04,
+          0.42
+        ],
+        "-42": [
+          0.05,
+          0.4
+        ]
+      },
+      "peak": 0.749176025390625
+    },
+    {
+      "key": "himarichan",
+      "group": "words",
+      "source": "words/himarichan-original.wav",
+      "sourceSha256": "502368a06e4ec87e068e24575607471ae75eda2c7353200ce106879824251b8b",
+      "output": "words/himarichan.mp3",
+      "duration": 0.862041,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 1.0926757369614513,
+      "voiceSpansDb": {
+        "-48": [
+          0.06,
+          1.04
+        ],
+        "-42": [
+          0.08,
+          1.02
+        ]
+      },
+      "peak": 0.76593017578125
+    },
+    {
+      "key": "nokoto",
+      "group": "words",
+      "source": "words/nokoto-original.wav",
+      "sourceSha256": "172b652c632ac98529dcf1e9f04a72ef9d2a4f4f0190c49182a5d7ee5db8c76b",
+      "output": "words/nokoto.mp3",
+      "duration": 0.992653,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 1.2529705215419502,
+      "voiceSpansDb": {
+        "-48": [
+          0.04,
+          1.19
+        ],
+        "-42": [
+          0.04,
+          1.19
+        ]
+      },
+      "peak": 0.506103515625
+    },
+    {
+      "key": "shirimasita",
+      "group": "words",
+      "source": "words/shirimasita-original.wav",
+      "sourceSha256": "d8e2d28cdacf8e6bc9761966c5c049a8952735fa3153065c9849f0c810c76ed3",
+      "output": "words/shirimasita.mp3",
+      "duration": 1.07102,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 1.357392290249433,
+      "voiceSpansDb": {
+        "-48": [
+          0.06,
+          1.28
+        ],
+        "-42": [
+          0.07,
+          1.27
+        ]
+      },
+      "peak": 0.624176025390625
+    },
+    {
+      "key": "himarisan",
+      "group": "words",
+      "source": "words/himarisan-original.wav",
+      "sourceSha256": "603bc67aa958cc1bad0e532d340517dd904b82465cecfb39d44ea180aae263bc",
+      "output": "words/himarisan.mp3",
+      "duration": 1.018776,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 1.275079365079365,
+      "voiceSpansDb": {
+        "-48": [
+          0.06,
+          1.22
+        ],
+        "-42": [
+          0.08,
+          1.21
+        ]
+      },
+      "peak": 0.823516845703125
+    },
+    {
+      "key": "ikinari",
+      "group": "words",
+      "source": "words/ikinari-original.wav",
+      "sourceSha256": "3837b3cb527aa30235b3f71bd715bbd1a1786f4d6345304f555bc7f6b6a71d5c",
+      "output": "words/ikinari.mp3",
+      "duration": 0.757551,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 0.949047619047619,
+      "voiceSpansDb": {
+        "-48": [
+          0.04,
+          0.87
+        ],
+        "-42": [
+          0.04,
+          0.86
+        ]
+      },
+      "peak": 0.449920654296875
+    },
+    {
+      "key": "warmup",
+      "group": "words",
+      "source": "words/warmup-original.wav",
+      "sourceSha256": "6c124f740f91f952657e71e53efea4e5b447733f07469b5ffbb888371ae0592a",
+      "output": "words/warmup.mp3",
+      "duration": 1.253878,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 1.5672108843537416,
+      "voiceSpansDb": {
+        "-48": [
+          0.04,
+          1.5
+        ],
+        "-42": [
+          0.04,
+          1.49
+        ]
+      },
+      "peak": 0.6258544921875
+    },
+    {
+      "key": "julius",
+      "group": "words",
+      "source": "words/julius-original.wav",
+      "sourceSha256": "0621813b17fa35cd944ce6cb357afe05009e279b92c5e71e0cc5802e743bbd81",
+      "output": "words/julius.mp3",
+      "duration": 1.48898,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 1.8718367346938776,
+      "voiceSpansDb": {
+        "-48": [
+          0.05,
+          1.79
+        ],
+        "-42": [
+          0.06,
+          1.67
+        ]
+      },
+      "peak": 0.53070068359375
+    },
+    {
+      "key": "kimeru",
+      "group": "words",
+      "source": "words/kimeru-original.wav",
+      "sourceSha256": "ddd682a7e20fe5a7283fe71d335a976cb750d958742b70a94894005d676dafea",
+      "output": "words/kimeru.mp3",
+      "duration": 0.992653,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 1.239342403628118,
+      "voiceSpansDb": {
+        "-48": [
+          0.03,
+          1.19
+        ],
+        "-42": [
+          0.05,
+          1.17
+        ]
+      },
+      "peak": 0.39703369140625
+    },
+    {
+      "key": "yatte",
+      "group": "words",
+      "source": "words/yatte-original.wav",
+      "sourceSha256": "38e64d109ae9097097d9922adb89ef53fdad0a6d9429acbb1e1c6fe34289b46e",
+      "output": "words/yatte.mp3",
+      "duration": 1.044898,
+      "speedFromOriginal": 1.3,
+      "trimStart": 0,
+      "trimEnd": 1.313015873015873,
+      "voiceSpansDb": {
+        "-48": [
+          0.04,
+          1.26
+        ],
+        "-42": [
+          0.04,
+          1.25
+        ]
+      },
+      "peak": 0.605987548828125
+    }
+  ]
+}

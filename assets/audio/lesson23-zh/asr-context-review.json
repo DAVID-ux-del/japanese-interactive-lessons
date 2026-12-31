@@ -1,0 +1,652 @@
+{
+  "lesson": 23,
+  "model": "mlx-community/whisper-large-v3-turbo",
+  "items": [
+    {
+      "key": "l23_shuumatsu",
+      "expected": "周末",
+      "start": 0,
+      "end": 0.6748072562358277,
+      "recognized": "周末"
+    },
+    {
+      "key": "l23_sukeeto",
+      "expected": "滑冰",
+      "start": 1.0748072562358277,
+      "end": 1.964829931972789,
+      "recognized": " 滑冰"
+    },
+    {
+      "key": "l23_aji",
+      "expected": "味道",
+      "start": 2.364829931972789,
+      "end": 3.068934240362812,
+      "recognized": " 味道"
+    },
+    {
+      "key": "l23_maikai",
+      "expected": "每次",
+      "start": 3.468934240362812,
+      "end": 4.415532879818594,
+      "recognized": " 每次"
+    },
+    {
+      "key": "l23_tsuukin",
+      "expected": "上下班，通勤",
+      "start": 4.815532879818594,
+      "end": 6.88501133786848,
+      "recognized": " 上下班 银行"
+    },
+    {
+      "key": "l23_fune",
+      "expected": "船",
+      "start": 7.285011337868481,
+      "end": 7.950521541950113,
+      "recognized": " 船"
+    },
+    {
+      "key": "l23_kiji",
+      "expected": "布料",
+      "start": 8.350521541950114,
+      "end": 8.994535147392291,
+      "recognized": " 布料"
+    },
+    {
+      "key": "l23_heitenjikoku",
+      "expected": "打烊时间",
+      "start": 9.39453514739229,
+      "end": 10.5237641723356,
+      "recognized": " 打烊时间"
+    },
+    {
+      "key": "l23_sotsugyoushiki",
+      "expected": "毕业典礼",
+      "start": 10.9237641723356,
+      "end": 11.98018140589569,
+      "recognized": " 毕业典礼"
+    },
+    {
+      "key": "l23_chigaimasu",
+      "expected": "不同，不一样",
+      "start": 12.38018140589569,
+      "end": 14.263333333333332,
+      "recognized": "同 不一样"
+    },
+    {
+      "key": "l23_komimasu",
+      "expected": "拥挤",
+      "start": 14.663333333333332,
+      "end": 15.373151927437641,
+      "recognized": " 拥挤"
+    },
+    {
+      "key": "l23_kimarimasu",
+      "expected": "定下来",
+      "start": 15.77315192743764,
+      "end": 16.636689342403628,
+      "recognized": " 定下来"
+    },
+    {
+      "key": "l23_shirasemasu",
+      "expected": "通知，告诉",
+      "start": 17.036689342403626,
+      "end": 18.78315192743764,
+      "recognized": " 通知 告诉"
+    },
+    {
+      "key": "l23_tashikamemasu",
+      "expected": "核实，确认",
+      "start": 19.183151927437642,
+      "end": 20.95501133786848,
+      "recognized": " 何时 确认"
+    },
+    {
+      "key": "l23_koi",
+      "expected": "浓，口味重",
+      "start": 21.355011337868483,
+      "end": 23.186916099773246,
+      "recognized": " 浓 口味重"
+    },
+    {
+      "key": "l23_usui",
+      "expected": "淡，口味轻",
+      "start": 23.586916099773244,
+      "end": 25.601111111111113,
+      "recognized": " 淡 口味轻"
+    },
+    {
+      "key": "l23_hayai",
+      "expected": "早",
+      "start": 26.00111111111111,
+      "end": 26.622222222222224,
+      "recognized": " 早"
+    },
+    {
+      "key": "l23_osoi",
+      "expected": "晚，慢",
+      "start": 27.022222222222222,
+      "end": 28.26530612244898,
+      "recognized": " 晚 慢"
+    },
+    {
+      "key": "l23_tabun",
+      "expected": "大概，可能",
+      "start": 28.66530612244898,
+      "end": 30.377551020408163,
+      "recognized": "可能"
+    },
+    {
+      "key": "l23_toukyoueki",
+      "expected": "东京站",
+      "start": 30.77755102040816,
+      "end": 31.76394557823129,
+      "recognized": "京站"
+    }
+  ],
+  "transcription": {
+    "text": "周末 滑冰 味道 每次 上下班 银行 船 布料 打烊时间 毕业典礼 不同 不一样 拥挤 定下来 通知 告诉 何时 确认 浓 口味重 淡 口味轻 早 晚 慢大概可能东京站",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 28.12,
+        "text": "周末 滑冰 味道 每次 上下班 银行 船 布料 打烊时间 毕业典礼 不同 不一样 拥挤 定下来 通知 告诉 何时 确认 浓 口味重 淡 口味轻 早 晚 慢",
+        "tokens": [
+          50365,
+          37390,
+          1474,
+          104,
+          220,
+          15868,
+          239,
+          5676,
+          108,
+          220,
+          17268,
+          6025,
+          220,
+          23664,
+          9487,
+          220,
+          5708,
+          4438,
+          44695,
+          220,
+          165,
+          241,
+          114,
+          8082,
+          220,
+          10256,
+          117,
+          220,
+          34688,
+          33404,
+          220,
+          12467,
+          23661,
+          232,
+          44848,
+          220,
+          7256,
+          243,
+          940,
+          248,
+          2347,
+          116,
+          14971,
+          120,
+          19021,
+          13089,
+          19021,
+          2257,
+          14496,
+          220,
+          6852,
+          98,
+          8501,
+          97,
+          220,
+          12088,
+          4438,
+          6912,
+          220,
+          19550,
+          6498,
+          220,
+          44816,
+          220,
+          11906,
+          15729,
+          220,
+          38114,
+          106,
+          7422,
+          97,
+          220,
+          11038,
+          241,
+          220,
+          18144,
+          17268,
+          12624,
+          220,
+          14176,
+          94,
+          220,
+          18144,
+          17268,
+          17819,
+          119,
+          220,
+          21176,
+          220,
+          27080,
+          220,
+          20645,
+          51774
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.15995800620631168,
+        "compression_ratio": 1.1296296296296295,
+        "no_speech_prob": 2.1152973470051073e-11,
+        "words": [
+          {
+            "word": "周",
+            "start": 0.0,
+            "end": 0.18,
+            "probability": 0.326171875
+          },
+          {
+            "word": "末",
+            "start": 0.18,
+            "end": 0.56,
+            "probability": 0.9990234375
+          },
+          {
+            "word": " 滑",
+            "start": 1.16,
+            "end": 1.42,
+            "probability": 0.873046875
+          },
+          {
+            "word": "冰",
+            "start": 1.42,
+            "end": 1.82,
+            "probability": 0.9921875
+          },
+          {
+            "word": " 味",
+            "start": 2.16,
+            "end": 2.64,
+            "probability": 0.9453125
+          },
+          {
+            "word": "道",
+            "start": 2.64,
+            "end": 2.98,
+            "probability": 0.9990234375
+          },
+          {
+            "word": " 每",
+            "start": 3.6,
+            "end": 3.78,
+            "probability": 0.86328125
+          },
+          {
+            "word": "次",
+            "start": 3.78,
+            "end": 4.26,
+            "probability": 0.96142578125
+          },
+          {
+            "word": " 上",
+            "start": 4.92,
+            "end": 5.1,
+            "probability": 0.91845703125
+          },
+          {
+            "word": "下",
+            "start": 5.1,
+            "end": 5.38,
+            "probability": 0.99951171875
+          },
+          {
+            "word": "班",
+            "start": 5.38,
+            "end": 5.66,
+            "probability": 0.9970703125
+          },
+          {
+            "word": " 银",
+            "start": 6.2,
+            "end": 6.4,
+            "probability": 0.475830078125
+          },
+          {
+            "word": "行",
+            "start": 6.4,
+            "end": 6.74,
+            "probability": 0.658203125
+          },
+          {
+            "word": " 船",
+            "start": 7.3,
+            "end": 7.76,
+            "probability": 0.994140625
+          },
+          {
+            "word": " 布",
+            "start": 8.38,
+            "end": 8.54,
+            "probability": 0.99755859375
+          },
+          {
+            "word": "料",
+            "start": 8.54,
+            "end": 8.86,
+            "probability": 0.99951171875
+          },
+          {
+            "word": " 打",
+            "start": 9.44,
+            "end": 9.58,
+            "probability": 1.0
+          },
+          {
+            "word": "烊",
+            "start": 9.58,
+            "end": 9.86,
+            "probability": 0.5224609375
+          },
+          {
+            "word": "时间",
+            "start": 9.86,
+            "end": 10.3,
+            "probability": 0.99853515625
+          },
+          {
+            "word": " 毕",
+            "start": 10.96,
+            "end": 11.14,
+            "probability": 0.99755859375
+          },
+          {
+            "word": "业",
+            "start": 11.14,
+            "end": 11.38,
+            "probability": 0.99853515625
+          },
+          {
+            "word": "典",
+            "start": 11.38,
+            "end": 11.66,
+            "probability": 0.99951171875
+          },
+          {
+            "word": "礼",
+            "start": 11.66,
+            "end": 11.92,
+            "probability": 0.986328125
+          },
+          {
+            "word": " 不",
+            "start": 11.92,
+            "end": 12.54,
+            "probability": 0.421630859375
+          },
+          {
+            "word": "同",
+            "start": 12.54,
+            "end": 12.92,
+            "probability": 0.9970703125
+          },
+          {
+            "word": " 不",
+            "start": 12.92,
+            "end": 13.58,
+            "probability": 0.8994140625
+          },
+          {
+            "word": "一",
+            "start": 13.58,
+            "end": 13.94,
+            "probability": 0.99951171875
+          },
+          {
+            "word": "样",
+            "start": 13.94,
+            "end": 14.18,
+            "probability": 1.0
+          },
+          {
+            "word": " 拥",
+            "start": 14.74,
+            "end": 14.92,
+            "probability": 0.99658203125
+          },
+          {
+            "word": "挤",
+            "start": 14.92,
+            "end": 15.28,
+            "probability": 0.9970703125
+          },
+          {
+            "word": " 定",
+            "start": 15.8,
+            "end": 15.92,
+            "probability": 0.994140625
+          },
+          {
+            "word": "下",
+            "start": 15.92,
+            "end": 16.28,
+            "probability": 0.9990234375
+          },
+          {
+            "word": "来",
+            "start": 16.28,
+            "end": 16.58,
+            "probability": 1.0
+          },
+          {
+            "word": " 通",
+            "start": 17.08,
+            "end": 17.22,
+            "probability": 0.9814453125
+          },
+          {
+            "word": "知",
+            "start": 17.22,
+            "end": 17.58,
+            "probability": 0.99853515625
+          },
+          {
+            "word": " 告诉",
+            "start": 18.2,
+            "end": 18.58,
+            "probability": 0.98486328125
+          },
+          {
+            "word": " 何",
+            "start": 19.3,
+            "end": 19.46,
+            "probability": 0.67041015625
+          },
+          {
+            "word": "时",
+            "start": 19.46,
+            "end": 19.84,
+            "probability": 0.99853515625
+          },
+          {
+            "word": " 确",
+            "start": 20.38,
+            "end": 20.58,
+            "probability": 1.0
+          },
+          {
+            "word": "认",
+            "start": 20.58,
+            "end": 20.86,
+            "probability": 1.0
+          },
+          {
+            "word": " 浓",
+            "start": 21.44,
+            "end": 21.72,
+            "probability": 0.98779296875
+          },
+          {
+            "word": " 口",
+            "start": 22.08,
+            "end": 22.46,
+            "probability": 1.0
+          },
+          {
+            "word": "味",
+            "start": 22.46,
+            "end": 22.76,
+            "probability": 0.99951171875
+          },
+          {
+            "word": "重",
+            "start": 22.76,
+            "end": 23.06,
+            "probability": 0.9970703125
+          },
+          {
+            "word": " 淡",
+            "start": 23.6,
+            "end": 23.88,
+            "probability": 0.8427734375
+          },
+          {
+            "word": " 口",
+            "start": 24.46,
+            "end": 24.64,
+            "probability": 1.0
+          },
+          {
+            "word": "味",
+            "start": 24.64,
+            "end": 25.0,
+            "probability": 1.0
+          },
+          {
+            "word": "轻",
+            "start": 25.0,
+            "end": 25.46,
+            "probability": 0.919921875
+          },
+          {
+            "word": " 早",
+            "start": 26.0,
+            "end": 26.38,
+            "probability": 0.998046875
+          },
+          {
+            "word": " 晚",
+            "start": 27.04,
+            "end": 27.32,
+            "probability": 0.99609375
+          },
+          {
+            "word": " 慢",
+            "start": 27.74,
+            "end": 28.12,
+            "probability": 0.98388671875
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "seek": 2812,
+        "start": 28.12,
+        "end": 29.0,
+        "text": "大概",
+        "tokens": [
+          50365,
+          32044,
+          50411
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.32202426592508954,
+        "compression_ratio": 0.65625,
+        "no_speech_prob": 1.0052335699950454e-11,
+        "words": [
+          {
+            "word": "大概",
+            "start": 28.12,
+            "end": 29.0,
+            "probability": 0.91015625
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "seek": 2812,
+        "start": 29.0,
+        "end": 30.04,
+        "text": "可能",
+        "tokens": [
+          50411,
+          16657,
+          50471
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.32202426592508954,
+        "compression_ratio": 0.65625,
+        "no_speech_prob": 1.0052335699950454e-11,
+        "words": [
+          {
+            "word": "可能",
+            "start": 29.0,
+            "end": 30.04,
+            "probability": 0.353759765625
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "seek": 2812,
+        "start": 30.04,
+        "end": 31.6,
+        "text": "东京站",
+        "tokens": [
+          50471,
+          38409,
+          31375,
+          34155,
+          50542
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.32202426592508954,
+        "compression_ratio": 0.65625,
+        "no_speech_prob": 1.0052335699950454e-11,
+        "words": [
+          {
+            "word": "东",
+            "start": 30.04,
+            "end": 30.98,
+            "probability": 0.9365234375
+          },
+          {
+            "word": "京",
+            "start": 30.98,
+            "end": 31.32,
+            "probability": 0.9853515625
+          },
+          {
+            "word": "站",
+            "start": 31.32,
+            "end": 31.6,
+            "probability": 0.93994140625
+          }
+        ]
+      }
+    ],
+    "language": "zh"
+  }
+}

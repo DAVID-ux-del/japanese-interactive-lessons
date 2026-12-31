@@ -1,0 +1,571 @@
+{
+  "lesson": "lesson10",
+  "number": 10,
+  "count": 52,
+  "reference_original": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/reference-japanese.wav",
+  "reference_source": "Concatenation of first 12 currently used Japanese word MP3s, without voice synthesis",
+  "items": [
+    {
+      "text": "紅葉",
+      "reading": "もみじ",
+      "meaning": "红叶",
+      "slug": "momiji",
+      "romaji": "momiji",
+      "key": "l10_momiji",
+      "chineseText": "红叶"
+    },
+    {
+      "text": "故郷",
+      "reading": "こきょう",
+      "meaning": "故乡",
+      "slug": "kokyou",
+      "romaji": "kokyou",
+      "key": "l10_kokyou",
+      "chineseText": "故乡"
+    },
+    {
+      "text": "通り",
+      "reading": "とおり",
+      "meaning": "大街；街道",
+      "slug": "toori",
+      "romaji": "toori",
+      "rubyParts": [
+        {
+          "text": "通",
+          "reading": "とお"
+        },
+        {
+          "text": "り"
+        }
+      ],
+      "key": "l10_toori",
+      "chineseText": "大街，街道"
+    },
+    {
+      "text": "町",
+      "reading": "まち",
+      "meaning": "城镇；街区",
+      "slug": "machi",
+      "romaji": "machi",
+      "key": "l10_machi",
+      "chineseText": "城镇，街区"
+    },
+    {
+      "text": "所",
+      "reading": "ところ",
+      "meaning": "地方；场所",
+      "slug": "tokoro",
+      "romaji": "tokoro",
+      "key": "l10_tokoro",
+      "chineseText": "地方，场所"
+    },
+    {
+      "text": "お店",
+      "reading": "おみせ",
+      "meaning": "店铺；餐馆",
+      "slug": "omise",
+      "romaji": "omise",
+      "rubyParts": [
+        {
+          "text": "お"
+        },
+        {
+          "text": "店",
+          "reading": "みせ"
+        }
+      ],
+      "key": "l10_omise",
+      "chineseText": "店铺，餐馆"
+    },
+    {
+      "text": "人形",
+      "reading": "にんぎょう",
+      "meaning": "玩偶",
+      "slug": "ningyou",
+      "romaji": "ningyou",
+      "key": "l10_ningyou",
+      "chineseText": "玩偶"
+    },
+    {
+      "text": "作品",
+      "reading": "さくひん",
+      "meaning": "作品",
+      "slug": "sakuhin",
+      "romaji": "sakuhin",
+      "key": "l10_sakuhin",
+      "chineseText": "作品"
+    },
+    {
+      "text": "彫刻",
+      "reading": "ちょうこく",
+      "meaning": "雕刻；雕塑",
+      "slug": "choukoku",
+      "romaji": "choukoku",
+      "key": "l10_choukoku",
+      "chineseText": "雕刻，雕塑"
+    },
+    {
+      "text": "自動車",
+      "reading": "じどうしゃ",
+      "meaning": "汽车",
+      "slug": "jidousha",
+      "romaji": "jidousha",
+      "key": "l10_jidousha",
+      "chineseText": "汽车"
+    },
+    {
+      "text": "道具",
+      "reading": "どうぐ",
+      "meaning": "工具",
+      "slug": "dougu",
+      "romaji": "dougu",
+      "key": "l10_dougu",
+      "chineseText": "工具"
+    },
+    {
+      "text": "魚",
+      "reading": "さかな",
+      "meaning": "鱼",
+      "slug": "sakana",
+      "romaji": "sakana",
+      "key": "l10_sakana",
+      "chineseText": "鱼"
+    },
+    {
+      "text": "お菓子",
+      "reading": "おかし",
+      "meaning": "点心；零食",
+      "slug": "okashi",
+      "romaji": "okashi",
+      "rubyParts": [
+        {
+          "text": "お"
+        },
+        {
+          "text": "菓子",
+          "reading": "かし"
+        }
+      ],
+      "key": "l10_okashi",
+      "chineseText": "点心，零食"
+    },
+    {
+      "text": "物",
+      "reading": "もの",
+      "meaning": "物品；东西",
+      "slug": "mono",
+      "romaji": "mono",
+      "key": "l10_mono",
+      "chineseText": "物品，东西"
+    },
+    {
+      "text": "シーズン",
+      "reading": "しーずん",
+      "meaning": "季节；旺季",
+      "slug": "shiizun",
+      "romaji": "shiizun",
+      "key": "l10_shiizun",
+      "chineseText": "季节，旺季"
+    },
+    {
+      "text": "修学旅行",
+      "reading": "しゅうがくりょこう",
+      "meaning": "学校组织的旅行",
+      "slug": "shuugakuryokou",
+      "romaji": "shuugakuryokou",
+      "key": "l10_shuugakuryokou",
+      "chineseText": "学校组织的旅行"
+    },
+    {
+      "text": "観光客",
+      "reading": "かんこうきゃく",
+      "meaning": "游客",
+      "slug": "kankoukyaku",
+      "romaji": "kankoukyaku",
+      "key": "l10_kankoukyaku",
+      "chineseText": "游客"
+    },
+    {
+      "text": "作家",
+      "reading": "さっか",
+      "meaning": "作家",
+      "slug": "sakka",
+      "romaji": "sakka",
+      "key": "l10_sakka",
+      "chineseText": "作家"
+    },
+    {
+      "text": "部長",
+      "reading": "ぶちょう",
+      "meaning": "部门负责人",
+      "slug": "buchou",
+      "romaji": "buchou",
+      "key": "l10_buchou",
+      "chineseText": "部门负责人"
+    },
+    {
+      "text": "平日",
+      "reading": "へいじつ",
+      "meaning": "工作日",
+      "slug": "heijitsu",
+      "romaji": "heijitsu",
+      "key": "l10_heijitsu",
+      "chineseText": "工作日"
+    },
+    {
+      "text": "日",
+      "reading": "ひ",
+      "meaning": "日子；一天",
+      "slug": "me",
+      "romaji": "hi",
+      "key": "l10_me",
+      "chineseText": "日子，一天"
+    },
+    {
+      "text": "生活",
+      "reading": "せいかつ",
+      "meaning": "生活",
+      "slug": "seikatsu",
+      "romaji": "seikatsu",
+      "key": "l10_seikatsu",
+      "chineseText": "生活"
+    },
+    {
+      "text": "世界",
+      "reading": "せかい",
+      "meaning": "世界",
+      "slug": "sekai",
+      "romaji": "sekai",
+      "key": "l10_sekai",
+      "chineseText": "世界"
+    },
+    {
+      "text": "晴れ",
+      "reading": "はれ",
+      "meaning": "晴天",
+      "slug": "hare",
+      "romaji": "hare",
+      "rubyParts": [
+        {
+          "text": "晴",
+          "reading": "は"
+        },
+        {
+          "text": "れ"
+        }
+      ],
+      "key": "l10_hare",
+      "chineseText": "晴天"
+    },
+    {
+      "text": "雨",
+      "reading": "あめ",
+      "meaning": "雨",
+      "slug": "ame",
+      "romaji": "ame",
+      "key": "l10_ame",
+      "chineseText": "雨"
+    },
+    {
+      "text": "曇り",
+      "reading": "くもり",
+      "meaning": "阴天",
+      "slug": "kumori",
+      "romaji": "kumori",
+      "rubyParts": [
+        {
+          "text": "曇",
+          "reading": "くも"
+        },
+        {
+          "text": "り"
+        }
+      ],
+      "key": "l10_kumori",
+      "chineseText": "阴天"
+    },
+    {
+      "text": "雪",
+      "reading": "ゆき",
+      "meaning": "雪",
+      "slug": "yuki",
+      "romaji": "yuki",
+      "key": "l10_yuki",
+      "chineseText": "雪"
+    },
+    {
+      "text": "汚い",
+      "reading": "きたない",
+      "meaning": "脏",
+      "slug": "kitanai",
+      "romaji": "kitanai",
+      "rubyParts": [
+        {
+          "text": "汚",
+          "reading": "きたな"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l10_kitanai",
+      "chineseText": "脏"
+    },
+    {
+      "text": "きれい",
+      "reading": "きれい",
+      "meaning": "漂亮；干净",
+      "slug": "kirei",
+      "romaji": "kirei",
+      "key": "l10_kirei",
+      "chineseText": "漂亮，干净"
+    },
+    {
+      "text": "有名",
+      "reading": "ゆうめい",
+      "meaning": "有名",
+      "slug": "yuumei",
+      "romaji": "yuumei",
+      "key": "l10_yuumei",
+      "chineseText": "有名"
+    },
+    {
+      "text": "にぎやか",
+      "reading": "にぎやか",
+      "meaning": "热闹；繁华",
+      "slug": "nigiyaka",
+      "romaji": "nigiyaka",
+      "key": "l10_nigiyaka",
+      "chineseText": "热闹，繁华"
+    },
+    {
+      "text": "静か",
+      "reading": "しずか",
+      "meaning": "安静",
+      "slug": "shizuka",
+      "romaji": "shizuka",
+      "rubyParts": [
+        {
+          "text": "静",
+          "reading": "しず"
+        },
+        {
+          "text": "か"
+        }
+      ],
+      "key": "l10_shizuka",
+      "chineseText": "安静"
+    },
+    {
+      "text": "暇",
+      "reading": "ひま",
+      "meaning": "空闲",
+      "slug": "hima",
+      "romaji": "hima",
+      "key": "l10_hima",
+      "chineseText": "空闲"
+    },
+    {
+      "text": "親切",
+      "reading": "しんせつ",
+      "meaning": "亲切；热心",
+      "slug": "shinsetsu",
+      "romaji": "shinsetsu",
+      "key": "l10_shinsetsu",
+      "chineseText": "亲切，热心"
+    },
+    {
+      "text": "好き",
+      "reading": "すき",
+      "meaning": "喜欢",
+      "slug": "suki",
+      "romaji": "suki",
+      "rubyParts": [
+        {
+          "text": "好",
+          "reading": "す"
+        },
+        {
+          "text": "き"
+        }
+      ],
+      "key": "l10_suki",
+      "chineseText": "喜欢"
+    },
+    {
+      "text": "嫌い",
+      "reading": "きらい",
+      "meaning": "讨厌",
+      "slug": "kirai",
+      "romaji": "kirai",
+      "rubyParts": [
+        {
+          "text": "嫌",
+          "reading": "きら"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l10_kirai",
+      "chineseText": "讨厌"
+    },
+    {
+      "text": "便利",
+      "reading": "べんり",
+      "meaning": "方便",
+      "slug": "benri",
+      "romaji": "benri",
+      "key": "l10_benri",
+      "chineseText": "方便"
+    },
+    {
+      "text": "不便",
+      "reading": "ふべん",
+      "meaning": "不方便",
+      "slug": "fuben",
+      "romaji": "fuben",
+      "key": "l10_fuben",
+      "chineseText": "不方便"
+    },
+    {
+      "text": "元気",
+      "reading": "げんき",
+      "meaning": "健康；有精神",
+      "slug": "genki",
+      "romaji": "genki",
+      "key": "l10_genki",
+      "chineseText": "健康，有精神"
+    },
+    {
+      "text": "簡単",
+      "reading": "かんたん",
+      "meaning": "简单",
+      "slug": "kantan",
+      "romaji": "kantan",
+      "key": "l10_kantan",
+      "chineseText": "简单"
+    },
+    {
+      "text": "ハンサム",
+      "reading": "はんさむ",
+      "meaning": "英俊；帅气",
+      "slug": "hansamu",
+      "romaji": "hansamu",
+      "key": "l10_hansamu",
+      "chineseText": "英俊，帅气"
+    },
+    {
+      "text": "どんな",
+      "reading": "どんな",
+      "meaning": "什么样的",
+      "slug": "donna",
+      "romaji": "donna",
+      "key": "l10_donna",
+      "chineseText": "什么样的"
+    },
+    {
+      "text": "どう",
+      "reading": "どう",
+      "meaning": "怎么样",
+      "slug": "dou",
+      "romaji": "dou",
+      "key": "l10_dou",
+      "chineseText": "怎么样"
+    },
+    {
+      "text": "いかが",
+      "reading": "いかが",
+      "meaning": "怎么样（礼貌说法）",
+      "slug": "ikaga",
+      "romaji": "ikaga",
+      "key": "l10_ikaga",
+      "chineseText": "怎么样"
+    },
+    {
+      "text": "いろいろ",
+      "reading": "いろいろ",
+      "meaning": "各种各样",
+      "slug": "iroiro",
+      "romaji": "iroiro",
+      "key": "l10_iroiro",
+      "chineseText": "各种各样"
+    },
+    {
+      "text": "でも",
+      "reading": "でも",
+      "meaning": "但是；不过",
+      "slug": "demo",
+      "romaji": "demo",
+      "key": "l10_demo",
+      "chineseText": "但是，不过"
+    },
+    {
+      "text": "そして",
+      "reading": "そして",
+      "meaning": "而且；然后",
+      "slug": "soshite",
+      "romaji": "soshite",
+      "key": "l10_soshite",
+      "chineseText": "而且，然后"
+    },
+    {
+      "text": "ところで",
+      "reading": "ところで",
+      "meaning": "对了（用来转换话题）",
+      "slug": "tokorode",
+      "romaji": "tokorode",
+      "key": "l10_tokorode",
+      "chineseText": "对了"
+    },
+    {
+      "text": "あれえ",
+      "reading": "あれえ",
+      "meaning": "咦",
+      "slug": "aree",
+      "romaji": "aree",
+      "key": "l10_aree",
+      "chineseText": "咦"
+    },
+    {
+      "text": "奈良",
+      "reading": "なら",
+      "meaning": "奈良（日本地名）",
+      "slug": "nara",
+      "romaji": "nara",
+      "key": "l10_nara",
+      "chineseText": "奈良"
+    },
+    {
+      "text": "富士山",
+      "reading": "ふじさん",
+      "meaning": "富士山",
+      "slug": "fujisan",
+      "romaji": "fujisan",
+      "key": "l10_fujisan",
+      "chineseText": "富士山"
+    },
+    {
+      "text": "もう少し",
+      "reading": "もうすこし",
+      "meaning": "再稍微……一点",
+      "slug": "mousukoshi",
+      "romaji": "mousukoshi",
+      "rubyParts": [
+        {
+          "text": "もう"
+        },
+        {
+          "text": "少",
+          "reading": "すこ"
+        },
+        {
+          "text": "し"
+        }
+      ],
+      "key": "l10_mousukoshi",
+      "chineseText": "再稍微一点"
+    }
+  ],
+  "missing_japanese": []
+}

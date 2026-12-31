@@ -1,0 +1,32 @@
+{
+  "lesson": "lesson22",
+  "count": 1,
+  "tool": "audio_to_audio_plus",
+  "reference_url": "https://aka.doubaocdn.com/s/UWPZZSOQEi",
+  "reference_local": "/Users/bytedance/Documents/日语互动/assets/audio/lesson22-zh/reference-japanese.wav",
+  "items": [
+    {
+      "key": "l22_igai_kata",
+      "text": "～いがい／～かた",
+      "reading": "いがい／かた",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/UWPZZSOQEi",
+      "native_url": "https://aka.doubaocdn.com/s/URSDIDUfT9",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson22-zh/originals/l22_igai_kata-ja-original.wav",
+      "split_range": "single",
+      "format": "WAV",
+      "sample_rate": 44100,
+      "channels": 2,
+      "bit_depth": 16,
+      "duration_sec": 1.791,
+      "rms": 4003.3,
+      "peak": 30339,
+      "non_silent": true,
+      "lead_silence_sec": 0.047,
+      "tail_silence_sec": 0.061,
+      "bytes": 337532,
+      "asr_text": "意外・肩",
+      "note": "日文假名各读一遍；ASR 将 かた 同音记为“肩”，发音为 かた（方），未改动现有 MP3 与映射。"
+    }
+  ]
+}

@@ -1,0 +1,2187 @@
+{
+  "lesson": 10,
+  "model": "mlx-community/whisper-large-v3-turbo",
+  "items": [
+    {
+      "key": "l10_momiji",
+      "expected": "红叶",
+      "start": 0,
+      "end": 0.8584126984126984,
+      "recognized": "红叶"
+    },
+    {
+      "key": "l10_kokyou",
+      "expected": "故乡",
+      "start": 1.2584126984126984,
+      "end": 2.0719274376417234,
+      "recognized": " 故乡"
+    },
+    {
+      "key": "l10_toori",
+      "expected": "大街，街道",
+      "start": 2.4719274376417237,
+      "end": 4.302630385487529,
+      "recognized": "街 街道"
+    },
+    {
+      "key": "l10_machi",
+      "expected": "城镇，街区",
+      "start": 4.702630385487529,
+      "end": 6.4267800453514745,
+      "recognized": " 城镇 街区"
+    },
+    {
+      "key": "l10_tokoro",
+      "expected": "地方，场所",
+      "start": 6.826780045351475,
+      "end": 8.637936507936509,
+      "recognized": " 汽浩 厕所"
+    },
+    {
+      "key": "l10_omise",
+      "expected": "店铺，餐馆",
+      "start": 9.037936507936509,
+      "end": 11.017142857142858,
+      "recognized": " 店铺 餐馆"
+    },
+    {
+      "key": "l10_ningyou",
+      "expected": "玩偶",
+      "start": 11.417142857142858,
+      "end": 12.285714285714286,
+      "recognized": " 玩偶"
+    },
+    {
+      "key": "l10_sakuhin",
+      "expected": "作品",
+      "start": 12.685714285714287,
+      "end": 13.415396825396826,
+      "recognized": " 作品"
+    },
+    {
+      "key": "l10_choukoku",
+      "expected": "雕刻，雕塑",
+      "start": 13.815396825396826,
+      "end": 15.508049886621317,
+      "recognized": " 雕刻 雕塑"
+    },
+    {
+      "key": "l10_jidousha",
+      "expected": "汽车",
+      "start": 15.908049886621317,
+      "end": 16.66716553287982,
+      "recognized": " 汽车"
+    },
+    {
+      "key": "l10_dougu",
+      "expected": "工具",
+      "start": 17.06716553287982,
+      "end": 17.766757369614513,
+      "recognized": " 工具"
+    },
+    {
+      "key": "l10_sakana",
+      "expected": "鱼",
+      "start": 18.166757369614512,
+      "end": 18.690702947845804,
+      "recognized": " 鱼"
+    },
+    {
+      "key": "l10_okashi",
+      "expected": "点心，零食",
+      "start": 19.090702947845806,
+      "end": 21.032154195011337,
+      "recognized": " 点心 零食"
+    },
+    {
+      "key": "l10_mono",
+      "expected": "物品，东西",
+      "start": 21.43215419501134,
+      "end": 23.268140589569164,
+      "recognized": " 物品 东西"
+    },
+    {
+      "key": "l10_shiizun",
+      "expected": "季节，旺季",
+      "start": 23.668140589569163,
+      "end": 25.406303854875286,
+      "recognized": " 季节 旺季"
+    },
+    {
+      "key": "l10_shuugakuryokou",
+      "expected": "学校组织的旅行",
+      "start": 25.806303854875285,
+      "end": 27.667188208616782,
+      "recognized": "校组织的旅行"
+    },
+    {
+      "key": "l10_kankoukyaku",
+      "expected": "游客",
+      "start": 28.06718820861678,
+      "end": 28.845736961451248,
+      "recognized": "客"
+    },
+    {
+      "key": "l10_sakka",
+      "expected": "作家",
+      "start": 29.245736961451247,
+      "end": 30.04938775510204,
+      "recognized": "家"
+    },
+    {
+      "key": "l10_buchou",
+      "expected": "部门负责人",
+      "start": 30.44938775510204,
+      "end": 31.967029478458052,
+      "recognized": "门负责人"
+    },
+    {
+      "key": "l10_heijitsu",
+      "expected": "工作日",
+      "start": 32.36702947845805,
+      "end": 33.2381179138322,
+      "recognized": "工作日"
+    },
+    {
+      "key": "l10_me",
+      "expected": "日子，一天",
+      "start": 33.638117913832204,
+      "end": 35.37634920634921,
+      "recognized": "子一天"
+    },
+    {
+      "key": "l10_seikatsu",
+      "expected": "生活",
+      "start": 35.77634920634921,
+      "end": 36.66952380952381,
+      "recognized": "生活"
+    },
+    {
+      "key": "l10_sekai",
+      "expected": "世界",
+      "start": 37.069523809523815,
+      "end": 37.89807256235828,
+      "recognized": "世界"
+    },
+    {
+      "key": "l10_hare",
+      "expected": "晴天",
+      "start": 38.298072562358286,
+      "end": 39.197301587301595,
+      "recognized": "天"
+    },
+    {
+      "key": "l10_ame",
+      "expected": "雨",
+      "start": 39.597301587301594,
+      "end": 40.20861678004536,
+      "recognized": "雨"
+    },
+    {
+      "key": "l10_kumori",
+      "expected": "阴天",
+      "start": 40.60861678004536,
+      "end": 41.34097505668935,
+      "recognized": "天"
+    },
+    {
+      "key": "l10_yuki",
+      "expected": "雪",
+      "start": 41.74097505668935,
+      "end": 42.51628117913833,
+      "recognized": "雪"
+    },
+    {
+      "key": "l10_kitanai",
+      "expected": "脏",
+      "start": 42.91628117913833,
+      "end": 43.41639455782314,
+      "recognized": ""
+    },
+    {
+      "key": "l10_kirei",
+      "expected": "漂亮，干净",
+      "start": 43.81639455782314,
+      "end": 45.55879818594105,
+      "recognized": "漂亮干净"
+    },
+    {
+      "key": "l10_yuumei",
+      "expected": "有名",
+      "start": 45.95879818594105,
+      "end": 46.84993197278912,
+      "recognized": "有名"
+    },
+    {
+      "key": "l10_nigiyaka",
+      "expected": "热闹，繁华",
+      "start": 47.24993197278912,
+      "end": 49.230657596371884,
+      "recognized": "闹繁华"
+    },
+    {
+      "key": "l10_shizuka",
+      "expected": "安静",
+      "start": 49.63065759637189,
+      "end": 50.369160997732436,
+      "recognized": "静"
+    },
+    {
+      "key": "l10_hima",
+      "expected": "空闲",
+      "start": 50.769160997732435,
+      "end": 51.69825396825398,
+      "recognized": "闲"
+    },
+    {
+      "key": "l10_shinsetsu",
+      "expected": "亲切，热心",
+      "start": 52.09825396825398,
+      "end": 54.08052154195012,
+      "recognized": "切热心"
+    },
+    {
+      "key": "l10_suki",
+      "expected": "喜欢",
+      "start": 54.480521541950125,
+      "end": 55.3713605442177,
+      "recognized": "喜欢"
+    },
+    {
+      "key": "l10_kirai",
+      "expected": "讨厌",
+      "start": 55.7713605442177,
+      "end": 56.625804988662146,
+      "recognized": "厌"
+    },
+    {
+      "key": "l10_benri",
+      "expected": "方便",
+      "start": 57.025804988662145,
+      "end": 57.73480725623584,
+      "recognized": "便"
+    },
+    {
+      "key": "l10_fuben",
+      "expected": "不方便",
+      "start": 58.13480725623584,
+      "end": 59.018163265306136,
+      "recognized": "方便"
+    },
+    {
+      "key": "l10_genki",
+      "expected": "健康，有精神",
+      "start": 59.418163265306134,
+      "end": 61.42657596371883,
+      "recognized": "康有精神"
+    },
+    {
+      "key": "l10_kantan",
+      "expected": "简单",
+      "start": 61.82657596371883,
+      "end": 62.551133786848084,
+      "recognized": "简单"
+    },
+    {
+      "key": "l10_hansamu",
+      "expected": "英俊，帅气",
+      "start": 62.95113378684808,
+      "end": 64.81777777777779,
+      "recognized": "俊帅气"
+    },
+    {
+      "key": "l10_donna",
+      "expected": "什么样的",
+      "start": 65.21777777777778,
+      "end": 66.35727891156463,
+      "recognized": "什么样的"
+    },
+    {
+      "key": "l10_dou",
+      "expected": "怎么样",
+      "start": 66.75727891156463,
+      "end": 67.50224489795919,
+      "recognized": "怎么样"
+    },
+    {
+      "key": "l10_ikaga",
+      "expected": "怎么样",
+      "start": 67.90224489795918,
+      "end": 68.60854875283447,
+      "recognized": "各"
+    },
+    {
+      "key": "l10_iroiro",
+      "expected": "各种各样",
+      "start": 69.00854875283446,
+      "end": 70.23326530612243,
+      "recognized": "种各样"
+    },
+    {
+      "key": "l10_demo",
+      "expected": "但是，不过",
+      "start": 70.63326530612244,
+      "end": 72.23126984126984,
+      "recognized": "但是不过"
+    },
+    {
+      "key": "l10_soshite",
+      "expected": "而且，然后",
+      "start": 72.63126984126983,
+      "end": 74.48063492063491,
+      "recognized": "而且然后"
+    },
+    {
+      "key": "l10_tokorode",
+      "expected": "对了",
+      "start": 74.8806349206349,
+      "end": 75.36648526077096,
+      "recognized": "了"
+    },
+    {
+      "key": "l10_aree",
+      "expected": "咦",
+      "start": 75.76648526077096,
+      "end": 76.32097505668933,
+      "recognized": "以"
+    },
+    {
+      "key": "l10_nara",
+      "expected": "奈良",
+      "start": 76.72097505668933,
+      "end": 77.26641723356008,
+      "recognized": ""
+    },
+    {
+      "key": "l10_fujisan",
+      "expected": "富士山",
+      "start": 77.66641723356007,
+      "end": 78.73317460317458,
+      "recognized": "士山"
+    },
+    {
+      "key": "l10_mousukoshi",
+      "expected": "再稍微一点",
+      "start": 79.13317460317458,
+      "end": 80.41641723356007,
+      "recognized": "稍微一点"
+    }
+  ],
+  "transcription": {
+    "text": "红叶 故乡 大街 街道 城镇 街区 汽浩 厕所 店铺 餐馆 玩偶 作品 雕刻 雕塑 汽车 工具 鱼 点心 零食 物品 东西 季节 旺季学校组织的旅行游客作家部门负责人工作日日子一天生活世界晴天雨阴天雪脏漂亮干净有名热闹繁华安静空闲亲切热心喜欢讨厌方便不方便健康有精神简单英俊帅气什么样的怎么样怎么样各种各样但是不过而且然后对了以哪富士山再稍微一点",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 25.34,
+        "text": "红叶 故乡 大街 街道 城镇 街区 汽浩 厕所 店铺 餐馆 玩偶 作品 雕刻 雕塑 汽车 工具 鱼 点心 零食 物品 东西 季节 旺季",
+        "tokens": [
+          50365,
+          16853,
+          95,
+          2129,
+          114,
+          220,
+          43045,
+          2930,
+          94,
+          28589,
+          42529,
+          220,
+          42529,
+          6025,
+          220,
+          45277,
+          12373,
+          229,
+          220,
+          42529,
+          9937,
+          118,
+          220,
+          12800,
+          121,
+          11038,
+          102,
+          220,
+          5014,
+          243,
+          5966,
+          220,
+          22469,
+          165,
+          241,
+          118,
+          220,
+          22217,
+          238,
+          11748,
+          228,
+          220,
+          19912,
+          7437,
+          114,
+          220,
+          11914,
+          30246,
+          220,
+          6306,
+          243,
+          45500,
+          220,
+          6306,
+          243,
+          13331,
+          239,
+          220,
+          12800,
+          121,
+          17819,
+          99,
+          220,
+          23323,
+          39806,
+          220,
+          165,
+          109,
+          120,
+          220,
+          12579,
+          7945,
+          220,
+          6306,
+          114,
+          25155,
+          220,
+          23516,
+          30246,
+          220,
+          38409,
+          16220,
+          220,
+          8052,
+          96,
+          45161,
+          220,
+          4479,
+          118,
+          8052,
+          96,
+          51633
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.14733663518378076,
+        "compression_ratio": 1.097902097902098,
+        "no_speech_prob": 1.6026865598539608e-11,
+        "words": [
+          {
+            "word": "红",
+            "start": 0.0,
+            "end": 0.36,
+            "probability": 0.61474609375
+          },
+          {
+            "word": "叶",
+            "start": 0.36,
+            "end": 0.76,
+            "probability": 0.9404296875
+          },
+          {
+            "word": " 故",
+            "start": 0.98,
+            "end": 1.44,
+            "probability": 0.93994140625
+          },
+          {
+            "word": "乡",
+            "start": 1.44,
+            "end": 1.96,
+            "probability": 0.9970703125
+          },
+          {
+            "word": " 大",
+            "start": 1.96,
+            "end": 2.62,
+            "probability": 0.80810546875
+          },
+          {
+            "word": "街",
+            "start": 2.62,
+            "end": 3.06,
+            "probability": 0.994140625
+          },
+          {
+            "word": " 街",
+            "start": 3.26,
+            "end": 3.84,
+            "probability": 0.9951171875
+          },
+          {
+            "word": "道",
+            "start": 3.84,
+            "end": 4.2,
+            "probability": 1.0
+          },
+          {
+            "word": " 城",
+            "start": 4.78,
+            "end": 4.94,
+            "probability": 0.99658203125
+          },
+          {
+            "word": "镇",
+            "start": 4.94,
+            "end": 5.3,
+            "probability": 0.9970703125
+          },
+          {
+            "word": " 街",
+            "start": 5.62,
+            "end": 5.92,
+            "probability": 0.99853515625
+          },
+          {
+            "word": "区",
+            "start": 5.92,
+            "end": 6.32,
+            "probability": 0.9990234375
+          },
+          {
+            "word": " 汽",
+            "start": 6.9,
+            "end": 7.04,
+            "probability": 0.59716796875
+          },
+          {
+            "word": "浩",
+            "start": 7.04,
+            "end": 7.46,
+            "probability": 0.3173828125
+          },
+          {
+            "word": " 厕",
+            "start": 8.08,
+            "end": 8.28,
+            "probability": 0.33544921875
+          },
+          {
+            "word": "所",
+            "start": 8.28,
+            "end": 8.5,
+            "probability": 0.98828125
+          },
+          {
+            "word": " 店",
+            "start": 8.88,
+            "end": 9.22,
+            "probability": 0.98486328125
+          },
+          {
+            "word": "铺",
+            "start": 9.22,
+            "end": 9.58,
+            "probability": 0.99853515625
+          },
+          {
+            "word": " 餐",
+            "start": 10.22,
+            "end": 10.46,
+            "probability": 1.0
+          },
+          {
+            "word": "馆",
+            "start": 10.46,
+            "end": 10.9,
+            "probability": 0.990234375
+          },
+          {
+            "word": " 玩",
+            "start": 11.2,
+            "end": 11.7,
+            "probability": 0.998046875
+          },
+          {
+            "word": "偶",
+            "start": 11.7,
+            "end": 12.16,
+            "probability": 0.99951171875
+          },
+          {
+            "word": " 作",
+            "start": 12.74,
+            "end": 12.9,
+            "probability": 0.9970703125
+          },
+          {
+            "word": "品",
+            "start": 12.9,
+            "end": 13.32,
+            "probability": 1.0
+          },
+          {
+            "word": " 雕",
+            "start": 13.86,
+            "end": 14.04,
+            "probability": 0.994140625
+          },
+          {
+            "word": "刻",
+            "start": 14.04,
+            "end": 14.32,
+            "probability": 0.99365234375
+          },
+          {
+            "word": " 雕",
+            "start": 14.74,
+            "end": 15.1,
+            "probability": 1.0
+          },
+          {
+            "word": "塑",
+            "start": 15.1,
+            "end": 15.4,
+            "probability": 0.9931640625
+          },
+          {
+            "word": " 汽",
+            "start": 16.0,
+            "end": 16.22,
+            "probability": 0.99951171875
+          },
+          {
+            "word": "车",
+            "start": 16.22,
+            "end": 16.56,
+            "probability": 0.998046875
+          },
+          {
+            "word": " 工",
+            "start": 16.92,
+            "end": 17.3,
+            "probability": 0.99951171875
+          },
+          {
+            "word": "具",
+            "start": 17.3,
+            "end": 17.62,
+            "probability": 1.0
+          },
+          {
+            "word": " 鱼",
+            "start": 18.26,
+            "end": 18.54,
+            "probability": 0.9833984375
+          },
+          {
+            "word": " 点",
+            "start": 19.14,
+            "end": 19.28,
+            "probability": 0.99658203125
+          },
+          {
+            "word": "心",
+            "start": 19.28,
+            "end": 19.7,
+            "probability": 0.9921875
+          },
+          {
+            "word": " 零",
+            "start": 20.34,
+            "end": 20.5,
+            "probability": 0.99560546875
+          },
+          {
+            "word": "食",
+            "start": 20.5,
+            "end": 20.86,
+            "probability": 0.9990234375
+          },
+          {
+            "word": " 物",
+            "start": 21.48,
+            "end": 21.62,
+            "probability": 0.99755859375
+          },
+          {
+            "word": "品",
+            "start": 21.62,
+            "end": 21.98,
+            "probability": 1.0
+          },
+          {
+            "word": " 东",
+            "start": 22.62,
+            "end": 22.8,
+            "probability": 0.9990234375
+          },
+          {
+            "word": "西",
+            "start": 22.8,
+            "end": 23.16,
+            "probability": 0.9853515625
+          },
+          {
+            "word": " 季",
+            "start": 23.74,
+            "end": 23.92,
+            "probability": 0.99609375
+          },
+          {
+            "word": "节",
+            "start": 23.92,
+            "end": 24.22,
+            "probability": 0.99951171875
+          },
+          {
+            "word": " 旺",
+            "start": 24.76,
+            "end": 25.0,
+            "probability": 0.9443359375
+          },
+          {
+            "word": "季",
+            "start": 25.0,
+            "end": 25.34,
+            "probability": 0.998046875
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "seek": 2534,
+        "start": 25.34,
+        "end": 27.54,
+        "text": "学校组织的旅行",
+        "tokens": [
+          50365,
+          29618,
+          49684,
+          10115,
+          226,
+          10115,
+          229,
+          1546,
+          4479,
+          227,
+          8082,
+          50480
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.24417779384515223,
+        "compression_ratio": 1.08,
+        "no_speech_prob": 1.4377268472975935e-11,
+        "words": [
+          {
+            "word": "学",
+            "start": 25.34,
+            "end": 26.06,
+            "probability": 0.9736328125
+          },
+          {
+            "word": "校",
+            "start": 26.06,
+            "end": 26.4,
+            "probability": 1.0
+          },
+          {
+            "word": "组",
+            "start": 26.4,
+            "end": 26.7,
+            "probability": 1.0
+          },
+          {
+            "word": "织",
+            "start": 26.7,
+            "end": 26.82,
+            "probability": 1.0
+          },
+          {
+            "word": "的",
+            "start": 26.82,
+            "end": 26.98,
+            "probability": 0.99951171875
+          },
+          {
+            "word": "旅",
+            "start": 26.98,
+            "end": 27.18,
+            "probability": 0.9990234375
+          },
+          {
+            "word": "行",
+            "start": 27.18,
+            "end": 27.54,
+            "probability": 0.99951171875
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "seek": 2534,
+        "start": 27.54,
+        "end": 28.7,
+        "text": "游客",
+        "tokens": [
+          50480,
+          9592,
+          116,
+          32316,
+          50536
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.24417779384515223,
+        "compression_ratio": 1.08,
+        "no_speech_prob": 1.4377268472975935e-11,
+        "words": [
+          {
+            "word": "游",
+            "start": 27.54,
+            "end": 28.38,
+            "probability": 0.9208984375
+          },
+          {
+            "word": "客",
+            "start": 28.38,
+            "end": 28.7,
+            "probability": 0.99658203125
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "seek": 2534,
+        "start": 28.7,
+        "end": 29.94,
+        "text": "作家",
+        "tokens": [
+          50536,
+          11914,
+          5155,
+          50599
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.24417779384515223,
+        "compression_ratio": 1.08,
+        "no_speech_prob": 1.4377268472975935e-11,
+        "words": [
+          {
+            "word": "作",
+            "start": 28.7,
+            "end": 29.48,
+            "probability": 0.61572265625
+          },
+          {
+            "word": "家",
+            "start": 29.48,
+            "end": 29.94,
+            "probability": 0.99951171875
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "seek": 2534,
+        "start": 29.94,
+        "end": 31.82,
+        "text": "部门负责人",
+        "tokens": [
+          50599,
+          13470,
+          8259,
+          101,
+          18464,
+          253,
+          18464,
+          96,
+          4035,
+          50695
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.24417779384515223,
+        "compression_ratio": 1.08,
+        "no_speech_prob": 1.4377268472975935e-11,
+        "words": [
+          {
+            "word": "部",
+            "start": 29.94,
+            "end": 30.6,
+            "probability": 0.982421875
+          },
+          {
+            "word": "门",
+            "start": 30.6,
+            "end": 30.92,
+            "probability": 1.0
+          },
+          {
+            "word": "负",
+            "start": 30.92,
+            "end": 31.26,
+            "probability": 0.99951171875
+          },
+          {
+            "word": "责",
+            "start": 31.26,
+            "end": 31.5,
+            "probability": 0.99951171875
+          },
+          {
+            "word": "人",
+            "start": 31.5,
+            "end": 31.82,
+            "probability": 0.99951171875
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "seek": 2534,
+        "start": 31.82,
+        "end": 33.1,
+        "text": "工作日",
+        "tokens": [
+          50695,
+          41315,
+          6890,
+          50759
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.24417779384515223,
+        "compression_ratio": 1.08,
+        "no_speech_prob": 1.4377268472975935e-11,
+        "words": [
+          {
+            "word": "工作",
+            "start": 31.82,
+            "end": 32.72,
+            "probability": 0.9990234375
+          },
+          {
+            "word": "日",
+            "start": 32.72,
+            "end": 33.1,
+            "probability": 1.0
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "seek": 2534,
+        "start": 33.1,
+        "end": 34.26,
+        "text": "日子",
+        "tokens": [
+          50759,
+          6890,
+          7626,
+          50813
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.24417779384515223,
+        "compression_ratio": 1.08,
+        "no_speech_prob": 1.4377268472975935e-11,
+        "words": [
+          {
+            "word": "日",
+            "start": 33.1,
+            "end": 33.86,
+            "probability": 0.99853515625
+          },
+          {
+            "word": "子",
+            "start": 33.86,
+            "end": 34.26,
+            "probability": 1.0
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "seek": 2534,
+        "start": 34.26,
+        "end": 35.28,
+        "text": "一天",
+        "tokens": [
+          50813,
+          2257,
+          6135,
+          50865
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.24417779384515223,
+        "compression_ratio": 1.08,
+        "no_speech_prob": 1.4377268472975935e-11,
+        "words": [
+          {
+            "word": "一",
+            "start": 34.26,
+            "end": 34.88,
+            "probability": 0.99755859375
+          },
+          {
+            "word": "天",
+            "start": 34.88,
+            "end": 35.28,
+            "probability": 0.9990234375
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "seek": 2534,
+        "start": 35.28,
+        "end": 36.4,
+        "text": "生活",
+        "tokens": [
+          50865,
+          49958,
+          50919
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.24417779384515223,
+        "compression_ratio": 1.08,
+        "no_speech_prob": 1.4377268472975935e-11,
+        "words": [
+          {
+            "word": "生活",
+            "start": 35.28,
+            "end": 36.4,
+            "probability": 0.99951171875
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "seek": 2534,
+        "start": 36.4,
+        "end": 37.7,
+        "text": "世界",
+        "tokens": [
+          50919,
+          24486,
+          50987
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.24417779384515223,
+        "compression_ratio": 1.08,
+        "no_speech_prob": 1.4377268472975935e-11,
+        "words": [
+          {
+            "word": "世界",
+            "start": 36.4,
+            "end": 37.7,
+            "probability": 0.994140625
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "seek": 2534,
+        "start": 37.7,
+        "end": 39.08,
+        "text": "晴天",
+        "tokens": [
+          50987,
+          5094,
+          112,
+          6135,
+          51056
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.24417779384515223,
+        "compression_ratio": 1.08,
+        "no_speech_prob": 1.4377268472975935e-11,
+        "words": [
+          {
+            "word": "晴",
+            "start": 37.7,
+            "end": 38.64,
+            "probability": 0.9990234375
+          },
+          {
+            "word": "天",
+            "start": 38.64,
+            "end": 39.08,
+            "probability": 1.0
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "seek": 2534,
+        "start": 39.08,
+        "end": 39.94,
+        "text": "雨",
+        "tokens": [
+          51056,
+          35339,
+          51102
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.24417779384515223,
+        "compression_ratio": 1.08,
+        "no_speech_prob": 1.4377268472975935e-11,
+        "words": [
+          {
+            "word": "雨",
+            "start": 39.08,
+            "end": 39.94,
+            "probability": 0.99609375
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "seek": 2534,
+        "start": 39.94,
+        "end": 41.2,
+        "text": "阴天",
+        "tokens": [
+          51102,
+          10034,
+          112,
+          6135,
+          51163
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.24417779384515223,
+        "compression_ratio": 1.08,
+        "no_speech_prob": 1.4377268472975935e-11,
+        "words": [
+          {
+            "word": "阴",
+            "start": 39.94,
+            "end": 40.84,
+            "probability": 0.9814453125
+          },
+          {
+            "word": "天",
+            "start": 40.84,
+            "end": 41.2,
+            "probability": 1.0
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "seek": 2534,
+        "start": 41.2,
+        "end": 42.22,
+        "text": "雪",
+        "tokens": [
+          51163,
+          47939,
+          51217
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.24417779384515223,
+        "compression_ratio": 1.08,
+        "no_speech_prob": 1.4377268472975935e-11,
+        "words": [
+          {
+            "word": "雪",
+            "start": 41.2,
+            "end": 42.22,
+            "probability": 0.986328125
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "seek": 2534,
+        "start": 42.22,
+        "end": 43.28,
+        "text": "脏",
+        "tokens": [
+          51217,
+          27067,
+          237,
+          51263
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.24417779384515223,
+        "compression_ratio": 1.08,
+        "no_speech_prob": 1.4377268472975935e-11,
+        "words": [
+          {
+            "word": "脏",
+            "start": 42.22,
+            "end": 43.28,
+            "probability": 0.98583984375
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "seek": 2534,
+        "start": 43.28,
+        "end": 44.3,
+        "text": "漂亮",
+        "tokens": [
+          51263,
+          29019,
+          51317
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.24417779384515223,
+        "compression_ratio": 1.08,
+        "no_speech_prob": 1.4377268472975935e-11,
+        "words": [
+          {
+            "word": "漂亮",
+            "start": 43.28,
+            "end": 44.3,
+            "probability": 0.99658203125
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "seek": 2534,
+        "start": 44.3,
+        "end": 45.5,
+        "text": "干净",
+        "tokens": [
+          51317,
+          26111,
+          6336,
+          222,
+          51375
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.24417779384515223,
+        "compression_ratio": 1.08,
+        "no_speech_prob": 1.4377268472975935e-11,
+        "words": [
+          {
+            "word": "干",
+            "start": 44.3,
+            "end": 45.16,
+            "probability": 0.99755859375
+          },
+          {
+            "word": "净",
+            "start": 45.16,
+            "end": 45.5,
+            "probability": 0.99951171875
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "seek": 2534,
+        "start": 45.5,
+        "end": 46.58,
+        "text": "有名",
+        "tokens": [
+          51375,
+          2412,
+          15940,
+          51432
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.24417779384515223,
+        "compression_ratio": 1.08,
+        "no_speech_prob": 1.4377268472975935e-11,
+        "words": [
+          {
+            "word": "有",
+            "start": 45.5,
+            "end": 46.24,
+            "probability": 0.99658203125
+          },
+          {
+            "word": "名",
+            "start": 46.24,
+            "end": 46.58,
+            "probability": 0.9658203125
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "seek": 2534,
+        "start": 46.58,
+        "end": 47.88,
+        "text": "热闹",
+        "tokens": [
+          51432,
+          23661,
+          255,
+          8259,
+          117,
+          51494
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.24417779384515223,
+        "compression_ratio": 1.08,
+        "no_speech_prob": 1.4377268472975935e-11,
+        "words": [
+          {
+            "word": "热",
+            "start": 46.58,
+            "end": 47.56,
+            "probability": 0.9990234375
+          },
+          {
+            "word": "闹",
+            "start": 47.56,
+            "end": 47.88,
+            "probability": 1.0
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "seek": 2534,
+        "start": 47.88,
+        "end": 49.16,
+        "text": "繁华",
+        "tokens": [
+          51494,
+          23141,
+          223,
+          5322,
+          236,
+          51558
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.24417779384515223,
+        "compression_ratio": 1.08,
+        "no_speech_prob": 1.4377268472975935e-11,
+        "words": [
+          {
+            "word": "繁",
+            "start": 47.88,
+            "end": 48.72,
+            "probability": 0.9990234375
+          },
+          {
+            "word": "华",
+            "start": 48.72,
+            "end": 49.16,
+            "probability": 0.9990234375
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "seek": 2534,
+        "start": 49.16,
+        "end": 50.3,
+        "text": "安静",
+        "tokens": [
+          51558,
+          16206,
+          5363,
+          247,
+          51612
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.24417779384515223,
+        "compression_ratio": 1.08,
+        "no_speech_prob": 1.4377268472975935e-11,
+        "words": [
+          {
+            "word": "安",
+            "start": 49.16,
+            "end": 49.86,
+            "probability": 0.99951171875
+          },
+          {
+            "word": "静",
+            "start": 49.86,
+            "end": 50.3,
+            "probability": 0.9990234375
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "seek": 2534,
+        "start": 50.3,
+        "end": 51.5,
+        "text": "空闲",
+        "tokens": [
+          51612,
+          23322,
+          8259,
+          110,
+          51677
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.24417779384515223,
+        "compression_ratio": 1.08,
+        "no_speech_prob": 1.4377268472975935e-11,
+        "words": [
+          {
+            "word": "空",
+            "start": 50.3,
+            "end": 51.0,
+            "probability": 0.92626953125
+          },
+          {
+            "word": "闲",
+            "start": 51.0,
+            "end": 51.5,
+            "probability": 0.9921875
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "seek": 2534,
+        "start": 51.5,
+        "end": 52.78,
+        "text": "亲切",
+        "tokens": [
+          51677,
+          49296,
+          23632,
+          51741
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.24417779384515223,
+        "compression_ratio": 1.08,
+        "no_speech_prob": 1.4377268472975935e-11,
+        "words": [
+          {
+            "word": "亲",
+            "start": 51.5,
+            "end": 52.32,
+            "probability": 0.99169921875
+          },
+          {
+            "word": "切",
+            "start": 52.32,
+            "end": 52.78,
+            "probability": 0.998046875
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "seek": 2534,
+        "start": 52.78,
+        "end": 53.98,
+        "text": "热心",
+        "tokens": [
+          51741,
+          23661,
+          255,
+          7945,
+          51800
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.24417779384515223,
+        "compression_ratio": 1.08,
+        "no_speech_prob": 1.4377268472975935e-11,
+        "words": [
+          {
+            "word": "热",
+            "start": 52.78,
+            "end": 53.6,
+            "probability": 0.9990234375
+          },
+          {
+            "word": "心",
+            "start": 53.6,
+            "end": 53.98,
+            "probability": 1.0
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "seek": 2534,
+        "start": 53.98,
+        "end": 55.1,
+        "text": "喜欢",
+        "tokens": [
+          51800,
+          41606,
+          51860
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.24417779384515223,
+        "compression_ratio": 1.08,
+        "no_speech_prob": 1.4377268472975935e-11,
+        "words": [
+          {
+            "word": "喜欢",
+            "start": 53.98,
+            "end": 55.1,
+            "probability": 0.9921875
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "seek": 5510,
+        "start": 55.1,
+        "end": 56.54,
+        "text": "讨厌",
+        "tokens": [
+          50365,
+          7422,
+          101,
+          5014,
+          234,
+          50437
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3221522505565356,
+        "compression_ratio": 1.1304347826086956,
+        "no_speech_prob": 5.680527576101824e-11,
+        "words": [
+          {
+            "word": "讨",
+            "start": 55.1,
+            "end": 56.1,
+            "probability": 0.431640625
+          },
+          {
+            "word": "厌",
+            "start": 56.1,
+            "end": 56.54,
+            "probability": 0.9970703125
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "seek": 5510,
+        "start": 56.54,
+        "end": 57.64,
+        "text": "方便",
+        "tokens": [
+          50437,
+          9249,
+          27364,
+          50495
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3221522505565356,
+        "compression_ratio": 1.1304347826086956,
+        "no_speech_prob": 5.680527576101824e-11,
+        "words": [
+          {
+            "word": "方",
+            "start": 56.54,
+            "end": 57.26,
+            "probability": 0.51806640625
+          },
+          {
+            "word": "便",
+            "start": 57.26,
+            "end": 57.64,
+            "probability": 0.99951171875
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "seek": 5510,
+        "start": 57.64,
+        "end": 58.94,
+        "text": "不方便",
+        "tokens": [
+          50495,
+          1960,
+          9249,
+          27364,
+          50560
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3221522505565356,
+        "compression_ratio": 1.1304347826086956,
+        "no_speech_prob": 5.680527576101824e-11,
+        "words": [
+          {
+            "word": "不",
+            "start": 57.64,
+            "end": 58.28,
+            "probability": 0.7919921875
+          },
+          {
+            "word": "方",
+            "start": 58.28,
+            "end": 58.6,
+            "probability": 0.9990234375
+          },
+          {
+            "word": "便",
+            "start": 58.6,
+            "end": 58.94,
+            "probability": 1.0
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "seek": 5510,
+        "start": 58.94,
+        "end": 60.02,
+        "text": "健康",
+        "tokens": [
+          50560,
+          44201,
+          6346,
+          115,
+          50612
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3221522505565356,
+        "compression_ratio": 1.1304347826086956,
+        "no_speech_prob": 5.680527576101824e-11,
+        "words": [
+          {
+            "word": "健",
+            "start": 58.94,
+            "end": 59.6,
+            "probability": 0.99658203125
+          },
+          {
+            "word": "康",
+            "start": 59.6,
+            "end": 60.02,
+            "probability": 1.0
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "seek": 5510,
+        "start": 60.02,
+        "end": 61.36,
+        "text": "有精神",
+        "tokens": [
+          50612,
+          2412,
+          34910,
+          20432,
+          50680
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3221522505565356,
+        "compression_ratio": 1.1304347826086956,
+        "no_speech_prob": 5.680527576101824e-11,
+        "words": [
+          {
+            "word": "有",
+            "start": 60.02,
+            "end": 60.74,
+            "probability": 0.9775390625
+          },
+          {
+            "word": "精",
+            "start": 60.74,
+            "end": 61.0,
+            "probability": 1.0
+          },
+          {
+            "word": "神",
+            "start": 61.0,
+            "end": 61.36,
+            "probability": 0.99951171875
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "seek": 5510,
+        "start": 61.36,
+        "end": 62.44,
+        "text": "简单",
+        "tokens": [
+          50680,
+          11249,
+          222,
+          47446,
+          50735
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3221522505565356,
+        "compression_ratio": 1.1304347826086956,
+        "no_speech_prob": 5.680527576101824e-11,
+        "words": [
+          {
+            "word": "简",
+            "start": 61.36,
+            "end": 62.1,
+            "probability": 0.99609375
+          },
+          {
+            "word": "单",
+            "start": 62.1,
+            "end": 62.44,
+            "probability": 1.0
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "seek": 5510,
+        "start": 62.44,
+        "end": 63.56,
+        "text": "英俊",
+        "tokens": [
+          50735,
+          27869,
+          7792,
+          232,
+          50788
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3221522505565356,
+        "compression_ratio": 1.1304347826086956,
+        "no_speech_prob": 5.680527576101824e-11,
+        "words": [
+          {
+            "word": "英",
+            "start": 62.44,
+            "end": 63.18,
+            "probability": 0.9931640625
+          },
+          {
+            "word": "俊",
+            "start": 63.18,
+            "end": 63.56,
+            "probability": 0.998046875
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "seek": 5510,
+        "start": 63.56,
+        "end": 64.76,
+        "text": "帅气",
+        "tokens": [
+          50788,
+          4845,
+          227,
+          42204,
+          50851
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3221522505565356,
+        "compression_ratio": 1.1304347826086956,
+        "no_speech_prob": 5.680527576101824e-11,
+        "words": [
+          {
+            "word": "帅",
+            "start": 63.56,
+            "end": 64.44,
+            "probability": 0.9873046875
+          },
+          {
+            "word": "气",
+            "start": 64.44,
+            "end": 64.76,
+            "probability": 0.99951171875
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "seek": 5510,
+        "start": 64.76,
+        "end": 66.28,
+        "text": "什么样的",
+        "tokens": [
+          50851,
+          10440,
+          14496,
+          1546,
+          50928
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3221522505565356,
+        "compression_ratio": 1.1304347826086956,
+        "no_speech_prob": 5.680527576101824e-11,
+        "words": [
+          {
+            "word": "什么",
+            "start": 64.76,
+            "end": 65.64,
+            "probability": 0.99365234375
+          },
+          {
+            "word": "样",
+            "start": 65.64,
+            "end": 65.94,
+            "probability": 0.99951171875
+          },
+          {
+            "word": "的",
+            "start": 65.94,
+            "end": 66.28,
+            "probability": 1.0
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "seek": 5510,
+        "start": 66.28,
+        "end": 67.22,
+        "text": "怎么样",
+        "tokens": [
+          50928,
+          48200,
+          50975
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3221522505565356,
+        "compression_ratio": 1.1304347826086956,
+        "no_speech_prob": 5.680527576101824e-11,
+        "words": [
+          {
+            "word": "怎么样",
+            "start": 66.28,
+            "end": 67.22,
+            "probability": 0.9873046875
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "seek": 5510,
+        "start": 67.22,
+        "end": 68.1,
+        "text": "怎么样",
+        "tokens": [
+          50975,
+          48200,
+          51034
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3221522505565356,
+        "compression_ratio": 1.1304347826086956,
+        "no_speech_prob": 5.680527576101824e-11,
+        "words": [
+          {
+            "word": "怎么样",
+            "start": 67.22,
+            "end": 68.1,
+            "probability": 0.97802734375
+          }
+        ]
+      },
+      {
+        "id": 36,
+        "seek": 5510,
+        "start": 68.1,
+        "end": 70.16,
+        "text": "各种各样",
+        "tokens": [
+          51034,
+          17516,
+          39810,
+          17516,
+          14496,
+          51121
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3221522505565356,
+        "compression_ratio": 1.1304347826086956,
+        "no_speech_prob": 5.680527576101824e-11,
+        "words": [
+          {
+            "word": "各",
+            "start": 68.1,
+            "end": 69.22,
+            "probability": 0.99755859375
+          },
+          {
+            "word": "种",
+            "start": 69.22,
+            "end": 69.58,
+            "probability": 0.99951171875
+          },
+          {
+            "word": "各",
+            "start": 69.58,
+            "end": 69.84,
+            "probability": 1.0
+          },
+          {
+            "word": "样",
+            "start": 69.84,
+            "end": 70.16,
+            "probability": 1.0
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "seek": 5510,
+        "start": 70.16,
+        "end": 71.04,
+        "text": "但是",
+        "tokens": [
+          51121,
+          11189,
+          51162
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3221522505565356,
+        "compression_ratio": 1.1304347826086956,
+        "no_speech_prob": 5.680527576101824e-11,
+        "words": [
+          {
+            "word": "但是",
+            "start": 70.16,
+            "end": 71.04,
+            "probability": 0.99658203125
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "seek": 5510,
+        "start": 71.04,
+        "end": 72.14,
+        "text": "不过",
+        "tokens": [
+          51162,
+          1960,
+          16866,
+          51220
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3221522505565356,
+        "compression_ratio": 1.1304347826086956,
+        "no_speech_prob": 5.680527576101824e-11,
+        "words": [
+          {
+            "word": "不",
+            "start": 71.04,
+            "end": 71.72,
+            "probability": 0.98486328125
+          },
+          {
+            "word": "过",
+            "start": 71.72,
+            "end": 72.14,
+            "probability": 0.99951171875
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "seek": 5510,
+        "start": 72.14,
+        "end": 73.18,
+        "text": "而且",
+        "tokens": [
+          51220,
+          22942,
+          51267
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3221522505565356,
+        "compression_ratio": 1.1304347826086956,
+        "no_speech_prob": 5.680527576101824e-11,
+        "words": [
+          {
+            "word": "而且",
+            "start": 72.14,
+            "end": 73.18,
+            "probability": 0.9931640625
+          }
+        ]
+      },
+      {
+        "id": 40,
+        "seek": 5510,
+        "start": 73.18,
+        "end": 74.16,
+        "text": "然后",
+        "tokens": [
+          51267,
+          26636,
+          51328
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3221522505565356,
+        "compression_ratio": 1.1304347826086956,
+        "no_speech_prob": 5.680527576101824e-11,
+        "words": [
+          {
+            "word": "然后",
+            "start": 73.18,
+            "end": 74.16,
+            "probability": 0.99609375
+          }
+        ]
+      },
+      {
+        "id": 41,
+        "seek": 5510,
+        "start": 74.16,
+        "end": 75.68,
+        "text": "对了",
+        "tokens": [
+          51328,
+          8713,
+          2289,
+          51397
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3221522505565356,
+        "compression_ratio": 1.1304347826086956,
+        "no_speech_prob": 5.680527576101824e-11,
+        "words": [
+          {
+            "word": "对",
+            "start": 74.16,
+            "end": 75.04,
+            "probability": 0.99267578125
+          },
+          {
+            "word": "了",
+            "start": 75.04,
+            "end": 75.68,
+            "probability": 0.99951171875
+          }
+        ]
+      },
+      {
+        "id": 42,
+        "seek": 5510,
+        "start": 75.68,
+        "end": 76.0,
+        "text": "以",
+        "tokens": [
+          51397,
+          3588,
+          51418
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3221522505565356,
+        "compression_ratio": 1.1304347826086956,
+        "no_speech_prob": 5.680527576101824e-11,
+        "words": [
+          {
+            "word": "以",
+            "start": 75.68,
+            "end": 76.0,
+            "probability": 0.161865234375
+          }
+        ]
+      },
+      {
+        "id": 43,
+        "seek": 5510,
+        "start": 76.0,
+        "end": 76.96,
+        "text": "哪",
+        "tokens": [
+          51418,
+          17028,
+          51459
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3221522505565356,
+        "compression_ratio": 1.1304347826086956,
+        "no_speech_prob": 5.680527576101824e-11,
+        "words": [
+          {
+            "word": "哪",
+            "start": 76.0,
+            "end": 76.96,
+            "probability": 0.269287109375
+          }
+        ]
+      },
+      {
+        "id": 44,
+        "seek": 5510,
+        "start": 76.96,
+        "end": 78.6,
+        "text": "富士山",
+        "tokens": [
+          51459,
+          47564,
+          30337,
+          24113,
+          51541
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3221522505565356,
+        "compression_ratio": 1.1304347826086956,
+        "no_speech_prob": 5.680527576101824e-11,
+        "words": [
+          {
+            "word": "富",
+            "start": 76.96,
+            "end": 77.8,
+            "probability": 0.00011301040649414062
+          },
+          {
+            "word": "士",
+            "start": 77.8,
+            "end": 78.22,
+            "probability": 0.984375
+          },
+          {
+            "word": "山",
+            "start": 78.22,
+            "end": 78.6,
+            "probability": 0.9990234375
+          }
+        ]
+      },
+      {
+        "id": 45,
+        "seek": 5510,
+        "start": 78.6,
+        "end": 80.26,
+        "text": "再稍微一点",
+        "tokens": [
+          51541,
+          8623,
+          10415,
+          235,
+          39152,
+          49042,
+          51627
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3221522505565356,
+        "compression_ratio": 1.1304347826086956,
+        "no_speech_prob": 5.680527576101824e-11,
+        "words": [
+          {
+            "word": "再",
+            "start": 78.6,
+            "end": 79.34,
+            "probability": 0.96826171875
+          },
+          {
+            "word": "稍",
+            "start": 79.34,
+            "end": 79.72,
+            "probability": 0.99951171875
+          },
+          {
+            "word": "微",
+            "start": 79.72,
+            "end": 79.9,
+            "probability": 1.0
+          },
+          {
+            "word": "一点",
+            "start": 79.9,
+            "end": 80.26,
+            "probability": 0.99951171875
+          }
+        ]
+      }
+    ],
+    "language": "zh"
+  }
+}

@@ -1,0 +1,340 @@
+{
+  "lesson": "lesson22",
+  "number": 22,
+  "count": 30,
+  "reference_original": "/Users/bytedance/Documents/日语互动/assets/audio/lesson22-zh/reference-japanese.wav",
+  "reference_source": "Concatenation of first 12 currently used Japanese word MP3s, without voice synthesis",
+  "items": [
+    {
+      "text": "スキー場",
+      "reading": "すきーじょう",
+      "meaning": "滑雪场",
+      "slug": "sukiijou",
+      "romaji": "sukiijou",
+      "rubyParts": [
+        {
+          "text": "スキー",
+          "reading": "すきー"
+        },
+        {
+          "text": "場",
+          "reading": "じょう"
+        }
+      ],
+      "key": "l22_sukiijou",
+      "chineseText": "滑雪场"
+    },
+    {
+      "text": "送別会",
+      "reading": "そうべつかい",
+      "meaning": "欢送会",
+      "slug": "soubetsukai",
+      "romaji": "soubetsukai",
+      "key": "l22_soubetsukai",
+      "chineseText": "欢送会"
+    },
+    {
+      "text": "都合",
+      "reading": "つごう",
+      "meaning": "情况；时间是否方便",
+      "slug": "tsugou",
+      "romaji": "tsugou",
+      "key": "l22_tsugou",
+      "chineseText": "情况，时间是否方便"
+    },
+    {
+      "text": "予定",
+      "reading": "よてい",
+      "meaning": "计划；安排",
+      "slug": "yotei",
+      "romaji": "yotei",
+      "key": "l22_yotei",
+      "chineseText": "计划，安排"
+    },
+    {
+      "text": "おもちゃ",
+      "reading": "おもちゃ",
+      "meaning": "玩具",
+      "slug": "omocha",
+      "romaji": "omocha",
+      "key": "l22_omocha",
+      "chineseText": "玩具"
+    },
+    {
+      "text": "火事",
+      "reading": "かじ",
+      "meaning": "火灾",
+      "slug": "kaji",
+      "romaji": "kaji",
+      "key": "l22_kaji",
+      "chineseText": "火灾"
+    },
+    {
+      "text": "期間",
+      "reading": "きかん",
+      "meaning": "时间；期间",
+      "slug": "kikan",
+      "romaji": "kikan",
+      "key": "l22_kikan",
+      "chineseText": "时间，期间"
+    },
+    {
+      "text": "転勤",
+      "reading": "てんきん",
+      "meaning": "调动工作；调任",
+      "slug": "tenkin",
+      "romaji": "tenkin",
+      "key": "l22_tenkin",
+      "chineseText": "调动工作，调任"
+    },
+    {
+      "text": "携帯",
+      "reading": "けいたい",
+      "meaning": "手机",
+      "slug": "keitai",
+      "romaji": "keitai",
+      "key": "l22_keitai",
+      "chineseText": "手机"
+    },
+    {
+      "text": "バドミントン",
+      "reading": "ばどみんとん",
+      "meaning": "羽毛球",
+      "slug": "badominton",
+      "romaji": "badominton",
+      "key": "l22_badominton",
+      "chineseText": "羽毛球"
+    },
+    {
+      "text": "ラケット",
+      "reading": "らけっと",
+      "meaning": "球拍",
+      "slug": "raketto",
+      "romaji": "raketto",
+      "key": "l22_raketto",
+      "chineseText": "球拍"
+    },
+    {
+      "text": "奥さん",
+      "reading": "おくさん",
+      "meaning": "太太；别人的妻子",
+      "slug": "okusan",
+      "romaji": "okusan",
+      "rubyParts": [
+        {
+          "text": "奥",
+          "reading": "おく"
+        },
+        {
+          "text": "さん"
+        }
+      ],
+      "key": "l22_okusan",
+      "chineseText": "太太，别人的妻子"
+    },
+    {
+      "text": "歌手",
+      "reading": "かしゅ",
+      "meaning": "歌手",
+      "slug": "kashu",
+      "romaji": "kashu",
+      "key": "l22_kashu",
+      "chineseText": "歌手"
+    },
+    {
+      "text": "大統領",
+      "reading": "だいとうりょう",
+      "meaning": "总统",
+      "slug": "daitouryou",
+      "romaji": "daitouryou",
+      "key": "l22_daitouryou",
+      "chineseText": "总统"
+    },
+    {
+      "text": "やります",
+      "reading": "やります",
+      "meaning": "做",
+      "slug": "yarimasu",
+      "romaji": "yarimasu",
+      "key": "l22_yarimasu",
+      "chineseText": "做"
+    },
+    {
+      "text": "うれしい",
+      "reading": "うれしい",
+      "meaning": "高兴",
+      "slug": "ureshii",
+      "romaji": "ureshii",
+      "key": "l22_ureshii",
+      "chineseText": "高兴"
+    },
+    {
+      "text": "眠い",
+      "reading": "ねむい",
+      "meaning": "困倦",
+      "slug": "nemui",
+      "romaji": "nemui",
+      "rubyParts": [
+        {
+          "text": "眠",
+          "reading": "ねむ"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l22_nemui",
+      "chineseText": "困倦"
+    },
+    {
+      "text": "重い",
+      "reading": "おもい",
+      "meaning": "重；沉重",
+      "slug": "omoi",
+      "romaji": "omoi",
+      "rubyParts": [
+        {
+          "text": "重",
+          "reading": "おも"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l22_omoi",
+      "chineseText": "重，沉重"
+    },
+    {
+      "text": "急",
+      "reading": "きゅう",
+      "meaning": "突然；紧急",
+      "slug": "kyuu",
+      "romaji": "kyuu",
+      "key": "l22_kyuu",
+      "chineseText": "突然，紧急"
+    },
+    {
+      "text": "まあまあ",
+      "reading": "まあまあ",
+      "meaning": "还算可以；马马虎虎",
+      "slug": "maamaa",
+      "romaji": "maamaa",
+      "key": "l22_maamaa",
+      "chineseText": "还算可以，马马虎虎"
+    },
+    {
+      "text": "あんまり",
+      "reading": "あんまり",
+      "meaning": "太；过于（常与否定搭配：不太）",
+      "slug": "anmari",
+      "romaji": "anmari",
+      "key": "l22_anmari",
+      "chineseText": "太，过于"
+    },
+    {
+      "text": "ごめん",
+      "reading": "ごめん",
+      "meaning": "抱歉；请原谅",
+      "slug": "gomen",
+      "romaji": "gomen",
+      "key": "l22_gomen",
+      "chineseText": "抱歉，请原谅"
+    },
+    {
+      "text": "ううん",
+      "reading": "ううん",
+      "meaning": "不；不是（口语）",
+      "slug": "uun",
+      "romaji": "uun",
+      "key": "l22_uun",
+      "chineseText": "不，不是"
+    },
+    {
+      "text": "いや",
+      "reading": "いや",
+      "meaning": "不；不要",
+      "slug": "iya",
+      "romaji": "iya",
+      "key": "l22_iya",
+      "chineseText": "不，不要"
+    },
+    {
+      "text": "うん",
+      "reading": "うん",
+      "meaning": "嗯；是的",
+      "slug": "un",
+      "romaji": "un",
+      "key": "l22_un",
+      "chineseText": "嗯，是的"
+    },
+    {
+      "text": "清水",
+      "reading": "しみず",
+      "meaning": "清水（日本姓氏）",
+      "slug": "shimizu",
+      "romaji": "shimizu",
+      "key": "l22_shimizu",
+      "chineseText": "清水"
+    },
+    {
+      "text": "太田",
+      "reading": "おおた",
+      "meaning": "太田（日本姓氏）",
+      "slug": "oota",
+      "romaji": "oota",
+      "key": "l22_oota",
+      "chineseText": "太田"
+    },
+    {
+      "text": "モーツァルト",
+      "reading": "もーつぁると",
+      "meaning": "莫扎特",
+      "slug": "mootsuaruto",
+      "romaji": "mootsuaruto",
+      "key": "l22_mootsuaruto",
+      "chineseText": "莫扎特"
+    },
+    {
+      "text": "ディズニーランド",
+      "reading": "でぃずにーらんど",
+      "meaning": "迪士尼乐园",
+      "slug": "dizuniirando",
+      "romaji": "dizuniirando",
+      "key": "l22_dizuniirando",
+      "chineseText": "迪士尼乐园"
+    },
+    {
+      "text": "～以外／～方",
+      "reading": "～いがい／～かた",
+      "meaning": "除……以外；……的方法或做法",
+      "slug": "igai_kata",
+      "romaji": "~ igai / ~ kata",
+      "rubyParts": [
+        {
+          "text": "～"
+        },
+        {
+          "text": "以外",
+          "reading": "いがい"
+        },
+        {
+          "text": "／～"
+        },
+        {
+          "text": "方",
+          "reading": "かた"
+        }
+      ],
+      "key": "l22_igai_kata",
+      "chineseText": "除某个事物以外，某件事的方法或做法"
+    }
+  ],
+  "missing_japanese": [
+    {
+      "key": "l22_igai_kata",
+      "text": "～以外／～方",
+      "reading": "～いがい／～かた",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/words/l22-vocab-igai_kata.mp3"
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "model": "mlx-community/whisper-large-v3-turbo",
+  "language": "zh",
+  "initial_prompt": "以下是普通话词语，请使用简体中文。",
+  "note": "短词 ASR 存在同音/近音误识与幻觉，已结合小模型交叉复核与波形音节段数判断；未用期望正文伪装识别结果。",
+  "items": [
+    {
+      "key": "l13_nimotsu",
+      "expected": "行李，包裹",
+      "recognized": "行李包裹",
+      "recognized_raw": "行李、包裹。",
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "key": "l13_hagaki",
+      "expected": "明信片",
+      "recognized": "明信片",
+      "recognized_raw": "明信片。",
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "key": "l13_kitte",
+      "expected": "邮票",
+      "recognized": "要表",
+      "recognized_raw": "要表。",
+      "status": "partial_homophone",
+      "note": "小模型识别“要票”，“票”相合；票/表近音误识，双音节段相符，保留原件"
+    },
+    {
+      "key": "l13_hikidashi",
+      "expected": "抽屉",
+      "recognized": "抽屉请使用简体中文",
+      "recognized_raw": "抽屉，请使用简体中文。",
+      "status": "cross_check_confirmed",
+      "note": "大模型已识别“抽屉”，尾部混入复核提示词；目标词正确，保留原件"
+    },
+    {
+      "key": "l13_arubamu",
+      "expected": "相册",
+      "recognized": "相册",
+      "recognized_raw": "相册。",
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "key": "l13_tabako",
+      "expected": "香烟",
+      "recognized": "相言",
+      "recognized_raw": "相言。",
+      "status": "partial_homophone",
+      "note": "“相言”为“香烟”近音误识（烟/言），双音节段相符，保留原件"
+    },
+    {
+      "key": "l13_manga",
+      "expected": "漫画",
+      "recognized": "漫画",
+      "recognized_raw": "漫画",
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "key": "l13_gareeji",
+      "expected": "车库",
+      "recognized": "词曲李宗盛",
+      "recognized_raw": "词曲 李宗盛",
+      "status": "cross_check_confirmed",
+      "note": "小模型识别“車庫”相合；大模型“词曲 李宗盛”为短词歌名幻觉，波形双音节段相符，保留原件"
+    },
+    {
+      "key": "l13_shuuri",
+      "expected": "修理",
+      "recognized": "勝利",
+      "recognized_raw": "勝利。",
+      "status": "cross_check_confirmed",
+      "note": "tiny 模型识别“修理”相合；大模型“勝利”为近音误识，保留原件"
+    },
+    {
+      "key": "l13_izakaya",
+      "expected": "居酒屋",
+      "recognized": "協調",
+      "recognized_raw": "協調。",
+      "status": "unresolved",
+      "note": "大小模型均未匹配“居酒屋”；已用同一参考重生成一次仍未改善，按短词复核规则保留原件，未继续循环重做"
+    },
+    {
+      "key": "l13_namabiiru",
+      "expected": "生啤酒",
+      "recognized": "聖皮脚",
+      "recognized_raw": "聖皮脚",
+      "status": "partial_homophone",
+      "note": "“聖皮脚”中皮/脚近“啤酒”，三段音节与字数相符，保留原件"
+    },
+    {
+      "key": "l13_yakitori",
+      "expected": "烤鸡肉串",
+      "recognized": "烤鸡肉串",
+      "recognized_raw": "烤鸡肉串。",
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "key": "l13_karaage",
+      "expected": "日式炸鸡，油炸食品",
+      "recognized": "日式炸鸡油炸食品",
+      "recognized_raw": "日式炸鸡 油炸食品",
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "key": "l13_nikujaga",
+      "expected": "土豆炖肉",
+      "recognized": "土豆炖肉",
+      "recognized_raw": "土豆炖肉。",
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "key": "l13_booringu",
+      "expected": "保龄球",
+      "recognized": "某林庁",
+      "recognized_raw": "某林庁。",
+      "status": "partial_homophone",
+      "note": "小模型“保齡床”，保齡相合；大模型为近音误识，保留原件"
+    },
+    {
+      "key": "l13_kami",
+      "expected": "头发",
+      "recognized": "头发",
+      "recognized_raw": "头发。",
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "key": "l13_zou",
+      "expected": "大象",
+      "recognized": "大象",
+      "recognized_raw": "大象。",
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "key": "l13_hiru",
+      "expected": "白天，中午",
+      "recognized": "白天中午",
+      "recognized_raw": "白天 中午",
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "key": "l13_hoka",
+      "expected": "其他，另外",
+      "recognized": "其他另外",
+      "recognized_raw": "其他 另外",
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "key": "l13_kakarimasu",
+      "expected": "花费",
+      "recognized": "花费",
+      "recognized_raw": "花费。",
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "key": "l13_sakimasu",
+      "expected": "开花",
+      "recognized": "开花",
+      "recognized_raw": "开花。",
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "key": "l13_oyogimasu",
+      "expected": "游泳",
+      "recognized": "有用",
+      "recognized_raw": "有用。",
+      "status": "partial_homophone",
+      "note": "“有用/有勇”为“游泳”同音近调误识，单音节段相符，保留原件"
+    },
+    {
+      "key": "l13_asobimasu",
+      "expected": "玩",
+      "recognized": "晚安",
+      "recognized_raw": "晚安。",
+      "status": "unresolved",
+      "note": "单音节段，模型输出“1/晚安”，未匹配“玩”；已重生成一次仍未改善，保留原件"
+    },
+    {
+      "key": "l13_suimasu",
+      "expected": "吸",
+      "recognized": "4444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444",
+      "recognized_raw": "4444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444",
+      "status": "unresolved",
+      "note": "单音节段，大模型出现重复字符幻觉；小模型输出“C”近 xī；已重生成一次仍未改善，保留原件"
+    },
+    {
+      "key": "l13_kirimasu",
+      "expected": "切，剪",
+      "recognized": "切减",
+      "recognized_raw": "切、减。",
+      "status": "partial_homophone",
+      "note": "“减”与“剪”同音；前词“切”正确，两段相符，保留原件"
+    },
+    {
+      "key": "l13_daitai",
+      "expected": "大约，大致",
+      "recognized": "大约大字",
+      "recognized_raw": "大约 大字",
+      "status": "partial_homophone",
+      "note": "“大字”为“大致”近音误识；前词“大约”正确，两段相符，保留原件"
+    },
+    {
+      "key": "l13_toriaezu",
+      "expected": "先，暂且",
+      "recognized": "先赞起",
+      "recognized_raw": "先赞起。",
+      "status": "cross_check_confirmed",
+      "note": "小模型识别“先暫且”相合；大模型“赞起”为近音误识，两段相符，保留原件"
+    },
+    {
+      "key": "l13_donogurai",
+      "expected": "多久，多少",
+      "recognized": "多久多少",
+      "recognized_raw": "多久? 多少?",
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "key": "l13_doregurai",
+      "expected": "多久，多少",
+      "recognized": "多久多少",
+      "recognized_raw": "多久? 多少?",
+      "status": "matched",
+      "note": ""
+    }
+  ],
+  "cross_check_models": [
+    "mlx-community/whisper-small-mlx",
+    "mlx-community/whisper-tiny"
+  ],
+  "status_legend": {
+    "matched": "大模型转写与期望一致",
+    "cross_check_confirmed": "大模型有误识，但小/tiny模型或波形段数可佐证目标词",
+    "partial_homophone": "同音/近音误识，音节段数与字数相符",
+    "unresolved": "未匹配，已重生成一次仍未改善，保留原件"
+  }
+}

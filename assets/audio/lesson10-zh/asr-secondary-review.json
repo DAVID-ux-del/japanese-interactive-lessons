@@ -1,0 +1,85 @@
+{
+  "l10_nara": {
+    "model": "mlx-community/whisper-small-mlx",
+    "recognized": "Nara",
+    "transcription": {
+      "text": "Nara",
+      "segments": [
+        {
+          "id": 0,
+          "seek": 0,
+          "start": 0.0,
+          "end": 1.0,
+          "text": "Nara",
+          "tokens": [
+            50364,
+            45,
+            2419,
+            50414
+          ],
+          "temperature": 0.0,
+          "avg_logprob": -0.82310791015625,
+          "compression_ratio": 0.3333333333333333,
+          "no_speech_prob": 0.1509784460067749
+        }
+      ],
+      "language": "zh"
+    }
+  },
+  "l10_yuki": {
+    "model": "mlx-community/whisper-small-mlx",
+    "recognized": "雪",
+    "transcription": {
+      "text": "雪",
+      "segments": [
+        {
+          "id": 0,
+          "seek": 0,
+          "start": 0.0,
+          "end": 1.0,
+          "text": "雪",
+          "tokens": [
+            50364,
+            47939,
+            50414
+          ],
+          "temperature": 0.0,
+          "avg_logprob": -0.3787868022918701,
+          "compression_ratio": 0.2727272727272727,
+          "no_speech_prob": 0.14098435640335083
+        }
+      ],
+      "language": "zh"
+    }
+  },
+  "l10_aree": {
+    "model": "mlx-community/whisper-small-mlx",
+    "recognized": "语，",
+    "transcription": {
+      "text": "语，",
+      "segments": [
+        {
+          "id": 0,
+          "seek": 0,
+          "start": 0.0,
+          "end": 1.0,
+          "text": "语，",
+          "tokens": [
+            50364,
+            5233,
+            255,
+            171,
+            120,
+            234,
+            50414
+          ],
+          "temperature": 0.0,
+          "avg_logprob": -0.5223233699798584,
+          "compression_ratio": 0.42857142857142855,
+          "no_speech_prob": 0.24981525540351868
+        }
+      ],
+      "language": "zh"
+    }
+  }
+}

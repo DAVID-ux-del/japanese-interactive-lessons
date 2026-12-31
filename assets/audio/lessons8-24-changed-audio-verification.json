@@ -1,0 +1,14 @@
+[
+  {
+    "lesson": 12,
+    "key": "l12_zutto",
+    "ended": true,
+    "src": "http://127.0.0.1:18770/assets/audio/lesson12-zh/l12_zutto.mp3?v=20261230-1"
+  },
+  {
+    "lesson": 21,
+    "key": "l21_watashimasu",
+    "ended": true,
+    "src": "http://127.0.0.1:18770/assets/audio/lesson21-zh/l21_watashimasu.mp3?v=20261230-1"
+  }
+]

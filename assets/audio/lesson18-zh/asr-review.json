@@ -1,0 +1,367 @@
+{
+  "model": "mlx-community/whisper-large-v3-turbo",
+  "language": "zh",
+  "initial_prompt": "普通话词语，请使用简体中文。",
+  "items": [
+    {
+      "key": "l18_oto",
+      "expected": "声音，响声",
+      "first_recognized": "声音响声。",
+      "recognized": "声音响声。",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_koe",
+      "expected": "人声，嗓音",
+      "first_recognized": "人声 嗓音",
+      "recognized": "人声 嗓音",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_kuuki",
+      "expected": "空气",
+      "first_recognized": "空气。",
+      "recognized": "空气。",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_musuko",
+      "expected": "儿子",
+      "first_recognized": "儿子",
+      "recognized": "儿子",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_isha",
+      "expected": "医生",
+      "first_recognized": "医生。",
+      "recognized": "医生。",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_ojousan",
+      "expected": "别人家的女儿，年轻女士、小姐",
+      "first_recognized": "别人家的女儿、年轻女士、小姐。",
+      "recognized": "别人家的女儿、年轻女士、小姐。",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_shakaijin",
+      "expected": "已走上工作岗位的人",
+      "first_recognized": "已走上工作岗位的人。",
+      "recognized": "已走上工作岗位的人。",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_ryokougaido",
+      "expected": "旅行导游",
+      "first_recognized": "旅行导游。",
+      "recognized": "旅行导游。",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_gakusha",
+      "expected": "学者",
+      "first_recognized": "宿舎。",
+      "recognized": "学者",
+      "normalized_match": true,
+      "note": "首版被两模型一致识别为“宿舍/食舍”，判定错读后用同一参考重新生成；旧版存 originals/before-correction/。",
+      "acceptance": "corrected"
+    },
+    {
+      "key": "l18_pairotto",
+      "expected": "飞行员",
+      "first_recognized": "飞行员。",
+      "recognized": "飞行员。",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_dezainaa",
+      "expected": "设计者，设计师",
+      "first_recognized": "设计者设计师。",
+      "recognized": "设计者设计师。",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_taimusaabisu",
+      "expected": "限时特价",
+      "first_recognized": "现实特价。",
+      "recognized": "现实特价。",
+      "normalized_match": false,
+      "note": "同音误字：限/现 同为 xiàn，音频为“限时特价”（无提示词复转识别为限时特价），按同音接受。",
+      "acceptance": "homophone_accepted"
+    },
+    {
+      "key": "l18_shinshunseeru",
+      "expected": "新年大甩卖",
+      "first_recognized": "新年大甩麦",
+      "recognized": "新年大甩麦",
+      "normalized_match": false,
+      "note": "同音误字：卖/麦 同为 mài，按同音接受。",
+      "acceptance": "homophone_accepted"
+    },
+    {
+      "key": "l18_sanwaribiki",
+      "expected": "七折",
+      "first_recognized": "七折。",
+      "recognized": "七折。",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_teika",
+      "expected": "定价",
+      "first_recognized": "定价。",
+      "recognized": "定价。",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_hangaku",
+      "expected": "半价",
+      "first_recognized": "半价。",
+      "recognized": "半价。",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_nedan",
+      "expected": "价格",
+      "first_recognized": "价格",
+      "recognized": "价格",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_shatsu",
+      "expected": "衬衫",
+      "first_recognized": "衬衫。",
+      "recognized": "衬衫。",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_sukaato",
+      "expected": "裙子",
+      "first_recognized": "裙子",
+      "recognized": "裙子",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_iro",
+      "expected": "颜色",
+      "first_recognized": "颜色。",
+      "recognized": "颜色。",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_aka",
+      "expected": "红色",
+      "first_recognized": "红色。",
+      "recognized": "红色。",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_ao",
+      "expected": "蓝色",
+      "first_recognized": "蓝色。",
+      "recognized": "蓝色。",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_oshougatsu",
+      "expected": "过年，新年",
+      "first_recognized": "过年、新年。",
+      "recognized": "过年、新年。",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_jikan",
+      "expected": "时间",
+      "first_recognized": "时间",
+      "recognized": "时间",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_shourai",
+      "expected": "将来",
+      "first_recognized": "将来。",
+      "recognized": "将来。",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_junbi",
+      "expected": "准备",
+      "first_recognized": "准备�请使用简体中文。",
+      "recognized": "准备",
+      "normalized_match": true,
+      "note": "首次转写混入提示词残留；无提示词复转与 small 模型均为“准备”，音频正常。",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_byouki",
+      "expected": "疾病",
+      "first_recognized": "疾病。",
+      "recognized": "疾病。",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_narimasu",
+      "expected": "变，当，变成，成为",
+      "first_recognized": "变、当、变成、成为。",
+      "recognized": "变、当、变成、成为。",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_akimasu",
+      "expected": "开业，开始营业",
+      "first_recognized": "开业,开始营业。",
+      "recognized": "开业,开始营业。",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_niaimasu",
+      "expected": "适合，相称",
+      "first_recognized": "适合,相衬。",
+      "recognized": "适合,相衬。",
+      "normalized_match": false,
+      "note": "同音误字：称/衬 同为 chèn，音频为“相称”（small 模型复转识别为相称），按同音接受。",
+      "acceptance": "homophone_accepted"
+    },
+    {
+      "key": "l18_urusai",
+      "expected": "吵闹，使人心烦",
+      "first_recognized": "吵闹,使人心烦。",
+      "recognized": "吵闹,使人心烦。",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_shinpuru",
+      "expected": "单纯，简洁",
+      "first_recognized": "单纯、简洁。",
+      "recognized": "单纯、简洁。",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_mamonaku",
+      "expected": "马上，一会儿，不久",
+      "first_recognized": "马上,一会儿,不久。",
+      "recognized": "马上,一会儿,不久。",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_mousugu",
+      "expected": "马上",
+      "first_recognized": "马上。",
+      "recognized": "马上。",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_sarani",
+      "expected": "更加，更",
+      "first_recognized": "更加更。",
+      "recognized": "更加更。",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_motto",
+      "expected": "更加，更",
+      "first_recognized": "更加 更",
+      "recognized": "更加 更",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_saa",
+      "expected": "啊，喂",
+      "first_recognized": "啊 喂",
+      "recognized": "啊 喂",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_dekirudake",
+      "expected": "尽量，尽可能",
+      "first_recognized": "尽量尽可能。",
+      "recognized": "尽量尽可能。",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_matomete",
+      "expected": "一起，集中起来",
+      "first_recognized": "一起集中起来。",
+      "recognized": "一起集中起来。",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    },
+    {
+      "key": "l18_imakara",
+      "expected": "从现在起",
+      "first_recognized": "从现在起。",
+      "recognized": "从现在起。",
+      "normalized_match": true,
+      "note": "",
+      "acceptance": "clean"
+    }
+  ]
+}

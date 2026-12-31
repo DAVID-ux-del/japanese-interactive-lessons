@@ -1,0 +1,530 @@
+{
+  "lesson": "lesson21",
+  "count": 27,
+  "reference": {
+    "local": "/Users/bytedance/Documents/日语互动/assets/audio/lesson21-zh/reference-japanese.wav",
+    "url": "https://aka.doubaocdn.com/s/IqxB9fr2sa"
+  },
+  "tool": "audio_to_audio_plus",
+  "items": [
+    {
+      "key": "l21_kotoba",
+      "text": "语言，话语",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/6pwkYklH46",
+      "previous_native_url": null,
+      "original_path": "originals/l21_kotoba-original.wav",
+      "split_range": [
+        0.0,
+        1.716
+      ],
+      "metrics": {
+        "duration_sec": 1.716,
+        "non_silent": true,
+        "head_silence_sec": 0.043,
+        "tail_silence_sec": 0.051
+      }
+    },
+    {
+      "key": "l21_meeruadoresu",
+      "text": "电子邮箱地址",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/tIPCLSiyl1",
+      "previous_native_url": null,
+      "original_path": "originals/l21_meeruadoresu-original.wav",
+      "split_range": [
+        0.0,
+        1.503
+      ],
+      "metrics": {
+        "duration_sec": 1.503,
+        "non_silent": true,
+        "head_silence_sec": 0.036,
+        "tail_silence_sec": 0.056
+      }
+    },
+    {
+      "key": "l21_renkyuu",
+      "text": "连续假期",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/J6jUsQjiVp",
+      "previous_native_url": null,
+      "original_path": "originals/l21_renkyuu-original.wav",
+      "split_range": [
+        0.0,
+        1.313
+      ],
+      "metrics": {
+        "duration_sec": 1.313,
+        "non_silent": true,
+        "head_silence_sec": 0.039,
+        "tail_silence_sec": 0.048
+      }
+    },
+    {
+      "key": "l21_gooruden_uiiku",
+      "text": "黄金周",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/twYxQ1qshc",
+      "previous_native_url": "https://aka.doubaocdn.com/s/YYyh8tOQbv",
+      "original_path": "originals/l21_gooruden_uiiku-original.wav",
+      "split_range": [
+        0.0,
+        0.984
+      ],
+      "metrics": {
+        "duration_sec": 0.984,
+        "non_silent": true,
+        "head_silence_sec": 0.077,
+        "tail_silence_sec": 0.058
+      }
+    },
+    {
+      "key": "l21_owari",
+      "text": "结束",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/RMTFstVrJj",
+      "previous_native_url": null,
+      "original_path": "originals/l21_owari-original.wav",
+      "split_range": [
+        0.0,
+        0.676
+      ],
+      "metrics": {
+        "duration_sec": 0.676,
+        "non_silent": true,
+        "head_silence_sec": 0.037,
+        "tail_silence_sec": 0.064
+      }
+    },
+    {
+      "key": "l21_kyuukeijikan",
+      "text": "休息时间",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/Ga6lRGvNdz",
+      "previous_native_url": null,
+      "original_path": "originals/l21_kyuukeijikan-original.wav",
+      "split_range": [
+        0.0,
+        1.087
+      ],
+      "metrics": {
+        "duration_sec": 1.087,
+        "non_silent": true,
+        "head_silence_sec": 0.048,
+        "tail_silence_sec": 0.047
+      }
+    },
+    {
+      "key": "l21_kyougeki",
+      "text": "京剧",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/14IgdEDvrE",
+      "previous_native_url": "https://aka.doubaocdn.com/s/AqUji8L6AP",
+      "original_path": "originals/l21_kyougeki-original.wav",
+      "split_range": [
+        0.0,
+        0.691
+      ],
+      "metrics": {
+        "duration_sec": 0.691,
+        "non_silent": true,
+        "head_silence_sec": 0.041,
+        "tail_silence_sec": 0.054
+      }
+    },
+    {
+      "key": "l21_kippu",
+      "text": "票，车票",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/SVj1Kx1PX5",
+      "previous_native_url": null,
+      "original_path": "originals/l21_kippu-original.wav",
+      "split_range": [
+        0.0,
+        1.577
+      ],
+      "metrics": {
+        "duration_sec": 1.577,
+        "non_silent": true,
+        "head_silence_sec": 0.038,
+        "tail_silence_sec": 0.056
+      }
+    },
+    {
+      "key": "l21_karada",
+      "text": "身体",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/VfNh7p0SaU",
+      "previous_native_url": null,
+      "original_path": "originals/l21_karada-original.wav",
+      "split_range": [
+        0.0,
+        0.79
+      ],
+      "metrics": {
+        "duration_sec": 0.79,
+        "non_silent": true,
+        "head_silence_sec": 0.054,
+        "tail_silence_sec": 0.071
+      }
+    },
+    {
+      "key": "l21_jishin",
+      "text": "地震",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/Zl5ckeUxQb",
+      "previous_native_url": null,
+      "original_path": "originals/l21_jishin-original.wav",
+      "split_range": [
+        0.0,
+        0.655
+      ],
+      "metrics": {
+        "duration_sec": 0.655,
+        "non_silent": true,
+        "head_silence_sec": 0.035,
+        "tail_silence_sec": 0.063
+      }
+    },
+    {
+      "key": "l21_dorobou",
+      "text": "小偷",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/U3FbkOMcgD",
+      "previous_native_url": null,
+      "original_path": "originals/l21_dorobou-original.wav",
+      "split_range": [
+        0.0,
+        0.83
+      ],
+      "metrics": {
+        "duration_sec": 0.83,
+        "non_silent": true,
+        "head_silence_sec": 0.041,
+        "tail_silence_sec": 0.066
+      }
+    },
+    {
+      "key": "l21_chuushajou",
+      "text": "停车场",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/e3BrXiZ0Vz",
+      "previous_native_url": null,
+      "original_path": "originals/l21_chuushajou-original.wav",
+      "split_range": [
+        0.0,
+        1.069
+      ],
+      "metrics": {
+        "duration_sec": 1.069,
+        "non_silent": true,
+        "head_silence_sec": 0.044,
+        "tail_silence_sec": 0.044
+      }
+    },
+    {
+      "key": "l21_watashimasu",
+      "text": "交给，递交给别人",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/uYQFIyoUkv",
+      "native_url": "https://aka.doubaocdn.com/s/EIxdzAvdui",
+      "previous_native_url": "https://aka.doubaocdn.com/s/ycFDTHujYn",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson21-zh/originals/l21_watashimasu-original.wav",
+      "split_range": [
+        0.0,
+        1.806
+      ],
+      "metrics": {
+        "duration_sec": 1.806,
+        "non_silent": true,
+        "head_silence_sec": 0.05,
+        "tail_silence_sec": 0.05
+      },
+      "previous_focused_source": {
+        "native_url": "https://aka.doubaocdn.com/s/aaDQs2Et1O",
+        "text": "交给，递给",
+        "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson21-zh/originals/before-final-correction/l21_watashimasu-original.wav"
+      },
+      "focused_original_sha256": "b315b9c95a4e6776e356afaed182c80bd1023207af8ba9d803fd0a0fea18fc8e"
+    },
+    {
+      "key": "l21_okuremasu",
+      "text": "迟到，晚到",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/bRENQpZtgU",
+      "previous_native_url": null,
+      "original_path": "originals/l21_okuremasu-original.wav",
+      "split_range": [
+        0.0,
+        1.887
+      ],
+      "metrics": {
+        "duration_sec": 1.887,
+        "non_silent": true,
+        "head_silence_sec": 0.039,
+        "tail_silence_sec": 0.045
+      }
+    },
+    {
+      "key": "l21_kangaemasu",
+      "text": "考虑，思考",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/3rIGUeBhbP",
+      "previous_native_url": "https://aka.doubaocdn.com/s/siS726armt",
+      "original_path": "originals/l21_kangaemasu-original.wav",
+      "split_range": [
+        0.0,
+        2.035
+      ],
+      "metrics": {
+        "duration_sec": 2.035,
+        "non_silent": true,
+        "head_silence_sec": 0.006,
+        "tail_silence_sec": 0.047
+      }
+    },
+    {
+      "key": "l21_shirabemasu",
+      "text": "调查，查找",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/HxQXW9HdK4",
+      "previous_native_url": null,
+      "original_path": "originals/l21_shirabemasu-original.wav",
+      "split_range": [
+        0.0,
+        1.813
+      ],
+      "metrics": {
+        "duration_sec": 1.813,
+        "non_silent": true,
+        "head_silence_sec": 0.038,
+        "tail_silence_sec": 0.062
+      }
+    },
+    {
+      "key": "l21_kimasu",
+      "text": "穿",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/HcIJrHLUjS",
+      "previous_native_url": null,
+      "original_path": "originals/l21_kimasu-original.wav",
+      "split_range": [
+        0.0,
+        0.541
+      ],
+      "metrics": {
+        "duration_sec": 0.541,
+        "non_silent": true,
+        "head_silence_sec": 0.038,
+        "tail_silence_sec": 0.046
+      }
+    },
+    {
+      "key": "l21_yoyakushimasu",
+      "text": "预约，预订",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/HUVfGqjhzj",
+      "previous_native_url": null,
+      "original_path": "originals/l21_yoyakushimasu-original.wav",
+      "split_range": [
+        0.0,
+        1.844
+      ],
+      "metrics": {
+        "duration_sec": 1.844,
+        "non_silent": true,
+        "head_silence_sec": 0.057,
+        "tail_silence_sec": 0.059
+      }
+    },
+    {
+      "key": "l21_kanshashimasu",
+      "text": "感谢",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/85uTmW3Xem",
+      "previous_native_url": "https://aka.doubaocdn.com/s/NcDPXTKgyq",
+      "original_path": "originals/l21_kanshashimasu-original.wav",
+      "split_range": [
+        0.0,
+        0.684
+      ],
+      "metrics": {
+        "duration_sec": 0.684,
+        "non_silent": true,
+        "head_silence_sec": 0.04,
+        "tail_silence_sec": 0.061
+      }
+    },
+    {
+      "key": "l21_undoushimasu",
+      "text": "运动",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/thLCrKuKAg",
+      "previous_native_url": null,
+      "original_path": "originals/l21_undoushimasu-original.wav",
+      "split_range": [
+        0.0,
+        0.634
+      ],
+      "metrics": {
+        "duration_sec": 0.634,
+        "non_silent": true,
+        "head_silence_sec": 0.041,
+        "tail_silence_sec": 0.056
+      }
+    },
+    {
+      "key": "l21_sentakushimasu",
+      "text": "洗衣服",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/omYu4fYt4i",
+      "previous_native_url": "https://aka.doubaocdn.com/s/BIV0S4reue",
+      "original_path": "originals/l21_sentakushimasu-original.wav",
+      "split_range": [
+        0.0,
+        0.984
+      ],
+      "metrics": {
+        "duration_sec": 0.984,
+        "non_silent": true,
+        "head_silence_sec": 0.047,
+        "tail_silence_sec": 0.048
+      }
+    },
+    {
+      "key": "l21_houkokushimasu",
+      "text": "报告，汇报",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/HScKhfE4GP",
+      "previous_native_url": null,
+      "original_path": "originals/l21_houkokushimasu-original.wav",
+      "split_range": [
+        0.0,
+        1.517
+      ],
+      "metrics": {
+        "duration_sec": 1.517,
+        "non_silent": true,
+        "head_silence_sec": 0.038,
+        "tail_silence_sec": 0.057
+      }
+    },
+    {
+      "key": "l21_abunai",
+      "text": "危险",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/hTMN2hztHB",
+      "previous_native_url": null,
+      "original_path": "originals/l21_abunai-original.wav",
+      "split_range": [
+        0.0,
+        0.769
+      ],
+      "metrics": {
+        "duration_sec": 0.769,
+        "non_silent": true,
+        "head_silence_sec": 0.041,
+        "tail_silence_sec": 0.065
+      }
+    },
+    {
+      "key": "l21_soretomo",
+      "text": "还是",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/jdwzy1pNFS",
+      "previous_native_url": null,
+      "original_path": "originals/l21_soretomo-original.wav",
+      "split_range": [
+        0.0,
+        0.739
+      ],
+      "metrics": {
+        "duration_sec": 0.739,
+        "non_silent": true,
+        "head_silence_sec": 0.051,
+        "tail_silence_sec": 0.063
+      }
+    },
+    {
+      "key": "l21_toukyoutawaa",
+      "text": "东京塔",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/HgmsZQ0dwp",
+      "previous_native_url": null,
+      "original_path": "originals/l21_toukyoutawaa-original.wav",
+      "split_range": [
+        0.0,
+        0.978
+      ],
+      "metrics": {
+        "duration_sec": 0.978,
+        "non_silent": true,
+        "head_silence_sec": 0.04,
+        "tail_silence_sec": 0.057
+      }
+    },
+    {
+      "key": "l21_sonnani",
+      "text": "那么，那样地",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/ixItGM4xLp",
+      "previous_native_url": null,
+      "original_path": "originals/l21_sonnani-original.wav",
+      "split_range": [
+        0.0,
+        1.888
+      ],
+      "metrics": {
+        "duration_sec": 1.888,
+        "non_silent": true,
+        "head_silence_sec": 0.043,
+        "tail_silence_sec": 0.074
+      }
+    },
+    {
+      "key": "l21_sugi",
+      "text": "某个时间过一点",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/RtDSq9tc8A",
+      "previous_native_url": null,
+      "original_path": "originals/l21_sugi-original.wav",
+      "split_range": [
+        0.0,
+        1.856
+      ],
+      "metrics": {
+        "duration_sec": 1.856,
+        "non_silent": true,
+        "head_silence_sec": 0.044,
+        "tail_silence_sec": 0.063
+      }
+    }
+  ]
+}

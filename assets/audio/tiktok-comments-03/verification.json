@@ -1,0 +1,144 @@
+{
+  "verifiedAt": "2026-12-30T14:21:47.379615",
+  "service": "local Doubao desktop app",
+  "sentences": 5,
+  "words": 24,
+  "nativeFiles": 29,
+  "nativeTextMappingsAndHashesVerified": true,
+  "image": {
+    "originalUnmodified": true,
+    "desktopAndMobileFit": true
+  },
+  "audio": {
+    "wordSpeedFromOriginal": 1.3,
+    "sentenceSpeedFromOriginal": 1,
+    "browserPlaybackRate": 1,
+    "originalsRetained": true
+  },
+  "browser": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "played": 55,
+      "maxLatencyMs": 20.899999991059303,
+      "errors": []
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "played": 55,
+      "maxLatencyMs": 8.399999991059303,
+      "errors": []
+    }
+  ],
+  "sentenceTranscripts": [
+    {
+      "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments-03/sentences/c01-original.wav",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.0,
+          "text": "かわいすぎてめつ!"
+        },
+        {
+          "start": 2.0,
+          "end": 3.0,
+          "text": "きようよ!"
+        }
+      ],
+      "text": "かわいすぎてめつ!きようよ!"
+    },
+    {
+      "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments-03/sentences/c02-original.wav",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.0,
+          "text": "スタイルが素敵ですね"
+        }
+      ],
+      "text": "スタイルが素敵ですね"
+    },
+    {
+      "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments-03/sentences/c03-original.wav",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.6,
+          "text": "ビキャク最高!"
+        }
+      ],
+      "text": "ビキャク最高!"
+    },
+    {
+      "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments-03/sentences/c04-original.wav",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.0,
+          "text": "けさきかわいい!"
+        }
+      ],
+      "text": "けさきかわいい!"
+    },
+    {
+      "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments-03/sentences/c05-original.wav",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.5600000000000005,
+          "text": "好きすぎて何に来ても毎回可愛いと思ってしまう"
+        },
+        {
+          "start": 4.5600000000000005,
+          "end": 8.96,
+          "text": "パパさんも大事な子どもたちや決心パンになるよね"
+        }
+      ],
+      "text": "好きすぎて何に来ても毎回可愛いと思ってしまうパパさんも大事な子どもたちや決心パンになるよね"
+    }
+  ],
+  "focusedTranscripts": [
+    {
+      "lesson": 3,
+      "group": "words",
+      "key": "kawaisugite",
+      "text": "かわいいすぎて"
+    },
+    {
+      "lesson": 3,
+      "group": "words",
+      "key": "kiyowoyo",
+      "text": "キヨウヨ"
+    },
+    {
+      "lesson": 3,
+      "group": "words",
+      "key": "kesaki",
+      "text": "ケサキ"
+    },
+    {
+      "lesson": 3,
+      "group": "words",
+      "key": "yake",
+      "text": "やーっけ"
+    },
+    {
+      "lesson": 3,
+      "group": "sentences",
+      "key": "c01",
+      "text": "かわいすぎてめつ きようよ"
+    },
+    {
+      "lesson": 3,
+      "group": "sentences",
+      "key": "c05",
+      "text": "好きすぎて何に来ても毎回可愛いと思ってしまう。パパさんも大事な子供たちや、けしんぱいになるよね。"
+    }
+  ],
+  "asrNote": "ASR is supporting evidence; short words, homophones, and Korean transliteration may be misrecognized. No claim of human listening or speaker-ID locking."
+}

@@ -1,0 +1,20 @@
+{
+  "lesson": "lesson17",
+  "language": "ja",
+  "reference": {
+    "local": "/Users/bytedance/Documents/日语互动/assets/audio/lesson17-zh/reference-japanese.wav",
+    "url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O"
+  },
+  "items": [
+    {
+      "key": "l17_juuni",
+      "text": "～じゅうに",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/Nvx5rRUW2O",
+      "native_url": "https://aka.doubaocdn.com/s/OX7RGh4npN",
+      "original_path": "originals/l17_juuni-ja-original.wav",
+      "duration_sec": 0.79,
+      "non_silent": true
+    }
+  ]
+}

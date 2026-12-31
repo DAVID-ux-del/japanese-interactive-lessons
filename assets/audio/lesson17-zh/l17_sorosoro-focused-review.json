@@ -1,0 +1,28 @@
+{
+  "key": "l17_sorosoro",
+  "lang": "zh",
+  "expected": "快要，差不多该做某件事了",
+  "audio": {
+    "rate": 44100,
+    "channels": 2,
+    "duration_sec": 3.193,
+    "rms": 3719.6,
+    "peak": 21490,
+    "non_silent": true,
+    "voiced_bursts": 6,
+    "leading_silence_ms": 40,
+    "trailing_silence_ms": 60,
+    "sha256": "fb266a1dd7f59984b08f956a4ebd8bcc0b3d5e769ab52bf4b539801e1d7441a1"
+  },
+  "asr_models": {
+    "whisper-large-v3-turbo": "快要,差不多该做某件事了。",
+    "whisper-small-mlx": "快要,差不多该做某件事了。"
+  },
+  "asr_primary": "快要,差不多该做某件事了。",
+  "asr": "快要,差不多该做某件事了。",
+  "duration": 3.193,
+  "non_silent": true,
+  "expected_normalized": "快要差不多该做某件事了",
+  "match": true,
+  "note": "两个模型转写正文一致；逗号与句末句号为 ASR 标点，归一化后与预期完全匹配，无遗漏、无重复幻觉。"
+}

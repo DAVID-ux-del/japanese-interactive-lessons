@@ -1,0 +1,2246 @@
+{
+  "playing": 160,
+  "ended": 160,
+  "evidence": [
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-shinamono.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "1 / 40 · 品物 · 日文 1 / 3",
+      "time": 662.8000000119209
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-shinamono.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "1 / 40 · 品物 · 日文 1 / 3",
+      "time": 1497.800000011921
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-shinamono.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "1 / 40 · 品物 · 日文 2 / 3",
+      "time": 1619
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-shinamono.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "1 / 40 · 品物 · 日文 2 / 3",
+      "time": 2457.600000023842
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-shinamono.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "1 / 40 · 品物 · 日文 3 / 3",
+      "time": 2579.600000023842
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-shinamono.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "1 / 40 · 品物 · 日文 3 / 3",
+      "time": 3417.7000000178814
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_shinamono.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "1 / 40 · 品物 · 中文 1 / 1",
+      "time": 3548.7000000178814
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_shinamono.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "1 / 40 · 品物 · 中文 1 / 1",
+      "time": 5337.700000017881
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-osara.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "2 / 40 · お皿 · 日文 1 / 3",
+      "time": 5596.4000000059605
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-osara.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "2 / 40 · お皿 · 日文 1 / 3",
+      "time": 6297.600000023842
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-osara.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "2 / 40 · お皿 · 日文 2 / 3",
+      "time": 6419.300000011921
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-osara.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "2 / 40 · お皿 · 日文 2 / 3",
+      "time": 7108.200000017881
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-osara.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "2 / 40 · お皿 · 日文 3 / 3",
+      "time": 7230.300000011921
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-osara.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "2 / 40 · お皿 · 日文 3 / 3",
+      "time": 7918.9000000059605
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_osara.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "2 / 40 · お皿 · 中文 1 / 1",
+      "time": 8050.200000017881
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_osara.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "2 / 40 · お皿 · 中文 1 / 1",
+      "time": 8943
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-gomi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "3 / 40 · ごみ · 日文 1 / 3",
+      "time": 9199.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-gomi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "3 / 40 · ごみ · 日文 1 / 3",
+      "time": 9838.800000011921
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-gomi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "3 / 40 · ごみ · 日文 2 / 3",
+      "time": 9960.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-gomi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "3 / 40 · ごみ · 日文 2 / 3",
+      "time": 10585.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-gomi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "3 / 40 · ごみ · 日文 3 / 3",
+      "time": 10707.700000017881
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-gomi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "3 / 40 · ごみ · 日文 3 / 3",
+      "time": 11332.200000017881
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_gomi.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "3 / 40 · ごみ · 中文 1 / 1",
+      "time": 11462.300000011921
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_gomi.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "3 / 40 · ごみ · 中文 1 / 1",
+      "time": 12463
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-shoshinsha.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "4 / 40 · 初心者 · 日文 1 / 3",
+      "time": 12721.700000017881
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-shoshinsha.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "4 / 40 · 初心者 · 日文 1 / 3",
+      "time": 13678.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-shoshinsha.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "4 / 40 · 初心者 · 日文 2 / 3",
+      "time": 13800.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-shoshinsha.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "4 / 40 · 初心者 · 日文 2 / 3",
+      "time": 14745.600000023842
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-shoshinsha.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "4 / 40 · 初心者 · 日文 3 / 3",
+      "time": 14867.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-shoshinsha.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "4 / 40 · 初心者 · 日文 3 / 3",
+      "time": 15812.100000023842
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_shoshinsha.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "4 / 40 · 初心者 · 中文 1 / 1",
+      "time": 15943.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_shoshinsha.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "4 / 40 · 初心者 · 中文 1 / 1",
+      "time": 17028.100000023842
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-joukyuusha.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "5 / 40 · 上級者 · 日文 1 / 3",
+      "time": 17287.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-joukyuusha.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "5 / 40 · 上級者 · 日文 1 / 3",
+      "time": 18350.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-joukyuusha.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "5 / 40 · 上級者 · 日文 2 / 3",
+      "time": 18472.100000023842
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-joukyuusha.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "5 / 40 · 上級者 · 日文 2 / 3",
+      "time": 19524.20000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-joukyuusha.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "5 / 40 · 上級者 · 日文 3 / 3",
+      "time": 19646
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-joukyuusha.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "5 / 40 · 上級者 · 日文 3 / 3",
+      "time": 20697.600000023842
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_joukyuusha.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "5 / 40 · 上級者 · 中文 1 / 1",
+      "time": 20828.100000023842
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_joukyuusha.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "5 / 40 · 上級者 · 中文 1 / 1",
+      "time": 21956.100000023842
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-koukyuu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "6 / 40 · 高級 · 日文 1 / 3",
+      "time": 22215
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-koukyuu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "6 / 40 · 高級 · 日文 1 / 3",
+      "time": 23086.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-koukyuu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "6 / 40 · 高級 · 日文 2 / 3",
+      "time": 23208.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-koukyuu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "6 / 40 · 高級 · 日文 2 / 3",
+      "time": 24068.20000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-koukyuu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "6 / 40 · 高級 · 日文 3 / 3",
+      "time": 24189.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-koukyuu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "6 / 40 · 高級 · 日文 3 / 3",
+      "time": 25049.600000023842
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_koukyuu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "6 / 40 · 高級 · 中文 1 / 1",
+      "time": 25181.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_koukyuu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "6 / 40 · 高級 · 中文 1 / 1",
+      "time": 26116.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-joukyuukurasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "7 / 40 · 上級クラス · 日文 1 / 3",
+      "time": 26374.600000023842
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-joukyuukurasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "7 / 40 · 上級クラス · 日文 1 / 3",
+      "time": 27631
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-joukyuukurasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "7 / 40 · 上級クラス · 日文 2 / 3",
+      "time": 27752.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-joukyuukurasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "7 / 40 · 上級クラス · 日文 2 / 3",
+      "time": 28996.20000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-joukyuukurasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "7 / 40 · 上級クラス · 日文 3 / 3",
+      "time": 29118
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-joukyuukurasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "7 / 40 · 上級クラス · 日文 3 / 3",
+      "time": 30361.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_joukyuukurasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "7 / 40 · 上級クラス · 中文 1 / 1",
+      "time": 30497.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_joukyuukurasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "7 / 40 · 上級クラス · 中文 1 / 1",
+      "time": 31598.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-eikaiwa.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "8 / 40 · 英会話 · 日文 1 / 3",
+      "time": 31858.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-eikaiwa.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "8 / 40 · 英会話 · 日文 1 / 3",
+      "time": 32772.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-eikaiwa.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "8 / 40 · 英会話 · 日文 2 / 3",
+      "time": 32894
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-eikaiwa.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "8 / 40 · 英会話 · 日文 2 / 3",
+      "time": 33796.20000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-eikaiwa.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "8 / 40 · 英会話 · 日文 3 / 3",
+      "time": 33917.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-eikaiwa.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "8 / 40 · 英会話 · 日文 3 / 3",
+      "time": 34820.20000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_eikaiwa.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "8 / 40 · 英会話 · 中文 1 / 1",
+      "time": 34951.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_eikaiwa.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "8 / 40 · 英会話 · 中文 1 / 1",
+      "time": 36142.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-koosu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "9 / 40 · コース · 日文 1 / 3",
+      "time": 36402.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-koosu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "9 / 40 · コース · 日文 1 / 3",
+      "time": 37124
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-koosu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "9 / 40 · コース · 日文 2 / 3",
+      "time": 37246.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-koosu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "9 / 40 · コース · 日文 2 / 3",
+      "time": 37956.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-koosu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "9 / 40 · コース · 日文 3 / 3",
+      "time": 38078.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-koosu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "9 / 40 · コース · 日文 3 / 3",
+      "time": 38788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_koosu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "9 / 40 · コース · 中文 1 / 1",
+      "time": 38919.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_koosu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "9 / 40 · コース · 中文 1 / 1",
+      "time": 40644.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-sukii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "10 / 40 · スキー · 日文 1 / 3",
+      "time": 40903.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-sukii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "10 / 40 · スキー · 日文 1 / 3",
+      "time": 41646.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-sukii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "10 / 40 · スキー · 日文 2 / 3",
+      "time": 41768.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-sukii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "10 / 40 · スキー · 日文 2 / 3",
+      "time": 42500.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-sukii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "10 / 40 · スキー · 日文 3 / 3",
+      "time": 42621.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-sukii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "10 / 40 · スキー · 日文 3 / 3",
+      "time": 43353.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_sukii.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "10 / 40 · スキー · 中文 1 / 1",
+      "time": 43485.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_sukii.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "10 / 40 · スキー · 中文 1 / 1",
+      "time": 44420.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-repooto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "11 / 40 · レポート · 日文 1 / 3",
+      "time": 44679.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-repooto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "11 / 40 · レポート · 日文 1 / 3",
+      "time": 45550.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-repooto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "11 / 40 · レポート · 日文 2 / 3",
+      "time": 45673.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-repooto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "11 / 40 · レポート · 日文 2 / 3",
+      "time": 46532.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-repooto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "11 / 40 · レポート · 日文 3 / 3",
+      "time": 46654.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-repooto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "11 / 40 · レポート · 日文 3 / 3",
+      "time": 47513.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_repooto.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "11 / 40 · レポート · 中文 1 / 1",
+      "time": 47643.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_repooto.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "11 / 40 · レポート · 中文 1 / 1",
+      "time": 48452.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-pasupooto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "12 / 40 · パスポート · 日文 1 / 3",
+      "time": 48710.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-pasupooto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "12 / 40 · パスポート · 日文 1 / 3",
+      "time": 49668
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-pasupooto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "12 / 40 · パスポート · 日文 2 / 3",
+      "time": 49789.70000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-pasupooto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "12 / 40 · パスポート · 日文 2 / 3",
+      "time": 50734.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-pasupooto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "12 / 40 · パスポート · 日文 3 / 3",
+      "time": 50856.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-pasupooto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "12 / 40 · パスポート · 日文 3 / 3",
+      "time": 51801.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_pasupooto.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "12 / 40 · パスポート · 中文 1 / 1",
+      "time": 51932.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_pasupooto.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "12 / 40 · パスポート · 中文 1 / 1",
+      "time": 52825.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-nodo.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "13 / 40 · のど · 日文 1 / 3",
+      "time": 53085.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-nodo.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "13 / 40 · のど · 日文 1 / 3",
+      "time": 53742.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-nodo.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "13 / 40 · のど · 日文 2 / 3",
+      "time": 53864.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-nodo.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "13 / 40 · のど · 日文 2 / 3",
+      "time": 54510.60000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-nodo.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "13 / 40 · のど · 日文 3 / 3",
+      "time": 54632.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-nodo.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "13 / 40 · のど · 日文 3 / 3",
+      "time": 55278.60000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_nodo.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "13 / 40 · のど · 中文 1 / 1",
+      "time": 55410.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_nodo.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "13 / 40 · のど · 中文 1 / 1",
+      "time": 56323.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-sawarimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "14 / 40 · 触ります · 日文 1 / 3",
+      "time": 56582.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-sawarimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "14 / 40 · 触ります · 日文 1 / 3",
+      "time": 57582.60000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-sawarimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "14 / 40 · 触ります · 日文 2 / 3",
+      "time": 57704.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-sawarimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "14 / 40 · 触ります · 日文 2 / 3",
+      "time": 58692.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-sawarimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "14 / 40 · 触ります · 日文 3 / 3",
+      "time": 58813.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-sawarimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "14 / 40 · 触ります · 日文 3 / 3",
+      "time": 59801.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_sawarimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "14 / 40 · 触ります · 中文 1 / 1",
+      "time": 59933
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_sawarimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "14 / 40 · 触ります · 中文 1 / 1",
+      "time": 61550.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-nugimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "15 / 40 · 脱ぎます · 日文 1 / 3",
+      "time": 61809.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-nugimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "15 / 40 · 脱ぎます · 日文 1 / 3",
+      "time": 62681.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-nugimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "15 / 40 · 脱ぎます · 日文 2 / 3",
+      "time": 62801.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-nugimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "15 / 40 · 脱ぎます · 日文 2 / 3",
+      "time": 63662.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-nugimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "15 / 40 · 脱ぎます · 日文 3 / 3",
+      "time": 63784.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-nugimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "15 / 40 · 脱ぎます · 日文 3 / 3",
+      "time": 64643.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_nugimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "15 / 40 · 脱ぎます · 中文 1 / 1",
+      "time": 64774.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_nugimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "15 / 40 · 脱ぎます · 中文 1 / 1",
+      "time": 65668
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-korobimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "16 / 40 · 転びます · 日文 1 / 3",
+      "time": 65928.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-korobimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "16 / 40 · 転びます · 日文 1 / 3",
+      "time": 66884.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-korobimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "16 / 40 · 転びます · 日文 2 / 3",
+      "time": 67006.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-korobimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "16 / 40 · 転びます · 日文 2 / 3",
+      "time": 67950.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-korobimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "16 / 40 · 転びます · 日文 3 / 3",
+      "time": 68073
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-korobimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "16 / 40 · 転びます · 日文 3 / 3",
+      "time": 69017.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_korobimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "16 / 40 · 転びます · 中文 1 / 1",
+      "time": 69148.70000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_korobimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "16 / 40 · 転びます · 中文 1 / 1",
+      "time": 71086.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-kawakimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "17 / 40 · 渇きます · 日文 1 / 3",
+      "time": 71344.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-kawakimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "17 / 40 · 渇きます · 日文 1 / 3",
+      "time": 72345.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-kawakimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "17 / 40 · 渇きます · 日文 2 / 3",
+      "time": 72468
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-kawakimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "17 / 40 · 渇きます · 日文 2 / 3",
+      "time": 73454.60000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-kawakimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "17 / 40 · 渇きます · 日文 3 / 3",
+      "time": 73576.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-kawakimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "17 / 40 · 渇きます · 日文 3 / 3",
+      "time": 74563.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_kawakimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "17 / 40 · 渇きます · 中文 1 / 1",
+      "time": 74695.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_kawakimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "17 / 40 · 渇きます · 中文 1 / 1",
+      "time": 75801.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-naorimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "18 / 40 · 治ります · 日文 1 / 3",
+      "time": 76060.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-naorimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "18 / 40 · 治ります · 日文 1 / 3",
+      "time": 77038.60000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-naorimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "18 / 40 · 治ります · 日文 2 / 3",
+      "time": 77160
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-naorimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "18 / 40 · 治ります · 日文 2 / 3",
+      "time": 78126.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-naorimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "18 / 40 · 治ります · 日文 3 / 3",
+      "time": 78249.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-naorimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "18 / 40 · 治ります · 日文 3 / 3",
+      "time": 79214.60000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_naorimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "18 / 40 · 治ります · 中文 1 / 1",
+      "time": 79345.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_naorimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "18 / 40 · 治ります · 中文 1 / 1",
+      "time": 81262.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-suberimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "19 / 40 · 滑ります · 日文 1 / 3",
+      "time": 81521.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-suberimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "19 / 40 · 滑ります · 日文 1 / 3",
+      "time": 82542.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-suberimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "19 / 40 · 滑ります · 日文 2 / 3",
+      "time": 82664.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-suberimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "19 / 40 · 滑ります · 日文 2 / 3",
+      "time": 83673.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-suberimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "19 / 40 · 滑ります · 日文 3 / 3",
+      "time": 83794.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-suberimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "19 / 40 · 滑ります · 日文 3 / 3",
+      "time": 84803.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_suberimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "19 / 40 · 滑ります · 中文 1 / 1",
+      "time": 84934.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_suberimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "19 / 40 · 滑ります · 中文 1 / 1",
+      "time": 86596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-yobimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "20 / 40 · 呼びます · 日文 1 / 3",
+      "time": 86855.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-yobimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "20 / 40 · 呼びます · 日文 1 / 3",
+      "time": 87726.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-yobimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "20 / 40 · 呼びます · 日文 2 / 3",
+      "time": 87847.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-yobimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "20 / 40 · 呼びます · 日文 2 / 3",
+      "time": 88708
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-yobimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "20 / 40 · 呼びます · 日文 3 / 3",
+      "time": 88830.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-yobimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "20 / 40 · 呼びます · 日文 3 / 3",
+      "time": 89689.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_yobimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "20 / 40 · 呼びます · 中文 1 / 1",
+      "time": 89819.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_yobimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "20 / 40 · 呼びます · 中文 1 / 1",
+      "time": 91459.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-kaeshimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "21 / 40 · 返します · 日文 1 / 3",
+      "time": 91718.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-kaeshimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "21 / 40 · 返します · 日文 1 / 3",
+      "time": 92697.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-kaeshimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "21 / 40 · 返します · 日文 2 / 3",
+      "time": 92818.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-kaeshimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "21 / 40 · 返します · 日文 2 / 3",
+      "time": 93785.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-kaeshimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "21 / 40 · 返します · 日文 3 / 3",
+      "time": 93907.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-kaeshimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "21 / 40 · 返します · 日文 3 / 3",
+      "time": 94873.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_kaeshimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "21 / 40 · 返します · 中文 1 / 1",
+      "time": 95004.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_kaeshimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "21 / 40 · 返します · 中文 1 / 1",
+      "time": 96037.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-tetsudaimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "22 / 40 · 手伝います · 日文 1 / 3",
+      "time": 96306.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-tetsudaimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "22 / 40 · 手伝います · 日文 1 / 3",
+      "time": 97433.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-tetsudaimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "22 / 40 · 手伝います · 日文 2 / 3",
+      "time": 97554.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-tetsudaimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "22 / 40 · 手伝います · 日文 2 / 3",
+      "time": 98670.60000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-tetsudaimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "22 / 40 · 手伝います · 日文 3 / 3",
+      "time": 98792.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-tetsudaimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "22 / 40 · 手伝います · 日文 3 / 3",
+      "time": 99907.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_tetsudaimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "22 / 40 · 手伝います · 中文 1 / 1",
+      "time": 100046.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_tetsudaimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "22 / 40 · 手伝います · 中文 1 / 1",
+      "time": 100931.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-hakobimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "23 / 40 · 運びます · 日文 1 / 3",
+      "time": 101210.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-hakobimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "23 / 40 · 運びます · 日文 1 / 3",
+      "time": 102265.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-hakobimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "23 / 40 · 運びます · 日文 2 / 3",
+      "time": 102387.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-hakobimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "23 / 40 · 運びます · 日文 2 / 3",
+      "time": 103354.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-hakobimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "23 / 40 · 運びます · 日文 3 / 3",
+      "time": 103476.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-hakobimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "23 / 40 · 運びます · 日文 3 / 3",
+      "time": 104441
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_hakobimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "23 / 40 · 運びます · 中文 1 / 1",
+      "time": 104572.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_hakobimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "23 / 40 · 運びます · 中文 1 / 1",
+      "time": 105486.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-nakushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "24 / 40 · なくします · 日文 1 / 3",
+      "time": 105783.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-nakushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "24 / 40 · なくします · 日文 1 / 3",
+      "time": 106809
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-nakushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "24 / 40 · なくします · 日文 2 / 3",
+      "time": 106930.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-nakushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "24 / 40 · なくします · 日文 2 / 3",
+      "time": 107940.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-nakushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "24 / 40 · なくします · 日文 3 / 3",
+      "time": 108062.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-nakushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "24 / 40 · なくします · 日文 3 / 3",
+      "time": 109070.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_nakushimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "24 / 40 · なくします · 中文 1 / 1",
+      "time": 109206.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_nakushimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "24 / 40 · なくします · 中文 1 / 1",
+      "time": 110862.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-otoshimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "25 / 40 · 落とします · 日文 1 / 3",
+      "time": 111132.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-otoshimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "25 / 40 · 落とします · 日文 1 / 3",
+      "time": 112099.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-otoshimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "25 / 40 · 落とします · 日文 2 / 3",
+      "time": 112221.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-otoshimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "25 / 40 · 落とします · 日文 2 / 3",
+      "time": 113166.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-otoshimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "25 / 40 · 落とします · 日文 3 / 3",
+      "time": 113287.70000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-otoshimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "25 / 40 · 落とします · 日文 3 / 3",
+      "time": 114233
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_otoshimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "25 / 40 · 落とします · 中文 1 / 1",
+      "time": 114363.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_otoshimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "25 / 40 · 落とします · 中文 1 / 1",
+      "time": 116409.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-okimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "26 / 40 · 置きます · 日文 1 / 3",
+      "time": 116667.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-okimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "26 / 40 · 置きます · 日文 1 / 3",
+      "time": 117497
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-okimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "26 / 40 · 置きます · 日文 2 / 3",
+      "time": 117618.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-okimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "26 / 40 · 置きます · 日文 2 / 3",
+      "time": 118435.60000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-okimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "26 / 40 · 置きます · 日文 3 / 3",
+      "time": 118557.70000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-okimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "26 / 40 · 置きます · 日文 3 / 3",
+      "time": 119374.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_okimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "26 / 40 · 置きます · 中文 1 / 1",
+      "time": 119504.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_okimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "26 / 40 · 置きます · 中文 1 / 1",
+      "time": 120441
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-haraimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "27 / 40 · 払います · 日文 1 / 3",
+      "time": 120699.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-haraimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "27 / 40 · 払います · 日文 1 / 3",
+      "time": 121678.20000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-haraimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "27 / 40 · 払います · 日文 2 / 3",
+      "time": 121799.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-haraimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "27 / 40 · 払います · 日文 2 / 3",
+      "time": 122766.20000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-haraimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "27 / 40 · 払います · 日文 3 / 3",
+      "time": 122887.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-haraimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "27 / 40 · 払います · 日文 3 / 3",
+      "time": 123854.20000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_haraimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "27 / 40 · 払います · 中文 1 / 1",
+      "time": 123985.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_haraimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "27 / 40 · 払います · 中文 1 / 1",
+      "time": 124921
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-tachimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "28 / 40 · 立ちます · 日文 1 / 3",
+      "time": 125178
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-tachimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "28 / 40 · 立ちます · 日文 1 / 3",
+      "time": 126030.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-tachimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "28 / 40 · 立ちます · 日文 2 / 3",
+      "time": 126151.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-tachimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "28 / 40 · 立ちます · 日文 2 / 3",
+      "time": 126990.20000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-tachimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "28 / 40 · 立ちます · 日文 3 / 3",
+      "time": 127111.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-tachimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "28 / 40 · 立ちます · 日文 3 / 3",
+      "time": 127950.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_tachimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "28 / 40 · 立ちます · 中文 1 / 1",
+      "time": 128081.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_tachimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "28 / 40 · 立ちます · 中文 1 / 1",
+      "time": 129614.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-wasuremasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "29 / 40 · 忘れます · 日文 1 / 3",
+      "time": 129873.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-wasuremasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "29 / 40 · 忘れます · 日文 1 / 3",
+      "time": 130723.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-wasuremasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "29 / 40 · 忘れます · 日文 2 / 3",
+      "time": 130845
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-wasuremasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "29 / 40 · 忘れます · 日文 2 / 3",
+      "time": 131683.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-wasuremasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "29 / 40 · 忘れます · 日文 3 / 3",
+      "time": 131805.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-wasuremasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "29 / 40 · 忘れます · 日文 3 / 3",
+      "time": 132643.60000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_wasuremasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "29 / 40 · 忘れます · 中文 1 / 1",
+      "time": 132774.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_wasuremasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "29 / 40 · 忘れます · 中文 1 / 1",
+      "time": 133731.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-awatemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "30 / 40 · 慌てます · 日文 1 / 3",
+      "time": 133991
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-awatemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "30 / 40 · 慌てます · 日文 1 / 3",
+      "time": 134926.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-awatemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "30 / 40 · 慌てます · 日文 2 / 3",
+      "time": 135048.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-awatemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "30 / 40 · 慌てます · 日文 2 / 3",
+      "time": 135971.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-awatemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "30 / 40 · 慌てます · 日文 3 / 3",
+      "time": 136093
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-awatemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "30 / 40 · 慌てます · 日文 3 / 3",
+      "time": 137016.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_awatemasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "30 / 40 · 慌てます · 中文 1 / 1",
+      "time": 137148.70000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_awatemasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "30 / 40 · 慌てます · 中文 1 / 1",
+      "time": 140110.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-sutemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "31 / 40 · 捨てます · 日文 1 / 3",
+      "time": 140370.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-sutemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "31 / 40 · 捨てます · 日文 1 / 3",
+      "time": 141198.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-sutemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "31 / 40 · 捨てます · 日文 2 / 3",
+      "time": 141320.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-sutemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "31 / 40 · 捨てます · 日文 2 / 3",
+      "time": 142137
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-sutemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "31 / 40 · 捨てます · 日文 3 / 3",
+      "time": 142259.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-sutemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "31 / 40 · 捨てます · 日文 3 / 3",
+      "time": 143075.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_sutemasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "31 / 40 · 捨てます · 中文 1 / 1",
+      "time": 143206.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_sutemasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "31 / 40 · 捨てます · 中文 1 / 1",
+      "time": 144803.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-zangyoushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "32 / 40 · 残業します · 日文 1 / 3",
+      "time": 145062.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-zangyoushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "32 / 40 · 残業します · 日文 1 / 3",
+      "time": 146296.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-zangyoushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "32 / 40 · 残業します · 日文 2 / 3",
+      "time": 146418.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-zangyoushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "32 / 40 · 残業します · 日文 2 / 3",
+      "time": 147640.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-zangyoushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "32 / 40 · 残業します · 日文 3 / 3",
+      "time": 147762.70000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-zangyoushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "32 / 40 · 残業します · 日文 3 / 3",
+      "time": 148985
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_zangyoushimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "32 / 40 · 残業します · 中文 1 / 1",
+      "time": 149114.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_zangyoushimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "32 / 40 · 残業します · 中文 1 / 1",
+      "time": 150008.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-shinpaishimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "33 / 40 · 心配します · 日文 1 / 3",
+      "time": 150267.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-shinpaishimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "33 / 40 · 心配します · 日文 1 / 3",
+      "time": 151502.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-shinpaishimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "33 / 40 · 心配します · 日文 2 / 3",
+      "time": 151624.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-shinpaishimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "33 / 40 · 心配します · 日文 2 / 3",
+      "time": 152846.20000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-shinpaishimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "33 / 40 · 心配します · 日文 3 / 3",
+      "time": 152967.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-shinpaishimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "33 / 40 · 心配します · 日文 3 / 3",
+      "time": 154190.10000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_shinpaishimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "33 / 40 · 心配します · 中文 1 / 1",
+      "time": 154320.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_shinpaishimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "33 / 40 · 心配します · 中文 1 / 1",
+      "time": 155235.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-hontou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "34 / 40 · 本当 · 日文 1 / 3",
+      "time": 155494.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-hontou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "34 / 40 · 本当 · 日文 1 / 3",
+      "time": 156302.20000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-hontou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "34 / 40 · 本当 · 日文 2 / 3",
+      "time": 156424.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-hontou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "34 / 40 · 本当 · 日文 2 / 3",
+      "time": 157219.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-hontou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "34 / 40 · 本当 · 日文 3 / 3",
+      "time": 157341.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-hontou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "34 / 40 · 本当 · 日文 3 / 3",
+      "time": 158136.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_hontou.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "34 / 40 · 本当 · 中文 1 / 1",
+      "time": 158267.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_hontou.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "34 / 40 · 本当 · 中文 1 / 1",
+      "time": 159928.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-hayaku.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "35 / 40 · 早く · 日文 1 / 3",
+      "time": 160187.70000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-hayaku.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "35 / 40 · 早く · 日文 1 / 3",
+      "time": 160888.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-hayaku.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "35 / 40 · 早く · 日文 2 / 3",
+      "time": 161010
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-hayaku.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "35 / 40 · 早く · 日文 2 / 3",
+      "time": 161699.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-hayaku.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "35 / 40 · 早く · 日文 3 / 3",
+      "time": 161820.70000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-hayaku.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "35 / 40 · 早く · 日文 3 / 3",
+      "time": 162510
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_hayaku.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "35 / 40 · 早く · 中文 1 / 1",
+      "time": 162641.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_hayaku.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "35 / 40 · 早く · 中文 1 / 1",
+      "time": 164323.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-yatto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "36 / 40 · やっと · 日文 1 / 3",
+      "time": 164580.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-yatto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "36 / 40 · やっと · 日文 1 / 3",
+      "time": 165368.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-yatto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "36 / 40 · やっと · 日文 2 / 3",
+      "time": 165491.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-yatto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "36 / 40 · やっと · 日文 2 / 3",
+      "time": 166264.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-yatto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "36 / 40 · やっと · 日文 3 / 3",
+      "time": 166386.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-yatto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "36 / 40 · やっと · 日文 3 / 3",
+      "time": 167160.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_yatto.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "36 / 40 · やっと · 中文 1 / 1",
+      "time": 167292.20000001788
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_yatto.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "36 / 40 · やっと · 中文 1 / 1",
+      "time": 169272.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-daibu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "37 / 40 · だいぶ · 日文 1 / 3",
+      "time": 169531.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-daibu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "37 / 40 · だいぶ · 日文 1 / 3",
+      "time": 170275.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-daibu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "37 / 40 · だいぶ · 日文 2 / 3",
+      "time": 170396.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-daibu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "37 / 40 · だいぶ · 日文 2 / 3",
+      "time": 171128.70000001788
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-daibu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "37 / 40 · だいぶ · 日文 3 / 3",
+      "time": 171251
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-daibu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "37 / 40 · だいぶ · 日文 3 / 3",
+      "time": 171982
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_daibu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "37 / 40 · だいぶ · 中文 1 / 1",
+      "time": 172114
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_daibu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "37 / 40 · だいぶ · 中文 1 / 1",
+      "time": 174179.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-hajimete.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "38 / 40 · 初めて · 日文 1 / 3",
+      "time": 174437.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-hajimete.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "38 / 40 · 初めて · 日文 1 / 3",
+      "time": 175267.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-hajimete.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "38 / 40 · 初めて · 日文 2 / 3",
+      "time": 175389.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-hajimete.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "38 / 40 · 初めて · 日文 2 / 3",
+      "time": 176205.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-hajimete.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "38 / 40 · 初めて · 日文 3 / 3",
+      "time": 176327.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-hajimete.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "38 / 40 · 初めて · 日文 3 / 3",
+      "time": 177144.60000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_hajimete.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "38 / 40 · 初めて · 中文 1 / 1",
+      "time": 177276.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_hajimete.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "38 / 40 · 初めて · 中文 1 / 1",
+      "time": 178317.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-sakini.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "39 / 40 · 先に · 日文 1 / 3",
+      "time": 178577.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-sakini.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "39 / 40 · 先に · 日文 1 / 3",
+      "time": 179363.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-sakini.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "39 / 40 · 先に · 日文 2 / 3",
+      "time": 179484.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-sakini.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "39 / 40 · 先に · 日文 2 / 3",
+      "time": 180259.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-sakini.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "39 / 40 · 先に · 日文 3 / 3",
+      "time": 180380.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-sakini.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "39 / 40 · 先に · 日文 3 / 3",
+      "time": 181155.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_sakini.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "39 / 40 · 先に · 中文 1 / 1",
+      "time": 181286.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_sakini.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "39 / 40 · 先に · 中文 1 / 1",
+      "time": 182989.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-yamada.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "40 / 40 · 山田 · 日文 1 / 3",
+      "time": 183248.10000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-yamada.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "40 / 40 · 山田 · 日文 1 / 3",
+      "time": 183885.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-yamada.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "40 / 40 · 山田 · 日文 2 / 3",
+      "time": 184008.60000002384
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-yamada.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "40 / 40 · 山田 · 日文 2 / 3",
+      "time": 184632.60000002384
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-yamada.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "40 / 40 · 山田 · 日文 3 / 3",
+      "time": 184753.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l19-vocab-yamada.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "40 / 40 · 山田 · 日文 3 / 3",
+      "time": 185379.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_yamada.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "40 / 40 · 山田 · 中文 1 / 1",
+      "time": 185510
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson19-zh/l19_yamada.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "已读完 40 个词 · 日文 3 遍 · 中文 1 遍",
+      "time": 186659.60000002384
+    }
+  ]
+}

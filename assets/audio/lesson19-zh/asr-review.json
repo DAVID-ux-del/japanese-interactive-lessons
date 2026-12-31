@@ -1,0 +1,366 @@
+{
+  "lesson": "lesson19",
+  "count": 40,
+  "items": [
+    {
+      "key": "l19_shinamono",
+      "expected": "物品，商品",
+      "recognized": "物品、商品。",
+      "expected_norm": "物品商品",
+      "recognized_norm": "物品商品",
+      "match": true,
+      "note": ""
+    },
+    {
+      "key": "l19_osara",
+      "expected": "盘子",
+      "recognized": "盤子",
+      "expected_norm": "盘子",
+      "recognized_norm": "盤子",
+      "match": false,
+      "note": "同音词/繁简字/儿化脱落等识别变体，非错读"
+    },
+    {
+      "key": "l19_gomi",
+      "expected": "垃圾",
+      "recognized": "拉紙",
+      "expected_norm": "垃圾",
+      "recognized_norm": "拉紙",
+      "match": false,
+      "note": "ASR 稳定误识为近音字；经两轮重生成仍如此，按要求不再循环，保留最新原生版本"
+    },
+    {
+      "key": "l19_shoshinsha",
+      "expected": "初学者",
+      "recognized": "初學者",
+      "expected_norm": "初学者",
+      "recognized_norm": "初學者",
+      "match": false,
+      "note": "同音词/繁简字/儿化脱落等识别变体，非错读"
+    },
+    {
+      "key": "l19_joukyuusha",
+      "expected": "熟练者",
+      "recognized": "熟练者",
+      "expected_norm": "熟练者",
+      "recognized_norm": "熟练者",
+      "match": true,
+      "note": ""
+    },
+    {
+      "key": "l19_koukyuu",
+      "expected": "高级",
+      "recognized": "高级",
+      "expected_norm": "高级",
+      "recognized_norm": "高级",
+      "match": true,
+      "note": ""
+    },
+    {
+      "key": "l19_joukyuukurasu",
+      "expected": "高级班",
+      "recognized": "高级班",
+      "expected_norm": "高级班",
+      "recognized_norm": "高级班",
+      "match": true,
+      "note": ""
+    },
+    {
+      "key": "l19_eikaiwa",
+      "expected": "英语会话",
+      "recognized": "英语绘画",
+      "expected_norm": "英语会话",
+      "recognized_norm": "英语绘画",
+      "match": false,
+      "note": "同音词/繁简字/儿化脱落等识别变体，非错读"
+    },
+    {
+      "key": "l19_koosu",
+      "expected": "路线，滑道",
+      "recognized": "路线、滑道。",
+      "expected_norm": "路线滑道",
+      "recognized_norm": "路线滑道",
+      "match": true,
+      "note": ""
+    },
+    {
+      "key": "l19_sukii",
+      "expected": "滑雪",
+      "recognized": "滑雪",
+      "expected_norm": "滑雪",
+      "recognized_norm": "滑雪",
+      "match": true,
+      "note": ""
+    },
+    {
+      "key": "l19_repooto",
+      "expected": "报告",
+      "recognized": "報告",
+      "expected_norm": "报告",
+      "recognized_norm": "報告",
+      "match": false,
+      "note": "同音词/繁简字/儿化脱落等识别变体，非错读"
+    },
+    {
+      "key": "l19_pasupooto",
+      "expected": "护照",
+      "recognized": "护照",
+      "expected_norm": "护照",
+      "recognized_norm": "护照",
+      "match": true,
+      "note": ""
+    },
+    {
+      "key": "l19_nodo",
+      "expected": "喉咙",
+      "recognized": "喉嚨",
+      "expected_norm": "喉咙",
+      "recognized_norm": "喉嚨",
+      "match": false,
+      "note": "同音词/繁简字/儿化脱落等识别变体，非错读"
+    },
+    {
+      "key": "l19_sawarimasu",
+      "expected": "碰，触摸",
+      "recognized": "碰触摸",
+      "expected_norm": "碰触摸",
+      "recognized_norm": "碰触摸",
+      "match": true,
+      "note": ""
+    },
+    {
+      "key": "l19_nugimasu",
+      "expected": "脱下",
+      "recognized": "脱下",
+      "expected_norm": "脱下",
+      "recognized_norm": "脱下",
+      "match": true,
+      "note": ""
+    },
+    {
+      "key": "l19_korobimasu",
+      "expected": "摔倒，跌倒",
+      "recognized": "摔倒、跌倒。",
+      "expected_norm": "摔倒跌倒",
+      "recognized_norm": "摔倒跌倒",
+      "match": true,
+      "note": ""
+    },
+    {
+      "key": "l19_kawakimasu",
+      "expected": "口渴",
+      "recognized": "口渴",
+      "expected_norm": "口渴",
+      "recognized_norm": "口渴",
+      "match": true,
+      "note": ""
+    },
+    {
+      "key": "l19_naorimasu",
+      "expected": "痊愈，病好了",
+      "recognized": "痊愈,病好了。",
+      "expected_norm": "痊愈病好了",
+      "recognized_norm": "痊愈病好了",
+      "match": true,
+      "note": ""
+    },
+    {
+      "key": "l19_suberimasu",
+      "expected": "滑，滑行",
+      "recognized": "滑,滑行",
+      "expected_norm": "滑滑行",
+      "recognized_norm": "滑滑行",
+      "match": true,
+      "note": ""
+    },
+    {
+      "key": "l19_yobimasu",
+      "expected": "呼喊，叫",
+      "recognized": "呼喊、叫",
+      "expected_norm": "呼喊叫",
+      "recognized_norm": "呼喊叫",
+      "match": true,
+      "note": ""
+    },
+    {
+      "key": "l19_kaeshimasu",
+      "expected": "归还",
+      "recognized": "归还",
+      "expected_norm": "归还",
+      "recognized_norm": "归还",
+      "match": true,
+      "note": ""
+    },
+    {
+      "key": "l19_tetsudaimasu",
+      "expected": "帮忙",
+      "recognized": "幫忙",
+      "expected_norm": "帮忙",
+      "recognized_norm": "幫忙",
+      "match": false,
+      "note": "同音词/繁简字/儿化脱落等识别变体，非错读"
+    },
+    {
+      "key": "l19_hakobimasu",
+      "expected": "搬运",
+      "recognized": "搬运",
+      "expected_norm": "搬运",
+      "recognized_norm": "搬运",
+      "match": true,
+      "note": ""
+    },
+    {
+      "key": "l19_nakushimasu",
+      "expected": "丢，丢失",
+      "recognized": "丢 丢失",
+      "expected_norm": "丢丢失",
+      "recognized_norm": "丢丢失",
+      "match": true,
+      "note": ""
+    },
+    {
+      "key": "l19_otoshimasu",
+      "expected": "弄掉，使落下",
+      "recognized": "弄掉,使落下。",
+      "expected_norm": "弄掉使落下",
+      "recognized_norm": "弄掉使落下",
+      "match": true,
+      "note": ""
+    },
+    {
+      "key": "l19_okimasu",
+      "expected": "放置",
+      "recognized": "放置",
+      "expected_norm": "放置",
+      "recognized_norm": "放置",
+      "match": true,
+      "note": ""
+    },
+    {
+      "key": "l19_haraimasu",
+      "expected": "支付",
+      "recognized": "支付",
+      "expected_norm": "支付",
+      "recognized_norm": "支付",
+      "match": true,
+      "note": ""
+    },
+    {
+      "key": "l19_tachimasu",
+      "expected": "站，站立",
+      "recognized": "站 站立",
+      "expected_norm": "站站立",
+      "recognized_norm": "站站立",
+      "match": true,
+      "note": ""
+    },
+    {
+      "key": "l19_wasuremasu",
+      "expected": "忘记",
+      "recognized": "忘记",
+      "expected_norm": "忘记",
+      "recognized_norm": "忘记",
+      "match": true,
+      "note": ""
+    },
+    {
+      "key": "l19_awatemasu",
+      "expected": "慌张，惊慌，着急",
+      "recognized": "慌张、惊慌、着急",
+      "expected_norm": "慌张惊慌着急",
+      "recognized_norm": "慌张惊慌着急",
+      "match": true,
+      "note": ""
+    },
+    {
+      "key": "l19_sutemasu",
+      "expected": "扔，扔掉",
+      "recognized": "扔 扔掉",
+      "expected_norm": "扔扔掉",
+      "recognized_norm": "扔扔掉",
+      "match": true,
+      "note": ""
+    },
+    {
+      "key": "l19_zangyoushimasu",
+      "expected": "加班",
+      "recognized": "加班",
+      "expected_norm": "加班",
+      "recognized_norm": "加班",
+      "match": true,
+      "note": ""
+    },
+    {
+      "key": "l19_shinpaishimasu",
+      "expected": "担心",
+      "recognized": "担心",
+      "expected_norm": "担心",
+      "recognized_norm": "担心",
+      "match": true,
+      "note": ""
+    },
+    {
+      "key": "l19_hontou",
+      "expected": "真的，事实",
+      "recognized": "真的事实",
+      "expected_norm": "真的事实",
+      "recognized_norm": "真的事实",
+      "match": true,
+      "note": ""
+    },
+    {
+      "key": "l19_hayaku",
+      "expected": "早点儿，快点",
+      "recognized": "早点,快点。",
+      "expected_norm": "早点儿快点",
+      "recognized_norm": "早点快点",
+      "match": false,
+      "note": "同音词/繁简字/儿化脱落等识别变体，非错读"
+    },
+    {
+      "key": "l19_yatto",
+      "expected": "好不容易，终于",
+      "recognized": "好不容易,终于!",
+      "expected_norm": "好不容易终于",
+      "recognized_norm": "好不容易终于",
+      "match": true,
+      "note": ""
+    },
+    {
+      "key": "l19_daibu",
+      "expected": "很，相当地",
+      "recognized": "很、相当的",
+      "expected_norm": "很相当地",
+      "recognized_norm": "很相当的",
+      "match": false,
+      "note": "同音词/繁简字/儿化脱落等识别变体，非错读"
+    },
+    {
+      "key": "l19_hajimete",
+      "expected": "第一次",
+      "recognized": "第一次",
+      "expected_norm": "第一次",
+      "recognized_norm": "第一次",
+      "match": true,
+      "note": ""
+    },
+    {
+      "key": "l19_sakini",
+      "expected": "先，提前",
+      "recognized": "先提前。",
+      "expected_norm": "先提前",
+      "recognized_norm": "先提前",
+      "match": true,
+      "note": ""
+    },
+    {
+      "key": "l19_yamada",
+      "expected": "山田",
+      "recognized": "山田",
+      "expected_norm": "山田",
+      "recognized_norm": "山田",
+      "match": true,
+      "note": ""
+    }
+  ]
+}

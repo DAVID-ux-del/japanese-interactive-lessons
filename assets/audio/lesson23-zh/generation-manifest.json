@@ -1,0 +1,413 @@
+{
+  "lesson": "lesson23",
+  "count": 20,
+  "reference": {
+    "local": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/reference-japanese.wav",
+    "url": "https://aka.doubaocdn.com/s/kjZ03b1g0j"
+  },
+  "tool": "audio_to_audio_plus",
+  "items": [
+    {
+      "key": "l23_shuumatsu",
+      "text": "周末",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/kjZ03b1g0j",
+      "native_url": "https://aka.doubaocdn.com/s/cK8o8FDsVa",
+      "original_path": "originals/l23_shuumatsu-original.wav",
+      "final_path": "l23_shuumatsu.wav",
+      "split_range": null,
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 0.675,
+        "rms": 4644.4,
+        "peak": 24559,
+        "non_silent": true,
+        "voiced_bursts": 1
+      },
+      "sha256_match": true
+    },
+    {
+      "key": "l23_sukeeto",
+      "text": "滑冰",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/kjZ03b1g0j",
+      "native_url": "https://aka.doubaocdn.com/s/VO8bdS5x8V",
+      "original_path": "originals/l23_sukeeto-original.wav",
+      "final_path": "l23_sukeeto.wav",
+      "split_range": null,
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 0.89,
+        "rms": 4049.0,
+        "peak": 20919,
+        "non_silent": true,
+        "voiced_bursts": 2
+      },
+      "sha256_match": true,
+      "replaced_native_url": "https://aka.doubaocdn.com/s/Hqd2WAvN7g"
+    },
+    {
+      "key": "l23_aji",
+      "text": "味道",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/kjZ03b1g0j",
+      "native_url": "https://aka.doubaocdn.com/s/JycSHIjljB",
+      "original_path": "originals/l23_aji-original.wav",
+      "final_path": "l23_aji.wav",
+      "split_range": null,
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 0.704,
+        "rms": 4545.1,
+        "peak": 25382,
+        "non_silent": true,
+        "voiced_bursts": 2
+      },
+      "sha256_match": true
+    },
+    {
+      "key": "l23_maikai",
+      "text": "每次",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/kjZ03b1g0j",
+      "native_url": "https://aka.doubaocdn.com/s/vswVjevFA8",
+      "original_path": "originals/l23_maikai-original.wav",
+      "final_path": "l23_maikai.wav",
+      "split_range": null,
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 0.947,
+        "rms": 3913.1,
+        "peak": 20512,
+        "non_silent": true,
+        "voiced_bursts": 2
+      },
+      "sha256_match": true
+    },
+    {
+      "key": "l23_tsuukin",
+      "text": "上下班，通勤",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/kjZ03b1g0j",
+      "native_url": "https://aka.doubaocdn.com/s/vqALvm6ITq",
+      "original_path": "originals/l23_tsuukin-original.wav",
+      "final_path": "l23_tsuukin.wav",
+      "split_range": null,
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 2.069,
+        "rms": 3699.1,
+        "peak": 29057,
+        "non_silent": true,
+        "voiced_bursts": 5
+      },
+      "sha256_match": true
+    },
+    {
+      "key": "l23_fune",
+      "text": "船",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/kjZ03b1g0j",
+      "native_url": "https://aka.doubaocdn.com/s/AvX6EqXORm",
+      "original_path": "originals/l23_fune-original.wav",
+      "final_path": "l23_fune.wav",
+      "split_range": null,
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 0.666,
+        "rms": 4320.8,
+        "peak": 21882,
+        "non_silent": true,
+        "voiced_bursts": 1
+      },
+      "sha256_match": true
+    },
+    {
+      "key": "l23_kiji",
+      "text": "布料",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/kjZ03b1g0j",
+      "native_url": "https://aka.doubaocdn.com/s/1JutRKhP5C",
+      "original_path": "originals/l23_kiji-original.wav",
+      "final_path": "l23_kiji.wav",
+      "split_range": null,
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 0.644,
+        "rms": 4711.5,
+        "peak": 17918,
+        "non_silent": true,
+        "voiced_bursts": 1
+      },
+      "sha256_match": true
+    },
+    {
+      "key": "l23_heitenjikoku",
+      "text": "打烊时间",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/kjZ03b1g0j",
+      "native_url": "https://aka.doubaocdn.com/s/U9dIxDTrBi",
+      "original_path": "originals/l23_heitenjikoku-original.wav",
+      "final_path": "l23_heitenjikoku.wav",
+      "split_range": null,
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 1.129,
+        "rms": 4005.2,
+        "peak": 31978,
+        "non_silent": true,
+        "voiced_bursts": 2
+      },
+      "sha256_match": true
+    },
+    {
+      "key": "l23_sotsugyoushiki",
+      "text": "毕业典礼",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/kjZ03b1g0j",
+      "native_url": "https://aka.doubaocdn.com/s/dTKyo2wQ1N",
+      "original_path": "originals/l23_sotsugyoushiki-original.wav",
+      "final_path": "l23_sotsugyoushiki.wav",
+      "split_range": null,
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 1.056,
+        "rms": 4165.1,
+        "peak": 16201,
+        "non_silent": true,
+        "voiced_bursts": 2
+      },
+      "sha256_match": true
+    },
+    {
+      "key": "l23_chigaimasu",
+      "text": "不同，不一样",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/kjZ03b1g0j",
+      "native_url": "https://aka.doubaocdn.com/s/sLkuts3KzS",
+      "original_path": "originals/l23_chigaimasu-original.wav",
+      "final_path": "l23_chigaimasu.wav",
+      "split_range": null,
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 1.883,
+        "rms": 3816.0,
+        "peak": 20860,
+        "non_silent": true,
+        "voiced_bursts": 4
+      },
+      "sha256_match": true
+    },
+    {
+      "key": "l23_komimasu",
+      "text": "拥挤",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/kjZ03b1g0j",
+      "native_url": "https://aka.doubaocdn.com/s/Xk2o2iu94X",
+      "original_path": "originals/l23_komimasu-original.wav",
+      "final_path": "l23_komimasu.wav",
+      "split_range": null,
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 0.71,
+        "rms": 4512.3,
+        "peak": 27127,
+        "non_silent": true,
+        "voiced_bursts": 2
+      },
+      "sha256_match": true,
+      "audit_note": "ASR不稳定，第二音节偏弱；两次重做未改善，保留原始件 Xk2o2iu94X"
+    },
+    {
+      "key": "l23_kimarimasu",
+      "text": "定下来",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/kjZ03b1g0j",
+      "native_url": "https://aka.doubaocdn.com/s/qnDBu6MLCa",
+      "original_path": "originals/l23_kimarimasu-original.wav",
+      "final_path": "l23_kimarimasu.wav",
+      "split_range": null,
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 0.864,
+        "rms": 4359.2,
+        "peak": 24138,
+        "non_silent": true,
+        "voiced_bursts": 2
+      },
+      "sha256_match": true
+    },
+    {
+      "key": "l23_shirasemasu",
+      "text": "通知，告诉",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/kjZ03b1g0j",
+      "native_url": "https://aka.doubaocdn.com/s/k0nBXqvj3L",
+      "original_path": "originals/l23_shirasemasu-original.wav",
+      "final_path": "l23_shirasemasu.wav",
+      "split_range": null,
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 1.746,
+        "rms": 3839.9,
+        "peak": 25906,
+        "non_silent": true,
+        "voiced_bursts": 4
+      },
+      "sha256_match": true
+    },
+    {
+      "key": "l23_tashikamemasu",
+      "text": "核实，确认",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/kjZ03b1g0j",
+      "native_url": "https://aka.doubaocdn.com/s/G3fs5sMUhs",
+      "original_path": "originals/l23_tashikamemasu-original.wav",
+      "final_path": "l23_tashikamemasu.wav",
+      "split_range": null,
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 1.772,
+        "rms": 3811.8,
+        "peak": 18763,
+        "non_silent": true,
+        "voiced_bursts": 2
+      },
+      "sha256_match": true
+    },
+    {
+      "key": "l23_koi",
+      "text": "浓，口味重",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/kjZ03b1g0j",
+      "native_url": "https://aka.doubaocdn.com/s/9UqG54Q3UY",
+      "original_path": "originals/l23_koi-original.wav",
+      "final_path": "l23_koi.wav",
+      "split_range": null,
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 1.832,
+        "rms": 3739.2,
+        "peak": 20068,
+        "non_silent": true,
+        "voiced_bursts": 4
+      },
+      "sha256_match": true
+    },
+    {
+      "key": "l23_usui",
+      "text": "淡，口味轻",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/kjZ03b1g0j",
+      "native_url": "https://aka.doubaocdn.com/s/VSVS5DTjN6",
+      "original_path": "originals/l23_usui-original.wav",
+      "final_path": "l23_usui.wav",
+      "split_range": null,
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 2.014,
+        "rms": 3515.5,
+        "peak": 24469,
+        "non_silent": true,
+        "voiced_bursts": 4
+      },
+      "sha256_match": true
+    },
+    {
+      "key": "l23_hayai",
+      "text": "早",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/kjZ03b1g0j",
+      "native_url": "https://aka.doubaocdn.com/s/VBd5W5DxWB",
+      "original_path": "originals/l23_hayai-original.wav",
+      "final_path": "l23_hayai.wav",
+      "split_range": null,
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 0.621,
+        "rms": 4473.5,
+        "peak": 31556,
+        "non_silent": true,
+        "voiced_bursts": 1
+      },
+      "sha256_match": true
+    },
+    {
+      "key": "l23_osoi",
+      "text": "晚，慢",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/kjZ03b1g0j",
+      "native_url": "https://aka.doubaocdn.com/s/T7h1vAJHZY",
+      "original_path": "originals/l23_osoi-original.wav",
+      "final_path": "l23_osoi.wav",
+      "split_range": null,
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 1.243,
+        "rms": 3511.1,
+        "peak": 28734,
+        "non_silent": true,
+        "voiced_bursts": 3
+      },
+      "sha256_match": true
+    },
+    {
+      "key": "l23_tabun",
+      "text": "大概，可能",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/kjZ03b1g0j",
+      "native_url": "https://aka.doubaocdn.com/s/KFXQ2Im3IG",
+      "original_path": "originals/l23_tabun-original.wav",
+      "final_path": "l23_tabun.wav",
+      "split_range": null,
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 1.712,
+        "rms": 3751.6,
+        "peak": 26413,
+        "non_silent": true,
+        "voiced_bursts": 3
+      },
+      "sha256_match": true
+    },
+    {
+      "key": "l23_toukyoueki",
+      "text": "东京站",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/kjZ03b1g0j",
+      "native_url": "https://aka.doubaocdn.com/s/cF9YhUZosQ",
+      "original_path": "originals/l23_toukyoueki-original.wav",
+      "final_path": "l23_toukyoueki.wav",
+      "split_range": null,
+      "audio": {
+        "rate": 44100,
+        "channels": 2,
+        "duration_sec": 0.986,
+        "rms": 4080.6,
+        "peak": 19022,
+        "non_silent": true,
+        "voiced_bursts": 2
+      },
+      "sha256_match": true
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "lesson": "lesson21",
+  "key": "l21_watashimasu",
+  "text": "交给，递交给别人",
+  "lang": "zh",
+  "asr_language": "zh",
+  "condition_on_previous_text": false,
+  "initial_prompt": "普通话词语，请使用简体中文",
+  "answer_feeded": false,
+  "models": [
+    "mlx-community/whisper-large-v3-turbo",
+    "mlx-community/whisper-small-mlx"
+  ],
+  "tool": "audio_to_audio_plus",
+  "reference_url": "https://aka.doubaocdn.com/s/uYQFIyoUkv",
+  "native_url": "https://aka.doubaocdn.com/s/EIxdzAvdui",
+  "original_path": "originals/l21_watashimasu-original.wav",
+  "metrics": {
+    "duration_sec": 2.131,
+    "sample_rate": 44100,
+    "channels": 2,
+    "bit_depth": 16,
+    "rms": 3754.9,
+    "peak": 23854,
+    "non_silent": true,
+    "head_silence_sec": 0.0,
+    "tail_silence_sec": 0.0,
+    "sha256": "b315b9c95a4e6776e356afaed182c80bd1023207af8ba9d803fd0a0fea18fc8e"
+  },
+  "full_segment": {
+    "large-v3-turbo": {
+      "text": "交给、递交给别人",
+      "norm_actual": "交给递交给别人",
+      "match": true,
+      "senses_hit": [
+        true,
+        true
+      ],
+      "transcription": {
+        "text": "交给、递交给别人",
+        "language": "zh",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 2.12,
+            "text": "交给、递交给别人",
+            "avg_logprob": -0.3701367775599162,
+            "no_speech_prob": 1.7662645651617126e-11,
+            "compression_ratio": 0.8
+          }
+        ]
+      }
+    },
+    "small-mlx": {
+      "text": "交给 地交给别人",
+      "norm_actual": "交给地交给别人",
+      "match": false,
+      "senses_hit": [
+        true,
+        false
+      ],
+      "transcription": {
+        "text": "交给 地交给别人",
+        "language": "zh",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 2.2,
+            "text": "交给 地交给别人",
+            "avg_logprob": -0.42243545705621893,
+            "no_speech_prob": 0.036075953394174576,
+            "compression_ratio": 0.7857142857142857
+          }
+        ]
+      }
+    }
+  },
+  "second_part_slice": {
+    "path": "originals/l21_watashimasu-second-part.wav",
+    "range_sec": [
+      0.93,
+      2.131
+    ],
+    "slice_metrics": {
+      "duration_sec": 1.201,
+      "sample_rate": 44100,
+      "channels": 2,
+      "bit_depth": 16,
+      "rms": 3660.7,
+      "peak": 21209,
+      "non_silent": true,
+      "head_silence_sec": 0.05,
+      "tail_silence_sec": 0.0,
+      "sha256": "27e42e05b85d2a4163c98fed49f4b47e84aed95f94cd323e978448ce010c1901"
+    },
+    "reason": "small-mlx 整段把第二部分“递”误听为同音字“地”，按波形停顿切出第二部分用两模型复核，未重新生成",
+    "large-v3-turbo": {
+      "text": "递交给别人",
+      "transcription": {
+        "text": "递交给别人",
+        "language": "zh",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 1.2,
+            "text": "递交给别人",
+            "avg_logprob": -0.3457003699408637,
+            "no_speech_prob": 1.612568759079558e-11,
+            "compression_ratio": 0.625
+          }
+        ]
+      }
+    },
+    "small-mlx": {
+      "text": "地交给别人",
+      "transcription": {
+        "text": "地交给别人",
+        "language": "zh",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 1.24,
+            "text": "地交给别人",
+            "avg_logprob": -0.40198153257369995,
+            "no_speech_prob": 0.0626293420791626,
+            "compression_ratio": 0.625
+          }
+        ]
+      }
+    }
+  },
+  "review_note": "large-v3-turbo 整段与切片均识别为“交给/递交给别人”，与正文一致；small-mlx 把“递(dì)”混淆为同音字“地”，第二部分“交给别人”保留，属小模型同音识别偏差，音频本身两模型第二部分包络完整、无吞字。",
+  "regenerated": false
+}

@@ -1,0 +1,1027 @@
+{
+  "lesson": "lesson21",
+  "reference": {
+    "local": "/Users/bytedance/Documents/日语互动/assets/audio/lesson21-zh/reference-japanese.wav",
+    "url": "https://aka.doubaocdn.com/s/IqxB9fr2sa"
+  },
+  "zh": [
+    {
+      "key": "l21_kotoba",
+      "text": "语言，话语",
+      "lang": "zh",
+      "original_path": "originals/l21_kotoba-original.wav",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/6pwkYklH46",
+      "previous_native_url": null,
+      "asr_text": "语言、话语",
+      "norm_expected": "语言话语",
+      "norm_actual": "语言话语",
+      "senses": [
+        "语言",
+        "话语"
+      ],
+      "sense_hit": [
+        true,
+        true
+      ],
+      "match": true,
+      "review_note": "",
+      "metrics": {
+        "duration_sec": 1.716,
+        "rms": 3870.2,
+        "peak": 29113,
+        "rate": 44100,
+        "channels": 2,
+        "non_silent": true,
+        "head_silence_sec": 0.043,
+        "tail_silence_sec": 0.051,
+        "split_range": [
+          0.0,
+          1.716
+        ],
+        "sha256": "c3374b3aa96af5e137260a189d09ed29dbb15ab7c869f981f313b79041979198"
+      }
+    },
+    {
+      "key": "l21_meeruadoresu",
+      "text": "电子邮箱地址",
+      "lang": "zh",
+      "original_path": "originals/l21_meeruadoresu-original.wav",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/tIPCLSiyl1",
+      "previous_native_url": null,
+      "asr_text": "电子邮箱地址",
+      "norm_expected": "电子邮箱地址",
+      "norm_actual": "电子邮箱地址",
+      "senses": [
+        "电子邮箱地址"
+      ],
+      "sense_hit": [
+        true
+      ],
+      "match": true,
+      "review_note": "",
+      "metrics": {
+        "duration_sec": 1.503,
+        "rms": 3939.5,
+        "peak": 15561,
+        "rate": 44100,
+        "channels": 2,
+        "non_silent": true,
+        "head_silence_sec": 0.036,
+        "tail_silence_sec": 0.056,
+        "split_range": [
+          0.0,
+          1.503
+        ],
+        "sha256": "f65232504d9755152f2eeadc52963f02b3583b792ebddcbbc974212357a26ed7"
+      }
+    },
+    {
+      "key": "l21_renkyuu",
+      "text": "连续假期",
+      "lang": "zh",
+      "original_path": "originals/l21_renkyuu-original.wav",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/J6jUsQjiVp",
+      "previous_native_url": null,
+      "asr_text": "连续假期",
+      "norm_expected": "连续假期",
+      "norm_actual": "连续假期",
+      "senses": [
+        "连续假期"
+      ],
+      "sense_hit": [
+        true
+      ],
+      "match": true,
+      "review_note": "",
+      "metrics": {
+        "duration_sec": 1.313,
+        "rms": 3788.1,
+        "peak": 21774,
+        "rate": 44100,
+        "channels": 2,
+        "non_silent": true,
+        "head_silence_sec": 0.039,
+        "tail_silence_sec": 0.048,
+        "split_range": [
+          0.0,
+          1.313
+        ],
+        "sha256": "06de23fd646d10f71248864e48bc7a8ea74fb715a8d3b517020257b621c11f69"
+      }
+    },
+    {
+      "key": "l21_gooruden_uiiku",
+      "text": "黄金周",
+      "lang": "zh",
+      "original_path": "originals/l21_gooruden_uiiku-original.wav",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/twYxQ1qshc",
+      "previous_native_url": "https://aka.doubaocdn.com/s/YYyh8tOQbv",
+      "asr_text": "黄金粥",
+      "norm_expected": "黄金周",
+      "norm_actual": "黄金粥",
+      "senses": [
+        "黄金周"
+      ],
+      "sense_hit": [
+        false
+      ],
+      "match": false,
+      "review_note": "首轮第三字被误识为同音近音字，已用同一参考重新生成",
+      "metrics": {
+        "duration_sec": 0.984,
+        "rms": 4124.6,
+        "peak": 23222,
+        "rate": 44100,
+        "channels": 2,
+        "non_silent": true,
+        "head_silence_sec": 0.077,
+        "tail_silence_sec": 0.058,
+        "split_range": [
+          0.0,
+          0.984
+        ],
+        "sha256": "d16ab9e282681b67cc5280d016b5ef5c8e6499db447e5fb5fcdae9a85c0b09cf"
+      }
+    },
+    {
+      "key": "l21_owari",
+      "text": "结束",
+      "lang": "zh",
+      "original_path": "originals/l21_owari-original.wav",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/RMTFstVrJj",
+      "previous_native_url": null,
+      "asr_text": "结束",
+      "norm_expected": "结束",
+      "norm_actual": "结束",
+      "senses": [
+        "结束"
+      ],
+      "sense_hit": [
+        true
+      ],
+      "match": true,
+      "review_note": "",
+      "metrics": {
+        "duration_sec": 0.676,
+        "rms": 4640.8,
+        "peak": 25785,
+        "rate": 44100,
+        "channels": 2,
+        "non_silent": true,
+        "head_silence_sec": 0.037,
+        "tail_silence_sec": 0.064,
+        "split_range": [
+          0.0,
+          0.676
+        ],
+        "sha256": "d253728c385b21a324f3e10f0e0ff02b54813d2e4fc2431c867b13aa734be5ae"
+      }
+    },
+    {
+      "key": "l21_kyuukeijikan",
+      "text": "休息时间",
+      "lang": "zh",
+      "original_path": "originals/l21_kyuukeijikan-original.wav",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/Ga6lRGvNdz",
+      "previous_native_url": null,
+      "asr_text": "休息时间",
+      "norm_expected": "休息时间",
+      "norm_actual": "休息时间",
+      "senses": [
+        "休息时间"
+      ],
+      "sense_hit": [
+        true
+      ],
+      "match": true,
+      "review_note": "",
+      "metrics": {
+        "duration_sec": 1.087,
+        "rms": 4166.7,
+        "peak": 29345,
+        "rate": 44100,
+        "channels": 2,
+        "non_silent": true,
+        "head_silence_sec": 0.048,
+        "tail_silence_sec": 0.047,
+        "split_range": [
+          0.0,
+          1.087
+        ],
+        "sha256": "78fcab562a41a9c425811669e591322a7ea1b8d0d0e9398863195e2e641173f2"
+      }
+    },
+    {
+      "key": "l21_kyougeki",
+      "text": "京剧",
+      "lang": "zh",
+      "original_path": "originals/l21_kyougeki-original.wav",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/14IgdEDvrE",
+      "previous_native_url": "https://aka.doubaocdn.com/s/AqUji8L6AP",
+      "asr_text": "京剧",
+      "norm_expected": "京剧",
+      "norm_actual": "京剧",
+      "senses": [
+        "京剧"
+      ],
+      "sense_hit": [
+        true
+      ],
+      "match": true,
+      "review_note": "首轮被误识为近音词，已用同一参考重新生成",
+      "metrics": {
+        "duration_sec": 0.691,
+        "rms": 4595.6,
+        "peak": 17029,
+        "rate": 44100,
+        "channels": 2,
+        "non_silent": true,
+        "head_silence_sec": 0.041,
+        "tail_silence_sec": 0.054,
+        "split_range": [
+          0.0,
+          0.691
+        ],
+        "sha256": "4231fe659c4976fcb0324df6883ff4bdfebd31eb0cf7e47e445f2c0fb4079a1e"
+      }
+    },
+    {
+      "key": "l21_kippu",
+      "text": "票，车票",
+      "lang": "zh",
+      "original_path": "originals/l21_kippu-original.wav",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/SVj1Kx1PX5",
+      "previous_native_url": null,
+      "asr_text": "票 车票",
+      "norm_expected": "票车票",
+      "norm_actual": "票车票",
+      "senses": [
+        "票",
+        "车票"
+      ],
+      "sense_hit": [
+        true,
+        true
+      ],
+      "match": true,
+      "review_note": "",
+      "metrics": {
+        "duration_sec": 1.577,
+        "rms": 3868.2,
+        "peak": 23864,
+        "rate": 44100,
+        "channels": 2,
+        "non_silent": true,
+        "head_silence_sec": 0.038,
+        "tail_silence_sec": 0.056,
+        "split_range": [
+          0.0,
+          1.577
+        ],
+        "sha256": "6c721696def437bd9dbccdde738db02496c2efe173217fee9823eba7488ee149"
+      }
+    },
+    {
+      "key": "l21_karada",
+      "text": "身体",
+      "lang": "zh",
+      "original_path": "originals/l21_karada-original.wav",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/VfNh7p0SaU",
+      "previous_native_url": null,
+      "asr_text": "身体",
+      "norm_expected": "身体",
+      "norm_actual": "身体",
+      "senses": [
+        "身体"
+      ],
+      "sense_hit": [
+        true
+      ],
+      "match": true,
+      "review_note": "",
+      "metrics": {
+        "duration_sec": 0.79,
+        "rms": 4297.3,
+        "peak": 29702,
+        "rate": 44100,
+        "channels": 2,
+        "non_silent": true,
+        "head_silence_sec": 0.054,
+        "tail_silence_sec": 0.071,
+        "split_range": [
+          0.0,
+          0.79
+        ],
+        "sha256": "9233062d5e867ef7e879ae5a198a1544f66d5f32fd815ea2d984dcb202631e74"
+      }
+    },
+    {
+      "key": "l21_jishin",
+      "text": "地震",
+      "lang": "zh",
+      "original_path": "originals/l21_jishin-original.wav",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/Zl5ckeUxQb",
+      "previous_native_url": null,
+      "asr_text": "地震",
+      "norm_expected": "地震",
+      "norm_actual": "地震",
+      "senses": [
+        "地震"
+      ],
+      "sense_hit": [
+        true
+      ],
+      "match": true,
+      "review_note": "",
+      "metrics": {
+        "duration_sec": 0.655,
+        "rms": 4627.2,
+        "peak": 21287,
+        "rate": 44100,
+        "channels": 2,
+        "non_silent": true,
+        "head_silence_sec": 0.035,
+        "tail_silence_sec": 0.063,
+        "split_range": [
+          0.0,
+          0.655
+        ],
+        "sha256": "787993b36d45e6f153e4eb6a70a1d7183c1c89efa0d5f52fb1a43b9c33f53271"
+      }
+    },
+    {
+      "key": "l21_dorobou",
+      "text": "小偷",
+      "lang": "zh",
+      "original_path": "originals/l21_dorobou-original.wav",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/U3FbkOMcgD",
+      "previous_native_url": null,
+      "asr_text": "小偷",
+      "norm_expected": "小偷",
+      "norm_actual": "小偷",
+      "senses": [
+        "小偷"
+      ],
+      "sense_hit": [
+        true
+      ],
+      "match": true,
+      "review_note": "",
+      "metrics": {
+        "duration_sec": 0.83,
+        "rms": 4193.0,
+        "peak": 27478,
+        "rate": 44100,
+        "channels": 2,
+        "non_silent": true,
+        "head_silence_sec": 0.041,
+        "tail_silence_sec": 0.066,
+        "split_range": [
+          0.0,
+          0.83
+        ],
+        "sha256": "18351f99f7995d602be6076d255a4868065c338c22c6bef49ce49402e28afa41"
+      }
+    },
+    {
+      "key": "l21_chuushajou",
+      "text": "停车场",
+      "lang": "zh",
+      "original_path": "originals/l21_chuushajou-original.wav",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/e3BrXiZ0Vz",
+      "previous_native_url": null,
+      "asr_text": "停车场",
+      "norm_expected": "停车场",
+      "norm_actual": "停车场",
+      "senses": [
+        "停车场"
+      ],
+      "sense_hit": [
+        true
+      ],
+      "match": true,
+      "review_note": "",
+      "metrics": {
+        "duration_sec": 1.069,
+        "rms": 3953.4,
+        "peak": 24353,
+        "rate": 44100,
+        "channels": 2,
+        "non_silent": true,
+        "head_silence_sec": 0.044,
+        "tail_silence_sec": 0.044,
+        "split_range": [
+          0.0,
+          1.069
+        ],
+        "sha256": "510f3916dab9484d7cf3455503cf92617503632f1e451028e9371d3bcc07b714"
+      }
+    },
+    {
+      "key": "l21_watashimasu",
+      "text": "交给，递给",
+      "lang": "zh",
+      "original_path": "originals/l21_watashimasu-original.wav",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/ycFDTHujYn",
+      "previous_native_url": null,
+      "asr_text": "交给第一个",
+      "norm_expected": "交给递给",
+      "norm_actual": "交给第一个",
+      "senses": [
+        "交给",
+        "递给"
+      ],
+      "sense_hit": [
+        true,
+        false
+      ],
+      "match": false,
+      "review_note": "波形含两段清晰语音（两词齐全）；第二词‘递给’被ASR近音误识为‘第一个’，判为识别歧义，保留原件",
+      "metrics": {
+        "duration_sec": 1.714,
+        "rms": 3875.4,
+        "peak": 26536,
+        "rate": 44100,
+        "channels": 2,
+        "non_silent": true,
+        "head_silence_sec": 0.041,
+        "tail_silence_sec": 0.071,
+        "split_range": [
+          0.0,
+          1.714
+        ],
+        "sha256": "f23ce25740b4d63ca933f0972e7033aeefed49085b6c1524cc0dfb047e3430e6"
+      }
+    },
+    {
+      "key": "l21_okuremasu",
+      "text": "迟到，晚到",
+      "lang": "zh",
+      "original_path": "originals/l21_okuremasu-original.wav",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/bRENQpZtgU",
+      "previous_native_url": null,
+      "asr_text": "迟到、晚到",
+      "norm_expected": "迟到晚到",
+      "norm_actual": "迟到晚到",
+      "senses": [
+        "迟到",
+        "晚到"
+      ],
+      "sense_hit": [
+        true,
+        true
+      ],
+      "match": true,
+      "review_note": "",
+      "metrics": {
+        "duration_sec": 1.887,
+        "rms": 3693.0,
+        "peak": 20707,
+        "rate": 44100,
+        "channels": 2,
+        "non_silent": true,
+        "head_silence_sec": 0.039,
+        "tail_silence_sec": 0.045,
+        "split_range": [
+          0.0,
+          1.887
+        ],
+        "sha256": "3bdc4c0783e88f5d7a71552d665aa9bc336c04a5701a07cb6d08c2fc4efa81c8"
+      }
+    },
+    {
+      "key": "l21_kangaemasu",
+      "text": "考虑，思考",
+      "lang": "zh",
+      "original_path": "originals/l21_kangaemasu-original.wav",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/3rIGUeBhbP",
+      "previous_native_url": "https://aka.doubaocdn.com/s/siS726armt",
+      "asr_text": "考虑Ｂ思考",
+      "norm_expected": "考虑思考",
+      "norm_actual": "考虑Ｂ思考",
+      "senses": [
+        "考虑",
+        "思考"
+      ],
+      "sense_hit": [
+        true,
+        true
+      ],
+      "match": true,
+      "review_note": "首轮第二词输出日英混 garbage，已用同一参考重新生成",
+      "metrics": {
+        "duration_sec": 2.035,
+        "rms": 3552.1,
+        "peak": 25350,
+        "rate": 44100,
+        "channels": 2,
+        "non_silent": true,
+        "head_silence_sec": 0.006,
+        "tail_silence_sec": 0.047,
+        "split_range": [
+          0.0,
+          2.035
+        ],
+        "sha256": "19e4daddb338f12cb1718f2b213dee54aea68320b16b4a145319e94d468bc6e2"
+      }
+    },
+    {
+      "key": "l21_shirabemasu",
+      "text": "调查，查找",
+      "lang": "zh",
+      "original_path": "originals/l21_shirabemasu-original.wav",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/HxQXW9HdK4",
+      "previous_native_url": null,
+      "asr_text": "调查１查找１",
+      "norm_expected": "调查查找",
+      "norm_actual": "调查１查找１",
+      "senses": [
+        "调查",
+        "查找"
+      ],
+      "sense_hit": [
+        true,
+        true
+      ],
+      "match": true,
+      "review_note": "large模型短词重复幻觉，small模型正确转写‘调查，查找’；波形两段齐全，保留原件",
+      "metrics": {
+        "duration_sec": 1.813,
+        "rms": 3773.0,
+        "peak": 25665,
+        "rate": 44100,
+        "channels": 2,
+        "non_silent": true,
+        "head_silence_sec": 0.038,
+        "tail_silence_sec": 0.062,
+        "split_range": [
+          0.0,
+          1.813
+        ],
+        "sha256": "f34fe9c4fced11d1720e2c2dffb393719a0c9179c2b4893a4f0b20102a75fbed"
+      }
+    },
+    {
+      "key": "l21_kimasu",
+      "text": "穿",
+      "lang": "zh",
+      "original_path": "originals/l21_kimasu-original.wav",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/HcIJrHLUjS",
+      "previous_native_url": null,
+      "asr_text": "穿",
+      "norm_expected": "穿",
+      "norm_actual": "穿",
+      "senses": [
+        "穿"
+      ],
+      "sense_hit": [
+        true
+      ],
+      "match": true,
+      "review_note": "",
+      "metrics": {
+        "duration_sec": 0.541,
+        "rms": 4874.9,
+        "peak": 26059,
+        "rate": 44100,
+        "channels": 2,
+        "non_silent": true,
+        "head_silence_sec": 0.038,
+        "tail_silence_sec": 0.046,
+        "split_range": [
+          0.0,
+          0.541
+        ],
+        "sha256": "8f2bf5411dc44a549d0a4a1d5389360e0316cb64ec1d1ccfaa9e739389b277f7"
+      }
+    },
+    {
+      "key": "l21_yoyakushimasu",
+      "text": "预约，预订",
+      "lang": "zh",
+      "original_path": "originals/l21_yoyakushimasu-original.wav",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/HUVfGqjhzj",
+      "previous_native_url": null,
+      "asr_text": "预约 预定",
+      "norm_expected": "预约预订",
+      "norm_actual": "预约预定",
+      "senses": [
+        "预约",
+        "预订"
+      ],
+      "sense_hit": [
+        true,
+        false
+      ],
+      "match": false,
+      "review_note": "‘订/定’同音，ASR转写为‘预定’，发音可接受",
+      "metrics": {
+        "duration_sec": 1.844,
+        "rms": 3735.2,
+        "peak": 14087,
+        "rate": 44100,
+        "channels": 2,
+        "non_silent": true,
+        "head_silence_sec": 0.057,
+        "tail_silence_sec": 0.059,
+        "split_range": [
+          0.0,
+          1.844
+        ],
+        "sha256": "5aa899644a98add3ca9aee709cce32c922ec0fc62ebb15264dbfe272e3cd015c"
+      }
+    },
+    {
+      "key": "l21_kanshashimasu",
+      "text": "感谢",
+      "lang": "zh",
+      "original_path": "originals/l21_kanshashimasu-original.wav",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/85uTmW3Xem",
+      "previous_native_url": "https://aka.doubaocdn.com/s/NcDPXTKgyq",
+      "asr_text": "感谢",
+      "norm_expected": "感谢",
+      "norm_actual": "感谢",
+      "senses": [
+        "感谢"
+      ],
+      "sense_hit": [
+        true
+      ],
+      "match": true,
+      "review_note": "首轮被误识为‘完成’，已用同一参考重新生成",
+      "metrics": {
+        "duration_sec": 0.684,
+        "rms": 4582.5,
+        "peak": 28523,
+        "rate": 44100,
+        "channels": 2,
+        "non_silent": true,
+        "head_silence_sec": 0.04,
+        "tail_silence_sec": 0.061,
+        "split_range": [
+          0.0,
+          0.684
+        ],
+        "sha256": "af9db4b5c593a6f1e14ef5a9e07c3982887826d8ef11a321d34f871d1a599a57"
+      }
+    },
+    {
+      "key": "l21_undoushimasu",
+      "text": "运动",
+      "lang": "zh",
+      "original_path": "originals/l21_undoushimasu-original.wav",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/thLCrKuKAg",
+      "previous_native_url": null,
+      "asr_text": "运动",
+      "norm_expected": "运动",
+      "norm_actual": "运动",
+      "senses": [
+        "运动"
+      ],
+      "sense_hit": [
+        true
+      ],
+      "match": true,
+      "review_note": "",
+      "metrics": {
+        "duration_sec": 0.634,
+        "rms": 4761.7,
+        "peak": 21310,
+        "rate": 44100,
+        "channels": 2,
+        "non_silent": true,
+        "head_silence_sec": 0.041,
+        "tail_silence_sec": 0.056,
+        "split_range": [
+          0.0,
+          0.634
+        ],
+        "sha256": "de49fb5cb5cd3646620619d812cd801045c6bffc00b72d5d2559672390058d82"
+      }
+    },
+    {
+      "key": "l21_sentakushimasu",
+      "text": "洗衣服",
+      "lang": "zh",
+      "original_path": "originals/l21_sentakushimasu-original.wav",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/omYu4fYt4i",
+      "previous_native_url": "https://aka.doubaocdn.com/s/BIV0S4reue",
+      "asr_text": "洗衣服",
+      "norm_expected": "洗衣服",
+      "norm_actual": "洗衣服",
+      "senses": [
+        "洗衣服"
+      ],
+      "sense_hit": [
+        true
+      ],
+      "match": true,
+      "review_note": "首轮两模型均未转写出，已用同一参考重新生成",
+      "metrics": {
+        "duration_sec": 0.984,
+        "rms": 4124.1,
+        "peak": 15973,
+        "rate": 44100,
+        "channels": 2,
+        "non_silent": true,
+        "head_silence_sec": 0.047,
+        "tail_silence_sec": 0.048,
+        "split_range": [
+          0.0,
+          0.984
+        ],
+        "sha256": "303d9cd30d72f4612e7d57c48b376596cd966d5e5c19adb52b31d1dcfd675481"
+      }
+    },
+    {
+      "key": "l21_houkokushimasu",
+      "text": "报告，汇报",
+      "lang": "zh",
+      "original_path": "originals/l21_houkokushimasu-original.wav",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/HScKhfE4GP",
+      "previous_native_url": null,
+      "asr_text": "报告 汇报",
+      "norm_expected": "报告汇报",
+      "norm_actual": "报告汇报",
+      "senses": [
+        "报告",
+        "汇报"
+      ],
+      "sense_hit": [
+        true,
+        true
+      ],
+      "match": true,
+      "review_note": "",
+      "metrics": {
+        "duration_sec": 1.517,
+        "rms": 4078.0,
+        "peak": 23356,
+        "rate": 44100,
+        "channels": 2,
+        "non_silent": true,
+        "head_silence_sec": 0.038,
+        "tail_silence_sec": 0.057,
+        "split_range": [
+          0.0,
+          1.517
+        ],
+        "sha256": "419b9e5c0ee8ae86aead455f1d8a21b79778f0a51b60e01ca4c53103ff6e1d1b"
+      }
+    },
+    {
+      "key": "l21_abunai",
+      "text": "危险",
+      "lang": "zh",
+      "original_path": "originals/l21_abunai-original.wav",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/hTMN2hztHB",
+      "previous_native_url": null,
+      "asr_text": "危险",
+      "norm_expected": "危险",
+      "norm_actual": "危险",
+      "senses": [
+        "危险"
+      ],
+      "sense_hit": [
+        true
+      ],
+      "match": true,
+      "review_note": "",
+      "metrics": {
+        "duration_sec": 0.769,
+        "rms": 4353.6,
+        "peak": 23128,
+        "rate": 44100,
+        "channels": 2,
+        "non_silent": true,
+        "head_silence_sec": 0.041,
+        "tail_silence_sec": 0.065,
+        "split_range": [
+          0.0,
+          0.769
+        ],
+        "sha256": "f056ab71e5ff8fc023116cc7c4eb786b631007774e06fd9308df7dcb266ff3e7"
+      }
+    },
+    {
+      "key": "l21_soretomo",
+      "text": "还是",
+      "lang": "zh",
+      "original_path": "originals/l21_soretomo-original.wav",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/jdwzy1pNFS",
+      "previous_native_url": null,
+      "asr_text": "还是",
+      "norm_expected": "还是",
+      "norm_actual": "还是",
+      "senses": [
+        "还是"
+      ],
+      "sense_hit": [
+        true
+      ],
+      "match": true,
+      "review_note": "",
+      "metrics": {
+        "duration_sec": 0.739,
+        "rms": 3852.5,
+        "peak": 31848,
+        "rate": 44100,
+        "channels": 2,
+        "non_silent": true,
+        "head_silence_sec": 0.051,
+        "tail_silence_sec": 0.063,
+        "split_range": [
+          0.0,
+          0.739
+        ],
+        "sha256": "9715435ac1abe771a1f2798f9b1e5b3cd375ee8f39c3f66a679b9750d6eea248"
+      }
+    },
+    {
+      "key": "l21_toukyoutawaa",
+      "text": "东京塔",
+      "lang": "zh",
+      "original_path": "originals/l21_toukyoutawaa-original.wav",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/HgmsZQ0dwp",
+      "previous_native_url": null,
+      "asr_text": "东京塔",
+      "norm_expected": "东京塔",
+      "norm_actual": "东京塔",
+      "senses": [
+        "东京塔"
+      ],
+      "sense_hit": [
+        true
+      ],
+      "match": true,
+      "review_note": "",
+      "metrics": {
+        "duration_sec": 0.978,
+        "rms": 4102.7,
+        "peak": 21237,
+        "rate": 44100,
+        "channels": 2,
+        "non_silent": true,
+        "head_silence_sec": 0.04,
+        "tail_silence_sec": 0.057,
+        "split_range": [
+          0.0,
+          0.978
+        ],
+        "sha256": "6f4d0dd2c63707f9b9ca66ac5e330d3b7e771ec8204d1c28b4731b2511b28d37"
+      }
+    },
+    {
+      "key": "l21_sonnani",
+      "text": "那么，那样地",
+      "lang": "zh",
+      "original_path": "originals/l21_sonnani-original.wav",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/ixItGM4xLp",
+      "previous_native_url": null,
+      "asr_text": "那么那样的",
+      "norm_expected": "那么那样地",
+      "norm_actual": "那么那样的",
+      "senses": [
+        "那么",
+        "那样地"
+      ],
+      "sense_hit": [
+        true,
+        false
+      ],
+      "match": false,
+      "review_note": "结构助词‘地/的’同音，发音可接受",
+      "metrics": {
+        "duration_sec": 1.888,
+        "rms": 3834.2,
+        "peak": 21983,
+        "rate": 44100,
+        "channels": 2,
+        "non_silent": true,
+        "head_silence_sec": 0.043,
+        "tail_silence_sec": 0.074,
+        "split_range": [
+          0.0,
+          1.888
+        ],
+        "sha256": "a5438e7fa8716328dc45e96e40cc7304ec48af20f2e2d0163938533c34ef502d"
+      }
+    },
+    {
+      "key": "l21_sugi",
+      "text": "某个时间过一点",
+      "lang": "zh",
+      "original_path": "originals/l21_sugi-original.wav",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/RtDSq9tc8A",
+      "previous_native_url": null,
+      "asr_text": "某个时间过一点",
+      "norm_expected": "某个时间过一点",
+      "norm_actual": "某个时间过一点",
+      "senses": [
+        "某个时间过一点"
+      ],
+      "sense_hit": [
+        true
+      ],
+      "match": true,
+      "review_note": "",
+      "metrics": {
+        "duration_sec": 1.856,
+        "rms": 3658.3,
+        "peak": 26260,
+        "rate": 44100,
+        "channels": 2,
+        "non_silent": true,
+        "head_silence_sec": 0.044,
+        "tail_silence_sec": 0.063,
+        "split_range": [
+          0.0,
+          1.856
+        ],
+        "sha256": "962bf615414de66b15a3137d66b472b0fa2eafda51c304b10fc79799ffae894d"
+      }
+    }
+  ],
+  "ja": [
+    {
+      "key": "l21_sugi",
+      "text": "～すぎ",
+      "lang": "ja",
+      "original_path": "originals/l21_sugi-ja-original.wav",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/WOaL9JouGa",
+      "asr_text": "杉",
+      "review_note": "ASR转写为汉字‘杉’，读音すぎ与目标一致",
+      "metrics": {
+        "duration_sec": 0.997,
+        "rms": 3711.6,
+        "peak": 23561,
+        "rate": 44100,
+        "channels": 2,
+        "non_silent": true,
+        "head_silence_sec": 0.418,
+        "tail_silence_sec": 0.09,
+        "split_range": [
+          0.0,
+          0.997
+        ],
+        "sha256": "b5ff83e01cace94892a251593af882ef0910941ba891d469f849764abefae44f"
+      }
+    }
+  ]
+}

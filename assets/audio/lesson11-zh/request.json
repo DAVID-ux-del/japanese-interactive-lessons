@@ -1,0 +1,654 @@
+{
+  "lesson": "lesson11",
+  "number": 11,
+  "count": 55,
+  "reference_original": "/Users/bytedance/Documents/日语互动/assets/audio/lesson11-zh/reference-japanese.wav",
+  "reference_source": "Concatenation of first 12 currently used Japanese word MP3s, without voice synthesis",
+  "items": [
+    {
+      "text": "歌",
+      "reading": "うた",
+      "meaning": "歌曲",
+      "slug": "uta",
+      "romaji": "uta",
+      "key": "l11_uta",
+      "chineseText": "歌曲"
+    },
+    {
+      "text": "カラオケ",
+      "reading": "からおけ",
+      "meaning": "卡拉 OK",
+      "slug": "karaoke",
+      "romaji": "karaoke",
+      "key": "l11_karaoke",
+      "chineseText": "卡拉 OK"
+    },
+    {
+      "text": "ロック",
+      "reading": "ろっく",
+      "meaning": "摇滚乐",
+      "slug": "rokku",
+      "romaji": "rokku",
+      "key": "l11_rokku",
+      "chineseText": "摇滚乐"
+    },
+    {
+      "text": "ポップス",
+      "reading": "ぽっぷす",
+      "meaning": "流行音乐",
+      "slug": "poppusu",
+      "romaji": "poppusu",
+      "key": "l11_poppusu",
+      "chineseText": "流行音乐"
+    },
+    {
+      "text": "クラシック",
+      "reading": "くらしっく",
+      "meaning": "古典音乐",
+      "slug": "kurashikku",
+      "romaji": "kurashikku",
+      "key": "l11_kurashikku",
+      "chineseText": "古典音乐"
+    },
+    {
+      "text": "ピアノ",
+      "reading": "ぴあの",
+      "meaning": "钢琴",
+      "slug": "piano",
+      "romaji": "piano",
+      "key": "l11_piano",
+      "chineseText": "钢琴"
+    },
+    {
+      "text": "絵",
+      "reading": "え",
+      "meaning": "画",
+      "slug": "e",
+      "romaji": "e",
+      "key": "l11_e",
+      "chineseText": "画"
+    },
+    {
+      "text": "英語",
+      "reading": "えいご",
+      "meaning": "英语",
+      "slug": "eigo",
+      "romaji": "eigo",
+      "key": "l11_eigo",
+      "chineseText": "英语"
+    },
+    {
+      "text": "スペイン語",
+      "reading": "すぺいんご",
+      "meaning": "西班牙语",
+      "slug": "supeingo",
+      "romaji": "supeingo",
+      "rubyParts": [
+        {
+          "text": "スペイン",
+          "reading": "すぺいん"
+        },
+        {
+          "text": "語",
+          "reading": "ご"
+        }
+      ],
+      "key": "l11_supeingo",
+      "chineseText": "西班牙语"
+    },
+    {
+      "text": "スポーツ",
+      "reading": "すぽーつ",
+      "meaning": "体育；运动",
+      "slug": "supootsu",
+      "romaji": "supootsu",
+      "key": "l11_supootsu",
+      "chineseText": "体育，运动"
+    },
+    {
+      "text": "水泳",
+      "reading": "すいえい",
+      "meaning": "游泳",
+      "slug": "suiei",
+      "romaji": "suiei",
+      "key": "l11_suiei",
+      "chineseText": "游泳"
+    },
+    {
+      "text": "ゴルフ",
+      "reading": "ごるふ",
+      "meaning": "高尔夫球",
+      "slug": "gorufu",
+      "romaji": "gorufu",
+      "key": "l11_gorufu",
+      "chineseText": "高尔夫球"
+    },
+    {
+      "text": "運転",
+      "reading": "うんてん",
+      "meaning": "开车；驾驶",
+      "slug": "unten",
+      "romaji": "unten",
+      "key": "l11_unten",
+      "chineseText": "开车，驾驶"
+    },
+    {
+      "text": "飲み物",
+      "reading": "のみもの",
+      "meaning": "饮料",
+      "slug": "nomimono",
+      "romaji": "nomimono",
+      "rubyParts": [
+        {
+          "text": "飲",
+          "reading": "の"
+        },
+        {
+          "text": "み"
+        },
+        {
+          "text": "物",
+          "reading": "もの"
+        }
+      ],
+      "key": "l11_nomimono",
+      "chineseText": "饮料"
+    },
+    {
+      "text": "お酒",
+      "reading": "おさけ",
+      "meaning": "酒",
+      "slug": "osake",
+      "romaji": "osake",
+      "rubyParts": [
+        {
+          "text": "お"
+        },
+        {
+          "text": "酒",
+          "reading": "さけ"
+        }
+      ],
+      "key": "l11_osake",
+      "chineseText": "酒"
+    },
+    {
+      "text": "肉",
+      "reading": "にく",
+      "meaning": "肉",
+      "slug": "niku",
+      "romaji": "niku",
+      "key": "l11_niku",
+      "chineseText": "肉"
+    },
+    {
+      "text": "野菜",
+      "reading": "やさい",
+      "meaning": "蔬菜",
+      "slug": "yasai",
+      "romaji": "yasai",
+      "key": "l11_yasai",
+      "chineseText": "蔬菜"
+    },
+    {
+      "text": "果物",
+      "reading": "くだもの",
+      "meaning": "水果",
+      "slug": "kudamono",
+      "romaji": "kudamono",
+      "key": "l11_kudamono",
+      "chineseText": "水果"
+    },
+    {
+      "text": "ヒマワリ",
+      "reading": "ひまわり",
+      "meaning": "向日葵",
+      "slug": "himawari",
+      "romaji": "himawari",
+      "key": "l11_himawari",
+      "chineseText": "向日葵"
+    },
+    {
+      "text": "バラ",
+      "reading": "ばら",
+      "meaning": "玫瑰",
+      "slug": "bara",
+      "romaji": "bara",
+      "key": "l11_bara",
+      "chineseText": "玫瑰"
+    },
+    {
+      "text": "コンピュータ",
+      "reading": "こんぴゅーた",
+      "meaning": "电脑",
+      "slug": "konpyuuta",
+      "romaji": "konpyuuta",
+      "key": "l11_konpyuuta",
+      "chineseText": "电脑"
+    },
+    {
+      "text": "窓",
+      "reading": "まど",
+      "meaning": "窗户",
+      "slug": "mado",
+      "romaji": "mado",
+      "key": "l11_mado",
+      "chineseText": "窗户"
+    },
+    {
+      "text": "結婚式",
+      "reading": "けっこんしき",
+      "meaning": "婚礼",
+      "slug": "kekkonshiki",
+      "romaji": "kekkonshiki",
+      "key": "l11_kekkonshiki",
+      "chineseText": "婚礼"
+    },
+    {
+      "text": "写真展",
+      "reading": "しゃしんてん",
+      "meaning": "摄影展",
+      "slug": "shashinten",
+      "romaji": "shashinten",
+      "key": "l11_shashinten",
+      "chineseText": "摄影展"
+    },
+    {
+      "text": "旅館",
+      "reading": "りょかん",
+      "meaning": "旅馆",
+      "slug": "ryokan",
+      "romaji": "ryokan",
+      "key": "l11_ryokan",
+      "chineseText": "旅馆"
+    },
+    {
+      "text": "別荘",
+      "reading": "べっそう",
+      "meaning": "别墅",
+      "slug": "bessou",
+      "romaji": "bessou",
+      "key": "l11_bessou",
+      "chineseText": "别墅"
+    },
+    {
+      "text": "寄木細工",
+      "reading": "よせぎざいく",
+      "meaning": "拼木工艺品",
+      "slug": "yosegizaiku",
+      "romaji": "yosegizaiku",
+      "key": "l11_yosegizaiku",
+      "chineseText": "拼木工艺品"
+    },
+    {
+      "text": "模様",
+      "reading": "もよう",
+      "meaning": "花纹；图案",
+      "slug": "moyou",
+      "romaji": "moyou",
+      "key": "l11_moyou",
+      "chineseText": "花纹，图案"
+    },
+    {
+      "text": "外国",
+      "reading": "がいこく",
+      "meaning": "外国",
+      "slug": "gaikoku",
+      "romaji": "gaikoku",
+      "key": "l11_gaikoku",
+      "chineseText": "外国"
+    },
+    {
+      "text": "会議",
+      "reading": "かいぎ",
+      "meaning": "会议",
+      "slug": "kaigi",
+      "romaji": "kaigi",
+      "key": "l11_kaigi",
+      "chineseText": "会议"
+    },
+    {
+      "text": "脚",
+      "reading": "あし",
+      "meaning": "腿",
+      "slug": "ashi",
+      "romaji": "ashi",
+      "key": "l11_ashi",
+      "chineseText": "腿"
+    },
+    {
+      "text": "ぼく",
+      "reading": "ぼく",
+      "meaning": "我（多为男性自称）",
+      "slug": "boku",
+      "romaji": "boku",
+      "key": "l11_boku",
+      "chineseText": "我"
+    },
+    {
+      "text": "分かります",
+      "reading": "わかります",
+      "meaning": "懂；明白",
+      "slug": "wakarimasu",
+      "romaji": "wakarimasu",
+      "rubyParts": [
+        {
+          "text": "分",
+          "reading": "わ"
+        },
+        {
+          "text": "かります"
+        }
+      ],
+      "key": "l11_wakarimasu",
+      "chineseText": "懂，明白"
+    },
+    {
+      "text": "迷います",
+      "reading": "まよいます",
+      "meaning": "犹豫；拿不定主意",
+      "slug": "mayoimasu",
+      "romaji": "mayoimasu",
+      "rubyParts": [
+        {
+          "text": "迷",
+          "reading": "まよ"
+        },
+        {
+          "text": "います"
+        }
+      ],
+      "key": "l11_mayoimasu",
+      "chineseText": "犹豫，拿不定主意"
+    },
+    {
+      "text": "できます",
+      "reading": "できます",
+      "meaning": "会；能做到",
+      "slug": "dekimasu",
+      "romaji": "dekimasu",
+      "key": "l11_dekimasu",
+      "chineseText": "会，能做到"
+    },
+    {
+      "text": "閉めます",
+      "reading": "しめます",
+      "meaning": "关上（门窗等）",
+      "slug": "shimemasu",
+      "romaji": "shimemasu",
+      "rubyParts": [
+        {
+          "text": "閉",
+          "reading": "し"
+        },
+        {
+          "text": "めます"
+        }
+      ],
+      "key": "l11_shimemasu",
+      "chineseText": "关上"
+    },
+    {
+      "text": "疲れます",
+      "reading": "つかれます",
+      "meaning": "累；感到疲倦",
+      "slug": "tsukaremasu",
+      "romaji": "tsukaremasu",
+      "rubyParts": [
+        {
+          "text": "疲",
+          "reading": "つか"
+        },
+        {
+          "text": "れます"
+        }
+      ],
+      "key": "l11_tsukaremasu",
+      "chineseText": "累，感到疲倦"
+    },
+    {
+      "text": "散歩します",
+      "reading": "さんぽします",
+      "meaning": "散步",
+      "slug": "sanposhimasu",
+      "romaji": "sanposhimasu",
+      "rubyParts": [
+        {
+          "text": "散歩",
+          "reading": "さんぽ"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l11_sanposhimasu",
+      "chineseText": "散步"
+    },
+    {
+      "text": "怖い",
+      "reading": "こわい",
+      "meaning": "害怕；可怕",
+      "slug": "kowai",
+      "romaji": "kowai",
+      "rubyParts": [
+        {
+          "text": "怖",
+          "reading": "こわ"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l11_kowai",
+      "chineseText": "害怕，可怕"
+    },
+    {
+      "text": "赤い",
+      "reading": "あかい",
+      "meaning": "红色的",
+      "slug": "akai",
+      "romaji": "akai",
+      "rubyParts": [
+        {
+          "text": "赤",
+          "reading": "あか"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l11_akai",
+      "chineseText": "红色的"
+    },
+    {
+      "text": "痛い",
+      "reading": "いたい",
+      "meaning": "疼",
+      "slug": "itai",
+      "romaji": "itai",
+      "rubyParts": [
+        {
+          "text": "痛"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l11_itai",
+      "chineseText": "疼"
+    },
+    {
+      "text": "上手",
+      "reading": "じょうず",
+      "meaning": "擅长；做得好",
+      "slug": "jouzu",
+      "romaji": "jouzu",
+      "key": "l11_jouzu",
+      "chineseText": "擅长，做得好"
+    },
+    {
+      "text": "下手",
+      "reading": "へた",
+      "meaning": "不在行；做得不好",
+      "slug": "heta",
+      "romaji": "heta",
+      "key": "l11_heta",
+      "chineseText": "不在行，做得不好"
+    },
+    {
+      "text": "苦手",
+      "reading": "にがて",
+      "meaning": "不擅长",
+      "slug": "nigate",
+      "romaji": "nigate",
+      "key": "l11_nigate",
+      "chineseText": "不擅长"
+    },
+    {
+      "text": "時々",
+      "reading": "ときどき",
+      "meaning": "有时",
+      "slug": "tokidoki",
+      "romaji": "tokidoki",
+      "rubyParts": [
+        {
+          "text": "時",
+          "reading": "ときどき"
+        },
+        {
+          "text": "々"
+        }
+      ],
+      "key": "l11_tokidoki",
+      "chineseText": "有时"
+    },
+    {
+      "text": "よく",
+      "reading": "よく",
+      "meaning": "经常",
+      "slug": "yoku",
+      "romaji": "yoku",
+      "key": "l11_yoku",
+      "chineseText": "经常"
+    },
+    {
+      "text": "たまに",
+      "reading": "たまに",
+      "meaning": "偶尔",
+      "slug": "tamani",
+      "romaji": "tamani",
+      "key": "l11_tamani",
+      "chineseText": "偶尔"
+    },
+    {
+      "text": "また",
+      "reading": "また",
+      "meaning": "又；再；还",
+      "slug": "mata",
+      "romaji": "mata",
+      "key": "l11_mata",
+      "chineseText": "又，再，还"
+    },
+    {
+      "text": "どうして",
+      "reading": "どうして",
+      "meaning": "为什么",
+      "slug": "doushite",
+      "romaji": "doushite",
+      "key": "l11_doushite",
+      "chineseText": "为什么"
+    },
+    {
+      "text": "だから",
+      "reading": "だから",
+      "meaning": "所以",
+      "slug": "dakara",
+      "romaji": "dakara",
+      "key": "l11_dakara",
+      "chineseText": "所以"
+    },
+    {
+      "text": "ですから",
+      "reading": "ですから",
+      "meaning": "所以（礼貌说法）",
+      "slug": "desukara",
+      "romaji": "desukara",
+      "key": "l11_desukara",
+      "chineseText": "所以"
+    },
+    {
+      "text": "うーん",
+      "reading": "うーん",
+      "meaning": "嗯……（思考或犹豫时说）",
+      "slug": "uun",
+      "romaji": "uun",
+      "rubyParts": [
+        {
+          "text": "う"
+        },
+        {
+          "text": "ー",
+          "reading": "ー"
+        },
+        {
+          "text": "ん"
+        }
+      ],
+      "key": "l11_uun",
+      "chineseText": "嗯"
+    },
+    {
+      "text": "結構です",
+      "reading": "けっこうです",
+      "meaning": "不用了（婉拒时说）",
+      "slug": "kekkoudesu",
+      "romaji": "kekkoudesu",
+      "rubyParts": [
+        {
+          "text": "結構",
+          "reading": "けっこう"
+        },
+        {
+          "text": "です"
+        }
+      ],
+      "key": "l11_kekkoudesu",
+      "chineseText": "不用了"
+    },
+    {
+      "text": "気に入ります",
+      "reading": "きにいります",
+      "meaning": "喜欢；中意",
+      "slug": "kiniirimasu",
+      "romaji": "kiniirimasu",
+      "rubyParts": [
+        {
+          "text": "気",
+          "reading": "き"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "入",
+          "reading": "い"
+        },
+        {
+          "text": "ります"
+        }
+      ],
+      "key": "l11_kiniirimasu",
+      "chineseText": "喜欢，中意"
+    },
+    {
+      "text": "など",
+      "reading": "など",
+      "meaning": "等等",
+      "slug": "nado",
+      "romaji": "nado",
+      "key": "l11_nado",
+      "chineseText": "等等"
+    }
+  ],
+  "missing_japanese": []
+}

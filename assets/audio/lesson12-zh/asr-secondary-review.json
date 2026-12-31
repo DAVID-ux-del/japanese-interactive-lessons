@@ -1,0 +1,41 @@
+{
+  "l12_zutto": {
+    "model": "mlx-community/whisper-small-mlx",
+    "recognized": "用于比较时强调差距。",
+    "transcription": {
+      "text": "用于比较时强调差距。",
+      "segments": [
+        {
+          "id": 0,
+          "seek": 0,
+          "start": 0.0,
+          "end": 3.0,
+          "text": "用于比较时强调差距。",
+          "tokens": [
+            50364,
+            9254,
+            37732,
+            11706,
+            9830,
+            225,
+            15729,
+            5702,
+            118,
+            8897,
+            225,
+            21679,
+            6563,
+            251,
+            1543,
+            50514
+          ],
+          "temperature": 0.0,
+          "avg_logprob": -0.35682021870332603,
+          "compression_ratio": 0.7317073170731707,
+          "no_speech_prob": 0.5060933828353882
+        }
+      ],
+      "language": "zh"
+    }
+  }
+}

@@ -1,0 +1,362 @@
+{
+  "lesson": "lesson17",
+  "number": 17,
+  "count": 32,
+  "reference_original": "/Users/bytedance/Documents/日语互动/assets/audio/lesson17-zh/reference-japanese.wav",
+  "reference_source": "Concatenation of first 12 currently used Japanese word MP3s, without voice synthesis",
+  "items": [
+    {
+      "text": "洋服",
+      "reading": "ようふく",
+      "meaning": "西式服装",
+      "slug": "youfuku",
+      "romaji": "youfuku",
+      "key": "l17_youfuku",
+      "chineseText": "西式服装"
+    },
+    {
+      "text": "セーター",
+      "reading": "せーたー",
+      "meaning": "毛衣",
+      "slug": "seetaa",
+      "romaji": "seetaa",
+      "key": "l17_seetaa",
+      "chineseText": "毛衣"
+    },
+    {
+      "text": "ノートパソコン",
+      "reading": "のーとぱそこん",
+      "meaning": "笔记本电脑",
+      "slug": "nootopasokon",
+      "romaji": "nootopasokon",
+      "key": "l17_nootopasokon",
+      "chineseText": "笔记本电脑"
+    },
+    {
+      "text": "バイク",
+      "reading": "ばいく",
+      "meaning": "摩托车",
+      "slug": "baiku",
+      "romaji": "baiku",
+      "key": "l17_baiku",
+      "chineseText": "摩托车"
+    },
+    {
+      "text": "お汁粉",
+      "reading": "おしるこ",
+      "meaning": "年糕红豆汤",
+      "slug": "oshiruko",
+      "romaji": "oshiruko",
+      "rubyParts": [
+        {
+          "text": "お"
+        },
+        {
+          "text": "汁粉",
+          "reading": "しるこ"
+        }
+      ],
+      "key": "l17_oshiruko",
+      "chineseText": "年糕红豆汤"
+    },
+    {
+      "text": "天ぷら",
+      "reading": "てんぷら",
+      "meaning": "天妇罗",
+      "slug": "tenpura",
+      "romaji": "tenpura",
+      "rubyParts": [
+        {
+          "text": "天",
+          "reading": "てん"
+        },
+        {
+          "text": "ぷら"
+        }
+      ],
+      "key": "l17_tenpura",
+      "chineseText": "天妇罗"
+    },
+    {
+      "text": "初詣",
+      "reading": "はつもうで",
+      "meaning": "新年第一次参拜",
+      "slug": "hatsumoude",
+      "romaji": "hatsumoude",
+      "key": "l17_hatsumoude",
+      "chineseText": "新年第一次参拜"
+    },
+    {
+      "text": "健康",
+      "reading": "けんこう",
+      "meaning": "健康",
+      "slug": "kenkou",
+      "romaji": "kenkou",
+      "key": "l17_kenkou",
+      "chineseText": "健康"
+    },
+    {
+      "text": "恋愛",
+      "reading": "れんあい",
+      "meaning": "恋爱",
+      "slug": "ren_ai",
+      "romaji": "ren'ai",
+      "key": "l17_ren_ai",
+      "chineseText": "恋爱"
+    },
+    {
+      "text": "ドラマ",
+      "reading": "どらま",
+      "meaning": "电视剧",
+      "slug": "dorama",
+      "romaji": "dorama",
+      "key": "l17_dorama",
+      "chineseText": "电视剧"
+    },
+    {
+      "text": "相手",
+      "reading": "あいて",
+      "meaning": "对方；对象",
+      "slug": "aite",
+      "romaji": "aite",
+      "key": "l17_aite",
+      "chineseText": "对方，对象"
+    },
+    {
+      "text": "恋人",
+      "reading": "こいびと",
+      "meaning": "恋人",
+      "slug": "koibito",
+      "romaji": "koibito",
+      "key": "l17_koibito",
+      "chineseText": "恋人"
+    },
+    {
+      "text": "先輩",
+      "reading": "せんぱい",
+      "meaning": "前辈",
+      "slug": "senpai",
+      "romaji": "senpai",
+      "key": "l17_senpai",
+      "chineseText": "前辈"
+    },
+    {
+      "text": "男性",
+      "reading": "だんせい",
+      "meaning": "男性",
+      "slug": "dansei",
+      "romaji": "dansei",
+      "key": "l17_dansei",
+      "chineseText": "男性"
+    },
+    {
+      "text": "外国人",
+      "reading": "がいこぐじん",
+      "meaning": "外国人",
+      "slug": "gaikogujin",
+      "romaji": "gaikogujin",
+      "key": "l17_gaikogujin",
+      "chineseText": "外国人"
+    },
+    {
+      "text": "夏",
+      "reading": "なつ",
+      "meaning": "夏天",
+      "slug": "natsu",
+      "romaji": "natsu",
+      "key": "l17_natsu",
+      "chineseText": "夏天"
+    },
+    {
+      "text": "今年",
+      "reading": "ことし",
+      "meaning": "今年",
+      "slug": "kotoshi",
+      "romaji": "kotoshi",
+      "key": "l17_kotoshi",
+      "chineseText": "今年"
+    },
+    {
+      "text": "始めます",
+      "reading": "はじめます",
+      "meaning": "开始",
+      "slug": "hajimemasu",
+      "romaji": "hajimemasu",
+      "rubyParts": [
+        {
+          "text": "始",
+          "reading": "はじ"
+        },
+        {
+          "text": "めます"
+        }
+      ],
+      "key": "l17_hajimemasu",
+      "chineseText": "开始"
+    },
+    {
+      "text": "連絡します",
+      "reading": "れんらくします",
+      "meaning": "联系",
+      "slug": "renrakushimasu",
+      "romaji": "renrakushimasu",
+      "rubyParts": [
+        {
+          "text": "連絡",
+          "reading": "れんらく"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l17_renrakushimasu",
+      "chineseText": "联系"
+    },
+    {
+      "text": "欲しい",
+      "reading": "ほしい",
+      "meaning": "想要",
+      "slug": "hoshii",
+      "romaji": "hoshii",
+      "rubyParts": [
+        {
+          "text": "欲",
+          "reading": "ほ"
+        },
+        {
+          "text": "しい"
+        }
+      ],
+      "key": "l17_hoshii",
+      "chineseText": "想要"
+    },
+    {
+      "text": "立派",
+      "reading": "りっぱ",
+      "meaning": "出色；气派",
+      "slug": "rippa",
+      "romaji": "rippa",
+      "key": "l17_rippa",
+      "chineseText": "出色，气派"
+    },
+    {
+      "text": "今度",
+      "reading": "こんど",
+      "meaning": "这次；下次",
+      "slug": "kondo",
+      "romaji": "kondo",
+      "key": "l17_kondo",
+      "chineseText": "这次，下次"
+    },
+    {
+      "text": "ぜひ",
+      "reading": "ぜひ",
+      "meaning": "一定；务必",
+      "slug": "zehi",
+      "romaji": "zehi",
+      "key": "l17_zehi",
+      "chineseText": "一定，务必"
+    },
+    {
+      "text": "そろそろ",
+      "reading": "そろそろ",
+      "meaning": "快要；差不多该……了",
+      "slug": "sorosoro",
+      "romaji": "sorosoro",
+      "key": "l17_sorosoro",
+      "chineseText": "快要，差不多该做某件事了"
+    },
+    {
+      "text": "まず",
+      "reading": "まず",
+      "meaning": "先；首先",
+      "slug": "mazu",
+      "romaji": "mazu",
+      "key": "l17_mazu",
+      "chineseText": "先，首先"
+    },
+    {
+      "text": "ベートーベン",
+      "reading": "べーとーべん",
+      "meaning": "贝多芬",
+      "slug": "beetooben",
+      "romaji": "beetooben",
+      "key": "l17_beetooben",
+      "chineseText": "贝多芬"
+    },
+    {
+      "text": "ショパン",
+      "reading": "しょぱん",
+      "meaning": "肖邦",
+      "slug": "shopan",
+      "romaji": "shopan",
+      "key": "l17_shopan",
+      "chineseText": "肖邦"
+    },
+    {
+      "text": "故宮",
+      "reading": "ごきゅう",
+      "meaning": "故宫",
+      "slug": "gokyuu",
+      "romaji": "gokyuu",
+      "key": "l17_gokyuu",
+      "chineseText": "故宫"
+    },
+    {
+      "text": "ヨーロッパ",
+      "reading": "よーろっぱ",
+      "meaning": "欧洲",
+      "slug": "yooroppa",
+      "romaji": "yooroppa",
+      "key": "l17_yooroppa",
+      "chineseText": "欧洲"
+    },
+    {
+      "text": "香港",
+      "reading": "ほんこん",
+      "meaning": "香港",
+      "slug": "honkon",
+      "romaji": "honkon",
+      "key": "l17_honkon",
+      "chineseText": "香港"
+    },
+    {
+      "text": "スイス",
+      "reading": "すいす",
+      "meaning": "瑞士",
+      "slug": "suisu",
+      "romaji": "suisu",
+      "key": "l17_suisu",
+      "chineseText": "瑞士"
+    },
+    {
+      "text": "～中に",
+      "reading": "～じゅうに",
+      "meaning": "在……之内；在……结束之前",
+      "slug": "juuni",
+      "romaji": "~ juuni",
+      "rubyParts": [
+        {
+          "text": "～"
+        },
+        {
+          "text": "中",
+          "reading": "～じゅう"
+        },
+        {
+          "text": "に"
+        }
+      ],
+      "key": "l17_juuni",
+      "chineseText": "在某个时间之内，在某个时间结束之前"
+    }
+  ],
+  "missing_japanese": [
+    {
+      "key": "l17_juuni",
+      "text": "～中に",
+      "reading": "～じゅうに",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/words/l17-vocab-juuni.mp3"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "lesson": "lesson21",
+  "count": 1,
+  "reference": {
+    "local": "/Users/bytedance/Documents/日语互动/assets/audio/lesson21-zh/reference-japanese.wav",
+    "url": "https://aka.doubaocdn.com/s/IqxB9fr2sa"
+  },
+  "items": [
+    {
+      "key": "l21_sugi",
+      "text": "～すぎ",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/IqxB9fr2sa",
+      "native_url": "https://aka.doubaocdn.com/s/WOaL9JouGa",
+      "original_path": "originals/l21_sugi-ja-original.wav",
+      "split_range": [
+        0.0,
+        0.997
+      ]
+    }
+  ]
+}

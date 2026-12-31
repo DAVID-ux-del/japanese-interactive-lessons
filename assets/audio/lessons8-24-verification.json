@@ -1,0 +1,297 @@
+{
+  "reports": [
+    {
+      "lesson": "lesson8",
+      "words": 54,
+      "naturalFullSequence": {
+        "playing": 216,
+        "ended": 216,
+        "order": "JP JP JP ZH for each word",
+        "playbackRate": 1
+      },
+      "allIndividualJapaneseAndChineseButtons": 54,
+      "stopRestart": true,
+      "manualClickStops": true,
+      "lessonSwitchStops": true,
+      "missingChineseAudioStops": true,
+      "searchDoesNotShortenLesson": true,
+      "pageErrors": []
+    },
+    {
+      "lesson": "lesson9",
+      "words": 74,
+      "naturalFullSequence": {
+        "playing": 296,
+        "ended": 296,
+        "order": "JP JP JP ZH for each word",
+        "playbackRate": 1
+      },
+      "allIndividualJapaneseAndChineseButtons": 74,
+      "stopRestart": true,
+      "manualClickStops": true,
+      "lessonSwitchStops": true,
+      "missingChineseAudioStops": true,
+      "searchDoesNotShortenLesson": true,
+      "pageErrors": []
+    },
+    {
+      "lesson": "lesson10",
+      "words": 52,
+      "naturalFullSequence": {
+        "playing": 208,
+        "ended": 208,
+        "order": "JP JP JP ZH for each word",
+        "playbackRate": 1
+      },
+      "allIndividualJapaneseAndChineseButtons": 52,
+      "stopRestart": true,
+      "manualClickStops": true,
+      "lessonSwitchStops": true,
+      "missingChineseAudioStops": true,
+      "searchDoesNotShortenLesson": true,
+      "pageErrors": []
+    },
+    {
+      "lesson": "lesson11",
+      "words": 55,
+      "naturalFullSequence": {
+        "playing": 220,
+        "ended": 220,
+        "order": "JP JP JP ZH for each word",
+        "playbackRate": 1
+      },
+      "allIndividualJapaneseAndChineseButtons": 55,
+      "stopRestart": true,
+      "manualClickStops": true,
+      "lessonSwitchStops": true,
+      "missingChineseAudioStops": true,
+      "searchDoesNotShortenLesson": true,
+      "pageErrors": []
+    },
+    {
+      "lesson": "lesson12",
+      "words": 34,
+      "naturalFullSequence": {
+        "playing": 136,
+        "ended": 136,
+        "order": "JP JP JP ZH for each word",
+        "playbackRate": 1
+      },
+      "allIndividualJapaneseAndChineseButtons": 34,
+      "stopRestart": true,
+      "manualClickStops": true,
+      "lessonSwitchStops": true,
+      "missingChineseAudioStops": true,
+      "searchDoesNotShortenLesson": true,
+      "pageErrors": []
+    },
+    {
+      "lesson": "lesson13",
+      "words": 29,
+      "naturalFullSequence": {
+        "playing": 116,
+        "ended": 116,
+        "order": "JP JP JP ZH for each word",
+        "playbackRate": 1
+      },
+      "allIndividualJapaneseAndChineseButtons": 29,
+      "stopRestart": true,
+      "manualClickStops": true,
+      "lessonSwitchStops": true,
+      "missingChineseAudioStops": true,
+      "searchDoesNotShortenLesson": true,
+      "pageErrors": []
+    },
+    {
+      "lesson": "lesson14",
+      "words": 54,
+      "naturalFullSequence": {
+        "playing": 216,
+        "ended": 216,
+        "order": "JP JP JP ZH for each word",
+        "playbackRate": 1
+      },
+      "allIndividualJapaneseAndChineseButtons": 54,
+      "stopRestart": true,
+      "manualClickStops": true,
+      "lessonSwitchStops": true,
+      "missingChineseAudioStops": true,
+      "searchDoesNotShortenLesson": true,
+      "pageErrors": []
+    },
+    {
+      "lesson": "lesson15",
+      "words": 44,
+      "naturalFullSequence": {
+        "playing": 176,
+        "ended": 176,
+        "order": "JP JP JP ZH for each word",
+        "playbackRate": 1
+      },
+      "allIndividualJapaneseAndChineseButtons": 44,
+      "stopRestart": true,
+      "manualClickStops": true,
+      "lessonSwitchStops": true,
+      "missingChineseAudioStops": true,
+      "searchDoesNotShortenLesson": true,
+      "pageErrors": []
+    },
+    {
+      "lesson": "lesson16",
+      "words": 71,
+      "naturalFullSequence": {
+        "playing": 284,
+        "ended": 284,
+        "order": "JP JP JP ZH for each word",
+        "playbackRate": 1
+      },
+      "allIndividualJapaneseAndChineseButtons": 71,
+      "stopRestart": true,
+      "manualClickStops": true,
+      "lessonSwitchStops": true,
+      "missingChineseAudioStops": true,
+      "searchDoesNotShortenLesson": true,
+      "pageErrors": []
+    },
+    {
+      "lesson": "lesson17",
+      "words": 32,
+      "naturalFullSequence": {
+        "playing": 128,
+        "ended": 128,
+        "order": "JP JP JP ZH for each word",
+        "playbackRate": 1
+      },
+      "allIndividualJapaneseAndChineseButtons": 32,
+      "stopRestart": true,
+      "manualClickStops": true,
+      "lessonSwitchStops": true,
+      "missingChineseAudioStops": true,
+      "searchDoesNotShortenLesson": true,
+      "pageErrors": []
+    },
+    {
+      "lesson": "lesson18",
+      "words": 40,
+      "naturalFullSequence": {
+        "playing": 160,
+        "ended": 160,
+        "order": "JP JP JP ZH for each word",
+        "playbackRate": 1
+      },
+      "allIndividualJapaneseAndChineseButtons": 40,
+      "stopRestart": true,
+      "manualClickStops": true,
+      "lessonSwitchStops": true,
+      "missingChineseAudioStops": true,
+      "searchDoesNotShortenLesson": true,
+      "pageErrors": []
+    },
+    {
+      "lesson": "lesson19",
+      "words": 40,
+      "naturalFullSequence": {
+        "playing": 160,
+        "ended": 160,
+        "order": "JP JP JP ZH for each word",
+        "playbackRate": 1
+      },
+      "allIndividualJapaneseAndChineseButtons": 40,
+      "stopRestart": true,
+      "manualClickStops": true,
+      "lessonSwitchStops": true,
+      "missingChineseAudioStops": true,
+      "searchDoesNotShortenLesson": true,
+      "pageErrors": []
+    },
+    {
+      "lesson": "lesson20",
+      "words": 40,
+      "naturalFullSequence": {
+        "playing": 160,
+        "ended": 160,
+        "order": "JP JP JP ZH for each word",
+        "playbackRate": 1
+      },
+      "allIndividualJapaneseAndChineseButtons": 40,
+      "stopRestart": true,
+      "manualClickStops": true,
+      "lessonSwitchStops": true,
+      "missingChineseAudioStops": true,
+      "searchDoesNotShortenLesson": true,
+      "pageErrors": []
+    },
+    {
+      "lesson": "lesson21",
+      "words": 27,
+      "naturalFullSequence": {
+        "playing": 108,
+        "ended": 108,
+        "order": "JP JP JP ZH for each word",
+        "playbackRate": 1
+      },
+      "allIndividualJapaneseAndChineseButtons": 27,
+      "stopRestart": true,
+      "manualClickStops": true,
+      "lessonSwitchStops": true,
+      "missingChineseAudioStops": true,
+      "searchDoesNotShortenLesson": true,
+      "pageErrors": []
+    },
+    {
+      "lesson": "lesson22",
+      "words": 30,
+      "naturalFullSequence": {
+        "playing": 120,
+        "ended": 120,
+        "order": "JP JP JP ZH for each word",
+        "playbackRate": 1
+      },
+      "allIndividualJapaneseAndChineseButtons": 30,
+      "stopRestart": true,
+      "manualClickStops": true,
+      "lessonSwitchStops": true,
+      "missingChineseAudioStops": true,
+      "searchDoesNotShortenLesson": true,
+      "pageErrors": []
+    },
+    {
+      "lesson": "lesson23",
+      "words": 20,
+      "naturalFullSequence": {
+        "playing": 80,
+        "ended": 80,
+        "order": "JP JP JP ZH for each word",
+        "playbackRate": 1
+      },
+      "allIndividualJapaneseAndChineseButtons": 20,
+      "stopRestart": true,
+      "manualClickStops": true,
+      "lessonSwitchStops": true,
+      "missingChineseAudioStops": true,
+      "searchDoesNotShortenLesson": true,
+      "pageErrors": []
+    },
+    {
+      "lesson": "lesson24",
+      "words": 31,
+      "naturalFullSequence": {
+        "playing": 124,
+        "ended": 124,
+        "order": "JP JP JP ZH for each word",
+        "playbackRate": 1
+      },
+      "allIndividualJapaneseAndChineseButtons": 31,
+      "stopRestart": true,
+      "manualClickStops": true,
+      "lessonSwitchStops": true,
+      "missingChineseAudioStops": true,
+      "searchDoesNotShortenLesson": true,
+      "pageErrors": []
+    }
+  ],
+  "totalWords": 727,
+  "totalNaturalEnded": 2908,
+  "mobilePlayback": true,
+  "localFilePlayback": true
+}

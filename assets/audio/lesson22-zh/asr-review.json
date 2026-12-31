@@ -1,0 +1,309 @@
+{
+  "lesson": "lesson22",
+  "count": 30,
+  "asr_model": "mlx-community/whisper-large-v3-turbo",
+  "language": "zh",
+  "prompt": "普通话词语，请使用简体中文",
+  "items": [
+    {
+      "key": "l22_sukiijou",
+      "expected": "滑雪场",
+      "asr_text": "滑雪场",
+      "normalized_match": true,
+      "non_silent": true,
+      "duration_sec": 1.083,
+      "flag": null,
+      "note": ""
+    },
+    {
+      "key": "l22_soubetsukai",
+      "expected": "欢送会",
+      "asr_text": "欢送会",
+      "normalized_match": true,
+      "non_silent": true,
+      "duration_sec": 1.092,
+      "flag": null,
+      "note": ""
+    },
+    {
+      "key": "l22_tsugou",
+      "expected": "情况，时间是否方便",
+      "asr_text": "情况,时间是否方便?",
+      "normalized_match": true,
+      "non_silent": true,
+      "duration_sec": 3.089,
+      "flag": null,
+      "note": ""
+    },
+    {
+      "key": "l22_yotei",
+      "expected": "计划，安排",
+      "asr_text": "计划、安排",
+      "normalized_match": true,
+      "non_silent": true,
+      "duration_sec": 1.893,
+      "flag": null,
+      "note": ""
+    },
+    {
+      "key": "l22_omocha",
+      "expected": "玩具",
+      "asr_text": "玩具",
+      "normalized_match": true,
+      "non_silent": true,
+      "duration_sec": 0.786,
+      "flag": null,
+      "note": ""
+    },
+    {
+      "key": "l22_kaji",
+      "expected": "火灾",
+      "asr_text": "火灾",
+      "normalized_match": true,
+      "non_silent": true,
+      "duration_sec": 0.876,
+      "flag": null,
+      "note": ""
+    },
+    {
+      "key": "l22_kikan",
+      "expected": "时间，期间",
+      "asr_text": "时间、期间",
+      "normalized_match": true,
+      "non_silent": true,
+      "duration_sec": 1.976,
+      "flag": null,
+      "note": ""
+    },
+    {
+      "key": "l22_tenkin",
+      "expected": "调动工作，调任",
+      "asr_text": "调动工作、调任。",
+      "normalized_match": true,
+      "non_silent": true,
+      "duration_sec": 2.39,
+      "flag": null,
+      "note": ""
+    },
+    {
+      "key": "l22_keitai",
+      "expected": "手机",
+      "asr_text": "手机",
+      "normalized_match": true,
+      "non_silent": true,
+      "duration_sec": 0.889,
+      "flag": null,
+      "note": ""
+    },
+    {
+      "key": "l22_badominton",
+      "expected": "羽毛球",
+      "asr_text": "羽毛球",
+      "normalized_match": true,
+      "non_silent": true,
+      "duration_sec": 1.007,
+      "flag": null,
+      "note": ""
+    },
+    {
+      "key": "l22_raketto",
+      "expected": "球拍",
+      "asr_text": "球拍",
+      "normalized_match": true,
+      "non_silent": true,
+      "duration_sec": 0.759,
+      "flag": null,
+      "note": ""
+    },
+    {
+      "key": "l22_okusan",
+      "expected": "太太，别人的妻子",
+      "asr_text": "太太,别人的妻子。",
+      "normalized_match": true,
+      "non_silent": true,
+      "duration_sec": 2.439,
+      "flag": null,
+      "note": ""
+    },
+    {
+      "key": "l22_kashu",
+      "expected": "歌手",
+      "asr_text": "歌手",
+      "normalized_match": true,
+      "non_silent": true,
+      "duration_sec": 0.65,
+      "flag": null,
+      "note": ""
+    },
+    {
+      "key": "l22_daitouryou",
+      "expected": "总统",
+      "asr_text": "总统",
+      "normalized_match": true,
+      "non_silent": true,
+      "duration_sec": 0.77,
+      "flag": null,
+      "note": ""
+    },
+    {
+      "key": "l22_yarimasu",
+      "expected": "做",
+      "asr_text": "坐",
+      "normalized_match": false,
+      "non_silent": true,
+      "duration_sec": 0.445,
+      "flag": "homophone_or_context_note",
+      "note": "做/坐同音；small 模型识别为“做”，判同音误字，保留。"
+    },
+    {
+      "key": "l22_ureshii",
+      "expected": "高兴",
+      "asr_text": "高兴",
+      "normalized_match": true,
+      "non_silent": true,
+      "duration_sec": 0.706,
+      "flag": null,
+      "note": ""
+    },
+    {
+      "key": "l22_nemui",
+      "expected": "困倦",
+      "asr_text": "困倦",
+      "normalized_match": true,
+      "non_silent": true,
+      "duration_sec": 0.775,
+      "flag": null,
+      "note": ""
+    },
+    {
+      "key": "l22_omoi",
+      "expected": "重，沉重",
+      "asr_text": "皱 沉重",
+      "normalized_match": false,
+      "non_silent": true,
+      "duration_sec": 1.892,
+      "flag": "homophone_or_context_note",
+      "note": "首字“重”分离后短音节 ASR 不稳定；同段“沉重”中的“重”被正确识别，语境支持读音正确，保留。"
+    },
+    {
+      "key": "l22_kyuu",
+      "expected": "突然，紧急",
+      "asr_text": "突然紧急",
+      "normalized_match": true,
+      "non_silent": true,
+      "duration_sec": 1.891,
+      "flag": null,
+      "note": ""
+    },
+    {
+      "key": "l22_maamaa",
+      "expected": "还算可以，马马虎虎",
+      "asr_text": "还算可以,马马虎虎。",
+      "normalized_match": true,
+      "non_silent": true,
+      "duration_sec": 2.944,
+      "flag": null,
+      "note": ""
+    },
+    {
+      "key": "l22_anmari",
+      "expected": "太，过于",
+      "asr_text": "太过于",
+      "normalized_match": true,
+      "non_silent": true,
+      "duration_sec": 1.663,
+      "flag": null,
+      "note": ""
+    },
+    {
+      "key": "l22_gomen",
+      "expected": "抱歉，请原谅",
+      "asr_text": "抱歉,请原谅。",
+      "normalized_match": true,
+      "non_silent": true,
+      "duration_sec": 2.311,
+      "flag": null,
+      "note": ""
+    },
+    {
+      "key": "l22_uun",
+      "expected": "不，不是",
+      "asr_text": "不不是",
+      "normalized_match": true,
+      "non_silent": true,
+      "duration_sec": 1.588,
+      "flag": null,
+      "note": "波形为两段（不 / 不是），ASR 连写为“不不是”，无漏词，保留。"
+    },
+    {
+      "key": "l22_iya",
+      "expected": "不，不要",
+      "asr_text": "不,不要",
+      "normalized_match": true,
+      "non_silent": true,
+      "duration_sec": 1.667,
+      "flag": null,
+      "note": ""
+    },
+    {
+      "key": "l22_un",
+      "expected": "嗯，是的",
+      "asr_text": "嗯是的",
+      "normalized_match": true,
+      "non_silent": true,
+      "duration_sec": 1.559,
+      "flag": null,
+      "note": ""
+    },
+    {
+      "key": "l22_shimizu",
+      "expected": "清水",
+      "asr_text": "清水",
+      "normalized_match": true,
+      "non_silent": true,
+      "duration_sec": 0.809,
+      "flag": null,
+      "note": ""
+    },
+    {
+      "key": "l22_oota",
+      "expected": "太田",
+      "asr_text": "太甜",
+      "normalized_match": false,
+      "non_silent": true,
+      "duration_sec": 0.765,
+      "flag": "homophone_or_context_note",
+      "note": "田/甜同音（tián），判同音误字，保留。"
+    },
+    {
+      "key": "l22_mootsuaruto",
+      "expected": "莫扎特",
+      "asr_text": "莫扎特",
+      "normalized_match": true,
+      "non_silent": true,
+      "duration_sec": 0.92,
+      "flag": null,
+      "note": ""
+    },
+    {
+      "key": "l22_dizuniirando",
+      "expected": "迪士尼乐园",
+      "asr_text": "迪士尼乐园",
+      "normalized_match": true,
+      "non_silent": true,
+      "duration_sec": 1.374,
+      "flag": null,
+      "note": ""
+    },
+    {
+      "key": "l22_igai_kata",
+      "expected": "除某个事物以外，某件事的方法或做法",
+      "asr_text": "除某个事物以外,某件事的方法或做法。",
+      "normalized_match": true,
+      "non_silent": true,
+      "duration_sec": 4.362,
+      "flag": null,
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "lesson": "lesson16",
+  "words": 71,
+  "naturalFullSequence": {
+    "playing": 284,
+    "ended": 284,
+    "order": "JP JP JP ZH for each word",
+    "playbackRate": 1
+  },
+  "allIndividualJapaneseAndChineseButtons": 71,
+  "stopRestart": true,
+  "manualClickStops": true,
+  "lessonSwitchStops": true,
+  "missingChineseAudioStops": true,
+  "searchDoesNotShortenLesson": true,
+  "pageErrors": []
+}

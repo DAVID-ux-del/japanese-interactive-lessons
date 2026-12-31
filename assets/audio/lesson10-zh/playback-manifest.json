@@ -1,0 +1,1256 @@
+{
+  "lesson": "lesson10",
+  "count": 52,
+  "reference_original": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/reference-japanese.wav",
+  "files": [
+    {
+      "key": "l10_momiji",
+      "text": "红叶",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_momiji-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_momiji.mp3",
+      "original_sha256": "7de3897c01c2bdddf183961106459d40b4797d47ce2679eb99f9ed04ab8f6826",
+      "final_sha256": "f2928d5da84d1232331ec58de3af098af1667bfa2a4587686aaa9f7d317309d7",
+      "source_trim_seconds": [
+        0.03,
+        0.84
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.966531,
+      "peak": 0.579681396484375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_kokyou",
+      "text": "故乡",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_kokyou-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_kokyou.mp3",
+      "original_sha256": "a98048e1ac85d99cc73a379292dbc70e27174bdf95716cb688e4e714100199f5",
+      "final_sha256": "ab312350c539d8736bd39a429f2d3c1da239eb88dd623dc5adef13ab793c65c1",
+      "source_trim_seconds": [
+        0.01,
+        0.81
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.966531,
+      "peak": 0.630706787109375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_toori",
+      "text": "大街，街道",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_toori-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_toori.mp3",
+      "original_sha256": "f2288ff2f9adf5e6e101da677c7c6f47b8de504cedf53928ae57eee010f97fc3",
+      "final_sha256": "006f492e19751758be20ac75d903c9c4a187e606cc3eeeaaec37df6a3447d449",
+      "source_trim_seconds": [
+        0.01,
+        1.83
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.750204,
+      "peak": 0.7678985595703125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_machi",
+      "text": "城镇，街区",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_machi-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_machi.mp3",
+      "original_sha256": "8b0c71a7645c69dd17e6146606ae67a8a3afe0caf272ef361ed30fd3f0a15a83",
+      "final_sha256": "f679a985330fa3bf0cfde046df8aab1fbbf695c9aee65ace51de662113c0bbdf",
+      "source_trim_seconds": [
+        0.01,
+        1.7
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.645714,
+      "peak": 0.8525848388671875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_tokoro",
+      "text": "地方，场所",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_tokoro-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_tokoro.mp3",
+      "original_sha256": "db6f9f2d0d794d75ec2d07d78db24e5eb07df4f38611719485e6708335a9a03b",
+      "final_sha256": "c8b46ecff29f66b0068554566a1fb8c5932f2981420f47e2c6b381440e36b268",
+      "source_trim_seconds": [
+        0,
+        1.7911
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.724082,
+      "peak": 0.859954833984375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_omise",
+      "text": "店铺，餐馆",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_omise-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_omise.mp3",
+      "original_sha256": "6ed66046fec74e8986d7c96fa836729b619b88177c28787f78dcbeb4264bc81a",
+      "final_sha256": "d29872f993aa863a074a72a9e89c67fad2bb4a74ca868b3684055eadaf35ae74",
+      "source_trim_seconds": [
+        0,
+        1.9792
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.854694,
+      "peak": 0.768035888671875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_ningyou",
+      "text": "玩偶",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_ningyou-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_ningyou.mp3",
+      "original_sha256": "61503c54fb0429cea1c0a5b169173f3d5f005ed8c053c29e31381189b1b707ac",
+      "final_sha256": "f00b29e77253258c8232297f07174d6423dfe3c1bef270ff7a9b2a690a513678",
+      "source_trim_seconds": [
+        0.01,
+        0.84
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.966531,
+      "peak": 0.8123321533203125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_sakuhin",
+      "text": "作品",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_sakuhin-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_sakuhin.mp3",
+      "original_sha256": "89e73ba4a0300a97a1328ef12b64e2d27f573acb979ef217331b323efc7eb912",
+      "final_sha256": "c871c1f9b6ad07f013b550e4f4726e54c21c7d977c8d86fa68c3fa16781f66d2",
+      "source_trim_seconds": [
+        0.02,
+        0.72
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.888163,
+      "peak": 0.7437896728515625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_choukoku",
+      "text": "雕刻，雕塑",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_choukoku-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_choukoku.mp3",
+      "original_sha256": "f800fc8c369303da1a1a25184e8857fbb65fd1514e364a309b8d738ae2886443",
+      "final_sha256": "a0725be7c02e35591cd269e35b92ae1832810c21f9e2f217a70389ad8b8f2b09",
+      "source_trim_seconds": [
+        0,
+        1.67
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.619592,
+      "peak": 0.6759033203125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_jidousha",
+      "text": "汽车",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_jidousha-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_jidousha.mp3",
+      "original_sha256": "608485b652a7f343b9000ff3a58986d08b0bb4e4e78a8a00a2fd43a9e22c3d5d",
+      "final_sha256": "b809b39245d63fb9458daa1829a7caaee785b0b0dcedc72763bea53a70c397fc",
+      "source_trim_seconds": [
+        0.02,
+        0.7591
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.914286,
+      "peak": 0.5927581787109375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_dougu",
+      "text": "工具",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_dougu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_dougu.mp3",
+      "original_sha256": "5c8dd1c96a5ed09bef67f5508baa0b8ba8e6690f55e192e20a4b5025c6cf4bb6",
+      "final_sha256": "dcf893606b29eb365cb669294174ac5644c42edc6107f2838d20a031434775e0",
+      "source_trim_seconds": [
+        0,
+        0.68
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.862041,
+      "peak": 0.8053436279296875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_sakana",
+      "text": "鱼",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_sakana-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_sakana.mp3",
+      "original_sha256": "34f951dafd1887c549442a231c720583d9790dec36eb42a038a93a6cd85ce5a8",
+      "final_sha256": "f21c0ab2e571a933423931856699a5918a2e575b569e88e7d7fffe2a830f0743",
+      "source_trim_seconds": [
+        0.01,
+        0.48
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.705306,
+      "peak": 0.513275146484375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_okashi",
+      "text": "点心，零食",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_okashi-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_okashi.mp3",
+      "original_sha256": "89514542b12d74aef3c745adbf2c2a2d2f29f0e2a5b16f8a2111563868233fc2",
+      "final_sha256": "c06e57c4d903e70e158e4e3f81d5cea8ff602c30b2b70b5a7f24c18808aae45e",
+      "source_trim_seconds": [
+        0.01,
+        1.93
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.828571,
+      "peak": 0.659515380859375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_mono",
+      "text": "物品，东西",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_mono-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_mono.mp3",
+      "original_sha256": "0814031f648ffa7df6e6958af5ffe69540a9a9feb2822d395053e8c426d1c1fc",
+      "final_sha256": "5dd69e4966e6c725423fa875acf84dfe15adc638a0a710af34b44cfb87633ef0",
+      "source_trim_seconds": [
+        0,
+        1.81
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.750204,
+      "peak": 0.8513641357421875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_shiizun",
+      "text": "季节，旺季",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_shiizun-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_shiizun.mp3",
+      "original_sha256": "05a95f45a6571bd691e47d612e0f37c961566a39e916f9ce9b5f7602496fec1f",
+      "final_sha256": "c2b3cc98572f57df5718c4d60d68b03af366671a2e9d44eb13006b0ef9d8fc61",
+      "source_trim_seconds": [
+        0.01,
+        1.7382
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.671837,
+      "peak": 0.919891357421875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_shuugakuryokou",
+      "text": "学校组织的旅行",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_shuugakuryokou-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_shuugakuryokou.mp3",
+      "original_sha256": "65a6338ef7b7093e789149e562910b33c221d7f0c1fe93ddc210bdb4055bce7a",
+      "final_sha256": "08abf356622cab2664c01df913ee0dd787b77a56fda8b71af9f12222607e7358",
+      "source_trim_seconds": [
+        0.02,
+        1.85
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.750204,
+      "peak": 0.6917572021484375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_kankoukyaku",
+      "text": "游客",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_kankoukyaku-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_kankoukyaku.mp3",
+      "original_sha256": "d27ea82e70a60cf15ae618a415a9d6241aa20138bababa94714f7713dd43ce76",
+      "final_sha256": "964c6880b41bb188b385294063c35405a7f9f88f565d03514b3a1d3f6e18e03c",
+      "source_trim_seconds": [
+        0.01,
+        0.7785
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.940408,
+      "peak": 0.667633056640625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_sakka",
+      "text": "作家",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_sakka-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_sakka.mp3",
+      "original_sha256": "5773732e1ad1e7a7e40ee6212f03056942df5ac01aba0b33ac24c7b2eece8ff6",
+      "final_sha256": "bd919c9d106865c2306979aed2e3b91b725ec0899f6311ecedcc80b58cd3ea6b",
+      "source_trim_seconds": [
+        0.02,
+        0.8037
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.940408,
+      "peak": 0.7275543212890625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_buchou",
+      "text": "部门负责人",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_buchou-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_buchou.mp3",
+      "original_sha256": "1824dadd79173fabc7233c90389ac42dd23020a693e115e859e5515e7f935112",
+      "final_sha256": "21f8f115c75e6d2eb62124aae4645267c8e3a4b1c2fc2549d0f69b3eee0e9443",
+      "source_trim_seconds": [
+        0,
+        1.5176
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.515102,
+      "peak": 0.4119415283203125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_heijitsu",
+      "text": "工作日",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_heijitsu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_heijitsu.mp3",
+      "original_sha256": "62ebb98862394e49366b98367291f9869da62f02c4f19a9d4ec3bd45f13a4b2d",
+      "final_sha256": "4f98eb84312cfb33f97af84f4501a94838d92998e604cf450c1af5a13e63c423",
+      "source_trim_seconds": [
+        0,
+        0.85
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.018776,
+      "peak": 0.639862060546875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_me",
+      "text": "日子，一天",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_me-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_me.mp3",
+      "original_sha256": "e4f4a7d4a4c9b663726a4b9ca4fc3521b097f6abf6a39ba3793b411d125d157e",
+      "final_sha256": "b72a93d9433e763a7b69ed4d4d7827514f5542485c78a28e53f033a43c2b18fc",
+      "source_trim_seconds": [
+        0.02,
+        1.7382
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.671837,
+      "peak": 0.735321044921875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_seikatsu",
+      "text": "生活",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_seikatsu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_seikatsu.mp3",
+      "original_sha256": "759a401f4d27890874867e242d8aa76b5d28ab79530fd375c18b1d124ed0d634",
+      "final_sha256": "691fd55c94724d0adef7f8fad47bd6d6e13ebebfb37362e9da65cc94a826f88a",
+      "source_trim_seconds": [
+        0.01,
+        0.8932
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.044898,
+      "peak": 0.970703125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_sekai",
+      "text": "世界",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_sekai-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_sekai.mp3",
+      "original_sha256": "7cdd6515aeef97de03ed6f53bb8871a61ba7a147769e8142841916824eca2de7",
+      "final_sha256": "55a7392ddeb9cf4cd6c208fe943d1571efab2107d51a7b565aba8070c2ef0dbf",
+      "source_trim_seconds": [
+        0.02,
+        0.81
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.966531,
+      "peak": 0.56549072265625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_hare",
+      "text": "晴天",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_hare-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_hare.mp3",
+      "original_sha256": "9e4fd59e4c98f59396a17d53fb54f0d866809c20bc6e562433cd8d0128d35769",
+      "final_sha256": "62666bea4d35ff48be5902c95df9df327d2c8927652ab69f3f1d5f4bde5699ab",
+      "source_trim_seconds": [
+        0.01,
+        0.8992
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.018776,
+      "peak": 0.6388092041015625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_ame",
+      "text": "雨",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_ame-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_ame.mp3",
+      "original_sha256": "61d689696abd650f43c1bac08a7b1ada79d5e9d38a4f82ff6a669e5ec9c330f9",
+      "final_sha256": "3052a927b5283fbc5a38c52e893866e34830f7cb91697f17090af81910dde89c",
+      "source_trim_seconds": [
+        0.01,
+        0.58
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.783673,
+      "peak": 0.52374267578125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_kumori",
+      "text": "阴天",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_kumori-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_kumori.mp3",
+      "original_sha256": "bc08bc574cca36d78100377876e9a3133f52b9cef60d128cc82a6586c66d37c7",
+      "final_sha256": "2632ec92ca15e6b5838395d6621726bcae60c625dd1b741173e021b13d769769",
+      "source_trim_seconds": [
+        0.01,
+        0.72
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.888163,
+      "peak": 0.7710418701171875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_yuki",
+      "text": "雪",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_yuki-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_yuki.mp3",
+      "original_sha256": "ca8e4adff6dd90e273974356c195c60a65a569a4d916ee3de0168fa1e67de5f9",
+      "final_sha256": "ebd184691e65123bc026858b4ecc1716579a90f4339b8819177b3a5922610f33",
+      "source_trim_seconds": [
+        0.01,
+        0.77
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.940408,
+      "peak": 0.681304931640625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_kitanai",
+      "text": "脏",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_kitanai-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_kitanai.mp3",
+      "original_sha256": "3f281e6dba0b349c94da310336c1e2ec57b886825596a66093ccff4b6c37e28a",
+      "final_sha256": "813a32c9ff8076ec1e8757b14405a95c4d97ede8db9d0396cb69fbafa0c13c58",
+      "source_trim_seconds": [
+        0.01,
+        0.5
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.731429,
+      "peak": 0.840240478515625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_kirei",
+      "text": "漂亮，干净",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_kirei-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_kirei.mp3",
+      "original_sha256": "5fb9575f8c7126bade2536915e84a49907298c365c58bda67d428ea54782c1a1",
+      "final_sha256": "535e4d99f111591622a3b3bad7557a4393bf5d28a921d1a0fcded45449bcc543",
+      "source_trim_seconds": [
+        0,
+        1.7424
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.697959,
+      "peak": 0.87786865234375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_yuumei",
+      "text": "有名",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_yuumei-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_yuumei.mp3",
+      "original_sha256": "3af01524bdb591acfc08750530b04605e0e5d3bbc715fff91c97ff35a3695560",
+      "final_sha256": "13a6af91c81c99bcbd398343351ef2da9989089d4116edd03cc7fc4c1a104dcc",
+      "source_trim_seconds": [
+        0.01,
+        0.87
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.018776,
+      "peak": 0.5875244140625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_nigiyaka",
+      "text": "热闹，繁华",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_nigiyaka-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_nigiyaka.mp3",
+      "original_sha256": "a2e1c73300dd625bdd14d012daa65359609a91e1342af83ea2453d4c79a8a829",
+      "final_sha256": "9029b56f0eeb645a1d643f1a31b2fc0e0688351cd0c496050e64636c349e7579",
+      "source_trim_seconds": [
+        0.01,
+        1.98
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.880816,
+      "peak": 0.6523590087890625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_shizuka",
+      "text": "安静",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_shizuka-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_shizuka.mp3",
+      "original_sha256": "21bfaa6652f7a1e341f67060b8d8f654f3814ede0fc3c9c310b9ef9355e20619",
+      "final_sha256": "19511116a0ed00ee889c404d19e50d043cfa8d76d1e2e12c69091378fce9ecfa",
+      "source_trim_seconds": [
+        0,
+        0.7385
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.914286,
+      "peak": 0.7187957763671875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_hima",
+      "text": "空闲",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_hima-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_hima.mp3",
+      "original_sha256": "a12397c71ec7ef7c708bb4cafc73d2d55946e9cbc8f5a5135ab7e6669d83d67f",
+      "final_sha256": "69aebcdc70e1c01fd962a0df6fa5cc08d57a9df8ec2bea8c67aed5e183bab9be",
+      "source_trim_seconds": [
+        0,
+        0.9291
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.07102,
+      "peak": 0.6361541748046875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_shinsetsu",
+      "text": "亲切，热心",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_shinsetsu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_shinsetsu.mp3",
+      "original_sha256": "8fdf5e8a320ee2a2edf11f94fe1a7a8332faa2318864fbb2d547bfb992e6eaa8",
+      "final_sha256": "7b5b6f9d3190e616a825a68c608e670869cd059d1c8dcff034d212ce99c935c8",
+      "source_trim_seconds": [
+        0.01,
+        1.9823
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.854694,
+      "peak": 0.781646728515625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_suki",
+      "text": "喜欢",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_suki-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_suki.mp3",
+      "original_sha256": "69195bb96ec95be9f5680b4eeb5ab0a34f238b97110337fa2778490aeba99dc5",
+      "final_sha256": "fb461e5c43b8d77adc504b5979061a030e1ffc13b212f8ca7a5633717c436aa6",
+      "source_trim_seconds": [
+        0.02,
+        0.8908
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.018776,
+      "peak": 0.970550537109375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_kirai",
+      "text": "讨厌",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_kirai-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_kirai.mp3",
+      "original_sha256": "570d317269516f558f9a76b192ff177b20db39d472729a214cc6c57b70eef321",
+      "final_sha256": "aec0c7ebecab1e86a6da5c7747779f22cf210e8a48792a9e19389b3d329653c9",
+      "source_trim_seconds": [
+        0,
+        0.85
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.018776,
+      "peak": 0.7506103515625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_benri",
+      "text": "方便",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_benri-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_benri.mp3",
+      "original_sha256": "42f3ec812ccfaaa7d65b49313a163d87141e566ff696903ba3c1613912d33045",
+      "final_sha256": "c9d50716e11b88e9dd88164afb1e48ce2e412c7b82d429c633e9fc77c0ab379f",
+      "source_trim_seconds": [
+        0.02,
+        0.709
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.862041,
+      "peak": 0.969146728515625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_fuben",
+      "text": "不方便",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_fuben-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_fuben.mp3",
+      "original_sha256": "acdac1e909c4fdd8b91dd2874471bf8e358d2b54cc3c723cbb1cd3257f025f84",
+      "final_sha256": "723c6585f5529c7cf2810a7e1bc71188ab228bd3de77a54eb03d8be0d48de17a",
+      "source_trim_seconds": [
+        0,
+        0.88
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.018776,
+      "peak": 0.8560943603515625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_genki",
+      "text": "健康，有精神",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_genki-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_genki.mp3",
+      "original_sha256": "555a8349725119c385aa6a7758c12b176102cf16e1033686dbc5bd6ebd33a7c6",
+      "final_sha256": "2248ac0a41a756ea4a3a431bfd843d4c57c1d2e6d7d07128eb0e77f747ae044f",
+      "source_trim_seconds": [
+        0.01,
+        2.0
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.880816,
+      "peak": 0.846710205078125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_kantan",
+      "text": "简单",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_kantan-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_kantan.mp3",
+      "original_sha256": "67fa9ac1a5edf029faa32de26644ac9e7f5124d8b6c0f6cd0f50112ae06bfcb7",
+      "final_sha256": "54cc18a73f794b840b2ff3130f5604b1da8b0b2fb86c0b89599f735af078dbc9",
+      "source_trim_seconds": [
+        0.01,
+        0.72
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.888163,
+      "peak": 0.8489532470703125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_hansamu",
+      "text": "英俊，帅气",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_hansamu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_hansamu.mp3",
+      "original_sha256": "877402b7802b71c8ee9518afedb45898ebcb4a229ad51250b6f8ac8983f5c747",
+      "final_sha256": "1312f41e1b84e2aa9567180a9167046c28da44c0c896b0832975a927cb60a0e0",
+      "source_trim_seconds": [
+        0.01,
+        1.8666
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.776327,
+      "peak": 0.9044036865234375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_donna",
+      "text": "什么样的",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_donna-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_donna.mp3",
+      "original_sha256": "0cae891a2de7426abcf82981184f7646d3bf1795a2b1f5e5c1a19a565fb043b7",
+      "final_sha256": "5eb4cf2548f4ae41f335bc50c1adb6f38a4b858ac364ac0c7dbe252bbcfd423b",
+      "source_trim_seconds": [
+        0.01,
+        1.12
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.201633,
+      "peak": 0.60589599609375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_dou",
+      "text": "怎么样",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_dou-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_dou.mp3",
+      "original_sha256": "95085666997571aae0df069c9f254cd35f283ac9e0e0cfc4cf5dcdf5eff292f6",
+      "final_sha256": "e4d5cc0671d95822c5efc4c86ac658cff508c7136e89acc57d8cc7ecc33a2825",
+      "source_trim_seconds": [
+        0.02,
+        0.74
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.914286,
+      "peak": 0.9235076904296875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_ikaga",
+      "text": "怎么样",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_ikaga-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_ikaga.mp3",
+      "original_sha256": "c2bd1b258e2d5f38b1d5c5d16ecb56edc61bfbd39621e13dee48b16bdcbb287d",
+      "final_sha256": "d777fde3e5ce5213677fe79c28fc32fcf607ada2f54ebd09efc1a1d32e41b9de",
+      "source_trim_seconds": [
+        0.01,
+        0.69
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.888163,
+      "peak": 0.846710205078125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_iroiro",
+      "text": "各种各样",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_iroiro-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_iroiro.mp3",
+      "original_sha256": "d9081f961d597426029295d7cc9b38b1a3ea4f15cb52acdef7445d959f8479e0",
+      "final_sha256": "a3d3f7e91cc6538fbc8e598643547c10b46120bb94991c146ca9671092ce033e",
+      "source_trim_seconds": [
+        0,
+        1.22
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.28,
+      "peak": 0.656158447265625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_demo",
+      "text": "但是，不过",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_demo-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_demo.mp3",
+      "original_sha256": "e8a45290f9215443a84a675115a75e6a85505ee57cab98d8de1ef327ac165463",
+      "final_sha256": "217a571275b34212e87e27f1277c96b98604a13bd92f77961b8f4a8723e13813",
+      "source_trim_seconds": [
+        0.01,
+        1.59
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.567347,
+      "peak": 0.8224945068359375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_soshite",
+      "text": "而且，然后",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_soshite-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_soshite.mp3",
+      "original_sha256": "d506533af93aba1d1ab6288afe43d1864d576a9d73239a76236dcb0b027ceb3b",
+      "final_sha256": "31e878309800561173d7f375947dfc91ec273a24455490b9c058a10fa2070ac5",
+      "source_trim_seconds": [
+        0.01,
+        1.84
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.750204,
+      "peak": 0.94183349609375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_tokorode",
+      "text": "对了",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_tokorode-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_tokorode.mp3",
+      "original_sha256": "5939dc7c4138cc3a78f3a692bd010b4b4a70eee0f34021f0a36a4d9df7aaf85b",
+      "final_sha256": "49d4131de49fff2043355f2de50645e4123bc50abfa0aa101f75290e91e06254",
+      "source_trim_seconds": [
+        0.01,
+        0.46
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.679184,
+      "peak": 0.5824432373046875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_aree",
+      "text": "咦",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_aree-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_aree.mp3",
+      "original_sha256": "df42d5c5edc34970024dd785546bde1b48185e9b8cec216aece5bd40f72f4fef",
+      "final_sha256": "11f59774e66b42d1e4b2aa991488f328f31fd0cb70764de4c4176aa6712ee537",
+      "source_trim_seconds": [
+        0.01,
+        0.55
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.757551,
+      "peak": 0.434112548828125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_nara",
+      "text": "奈良",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_nara-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_nara.mp3",
+      "original_sha256": "f1d267156b94f949f46403f8f663a7f2704399df1667f63d083cb98b76b6d073",
+      "final_sha256": "0becc1d50bbe4d50c3894ab9f3a39f3eaf53325792852924870d09d849a759ac",
+      "source_trim_seconds": [
+        0.01,
+        0.8586
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.992653,
+      "peak": 0.84454345703125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_fujisan",
+      "text": "富士山",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_fujisan-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_fujisan.mp3",
+      "original_sha256": "2db87e79f76ac9b758d961d510f4f49306d7fc21925180fcd43b2de06e4c8cdd",
+      "final_sha256": "f2994072258f90a9d244b431c934efd5f2e6d75519596a7b6cf6e06309d2fe35",
+      "source_trim_seconds": [
+        0.03,
+        1.06
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.149388,
+      "peak": 0.7159881591796875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l10_mousukoshi",
+      "text": "再稍微一点",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/originals/l10_mousukoshi-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson10-zh/l10_mousukoshi.mp3",
+      "original_sha256": "5894265ccbfbf3e43e4f1a49b3e6b3890413f00e7aad8249544b462785263d73",
+      "final_sha256": "dcd48cc2c9c374542eaf9aad2e4aa7f2ccc2fc8cf404fd9988f3b688cc634377",
+      "source_trim_seconds": [
+        0.01,
+        1.2832
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.332245,
+      "peak": 0.75775146484375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    }
+  ],
+  "added_japanese": []
+}

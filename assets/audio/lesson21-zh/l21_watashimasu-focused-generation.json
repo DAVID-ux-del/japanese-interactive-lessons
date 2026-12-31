@@ -1,0 +1,21 @@
+{
+  "lesson": "lesson21",
+  "focus": "l21_watashimasu",
+  "tool": "audio_to_audio_plus",
+  "reference": {
+    "local": "/Users/bytedance/Documents/日语互动/assets/audio/lesson21-zh/reference-japanese.wav",
+    "reference_url": "https://aka.doubaocdn.com/s/uYQFIyoUkv",
+    "reference_status": "accepted",
+    "note": "仅参考成年女性音色/声线/音高，不模仿日文口音；标准普通话"
+  },
+  "items": [
+    {
+      "key": "l21_watashimasu",
+      "text": "交给，递交给别人",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/uYQFIyoUkv",
+      "native_url": "https://aka.doubaocdn.com/s/EIxdzAvdui",
+      "original_path": "originals/l21_watashimasu-original.wav"
+    }
+  ]
+}

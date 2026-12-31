@@ -1,0 +1,940 @@
+{
+  "lesson": "lesson19",
+  "count": 40,
+  "reference": {
+    "local": "/Users/bytedance/Documents/日语互动/assets/audio/lesson19-zh/reference-japanese.wav",
+    "accepted_url": "https://aka.doubaocdn.com/s/YUz8WW393y"
+  },
+  "items": [
+    {
+      "key": "l19_shinamono",
+      "text": "物品，商品",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/zfKbazgIyO",
+      "superseded_urls": [],
+      "original_path": "originals/l19_shinamono-original.wav",
+      "final_path": "l19_shinamono.wav",
+      "split_range": [
+        0,
+        1.811
+      ],
+      "stats": {
+        "dur": 1.811,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 24883,
+        "rms": 3746.6,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_osara",
+      "text": "盘子",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/vPH8BaFI91",
+      "superseded_urls": [],
+      "original_path": "originals/l19_osara-original.wav",
+      "final_path": "l19_osara.wav",
+      "split_range": [
+        0,
+        0.671
+      ],
+      "stats": {
+        "dur": 0.671,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 31805,
+        "rms": 4333.4,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_gomi",
+      "text": "垃圾",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/VRtOFntu5W",
+      "superseded_urls": [
+        "https://aka.doubaocdn.com/s/asPmKrGAHp",
+        "https://aka.doubaocdn.com/s/2XbVpAu7k1"
+      ],
+      "original_path": "originals/l19_gomi-original.wav",
+      "final_path": "l19_gomi.wav",
+      "split_range": [
+        0,
+        0.795
+      ],
+      "stats": {
+        "dur": 0.795,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 25775,
+        "rms": 4273.6,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_shoshinsha",
+      "text": "初学者",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/TeG8Wv69Mx",
+      "superseded_urls": [],
+      "original_path": "originals/l19_shoshinsha-original.wav",
+      "final_path": "l19_shoshinsha.wav",
+      "split_range": [
+        0,
+        0.896
+      ],
+      "stats": {
+        "dur": 0.896,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 18081,
+        "rms": 4321.1,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_joukyuusha",
+      "text": "熟练者",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/BvbUV70CFG",
+      "superseded_urls": [],
+      "original_path": "originals/l19_joukyuusha-original.wav",
+      "final_path": "l19_joukyuusha.wav",
+      "split_range": [
+        0,
+        0.959
+      ],
+      "stats": {
+        "dur": 0.959,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 19754,
+        "rms": 4176.0,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_koukyuu",
+      "text": "高级",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/vkdnmqqoGY",
+      "superseded_urls": [],
+      "original_path": "originals/l19_koukyuu-original.wav",
+      "final_path": "l19_koukyuu.wav",
+      "split_range": [
+        0,
+        0.694
+      ],
+      "stats": {
+        "dur": 0.694,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 18040,
+        "rms": 4514.9,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_joukyuukurasu",
+      "text": "高级班",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/YLBo2LpKPB",
+      "superseded_urls": [],
+      "original_path": "originals/l19_joukyuukurasu-original.wav",
+      "final_path": "l19_joukyuukurasu.wav",
+      "split_range": [
+        0,
+        0.934
+      ],
+      "stats": {
+        "dur": 0.934,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 23057,
+        "rms": 4233.4,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_eikaiwa",
+      "text": "英语会话",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/Cdm1Y1VXs9",
+      "superseded_urls": [],
+      "original_path": "originals/l19_eikaiwa-original.wav",
+      "final_path": "l19_eikaiwa.wav",
+      "split_range": [
+        0,
+        1.048
+      ],
+      "stats": {
+        "dur": 1.048,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 22761,
+        "rms": 4238.0,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_koosu",
+      "text": "路线，滑道",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/1IdRJZavx7",
+      "superseded_urls": [],
+      "original_path": "originals/l19_koosu-original.wav",
+      "final_path": "l19_koosu.wav",
+      "split_range": [
+        0,
+        1.753
+      ],
+      "stats": {
+        "dur": 1.753,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 20272,
+        "rms": 3826.3,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_sukii",
+      "text": "滑雪",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/lWhx38VkxK",
+      "superseded_urls": [],
+      "original_path": "originals/l19_sukii-original.wav",
+      "final_path": "l19_sukii.wav",
+      "split_range": [
+        0,
+        0.765
+      ],
+      "stats": {
+        "dur": 0.765,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 28921,
+        "rms": 4366.8,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_repooto",
+      "text": "报告",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/DTpT2ve9oH",
+      "superseded_urls": [],
+      "original_path": "originals/l19_repooto-original.wav",
+      "final_path": "l19_repooto.wav",
+      "split_range": [
+        0,
+        0.578
+      ],
+      "stats": {
+        "dur": 0.578,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 19038,
+        "rms": 4902.0,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_pasupooto",
+      "text": "护照",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/QAvfmKe2RT",
+      "superseded_urls": [],
+      "original_path": "originals/l19_pasupooto-original.wav",
+      "final_path": "l19_pasupooto.wav",
+      "split_range": [
+        0,
+        0.679
+      ],
+      "stats": {
+        "dur": 0.679,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 23065,
+        "rms": 4634.1,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_nodo",
+      "text": "喉咙",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/0KwsBLIycC",
+      "superseded_urls": [],
+      "original_path": "originals/l19_nodo-original.wav",
+      "final_path": "l19_nodo.wav",
+      "split_range": [
+        0,
+        0.73
+      ],
+      "stats": {
+        "dur": 0.73,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 18652,
+        "rms": 4470.8,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_sawarimasu",
+      "text": "碰，触摸",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/q0SGUQmK1c",
+      "superseded_urls": [],
+      "original_path": "originals/l19_sawarimasu-original.wav",
+      "final_path": "l19_sawarimasu.wav",
+      "split_range": [
+        0,
+        1.602
+      ],
+      "stats": {
+        "dur": 1.602,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 18239,
+        "rms": 3838.7,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_nugimasu",
+      "text": "脱下",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/DbvTX8wvbM",
+      "superseded_urls": [],
+      "original_path": "originals/l19_nugimasu-original.wav",
+      "final_path": "l19_nugimasu.wav",
+      "split_range": [
+        0,
+        0.694
+      ],
+      "stats": {
+        "dur": 0.694,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 22862,
+        "rms": 4584.8,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_korobimasu",
+      "text": "摔倒，跌倒",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/yI5H3kX2WQ",
+      "superseded_urls": [],
+      "original_path": "originals/l19_korobimasu-original.wav",
+      "final_path": "l19_korobimasu.wav",
+      "split_range": [
+        0,
+        2.047
+      ],
+      "stats": {
+        "dur": 2.047,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 21959,
+        "rms": 3546.7,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_kawakimasu",
+      "text": "口渴",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/79gQ6vYxAG",
+      "superseded_urls": [],
+      "original_path": "originals/l19_kawakimasu-original.wav",
+      "final_path": "l19_kawakimasu.wav",
+      "split_range": [
+        0,
+        0.919
+      ],
+      "stats": {
+        "dur": 0.919,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 22453,
+        "rms": 3979.7,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_naorimasu",
+      "text": "痊愈，病好了",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/L1Gz4oNidz",
+      "superseded_urls": [],
+      "original_path": "originals/l19_naorimasu-original.wav",
+      "final_path": "l19_naorimasu.wav",
+      "split_range": [
+        0,
+        2.002
+      ],
+      "stats": {
+        "dur": 2.002,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 18823,
+        "rms": 3731.2,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_suberimasu",
+      "text": "滑，滑行",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/wTHE5MmW9V",
+      "superseded_urls": [],
+      "original_path": "originals/l19_suberimasu-original.wav",
+      "final_path": "l19_suberimasu.wav",
+      "split_range": [
+        0,
+        1.711
+      ],
+      "stats": {
+        "dur": 1.711,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 22714,
+        "rms": 3748.0,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_yobimasu",
+      "text": "呼喊，叫",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/Uvo17WYB2T",
+      "superseded_urls": [],
+      "original_path": "originals/l19_yobimasu-original.wav",
+      "final_path": "l19_yobimasu.wav",
+      "split_range": [
+        0,
+        1.669
+      ],
+      "stats": {
+        "dur": 1.669,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 19057,
+        "rms": 3761.2,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_kaeshimasu",
+      "text": "归还",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/VTIHGZ98KR",
+      "superseded_urls": [],
+      "original_path": "originals/l19_kaeshimasu-original.wav",
+      "final_path": "l19_kaeshimasu.wav",
+      "split_range": [
+        0,
+        0.84
+      ],
+      "stats": {
+        "dur": 0.84,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 20118,
+        "rms": 4166.7,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_tetsudaimasu",
+      "text": "帮忙",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/t0Xt6KRIxU",
+      "superseded_urls": [],
+      "original_path": "originals/l19_tetsudaimasu-original.wav",
+      "final_path": "l19_tetsudaimasu.wav",
+      "split_range": [
+        0,
+        0.651
+      ],
+      "stats": {
+        "dur": 0.651,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 27062,
+        "rms": 4525.4,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_hakobimasu",
+      "text": "搬运",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/UyilqVuV7g",
+      "superseded_urls": [],
+      "original_path": "originals/l19_hakobimasu-original.wav",
+      "final_path": "l19_hakobimasu.wav",
+      "split_range": [
+        0,
+        0.697
+      ],
+      "stats": {
+        "dur": 0.697,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 21225,
+        "rms": 4461.7,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_nakushimasu",
+      "text": "丢，丢失",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/MPko2qu4SV",
+      "superseded_urls": [],
+      "original_path": "originals/l19_nakushimasu-original.wav",
+      "final_path": "l19_nakushimasu.wav",
+      "split_range": [
+        0,
+        1.672
+      ],
+      "stats": {
+        "dur": 1.672,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 19582,
+        "rms": 3736.5,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_otoshimasu",
+      "text": "弄掉，使落下",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/bTe9hQoxsD",
+      "superseded_urls": [],
+      "original_path": "originals/l19_otoshimasu-original.wav",
+      "final_path": "l19_otoshimasu.wav",
+      "split_range": [
+        0,
+        2.169
+      ],
+      "stats": {
+        "dur": 2.169,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 26271,
+        "rms": 3582.4,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_okimasu",
+      "text": "放置",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/RbGLVuI2va",
+      "superseded_urls": [],
+      "original_path": "originals/l19_okimasu-original.wav",
+      "final_path": "l19_okimasu.wav",
+      "split_range": [
+        0,
+        0.759
+      ],
+      "stats": {
+        "dur": 0.759,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 27487,
+        "rms": 4386.3,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_haraimasu",
+      "text": "支付",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/2jeVk1b38d",
+      "superseded_urls": [
+        "https://aka.doubaocdn.com/s/pLQdJ72gyD",
+        "https://aka.doubaocdn.com/s/z1v3N46loJ"
+      ],
+      "original_path": "originals/l19_haraimasu-original.wav",
+      "final_path": "l19_haraimasu.wav",
+      "split_range": [
+        0,
+        0.73
+      ],
+      "stats": {
+        "dur": 0.73,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 15955,
+        "rms": 4465.3,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_tachimasu",
+      "text": "站，站立",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/i9j8uY7Yf6",
+      "superseded_urls": [],
+      "original_path": "originals/l19_tachimasu-original.wav",
+      "final_path": "l19_tachimasu.wav",
+      "split_range": [
+        0,
+        1.488
+      ],
+      "stats": {
+        "dur": 1.488,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 25803,
+        "rms": 3982.8,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_wasuremasu",
+      "text": "忘记",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/cSD7FwFBpm",
+      "superseded_urls": [],
+      "original_path": "originals/l19_wasuremasu-original.wav",
+      "final_path": "l19_wasuremasu.wav",
+      "split_range": [
+        0,
+        0.759
+      ],
+      "stats": {
+        "dur": 0.759,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 25698,
+        "rms": 4365.3,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_awatemasu",
+      "text": "慌张，惊慌，着急",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/AYcc20M49p",
+      "superseded_urls": [],
+      "original_path": "originals/l19_awatemasu-original.wav",
+      "final_path": "l19_awatemasu.wav",
+      "split_range": [
+        0,
+        3.368
+      ],
+      "stats": {
+        "dur": 3.368,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 21983,
+        "rms": 3623.2,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_sutemasu",
+      "text": "扔，扔掉",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/XnUGmvWIuo",
+      "superseded_urls": [],
+      "original_path": "originals/l19_sutemasu-original.wav",
+      "final_path": "l19_sutemasu.wav",
+      "split_range": [
+        0,
+        1.597
+      ],
+      "stats": {
+        "dur": 1.597,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 27753,
+        "rms": 3842.5,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_zangyoushimasu",
+      "text": "加班",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/usA8Lbl5BX",
+      "superseded_urls": [],
+      "original_path": "originals/l19_zangyoushimasu-original.wav",
+      "final_path": "l19_zangyoushimasu.wav",
+      "split_range": [
+        0,
+        0.689
+      ],
+      "stats": {
+        "dur": 0.689,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 28533,
+        "rms": 4601.8,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_shinpaishimasu",
+      "text": "担心",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/zuYWtkWivQ",
+      "superseded_urls": [
+        "https://aka.doubaocdn.com/s/qloAvWJSCR"
+      ],
+      "original_path": "originals/l19_shinpaishimasu-original.wav",
+      "final_path": "l19_shinpaishimasu.wav",
+      "split_range": [
+        0,
+        0.699
+      ],
+      "stats": {
+        "dur": 0.699,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 26913,
+        "rms": 4441.8,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_hontou",
+      "text": "真的，事实",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/a0rbgb1b9B",
+      "superseded_urls": [],
+      "original_path": "originals/l19_hontou-original.wav",
+      "final_path": "l19_hontou.wav",
+      "split_range": [
+        0,
+        1.669
+      ],
+      "stats": {
+        "dur": 1.669,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 24582,
+        "rms": 3926.2,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_hayaku",
+      "text": "早点儿，快点",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/u7hhqHkIss",
+      "superseded_urls": [],
+      "original_path": "originals/l19_hayaku-original.wav",
+      "final_path": "l19_hayaku.wav",
+      "split_range": [
+        0,
+        1.712
+      ],
+      "stats": {
+        "dur": 1.712,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 27068,
+        "rms": 4036.3,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_yatto",
+      "text": "好不容易，终于",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/ifJYwnfgOB",
+      "superseded_urls": [],
+      "original_path": "originals/l19_yatto-original.wav",
+      "final_path": "l19_yatto.wav",
+      "split_range": [
+        0,
+        2.116
+      ],
+      "stats": {
+        "dur": 2.116,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 22437,
+        "rms": 3741.4,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_daibu",
+      "text": "很，相当地",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/QXNPVHZlNv",
+      "superseded_urls": [],
+      "original_path": "originals/l19_daibu-original.wav",
+      "final_path": "l19_daibu.wav",
+      "split_range": [
+        0,
+        2.24
+      ],
+      "stats": {
+        "dur": 2.24,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 24546,
+        "rms": 3390.6,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_hajimete",
+      "text": "第一次",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/GYw7qaRkpI",
+      "superseded_urls": [],
+      "original_path": "originals/l19_hajimete-original.wav",
+      "final_path": "l19_hajimete.wav",
+      "split_range": [
+        0,
+        0.855
+      ],
+      "stats": {
+        "dur": 0.855,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 21052,
+        "rms": 4387.4,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_sakini",
+      "text": "先，提前",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/G8ACkVRRym",
+      "superseded_urls": [],
+      "original_path": "originals/l19_sakini-original.wav",
+      "final_path": "l19_sakini.wav",
+      "split_range": [
+        0,
+        1.734
+      ],
+      "stats": {
+        "dur": 1.734,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 23193,
+        "rms": 3689.2,
+        "non_silent": true
+      },
+      "copy_identical": true
+    },
+    {
+      "key": "l19_yamada",
+      "text": "山田",
+      "tool": "audio_to_audio_plus",
+      "reference_url": "https://aka.doubaocdn.com/s/YUz8WW393y",
+      "native_url": "https://aka.doubaocdn.com/s/U3F7WJt5Cl",
+      "superseded_urls": [
+        "https://aka.doubaocdn.com/s/NbbvcY3Uds"
+      ],
+      "original_path": "originals/l19_yamada-original.wav",
+      "final_path": "l19_yamada.wav",
+      "split_range": [
+        0,
+        0.99
+      ],
+      "stats": {
+        "dur": 0.99,
+        "rate": 44100,
+        "channels": 2,
+        "peak": 23988,
+        "rms": 3836.6,
+        "non_silent": true
+      },
+      "copy_identical": true
+    }
+  ]
+}

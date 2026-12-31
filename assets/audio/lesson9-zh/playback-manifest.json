@@ -1,0 +1,1784 @@
+{
+  "lesson": "lesson9",
+  "count": 74,
+  "reference_original": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/reference-japanese.wav",
+  "files": [
+    {
+      "key": "l9_riyouri",
+      "text": "菜肴，饭菜",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_riyouri-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_riyouri.mp3",
+      "original_sha256": "5f6994d4becdf1bce8ff5e4d47e15db444daf97c6e071e7b2a980abb43bcfb5e",
+      "final_sha256": "010cf8dadd2c426c32f5d7f9f1ac305b626843328f9bf7ab2d7799e2c60e74cd",
+      "source_trim_seconds": [
+        0,
+        2.0258
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.906939,
+      "peak": 0.6544952392578125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_shisenryouri",
+      "text": "四川菜",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_shisenryouri-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_shisenryouri.mp3",
+      "original_sha256": "09f6cf4f949b6540f567f5c7ae1633e2dbdde2b20878b08477c6eba7e86e9d22",
+      "final_sha256": "fdd5aa7dfff6a1f487215e3a6d4e9b21dad41ea049e1b4dfc26404b8f4289ba6",
+      "source_trim_seconds": [
+        0.02,
+        1.0634
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.149388,
+      "peak": 0.5945587158203125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_suupu",
+      "text": "汤",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_suupu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_suupu.mp3",
+      "original_sha256": "490bb3b95c612e6be53f2f6a9ad2c430217cde7e033a1a41df6af68d0f4742a0",
+      "final_sha256": "317bc3d6a798e1ec4f74422b7a0d1db0b3237e8198c4ed2177c045bc37e389d0",
+      "source_trim_seconds": [
+        0,
+        0.5141
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.731429,
+      "peak": 0.7606048583984375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_pekindakku",
+      "text": "北京烤鸭",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_pekindakku-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_pekindakku.mp3",
+      "original_sha256": "da4695641e15c8fc0cdb337d850030d37e3ae3cba5f69491d2b74b762b3ee433",
+      "final_sha256": "2c248dcc9f2967b94a0ac77747c97533c318487659eb422f29a7ff307eb088cb",
+      "source_trim_seconds": [
+        0.01,
+        1.23
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.28,
+      "peak": 0.5747528076171875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_tabemono",
+      "text": "食物",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_tabemono-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_tabemono.mp3",
+      "original_sha256": "c6c90bca3c290c3f57e314e9aed86d21f8c6abdabe9f413e6320b54ad72345f2",
+      "final_sha256": "b697ed7dcfeb180bfad66490b171a2e43d7bee5174913bcee82a4baf09b1f3b9",
+      "source_trim_seconds": [
+        0.01,
+        0.7487
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.914286,
+      "peak": 0.5353240966796875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_sukiyaki",
+      "text": "寿喜烧",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_sukiyaki-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_sukiyaki.mp3",
+      "original_sha256": "4e853d0daa15193893cdb5e1976d4f1c8627306ec52a9fab4294394aa204478f",
+      "final_sha256": "a064aaf97fb7d7260d372edb451787174007163ee0f1288a40c38eee5869a7bf",
+      "source_trim_seconds": [
+        0.02,
+        1.1353
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.201633,
+      "peak": 0.6058807373046875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_onsen",
+      "text": "温泉",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_onsen-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_onsen.mp3",
+      "original_sha256": "75cca3f4658311dc06a8f5138c83460efe4d4996b85a4fbec6434654eeae7225",
+      "final_sha256": "cc9e3e6bdd9369dfc0d0e876f64e7522b07c33887ff0baa7962ff2a89273b04c",
+      "source_trim_seconds": [
+        0.01,
+        0.7782
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.940408,
+      "peak": 0.5364990234375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_oyu",
+      "text": "热水，开水",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_oyu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_oyu.mp3",
+      "original_sha256": "9ac88c8002d8b502317d45c02445d22c280e59fda20e440347ce637ed1d9cba9",
+      "final_sha256": "827e53c8bbdc04dfcb52fc2984904489b12086189df7b2a4b374ec61d6612e3f",
+      "source_trim_seconds": [
+        0,
+        2.1004
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.959184,
+      "peak": 0.6510467529296875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_mizu",
+      "text": "水，凉水",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_mizu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_mizu.mp3",
+      "original_sha256": "598fdfa1f71be8505de68e6ef95f37f86f0ad89783157948c12ffb0819f6ed8d",
+      "final_sha256": "d95862a6f2d3b8fdb8e3e03b4d3b26903b8b38bc4071c0d4d3b45d2dd8e5f938",
+      "source_trim_seconds": [
+        0.01,
+        1.8246
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.750204,
+      "peak": 0.8087615966796875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_yukata",
+      "text": "夏季穿的轻便和服",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_yukata-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_yukata.mp3",
+      "original_sha256": "314c09fc5e1dbf25a6a682eafdf02af78a8c22ce408b2f329c53e062f60fcc2a",
+      "final_sha256": "ab4991588bf00f6c60735a8c84fe5efcc7053b704cccbefe0ea423266285c977",
+      "source_trim_seconds": [
+        0.02,
+        2.1758
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.985306,
+      "peak": 0.5751190185546875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_nagame",
+      "text": "景色，风景",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_nagame-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_nagame.mp3",
+      "original_sha256": "bf9b9444c8dbeea334c1725698a98f1cc0275bff63170618c00930a7f80f2df6",
+      "final_sha256": "1cc0ac370df21ab7ca70a53ff0b06420169629b1e7e8501ee8fed270ac50de0a",
+      "source_trim_seconds": [
+        0.02,
+        1.87
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.776327,
+      "peak": 0.7847747802734375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_kusuri",
+      "text": "药",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_kusuri-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_kusuri.mp3",
+      "original_sha256": "3ae3ec8327e2f1c4e1b4b7cb5746d3e561d669fefb369f3d475207df46c3e635",
+      "final_sha256": "a85f98e1e981a331a5ad3ccc71823aa4586ae40bb316bb948ab09a2908d987ba",
+      "source_trim_seconds": [
+        0.01,
+        0.466
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.705306,
+      "peak": 0.5338592529296875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_tenki",
+      "text": "天气",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_tenki-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_tenki.mp3",
+      "original_sha256": "c95db933150be62e71577e0f0dfb2697f3deb7942334afb42963fe9087117e8a",
+      "final_sha256": "693ee34c2b02bf54d56c230d21b449a30673f48443d03850757be0c52c452aa9",
+      "source_trim_seconds": [
+        0,
+        0.6543
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.862041,
+      "peak": 0.8326568603515625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_umi",
+      "text": "海",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_umi-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_umi.mp3",
+      "original_sha256": "a4ace4fdb41cc522f2d2c51bd448ac9d4ea6a13317c11e7422395cfc6756b948",
+      "final_sha256": "00b4ff9e3835a6ed873208b1e317af57b29f9bd1911f381b12bf195b5e4db3a6",
+      "source_trim_seconds": [
+        0.02,
+        0.5995
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.783673,
+      "peak": 0.9698028564453125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_yama",
+      "text": "山",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_yama-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_yama.mp3",
+      "original_sha256": "1bc064a86adfed6d9306123bb60116a49ec8d51786cf68a4a6995283588f0732",
+      "final_sha256": "5b3cf2d067ebd2063ed663b5088a47a6cadc560eae6fc441c5e06d1e568c0dcb",
+      "source_trim_seconds": [
+        0.01,
+        0.58
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.783673,
+      "peak": 0.8704681396484375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_kami",
+      "text": "纸",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_kami-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_kami.mp3",
+      "original_sha256": "f51b4a70e386c92e427fd29d76eb17270b4920d475b7982aa03b947628cd93de",
+      "final_sha256": "c4d599398d3e542d4a90896f26be88cf5c50c1840e823b802401ca51ebe0e2d2",
+      "source_trim_seconds": [
+        0.01,
+        0.59
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.783673,
+      "peak": 0.7022552490234375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_nyuusu",
+      "text": "新闻",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_nyuusu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_nyuusu.mp3",
+      "original_sha256": "24f3066e153c25d1590e77d7d622fd784c4fefcfb2311a10aee68836c3a6292b",
+      "final_sha256": "a461aa30b2aa7bb254d6a1c5c5374f5ebc36d441c53456274659b4863cf7b85b",
+      "source_trim_seconds": [
+        0.01,
+        0.8678
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.992653,
+      "peak": 0.5853271484375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_josei",
+      "text": "女性",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_josei-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_josei.mp3",
+      "original_sha256": "314d16d9753adf72c397662190fafa1000c929b8404e361a4d49327e9eb1c24c",
+      "final_sha256": "322d778637a73872c3d719f57b10a1687a4acf15bc21b68c81b32bdc44693719",
+      "source_trim_seconds": [
+        0.01,
+        0.7406
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.914286,
+      "peak": 0.63983154296875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_okyakusama",
+      "text": "客人，顾客",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_okyakusama-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_okyakusama.mp3",
+      "original_sha256": "d596f68e5b93fd7ac4f3cf6d167a65b378f8a6b67510ec45c55bad98b57e1174",
+      "final_sha256": "ce56617e15e707c9035e4ba4a54bfb5fff175b1a4e20665a3900ca69ddf4d3b7",
+      "source_trim_seconds": [
+        0,
+        1.8662
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.776327,
+      "peak": 0.5645599365234375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_gurasu",
+      "text": "玻璃杯",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_gurasu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_gurasu.mp3",
+      "original_sha256": "20bc50e48e5fbaf58940a7bd5f6b093dfdab827a5e93707b5e5595159c54b3ea",
+      "final_sha256": "c1f2d70b92a5ed1fad6e95ff884e8dfafb12b4106381724619b1aa0439226585",
+      "source_trim_seconds": [
+        0,
+        0.8134
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.966531,
+      "peak": 0.557464599609375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_kabuki",
+      "text": "歌舞伎",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_kabuki-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_kabuki.mp3",
+      "original_sha256": "53cf0f993a316f0f0cdf5c223a1268007a93f51b4e42e82aad8a1a90bf4ec676",
+      "final_sha256": "d6b9cf38faa22d647aff8ef919457fcfb8d81d41c13f3a05bf40a6dbf3613741",
+      "source_trim_seconds": [
+        0,
+        0.7335
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.914286,
+      "peak": 0.8055572509765625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_kimochi",
+      "text": "心情，感受",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_kimochi-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_kimochi.mp3",
+      "original_sha256": "0302e5194820af6405cc7214c7f64ff00e5464c8842898e13fd798869a40a5a0",
+      "final_sha256": "8f61a84c5eb774f5d58d4062ce02a9501754c289948327e914ce709a91a4ed5c",
+      "source_trim_seconds": [
+        0.02,
+        1.9282
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.828571,
+      "peak": 0.8912811279296875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_takusan",
+      "text": "很多",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_takusan-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_takusan.mp3",
+      "original_sha256": "4ce0e9491ffcdf3a26eb1e5928f0b1ad2f95e321967f0b31401603ff1e79063f",
+      "final_sha256": "adc681aa40317a8b859e71ee884be962996b785b795eca80f6eee289684a5d24",
+      "source_trim_seconds": [
+        0.02,
+        0.78
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.914286,
+      "peak": 0.5572052001953125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_karai",
+      "text": "辣",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_karai-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_karai.mp3",
+      "original_sha256": "9d90fe27e8134bc93b65cd5956cbb45cbe59a3016d15998f831b9ec9169dc4af",
+      "final_sha256": "9d347c7524ecea73edc123e89ad04a97b031128533c83123305f5d7d2f52d069",
+      "source_trim_seconds": [
+        0.01,
+        0.5
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.731429,
+      "peak": 0.7557830810546875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_amai",
+      "text": "甜",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_amai-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_amai.mp3",
+      "original_sha256": "225f14c0566c93c5c8e0b52d011ecf33e3e45ab1ce353576632337146d9ebd48",
+      "final_sha256": "ff84d24950f6af687c2fbe5872311beced075173f59e5c2241302020ca387312",
+      "source_trim_seconds": [
+        0,
+        0.5475
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.757551,
+      "peak": 0.65753173828125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_shiokarai",
+      "text": "咸",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_shiokarai-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_shiokarai.mp3",
+      "original_sha256": "d337302e859c8f3931e40ed3a235c6ec234db90c98f4263146aa5c8a861244ed",
+      "final_sha256": "886abda7cfcbbdfda5d04384f5f9d346c4e6b6d385754395e373d57096b1800a",
+      "source_trim_seconds": [
+        0.01,
+        0.625
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.809796,
+      "peak": 0.758544921875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_shoppai",
+      "text": "咸",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_shoppai-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_shoppai.mp3",
+      "original_sha256": "a5d4e2264f63774ded0d19fde73bf896f75380aff6ee4bdd66508fbb2370dd82",
+      "final_sha256": "a0a8289faaa34bc2fb6f65d55c682bef5f9a4c5572bef1a8aa15ce2e4c9e1138",
+      "source_trim_seconds": [
+        0.02,
+        0.6295
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.809796,
+      "peak": 0.665008544921875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_suppai",
+      "text": "酸",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_suppai-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_suppai.mp3",
+      "original_sha256": "c2f712701cf3ad76d3c45e86308378adb46718875ddf6dadc1fcfcad1ffc5de8",
+      "final_sha256": "32d75bc99ecf051816212d256eddfe326b8fd8732c80de0f61af87438fb09028",
+      "source_trim_seconds": [
+        0.02,
+        0.5913
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.783673,
+      "peak": 0.96746826171875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_nigai",
+      "text": "苦",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_nigai-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_nigai.mp3",
+      "original_sha256": "0ffa87d46dec3d30ad034b2742b4fa9ab23bbcd94b25ee408d9fa7904856ec32",
+      "final_sha256": "1ed697ca4412cd73bf9735d81080eb146a4cb67608e5b58189040189ce124e33",
+      "source_trim_seconds": [
+        0.01,
+        0.4982
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.731429,
+      "peak": 0.619140625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_oishii",
+      "text": "好吃",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_oishii-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_oishii.mp3",
+      "original_sha256": "99fa88236c72cc22148fc5892258eb65ab2eda88f475b3c1672d1f4e1bc75b99",
+      "final_sha256": "07c23d469db4bd15fc0cf9ea51c217e29b87fffb0c2ec8d3ba177770dbeb475f",
+      "source_trim_seconds": [
+        0.01,
+        0.7695
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.940408,
+      "peak": 0.775390625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_mazui",
+      "text": "不好吃",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_mazui-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_mazui.mp3",
+      "original_sha256": "4ba8abe8326b77d8d667e1049d425cac9d5ba8280a32cf3d41debf63149b706f",
+      "final_sha256": "bc50bd08ec4c7ce399b34e46ea5d95f93ded2ffb406fe0d928ca933dca82128c",
+      "source_trim_seconds": [
+        0.01,
+        0.9573
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.07102,
+      "peak": 0.6848297119140625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_atsui",
+      "text": "热，烫",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_atsui-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_atsui.mp3",
+      "original_sha256": "324114d1f33f447563692a325ca1e23e41945c72a0fdbf684b28e83f75927a94",
+      "final_sha256": "2e463640d34f06d438d9d26a9e9b7dbc5269d29a049f0f83128c78185f9a4551",
+      "source_trim_seconds": [
+        0.01,
+        1.52
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.515102,
+      "peak": 0.6470489501953125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_tsumetai",
+      "text": "凉，冰凉",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_tsumetai-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_tsumetai.mp3",
+      "original_sha256": "45bc751e436a2d4fabf2daa952df707a49d76e9ada8802ce0deb8c30cd1f0cf0",
+      "final_sha256": "6ad2a0c32833a15742a3bfd2b1b6bb59e3bf907b70093d4f35d342feeabbf65d",
+      "source_trim_seconds": [
+        0,
+        1.881
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.802449,
+      "peak": 0.7044677734375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_tanoshii",
+      "text": "开心，愉快",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_tanoshii-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_tanoshii.mp3",
+      "original_sha256": "cddd3c21256faea63af3d2251eaf20b58462deb12eca5f3c44099d28fd903f3d",
+      "final_sha256": "27f30c574e1e4c86eb3c9b26895521aebb4dc21a032164c8d1d098bab595ef94",
+      "source_trim_seconds": [
+        0,
+        1.71
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.671837,
+      "peak": 0.8647308349609375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_omoshiroi",
+      "text": "有趣",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_omoshiroi-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_omoshiroi.mp3",
+      "original_sha256": "98f3e4c34b41141e9cc7f8d970704e1b518167196b3e942c64e8cde0117a8b64",
+      "final_sha256": "3ab9e5d429e4b228f1a3403f6b2a79332fe15f6931f0cce893786a2ea724ea54",
+      "source_trim_seconds": [
+        0.01,
+        0.7604
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.914286,
+      "peak": 0.6276702880859375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_tsumaranai",
+      "text": "无聊，没意思",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_tsumaranai-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_tsumaranai.mp3",
+      "original_sha256": "cd685d593ca27915187dfdb6cf09e3327a7f955083e413d92f021b6773034b82",
+      "final_sha256": "ac739b4010b23ee89b2933a6a0fce58e81dc4413e3d7936870740b4c739ca219",
+      "source_trim_seconds": [
+        0.01,
+        2.0794
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.933061,
+      "peak": 0.5187530517578125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_hiroi",
+      "text": "宽敞，宽广",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_hiroi-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_hiroi.mp3",
+      "original_sha256": "2b6eb3b68fa3890653ce9b1a4997153eb21f247eba24bf8ff466f2b50ef9e4a8",
+      "final_sha256": "55f43cacaa495267b4a59a8e3208ee47a39ab1a364a9773844507cae6dfc99a4",
+      "source_trim_seconds": [
+        0.01,
+        2.048
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.906939,
+      "peak": 0.7100677490234375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_semai",
+      "text": "狭窄",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_semai-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_semai.mp3",
+      "original_sha256": "b069447e312c4692685f1465b2070ba4a049200e14584ccfdc1c2b3421d7d895",
+      "final_sha256": "d67ca8b7c2a9a2135bdf91620e464c629651ad7a28fbf82f9af119ad46980b29",
+      "source_trim_seconds": [
+        0.01,
+        0.78
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.940408,
+      "peak": 0.8033905029296875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_ookii",
+      "text": "大",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_ookii-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_ookii.mp3",
+      "original_sha256": "04110b54230040b71cd5599baf2f73fdb497c53c93924d2cbc63b8c276fd91ab",
+      "final_sha256": "ea28dadf42f13003f053a62c15102bf7142f699fb2b195f451ade37925b6797c",
+      "source_trim_seconds": [
+        0,
+        0.47
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.705306,
+      "peak": 0.8018798828125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_chiisai",
+      "text": "小",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_chiisai-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_chiisai.mp3",
+      "original_sha256": "4279f6a3e99bb24f42f86393de56e8dbc376fe791f0e1754b85878de95569e84",
+      "final_sha256": "87c6fd6864ef5ab543fb3ed9a60398815628873497bafd9a073c6be3ac78136f",
+      "source_trim_seconds": [
+        0.01,
+        0.574
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.783673,
+      "peak": 0.9702911376953125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_isogashii",
+      "text": "忙",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_isogashii-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_isogashii.mp3",
+      "original_sha256": "24b423b07f1d2ec45233610bc631e756471935c925b6e56eaea2f16c54ca0046",
+      "final_sha256": "5a5e8dc8e7def8804fedef2255de9ece923270f77dd613d84212b795a2b98fa6",
+      "source_trim_seconds": [
+        0.02,
+        0.5823
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.783673,
+      "peak": 0.923492431640625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_ii",
+      "text": "好",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_ii-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_ii.mp3",
+      "original_sha256": "bba5d5986384d03800edc64074382b56145ba546f562b3c1f471318803c85ccd",
+      "final_sha256": "069e1086774175ee6689af6f8609bcaa45ca7356669d004111476f3f36cf249d",
+      "source_trim_seconds": [
+        0.02,
+        0.5239
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.731429,
+      "peak": 0.7412261962890625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_warui",
+      "text": "坏，不好",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_warui-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_warui.mp3",
+      "original_sha256": "d049b86073ae86673b13144adb2fd0640d322656e3c6cb558a8edd56a8e0349a",
+      "final_sha256": "39e75c3f216b72541d339b1919a39213749a35d0fd25b7ca13eebf1ed6d0d97e",
+      "source_trim_seconds": [
+        0.04,
+        1.633
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.567347,
+      "peak": 0.71240234375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_subarashii",
+      "text": "极好，出色",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_subarashii-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_subarashii.mp3",
+      "original_sha256": "6f203b409289d806fc9049a78f7463e91658b2066778aecd5075d213f4792ca3",
+      "final_sha256": "0b339899d08ef958b5a0ecb7e06812691776d8165e662876fce35e5eac9fa25a",
+      "source_trim_seconds": [
+        0.01,
+        1.887
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.802449,
+      "peak": 0.5911712646484375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_tooi",
+      "text": "远",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_tooi-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_tooi.mp3",
+      "original_sha256": "5c28f449cf3d6fef4290b165b9aa0ca22821d5873d3e06d4809dfc8b0b6db884",
+      "final_sha256": "7a0f571da4a786beeab87cb0df5fde327089eaa075d1ea17fc97214654523927",
+      "source_trim_seconds": [
+        0.01,
+        0.5343
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.757551,
+      "peak": 0.8263092041015625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_chikai",
+      "text": "近",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_chikai-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_chikai.mp3",
+      "original_sha256": "8b77ec649607fa908092cdb1d7cd6000e80d156381e7babcba213770dcb117c1",
+      "final_sha256": "d5ea029268a985436df9795a5572c3ea42c8a5d43ddc27cfb6342cad8b72f226",
+      "source_trim_seconds": [
+        0.01,
+        0.5486
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.757551,
+      "peak": 0.596923828125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_takai",
+      "text": "高，贵",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_takai-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_takai.mp3",
+      "original_sha256": "448328c0aa4e136ddc0517cee72998cc561ee31d2556cf3954ff062d0c5a17cd",
+      "final_sha256": "984bccab7fed03a35969d08c3dd91a566c060966f46f3d9775e4f4a751ac9b23",
+      "source_trim_seconds": [
+        0,
+        1.41
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.436735,
+      "peak": 0.686859130859375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_hikui",
+      "text": "低，矮",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_hikui-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_hikui.mp3",
+      "original_sha256": "c45779dc7be051c2d8a09ffe483271eb34c48cc557c25f465e8964667a44367e",
+      "final_sha256": "2549f78f7c9d66713a1a10e54a3114bf78c1f9c92e4552eb242d364461b91e45",
+      "source_trim_seconds": [
+        0,
+        1.392
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.436735,
+      "peak": 0.54791259765625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_yasui",
+      "text": "便宜",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_yasui-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_yasui.mp3",
+      "original_sha256": "223565b7206ec51a2545c5d85e90cb8b0cc6be480e64a390ec4babe434189fe5",
+      "final_sha256": "bad3599580559bff70e2fdfd94ffb50441c445031de9d8e80df999ed8d776063",
+      "source_trim_seconds": [
+        0,
+        0.654
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.835918,
+      "peak": 0.83221435546875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_samui",
+      "text": "冷",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_samui-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_samui.mp3",
+      "original_sha256": "2fbc347d4572eaa5920ae1ed8abe7102987b689b095fe8d14a8d3aa27f830ec0",
+      "final_sha256": "5ec5cf3941837195bfbd682b164e71ad55a645e5bf77d4072948dd8c8801fb40",
+      "source_trim_seconds": [
+        0.01,
+        0.71
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.888163,
+      "peak": 0.7689971923828125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_atsui_2",
+      "text": "热",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_atsui_2-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_atsui_2.mp3",
+      "original_sha256": "8b82cfb5976146667bc63e75e8e4c0eab5ed25a0129846bb65bf8195f2f1a074",
+      "final_sha256": "0371e009b915803588a40836cea812986567273aaf930c779dacd0e35e034eb7",
+      "source_trim_seconds": [
+        0.01,
+        0.4692
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.705306,
+      "peak": 0.5772705078125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_aoi",
+      "text": "蓝色的",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_aoi-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_aoi.mp3",
+      "original_sha256": "bc4e4c8fcc35021bf92a1c780f9a951550d20f063749d32ef4056251d2c7313f",
+      "final_sha256": "3430788e6cc00581db9f998e17c48d3eaa731303a2846f2132ba1a9e2c9b29bd",
+      "source_trim_seconds": [
+        0,
+        1.0281
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.123265,
+      "peak": 0.609130859375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_shiroi",
+      "text": "白色的",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_shiroi-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_shiroi.mp3",
+      "original_sha256": "2c4a756433eb7172b206ea772ba35396287890fd45a2fbb454aeefb1aacdee0e",
+      "final_sha256": "251afe03163e1236d178603a1097ee8ec60b8c9d56a2b3f5fac6d1bdd27fba55",
+      "source_trim_seconds": [
+        0.01,
+        0.9494
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.07102,
+      "peak": 0.7248077392578125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_atarashii",
+      "text": "新的",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_atarashii-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_atarashii.mp3",
+      "original_sha256": "dac946ffb8a6ebb15c8ebe36e65e52d846730cc23f35751218729f74fce8629d",
+      "final_sha256": "28f07079317b2e96151b0e8c91876aa2fa70aff1e54d102e75a19843683cd8fc",
+      "source_trim_seconds": [
+        0.01,
+        0.73
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.888163,
+      "peak": 0.57427978515625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_furui",
+      "text": "旧的",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_furui-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_furui.mp3",
+      "original_sha256": "0a218e1a1593f8911472e7d72aac28b2816132427d881c038a3c57889a720b77",
+      "final_sha256": "d0fc7200fc2cccc306a34541c22c795709f2c13b4c3bb31ce13322145cc17e6a",
+      "source_trim_seconds": [
+        0.01,
+        0.6041
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.809796,
+      "peak": 0.6511077880859375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_muzukashii",
+      "text": "难",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_muzukashii-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_muzukashii.mp3",
+      "original_sha256": "5bc1fa7c57be0d9c50714283fb68c222eed5ef10187b34cffe1977a539084378",
+      "final_sha256": "557bd447394c6a43bc0407c2b4ddb9e6e0583ab93ef2cdb4a4c511f841c59c4a",
+      "source_trim_seconds": [
+        0.01,
+        0.5953
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.809796,
+      "peak": 0.9305572509765625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_yasashii",
+      "text": "容易",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_yasashii-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_yasashii.mp3",
+      "original_sha256": "6166e4e3d06973c2fe3895ddd497bf200460595c33579494557d5916a53aaa91",
+      "final_sha256": "fb9bf9b5d414db4b22a198693118c29b3da8fa5cb68e51b14914c1f033a63c0c",
+      "source_trim_seconds": [
+        0,
+        0.6703
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.862041,
+      "peak": 0.6621246337890625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_ooi",
+      "text": "多",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_ooi-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_ooi.mp3",
+      "original_sha256": "35cb957f14cb85124cc0ce9446b76523b8eaf77c70b870368cecebcbfba0c63d",
+      "final_sha256": "f42f96d941f7ee814f519089fc9917f2ca1cda95978786824a35583a94c8987f",
+      "source_trim_seconds": [
+        0,
+        0.3743
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.626939,
+      "peak": 0.658660888671875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_sukunai",
+      "text": "少",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_sukunai-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_sukunai.mp3",
+      "original_sha256": "5670c0913bce91d269fbac49a756d08beab8b91e2c036a10ce273363a295d86b",
+      "final_sha256": "6c50840ba8a74ceb0451c6431e89d6a658696ec413ad4ae282d0580e99b1ea35",
+      "source_trim_seconds": [
+        0.02,
+        0.5839
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.757551,
+      "peak": 0.7774658203125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_kawaii",
+      "text": "可爱",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_kawaii-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_kawaii.mp3",
+      "original_sha256": "4b294eb7c04123b18e0c43ddb2b0980ef254689a757ba21056f3475ab150e2e9",
+      "final_sha256": "a970aa543e09285b144cfcc214647d988f34771a198405b729df238cc655f179",
+      "source_trim_seconds": [
+        0,
+        0.7345
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.914286,
+      "peak": 0.745697021484375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_hontouni",
+      "text": "真的，确实",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_hontouni-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_hontouni.mp3",
+      "original_sha256": "d8506977f390c90a922a022b2e615ccd6ec6f454c0fafd4d5d0c760632df5976",
+      "final_sha256": "ad096cc1adc1650338075c4fcd243c75a86668aa478d0dc772c3edc14340af1b",
+      "source_trim_seconds": [
+        0.02,
+        1.8829
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.776327,
+      "peak": 0.6620941162109375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_amari",
+      "text": "不太",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_amari-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_amari.mp3",
+      "original_sha256": "a1cd0b99256b9fb0f93dfcdb4bcc01bf27ae1dc15a0b25fe442a393c1ded8cab",
+      "final_sha256": "5a0166222cd5ddf4e03668929993dc2e6edbf032ab0a9308e90ba69586ffa67a",
+      "source_trim_seconds": [
+        0,
+        0.629
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.835918,
+      "peak": 0.7151641845703125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_totemo",
+      "text": "很，非常",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_totemo-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_totemo.mp3",
+      "original_sha256": "d7b30fc2af136181c4959e8308899c77cc07056095c8f14b49ad610b4cd0ce47",
+      "final_sha256": "3e66cd8c2d6e7f6f042646f047882686c49f1340bc36fce8158ffd2484314e4b",
+      "source_trim_seconds": [
+        0.02,
+        1.68
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.619592,
+      "peak": 0.737274169921875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_taihen",
+      "text": "很，非常",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_taihen-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_taihen.mp3",
+      "original_sha256": "6aeadf0eea7c1a3f5f19299512ce091d0cd8aa6092038c448c9f73c0d4cdcbd5",
+      "final_sha256": "9bc26da7178126403f377dd256eed19864aaab513075d83a1d2de23c1a11820c",
+      "source_trim_seconds": [
+        0.02,
+        1.6325
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.593469,
+      "peak": 0.703338623046875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_sukoshi",
+      "text": "一点儿",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_sukoshi-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_sukoshi.mp3",
+      "original_sha256": "484cab4d5ed1ad0383b2d58557d266b1f6595726b2fe7fc83adc4f5a9b2e3da0",
+      "final_sha256": "3f8a194bd24d89a6ed215df6dab64d74a562e8e9886c36b1d07b59a230bccc4c",
+      "source_trim_seconds": [
+        0,
+        0.65
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.862041,
+      "peak": 0.65240478515625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_chotto",
+      "text": "稍微，一点儿",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_chotto-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_chotto.mp3",
+      "original_sha256": "ed498d55a6c1fdd44569479325ce019b61953ded8b4215b65667cb4f72eaae56",
+      "final_sha256": "31ed30d712868f82e0ce4cc84ec0d1b7d52cf5356a24560a8de27f86d41ee7cf",
+      "source_trim_seconds": [
+        0.02,
+        1.81
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.724082,
+      "peak": 0.6577606201171875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_zenzen",
+      "text": "一点也不",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_zenzen-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_zenzen.mp3",
+      "original_sha256": "647b459ea7a664d8aabdc055507810ebd56ab4a4a1565c5c28626b19ddc2a66e",
+      "final_sha256": "887cb0b3776f2efda6f869f5fde0d43cefd6f41dc92f31fb8b7aae2c3272db80",
+      "source_trim_seconds": [
+        0,
+        1.7843
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.724082,
+      "peak": 0.6198883056640625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_choudo",
+      "text": "正好",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_choudo-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_choudo.mp3",
+      "original_sha256": "563d94754a6476cd9805b76d6085990027421b3637148232b6d9b920c91236e1",
+      "final_sha256": "d229b2d5fc406580c666a20c6c1c5d880697fc097e92a89bfabdf40dbccf590a",
+      "source_trim_seconds": [
+        0.02,
+        0.9
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.018776,
+      "peak": 0.7389068603515625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_ara",
+      "text": "哎呀",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_ara-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_ara.mp3",
+      "original_sha256": "7c397941738ae7ea151eb07f23834d1609de0a52b0b3082195564be8f8bd92df",
+      "final_sha256": "8f1185f9c94344a73d97dac5d672062b7731a5e06e99f896bced0efcfab67280",
+      "source_trim_seconds": [
+        0,
+        0.65
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.835918,
+      "peak": 0.598907470703125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_are",
+      "text": "咦",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_are-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_are.mp3",
+      "original_sha256": "f0ad5068fc748508c7814a5ed3b534beba6e80c5b9482210c4b9a46ad838981f",
+      "final_sha256": "ce916a845ff39fe076aa9b307db2fcb87b11577f47257d04a1d08960ed994ebf",
+      "source_trim_seconds": [
+        0.01,
+        0.4711
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.705306,
+      "peak": 0.396331787109375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_aa",
+      "text": "啊，哦",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_aa-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_aa.mp3",
+      "original_sha256": "952506b42f54c0b4f1244353e4e42ad176c63765d7df68f28cb1f0f1fb8c12a3",
+      "final_sha256": "f5d07d341af7fa50b61d07c86656791f5a976ed74915c97b49c5cd93b1fd3919",
+      "source_trim_seconds": [
+        0,
+        1.27
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.332245,
+      "peak": 0.6000518798828125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_ten_anmon",
+      "text": "天安门",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_ten_anmon-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_ten_anmon.mp3",
+      "original_sha256": "96ad15a7b9b5c78951422011a318bc5bbee9f1b465dee440ecb4661425ccc101",
+      "final_sha256": "3b368f51fc31fdff83bc3c7ee88d727af30bb05494ca6e895221f78acfe99263",
+      "source_trim_seconds": [
+        0.01,
+        1.169
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.253878,
+      "peak": 0.586883544921875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_banrinochoujou",
+      "text": "万里长城",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_banrinochoujou-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_banrinochoujou.mp3",
+      "original_sha256": "539287ed3533035a650ca99963d6aa1a8a57b4ae9dcb9c7c9559d01306c4f8f7",
+      "final_sha256": "af4a66ebc9ad8411bf1ea5d58a620e3e044cd0fce3e7f593db5821d19aa1ed48",
+      "source_trim_seconds": [
+        0.01,
+        1.3656
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.38449,
+      "peak": 0.68621826171875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l9_kimochigaii",
+      "text": "感觉舒服",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/originals/l9_kimochigaii-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/l9_kimochigaii.mp3",
+      "original_sha256": "de81d229df0fdc136461f2b763e36e4a890147b2a95e15363a4dae173174f9f8",
+      "final_sha256": "8dd4265776ff721ddae7cc56a6141f5e001093f0ca19d48bdd072c9db4d71276",
+      "source_trim_seconds": [
+        0,
+        1.871
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.776327,
+      "peak": 0.6651611328125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    }
+  ],
+  "added_japanese": []
+}

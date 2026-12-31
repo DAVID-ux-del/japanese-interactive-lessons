@@ -1,0 +1,570 @@
+{
+  "lesson": "lesson15",
+  "number": 15,
+  "count": 44,
+  "reference_original": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/reference-japanese.wav",
+  "reference_source": "Concatenation of first 12 currently used Japanese word MP3s, without voice synthesis",
+  "items": [
+    {
+      "text": "ボート",
+      "reading": "ぼーと",
+      "meaning": "小船；小艇",
+      "slug": "booto",
+      "romaji": "booto",
+      "key": "l15_booto",
+      "chineseText": "小船，小艇"
+    },
+    {
+      "text": "ベンチ",
+      "reading": "べんち",
+      "meaning": "长椅",
+      "slug": "benchi",
+      "romaji": "benchi",
+      "key": "l15_benchi",
+      "chineseText": "长椅"
+    },
+    {
+      "text": "市役所",
+      "reading": "しやくしょ",
+      "meaning": "市政府",
+      "slug": "shiyakusho",
+      "romaji": "shiyakusho",
+      "key": "l15_shiyakusho",
+      "chineseText": "市政府"
+    },
+    {
+      "text": "携帯電話",
+      "reading": "けいたいでんわ",
+      "meaning": "手机",
+      "slug": "keitaidenwa",
+      "romaji": "keitaidenwa",
+      "key": "l15_keitaidenwa",
+      "chineseText": "手机"
+    },
+    {
+      "text": "禁煙",
+      "reading": "きんえん",
+      "meaning": "禁止吸烟",
+      "slug": "kin_en",
+      "romaji": "kin'en",
+      "key": "l15_kin_en",
+      "chineseText": "禁止吸烟"
+    },
+    {
+      "text": "風邪",
+      "reading": "かぜ",
+      "meaning": "感冒",
+      "slug": "kaze",
+      "romaji": "kaze",
+      "key": "l15_kaze",
+      "chineseText": "感冒"
+    },
+    {
+      "text": "熱",
+      "reading": "ねつ",
+      "meaning": "发热；体温",
+      "slug": "netsu",
+      "romaji": "netsu",
+      "key": "l15_netsu",
+      "chineseText": "发热，体温"
+    },
+    {
+      "text": "睡眠",
+      "reading": "すいみん",
+      "meaning": "睡眠",
+      "slug": "suimin",
+      "romaji": "suimin",
+      "key": "l15_suimin",
+      "chineseText": "睡眠"
+    },
+    {
+      "text": "お風呂",
+      "reading": "おふろ",
+      "meaning": "浴缸；洗澡",
+      "slug": "ofuro",
+      "romaji": "ofuro",
+      "rubyParts": [
+        {
+          "text": "お"
+        },
+        {
+          "text": "風呂",
+          "reading": "ふろ"
+        }
+      ],
+      "key": "l15_ofuro",
+      "chineseText": "浴缸，洗澡"
+    },
+    {
+      "text": "薬局",
+      "reading": "やっきょく",
+      "meaning": "药店",
+      "slug": "yakkyoku",
+      "romaji": "yakkyoku",
+      "key": "l15_yakkyoku",
+      "chineseText": "药店"
+    },
+    {
+      "text": "クーラー",
+      "reading": "くーらー",
+      "meaning": "空调；冷气机",
+      "slug": "kuuraa",
+      "romaji": "kuuraa",
+      "key": "l15_kuuraa",
+      "chineseText": "空调，冷气机"
+    },
+    {
+      "text": "火",
+      "reading": "ひ",
+      "meaning": "火",
+      "slug": "hi",
+      "romaji": "hi",
+      "key": "l15_hi",
+      "chineseText": "火"
+    },
+    {
+      "text": "気",
+      "reading": "き",
+      "meaning": "精神；心思",
+      "slug": "ki",
+      "romaji": "ki",
+      "key": "l15_ki",
+      "chineseText": "精神，心思"
+    },
+    {
+      "text": "打ち合わせ",
+      "reading": "うちあわせ",
+      "meaning": "事先商量；碰头",
+      "slug": "uchiawase",
+      "romaji": "uchiawase",
+      "rubyParts": [
+        {
+          "text": "打",
+          "reading": "う"
+        },
+        {
+          "text": "ち"
+        },
+        {
+          "text": "合",
+          "reading": "あ"
+        },
+        {
+          "text": "わせ"
+        }
+      ],
+      "key": "l15_uchiawase",
+      "chineseText": "事先商量，碰头"
+    },
+    {
+      "text": "無理",
+      "reading": "むり",
+      "meaning": "勉强；难以做到",
+      "slug": "muri",
+      "romaji": "muri",
+      "key": "l15_muri",
+      "chineseText": "勉强，难以做到"
+    },
+    {
+      "text": "駐車禁止",
+      "reading": "ちゅうしゃきんし",
+      "meaning": "禁止停车",
+      "slug": "chuushakinshi",
+      "romaji": "chuushakinshi",
+      "key": "l15_chuushakinshi",
+      "chineseText": "禁止停车"
+    },
+    {
+      "text": "立入禁止",
+      "reading": "たちいりきんし",
+      "meaning": "禁止入内",
+      "slug": "tachiirikinshi",
+      "romaji": "tachiirikinshi",
+      "key": "l15_tachiirikinshi",
+      "chineseText": "禁止入内"
+    },
+    {
+      "text": "火気厳禁",
+      "reading": "かきげんきん",
+      "meaning": "严禁烟火",
+      "slug": "kakigenkin",
+      "romaji": "kakigenkin",
+      "key": "l15_kakigenkin",
+      "chineseText": "严禁烟火"
+    },
+    {
+      "text": "撮影禁止",
+      "reading": "さつえいきんし",
+      "meaning": "禁止拍照",
+      "slug": "satsueikinshi",
+      "romaji": "satsueikinshi",
+      "key": "l15_satsueikinshi",
+      "chineseText": "禁止拍照"
+    },
+    {
+      "text": "乗ります",
+      "reading": "のります",
+      "meaning": "乘坐",
+      "slug": "norimasu",
+      "romaji": "norimasu",
+      "rubyParts": [
+        {
+          "text": "乗",
+          "reading": "の"
+        },
+        {
+          "text": "ります"
+        }
+      ],
+      "key": "l15_norimasu",
+      "chineseText": "乘坐"
+    },
+    {
+      "text": "使います",
+      "reading": "つかいます",
+      "meaning": "使用",
+      "slug": "tsukaimasu",
+      "romaji": "tsukaimasu",
+      "rubyParts": [
+        {
+          "text": "使",
+          "reading": "つか"
+        },
+        {
+          "text": "います"
+        }
+      ],
+      "key": "l15_tsukaimasu",
+      "chineseText": "使用"
+    },
+    {
+      "text": "座ります",
+      "reading": "すわります",
+      "meaning": "坐下",
+      "slug": "suwarimasu",
+      "romaji": "suwarimasu",
+      "rubyParts": [
+        {
+          "text": "座",
+          "reading": "すわ"
+        },
+        {
+          "text": "ります"
+        }
+      ],
+      "key": "l15_suwarimasu",
+      "chineseText": "坐下"
+    },
+    {
+      "text": "入ります",
+      "reading": "はいります",
+      "meaning": "进入；加入",
+      "slug": "hairimasu",
+      "romaji": "hairimasu",
+      "rubyParts": [
+        {
+          "text": "入",
+          "reading": "はい"
+        },
+        {
+          "text": "ります"
+        }
+      ],
+      "key": "l15_hairimasu",
+      "chineseText": "进入，加入"
+    },
+    {
+      "text": "申します",
+      "reading": "もうします",
+      "meaning": "叫作；说（自谦用语）",
+      "slug": "moushimasu",
+      "romaji": "moushimasu",
+      "rubyParts": [
+        {
+          "text": "申",
+          "reading": "もう"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l15_moushimasu",
+      "chineseText": "叫作，说"
+    },
+    {
+      "text": "とります",
+      "reading": "とります",
+      "meaning": "取；取得",
+      "slug": "torimasu",
+      "romaji": "torimasu",
+      "key": "l15_torimasu",
+      "chineseText": "取，取得"
+    },
+    {
+      "text": "歌います",
+      "reading": "うたいます",
+      "meaning": "唱歌",
+      "slug": "utaimasu",
+      "romaji": "utaimasu",
+      "rubyParts": [
+        {
+          "text": "歌",
+          "reading": "うた"
+        },
+        {
+          "text": "います"
+        }
+      ],
+      "key": "l15_utaimasu",
+      "chineseText": "唱歌"
+    },
+    {
+      "text": "伝えます",
+      "reading": "つたえます",
+      "meaning": "传达；转告",
+      "slug": "tsutaemasu",
+      "romaji": "tsutaemasu",
+      "rubyParts": [
+        {
+          "text": "伝",
+          "reading": "つた"
+        },
+        {
+          "text": "えます"
+        }
+      ],
+      "key": "l15_tsutaemasu",
+      "chineseText": "传达，转告"
+    },
+    {
+      "text": "止めます",
+      "reading": "とめます",
+      "meaning": "停下；制止",
+      "slug": "tomemasu",
+      "romaji": "tomemasu",
+      "rubyParts": [
+        {
+          "text": "止",
+          "reading": "と"
+        },
+        {
+          "text": "めます"
+        }
+      ],
+      "key": "l15_tomemasu",
+      "chineseText": "停下，制止"
+    },
+    {
+      "text": "温かい",
+      "reading": "あたたかい",
+      "meaning": "温热；暖和",
+      "slug": "atatakai",
+      "romaji": "atatakai",
+      "rubyParts": [
+        {
+          "text": "温",
+          "reading": "あたた"
+        },
+        {
+          "text": "かい"
+        }
+      ],
+      "key": "l15_atatakai",
+      "chineseText": "温热，暖和"
+    },
+    {
+      "text": "大丈夫",
+      "reading": "だいじょうぶ",
+      "meaning": "没事；没问题",
+      "slug": "daijoubu",
+      "romaji": "daijoubu",
+      "key": "l15_daijoubu",
+      "chineseText": "没事，没问题"
+    },
+    {
+      "text": "だめ",
+      "reading": "だめ",
+      "meaning": "不行",
+      "slug": "dame",
+      "romaji": "dame",
+      "key": "l15_dame",
+      "chineseText": "不行"
+    },
+    {
+      "text": "十分",
+      "reading": "じゅうぶん",
+      "meaning": "充分；足够",
+      "slug": "juubun",
+      "romaji": "juubun",
+      "key": "l15_juubun",
+      "chineseText": "充分，足够"
+    },
+    {
+      "text": "もちろん",
+      "reading": "もちろん",
+      "meaning": "当然",
+      "slug": "mochiron",
+      "romaji": "mochiron",
+      "key": "l15_mochiron",
+      "chineseText": "当然"
+    },
+    {
+      "text": "ゆっくり",
+      "reading": "ゆっくり",
+      "meaning": "慢慢地；好好地",
+      "slug": "yukkuri",
+      "romaji": "yukkuri",
+      "key": "l15_yukkuri",
+      "chineseText": "慢慢地，好好地"
+    },
+    {
+      "text": "もしもし",
+      "reading": "もしもし",
+      "meaning": "喂（接电话时说）",
+      "slug": "moshimoshi",
+      "romaji": "moshimoshi",
+      "key": "l15_moshimoshi",
+      "chineseText": "喂"
+    },
+    {
+      "text": "いえ",
+      "reading": "いえ",
+      "meaning": "不；不是",
+      "slug": "ie",
+      "romaji": "ie",
+      "key": "l15_ie",
+      "chineseText": "不，不是"
+    },
+    {
+      "text": "お大事に",
+      "reading": "おだいじに",
+      "meaning": "请多保重（对病人说）",
+      "slug": "odaijini",
+      "romaji": "odaijini",
+      "rubyParts": [
+        {
+          "text": "お"
+        },
+        {
+          "text": "大事",
+          "reading": "だいじ"
+        },
+        {
+          "text": "に"
+        }
+      ],
+      "key": "l15_odaijini",
+      "chineseText": "请多保重"
+    },
+    {
+      "text": "いけません",
+      "reading": "いけません",
+      "meaning": "不行；不可以",
+      "slug": "ikemasen",
+      "romaji": "ikemasen",
+      "key": "l15_ikemasen",
+      "chineseText": "不行，不可以"
+    },
+    {
+      "text": "かまいません",
+      "reading": "かまいません",
+      "meaning": "没关系",
+      "slug": "kamaimasen",
+      "romaji": "kamaimasen",
+      "key": "l15_kamaimasen",
+      "chineseText": "没关系"
+    },
+    {
+      "text": "まだです",
+      "reading": "まだです",
+      "meaning": "还没有",
+      "slug": "madadesu",
+      "romaji": "madadesu",
+      "key": "l15_madadesu",
+      "chineseText": "还没有"
+    },
+    {
+      "text": "気をつけます",
+      "reading": "きをつけます",
+      "meaning": "注意；小心",
+      "slug": "kiwotsukemasu",
+      "romaji": "kiwotsukemasu",
+      "rubyParts": [
+        {
+          "text": "気",
+          "reading": "き"
+        },
+        {
+          "text": "をつけます"
+        }
+      ],
+      "key": "l15_kiwotsukemasu",
+      "chineseText": "注意，小心"
+    },
+    {
+      "text": "無理をします",
+      "reading": "むりをします",
+      "meaning": "勉强自己",
+      "slug": "muriwoshimasu",
+      "romaji": "muriwoshimasu",
+      "rubyParts": [
+        {
+          "text": "無理",
+          "reading": "むり"
+        },
+        {
+          "text": "をします"
+        }
+      ],
+      "key": "l15_muriwoshimasu",
+      "chineseText": "勉强自己"
+    },
+    {
+      "text": "睡眠をとります",
+      "reading": "すいみんをとります",
+      "meaning": "保证睡眠；好好睡觉",
+      "slug": "suiminwotorimasu",
+      "romaji": "suiminwotorimasu",
+      "rubyParts": [
+        {
+          "text": "睡眠",
+          "reading": "すいみん"
+        },
+        {
+          "text": "をとります"
+        }
+      ],
+      "key": "l15_suiminwotorimasu",
+      "chineseText": "保证睡眠，好好睡觉"
+    },
+    {
+      "text": "お風呂に入ります",
+      "reading": "おふろにはいります",
+      "meaning": "洗澡；泡澡",
+      "slug": "ofuronihairimasu",
+      "romaji": "ofuronihairimasu",
+      "rubyParts": [
+        {
+          "text": "お"
+        },
+        {
+          "text": "風呂",
+          "reading": "ふろ"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "入",
+          "reading": "はい"
+        },
+        {
+          "text": "ります"
+        }
+      ],
+      "key": "l15_ofuronihairimasu",
+      "chineseText": "洗澡，泡澡"
+    }
+  ],
+  "missing_japanese": []
+}

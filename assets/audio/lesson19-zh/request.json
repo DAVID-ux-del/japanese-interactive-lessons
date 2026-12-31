@@ -1,0 +1,587 @@
+{
+  "lesson": "lesson19",
+  "number": 19,
+  "count": 40,
+  "reference_original": "/Users/bytedance/Documents/日语互动/assets/audio/lesson19-zh/reference-japanese.wav",
+  "reference_source": "Concatenation of first 12 currently used Japanese word MP3s, without voice synthesis",
+  "items": [
+    {
+      "text": "品物",
+      "reading": "しなもの",
+      "meaning": "物品；商品",
+      "slug": "shinamono",
+      "romaji": "shinamono",
+      "key": "l19_shinamono",
+      "chineseText": "物品，商品"
+    },
+    {
+      "text": "お皿",
+      "reading": "おさら",
+      "meaning": "盘子",
+      "slug": "osara",
+      "romaji": "osara",
+      "rubyParts": [
+        {
+          "text": "お"
+        },
+        {
+          "text": "皿",
+          "reading": "さら"
+        }
+      ],
+      "key": "l19_osara",
+      "chineseText": "盘子"
+    },
+    {
+      "text": "ごみ",
+      "reading": "ごみ",
+      "meaning": "垃圾",
+      "slug": "gomi",
+      "romaji": "gomi",
+      "key": "l19_gomi",
+      "chineseText": "垃圾"
+    },
+    {
+      "text": "初心者",
+      "reading": "しょしんしゃ",
+      "meaning": "初学者",
+      "slug": "shoshinsha",
+      "romaji": "shoshinsha",
+      "key": "l19_shoshinsha",
+      "chineseText": "初学者"
+    },
+    {
+      "text": "上級者",
+      "reading": "じょうきゅうしゃ",
+      "meaning": "熟练者",
+      "slug": "joukyuusha",
+      "romaji": "joukyuusha",
+      "key": "l19_joukyuusha",
+      "chineseText": "熟练者"
+    },
+    {
+      "text": "高級",
+      "reading": "こうきゅう",
+      "meaning": "高级",
+      "slug": "koukyuu",
+      "romaji": "koukyuu",
+      "key": "l19_koukyuu",
+      "chineseText": "高级"
+    },
+    {
+      "text": "上級クラス",
+      "reading": "じょうきゅうくらす",
+      "meaning": "高级班",
+      "slug": "joukyuukurasu",
+      "romaji": "joukyuukurasu",
+      "rubyParts": [
+        {
+          "text": "上級",
+          "reading": "じょうきゅう"
+        },
+        {
+          "text": "クラス",
+          "reading": "くらす"
+        }
+      ],
+      "key": "l19_joukyuukurasu",
+      "chineseText": "高级班"
+    },
+    {
+      "text": "英会話",
+      "reading": "えいかいわ",
+      "meaning": "英语会话",
+      "slug": "eikaiwa",
+      "romaji": "eikaiwa",
+      "key": "l19_eikaiwa",
+      "chineseText": "英语会话"
+    },
+    {
+      "text": "コース",
+      "reading": "こーす",
+      "meaning": "路线；滑道",
+      "slug": "koosu",
+      "romaji": "koosu",
+      "key": "l19_koosu",
+      "chineseText": "路线，滑道"
+    },
+    {
+      "text": "スキー",
+      "reading": "すきー",
+      "meaning": "滑雪",
+      "slug": "sukii",
+      "romaji": "sukii",
+      "key": "l19_sukii",
+      "chineseText": "滑雪"
+    },
+    {
+      "text": "レポート",
+      "reading": "れぽーと",
+      "meaning": "报告",
+      "slug": "repooto",
+      "romaji": "repooto",
+      "key": "l19_repooto",
+      "chineseText": "报告"
+    },
+    {
+      "text": "パスポート",
+      "reading": "ぱすぽーと",
+      "meaning": "护照",
+      "slug": "pasupooto",
+      "romaji": "pasupooto",
+      "key": "l19_pasupooto",
+      "chineseText": "护照"
+    },
+    {
+      "text": "のど",
+      "reading": "のど",
+      "meaning": "喉咙",
+      "slug": "nodo",
+      "romaji": "nodo",
+      "key": "l19_nodo",
+      "chineseText": "喉咙"
+    },
+    {
+      "text": "触ります",
+      "reading": "さわります",
+      "meaning": "碰；触摸",
+      "slug": "sawarimasu",
+      "romaji": "sawarimasu",
+      "rubyParts": [
+        {
+          "text": "触",
+          "reading": "さわ"
+        },
+        {
+          "text": "ります"
+        }
+      ],
+      "key": "l19_sawarimasu",
+      "chineseText": "碰，触摸"
+    },
+    {
+      "text": "脱ぎます",
+      "reading": "ぬぎます",
+      "meaning": "脱下（衣帽、鞋等）",
+      "slug": "nugimasu",
+      "romaji": "nugimasu",
+      "rubyParts": [
+        {
+          "text": "脱",
+          "reading": "ぬ"
+        },
+        {
+          "text": "ぎます"
+        }
+      ],
+      "key": "l19_nugimasu",
+      "chineseText": "脱下"
+    },
+    {
+      "text": "転びます",
+      "reading": "ころびます",
+      "meaning": "摔倒；跌倒",
+      "slug": "korobimasu",
+      "romaji": "korobimasu",
+      "rubyParts": [
+        {
+          "text": "転",
+          "reading": "ころ"
+        },
+        {
+          "text": "びます"
+        }
+      ],
+      "key": "l19_korobimasu",
+      "chineseText": "摔倒，跌倒"
+    },
+    {
+      "text": "渇きます",
+      "reading": "かわきます",
+      "meaning": "口渴",
+      "slug": "kawakimasu",
+      "romaji": "kawakimasu",
+      "rubyParts": [
+        {
+          "text": "渇",
+          "reading": "かわ"
+        },
+        {
+          "text": "きます"
+        }
+      ],
+      "key": "l19_kawakimasu",
+      "chineseText": "口渴"
+    },
+    {
+      "text": "治ります",
+      "reading": "なおります",
+      "meaning": "痊愈；病好了",
+      "slug": "naorimasu",
+      "romaji": "naorimasu",
+      "rubyParts": [
+        {
+          "text": "治",
+          "reading": "なお"
+        },
+        {
+          "text": "ります"
+        }
+      ],
+      "key": "l19_naorimasu",
+      "chineseText": "痊愈，病好了"
+    },
+    {
+      "text": "滑ります",
+      "reading": "すべります",
+      "meaning": "滑；滑行",
+      "slug": "suberimasu",
+      "romaji": "suberimasu",
+      "rubyParts": [
+        {
+          "text": "滑",
+          "reading": "すべ"
+        },
+        {
+          "text": "ります"
+        }
+      ],
+      "key": "l19_suberimasu",
+      "chineseText": "滑，滑行"
+    },
+    {
+      "text": "呼びます",
+      "reading": "よびます",
+      "meaning": "呼喊；叫",
+      "slug": "yobimasu",
+      "romaji": "yobimasu",
+      "rubyParts": [
+        {
+          "text": "呼",
+          "reading": "よ"
+        },
+        {
+          "text": "びます"
+        }
+      ],
+      "key": "l19_yobimasu",
+      "chineseText": "呼喊，叫"
+    },
+    {
+      "text": "返します",
+      "reading": "かえします",
+      "meaning": "归还",
+      "slug": "kaeshimasu",
+      "romaji": "kaeshimasu",
+      "rubyParts": [
+        {
+          "text": "返",
+          "reading": "かえ"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l19_kaeshimasu",
+      "chineseText": "归还"
+    },
+    {
+      "text": "手伝います",
+      "reading": "てつだいます",
+      "meaning": "帮忙",
+      "slug": "tetsudaimasu",
+      "romaji": "tetsudaimasu",
+      "rubyParts": [
+        {
+          "text": "手伝",
+          "reading": "てつだ"
+        },
+        {
+          "text": "います"
+        }
+      ],
+      "key": "l19_tetsudaimasu",
+      "chineseText": "帮忙"
+    },
+    {
+      "text": "運びます",
+      "reading": "はこびます",
+      "meaning": "搬运",
+      "slug": "hakobimasu",
+      "romaji": "hakobimasu",
+      "rubyParts": [
+        {
+          "text": "運",
+          "reading": "はこ"
+        },
+        {
+          "text": "びます"
+        }
+      ],
+      "key": "l19_hakobimasu",
+      "chineseText": "搬运"
+    },
+    {
+      "text": "なくします",
+      "reading": "なくします",
+      "meaning": "丢；丢失",
+      "slug": "nakushimasu",
+      "romaji": "nakushimasu",
+      "key": "l19_nakushimasu",
+      "chineseText": "丢，丢失"
+    },
+    {
+      "text": "落とします",
+      "reading": "おとします",
+      "meaning": "弄掉；使落下",
+      "slug": "otoshimasu",
+      "romaji": "otoshimasu",
+      "rubyParts": [
+        {
+          "text": "落",
+          "reading": "お"
+        },
+        {
+          "text": "とします"
+        }
+      ],
+      "key": "l19_otoshimasu",
+      "chineseText": "弄掉，使落下"
+    },
+    {
+      "text": "置きます",
+      "reading": "おきます",
+      "meaning": "放置",
+      "slug": "okimasu",
+      "romaji": "okimasu",
+      "rubyParts": [
+        {
+          "text": "置",
+          "reading": "お"
+        },
+        {
+          "text": "きます"
+        }
+      ],
+      "key": "l19_okimasu",
+      "chineseText": "放置"
+    },
+    {
+      "text": "払います",
+      "reading": "はらいます",
+      "meaning": "支付",
+      "slug": "haraimasu",
+      "romaji": "haraimasu",
+      "rubyParts": [
+        {
+          "text": "払",
+          "reading": "はら"
+        },
+        {
+          "text": "います"
+        }
+      ],
+      "key": "l19_haraimasu",
+      "chineseText": "支付"
+    },
+    {
+      "text": "立ちます",
+      "reading": "たちます",
+      "meaning": "站；站立",
+      "slug": "tachimasu",
+      "romaji": "tachimasu",
+      "rubyParts": [
+        {
+          "text": "立",
+          "reading": "た"
+        },
+        {
+          "text": "ちます"
+        }
+      ],
+      "key": "l19_tachimasu",
+      "chineseText": "站，站立"
+    },
+    {
+      "text": "忘れます",
+      "reading": "わすれます",
+      "meaning": "忘记",
+      "slug": "wasuremasu",
+      "romaji": "wasuremasu",
+      "rubyParts": [
+        {
+          "text": "忘",
+          "reading": "わす"
+        },
+        {
+          "text": "れます"
+        }
+      ],
+      "key": "l19_wasuremasu",
+      "chineseText": "忘记"
+    },
+    {
+      "text": "慌てます",
+      "reading": "あわてます",
+      "meaning": "慌张；惊慌；着急",
+      "slug": "awatemasu",
+      "romaji": "awatemasu",
+      "rubyParts": [
+        {
+          "text": "慌",
+          "reading": "あわ"
+        },
+        {
+          "text": "てます"
+        }
+      ],
+      "key": "l19_awatemasu",
+      "chineseText": "慌张，惊慌，着急"
+    },
+    {
+      "text": "捨てます",
+      "reading": "すてます",
+      "meaning": "扔；扔掉",
+      "slug": "sutemasu",
+      "romaji": "sutemasu",
+      "rubyParts": [
+        {
+          "text": "捨",
+          "reading": "す"
+        },
+        {
+          "text": "てます"
+        }
+      ],
+      "key": "l19_sutemasu",
+      "chineseText": "扔，扔掉"
+    },
+    {
+      "text": "残業します",
+      "reading": "ざんぎょうします",
+      "meaning": "加班",
+      "slug": "zangyoushimasu",
+      "romaji": "zangyoushimasu",
+      "rubyParts": [
+        {
+          "text": "残業",
+          "reading": "ざんぎょう"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l19_zangyoushimasu",
+      "chineseText": "加班"
+    },
+    {
+      "text": "心配します",
+      "reading": "しんぱいします",
+      "meaning": "担心",
+      "slug": "shinpaishimasu",
+      "romaji": "shinpaishimasu",
+      "rubyParts": [
+        {
+          "text": "心配",
+          "reading": "しんぱい"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l19_shinpaishimasu",
+      "chineseText": "担心"
+    },
+    {
+      "text": "本当",
+      "reading": "ほんとう",
+      "meaning": "真的；事实",
+      "slug": "hontou",
+      "romaji": "hontou",
+      "key": "l19_hontou",
+      "chineseText": "真的，事实"
+    },
+    {
+      "text": "早く",
+      "reading": "はやく",
+      "meaning": "早点儿；快点",
+      "slug": "hayaku",
+      "romaji": "hayaku",
+      "rubyParts": [
+        {
+          "text": "早",
+          "reading": "はや"
+        },
+        {
+          "text": "く"
+        }
+      ],
+      "key": "l19_hayaku",
+      "chineseText": "早点儿，快点"
+    },
+    {
+      "text": "やっと",
+      "reading": "やっと",
+      "meaning": "好不容易；终于",
+      "slug": "yatto",
+      "romaji": "yatto",
+      "key": "l19_yatto",
+      "chineseText": "好不容易，终于"
+    },
+    {
+      "text": "だいぶ",
+      "reading": "だいぶ",
+      "meaning": "很；相当地",
+      "slug": "daibu",
+      "romaji": "daibu",
+      "key": "l19_daibu",
+      "chineseText": "很，相当地"
+    },
+    {
+      "text": "初めて",
+      "reading": "はじめて",
+      "meaning": "第一次",
+      "slug": "hajimete",
+      "romaji": "hajimete",
+      "rubyParts": [
+        {
+          "text": "初",
+          "reading": "はじ"
+        },
+        {
+          "text": "めて"
+        }
+      ],
+      "key": "l19_hajimete",
+      "chineseText": "第一次"
+    },
+    {
+      "text": "先に",
+      "reading": "さきに",
+      "meaning": "先；提前",
+      "slug": "sakini",
+      "romaji": "sakini",
+      "rubyParts": [
+        {
+          "text": "先",
+          "reading": "さき"
+        },
+        {
+          "text": "に"
+        }
+      ],
+      "key": "l19_sakini",
+      "chineseText": "先，提前"
+    },
+    {
+      "text": "山田",
+      "reading": "やまだ",
+      "meaning": "山田（日本姓氏）",
+      "slug": "yamada",
+      "romaji": "yamada",
+      "key": "l19_yamada",
+      "chineseText": "山田"
+    }
+  ],
+  "missing_japanese": []
+}

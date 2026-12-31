@@ -1,0 +1,1064 @@
+{
+  "lesson": "lesson15",
+  "count": 44,
+  "reference_original": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/reference-japanese.wav",
+  "files": [
+    {
+      "key": "l15_booto",
+      "text": "小船，小艇",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_booto-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_booto.mp3",
+      "original_sha256": "fd7c450a5e277220cd3b9a8f2e4bacd8a36446c5cb895a27f75dc0ceb9772c91",
+      "final_sha256": "38e4e0902b963e26d799c5f0f560db3a27aaa028348165fdeeef6acda4e9f2e5",
+      "source_trim_seconds": [
+        0.02,
+        2.09
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.933061,
+      "peak": 0.821868896484375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_benchi",
+      "text": "长椅",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_benchi-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_benchi.mp3",
+      "original_sha256": "b4d88d932466187f1e9f802a441dce3ee308a258777e3d1409c8ffaee168d11a",
+      "final_sha256": "17d1939828bafd191ed6471d1c8f716fba6466689a5b673e5842ab9b92223fdd",
+      "source_trim_seconds": [
+        0.01,
+        0.9293
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.044898,
+      "peak": 0.9683074951171875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_shiyakusho",
+      "text": "市政府",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_shiyakusho-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_shiyakusho.mp3",
+      "original_sha256": "3ccb863fa591e1e50e8141873d46f1a716a1429fdd56390c5c6f1c3153580c80",
+      "final_sha256": "65f9aad40bfa297c806344c52726ec02755f1243da12b2d1e453d39bfe3de894",
+      "source_trim_seconds": [
+        0.02,
+        0.9584
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.07102,
+      "peak": 0.7943115234375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_keitaidenwa",
+      "text": "手机",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_keitaidenwa-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_keitaidenwa.mp3",
+      "original_sha256": "362b4ec490e7c2523c88e9fdc779489f07bf7e7a0067936872928269c85cb155",
+      "final_sha256": "25bc85a05d69376e455ffbdbd986d0634dd13a7e651adaf5a410846c245b4d77",
+      "source_trim_seconds": [
+        0.02,
+        0.8499
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.966531,
+      "peak": 0.86456298828125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_kin_en",
+      "text": "禁止吸烟",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_kin_en-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_kin_en.mp3",
+      "original_sha256": "8bdf0cd9da67b14000e1a891f5104f9b6a1acd97d2e64ffbe744a188fc353a39",
+      "final_sha256": "b5c8d80d75097ca808cdb85ba160c2fd00e4595a50bc65da591225010af31687",
+      "source_trim_seconds": [
+        0.02,
+        1.1592
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.227755,
+      "peak": 0.788330078125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_kaze",
+      "text": "感冒",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_kaze-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_kaze.mp3",
+      "original_sha256": "5a87a4e18d8febc6c1abdb6709b63f10db727f7dc50bf205d0cb0d30055ba661",
+      "final_sha256": "49c84ade28ac09301bca0bf5fe3858399c7f4a7e05c66c9f4d20f63a1df50577",
+      "source_trim_seconds": [
+        0,
+        0.66
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.862041,
+      "peak": 0.68414306640625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_netsu",
+      "text": "发热，体温",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_netsu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_netsu.mp3",
+      "original_sha256": "85452b90c19456b1b44edd92bf0dadabdefe163334e72c6fb25b6b8617f40613",
+      "final_sha256": "728db9068f61809bd6302ea893c8ce3c5d0946ae02a12949d4124dd04677d7f6",
+      "source_trim_seconds": [
+        0.02,
+        1.9158
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.802449,
+      "peak": 0.7401123046875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_suimin",
+      "text": "睡眠",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_suimin-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_suimin.mp3",
+      "original_sha256": "7527e36271d76c10feb1c04bac260510215f6195d46c33eb40e9ba7a93846fec",
+      "final_sha256": "2f34a8430cef3e04837c425d395110c6597c47a56a5feca4520ffa9ef6fc1f46",
+      "source_trim_seconds": [
+        0.02,
+        0.951
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.07102,
+      "peak": 0.572113037109375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_ofuro",
+      "text": "浴缸，洗澡",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_ofuro-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_ofuro.mp3",
+      "original_sha256": "196ff117767d1ceb52de72fdb9171c1dae39f22ffdd2c246597670c28f2632a6",
+      "final_sha256": "214ba9257803b46a85daa76cab1e9b1880be13efa5ab9e4bb649ba69929882ed",
+      "source_trim_seconds": [
+        0.01,
+        1.8114
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.724082,
+      "peak": 0.967864990234375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_yakkyoku",
+      "text": "药店",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_yakkyoku-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_yakkyoku.mp3",
+      "original_sha256": "26ae12d520add5aaf8134963870fba03063aa22a0fcf14492266ad88e0e6d6a8",
+      "final_sha256": "570c01621243d8bbf1dd264609e45b73723d924357d65a4bc9a00158d6fef318",
+      "source_trim_seconds": [
+        0.01,
+        0.74
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.914286,
+      "peak": 0.6488189697265625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_kuuraa",
+      "text": "空调，冷气机",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_kuuraa-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_kuuraa.mp3",
+      "original_sha256": "ddef0886fb5d916fe4d453c8c1f950b087aeb33d9bbad83ccfc6c231da79e36f",
+      "final_sha256": "15439e02f747c0ccb4862b0a59c4665d3fadd6b30911d173cc9be8e442577994",
+      "source_trim_seconds": [
+        0.01,
+        2.1
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.959184,
+      "peak": 0.7162628173828125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_hi",
+      "text": "火",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_hi-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_hi.mp3",
+      "original_sha256": "3fbb083174dfe1ca7c69813adebcfe174bdf2d3d6e7df2e4925f324ed699a238",
+      "final_sha256": "bf5e5b64d6c08cfa4f55b899112aafa84bf10907139ba2498d9ec41c31380785",
+      "source_trim_seconds": [
+        0.04,
+        0.5641
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.757551,
+      "peak": 0.61273193359375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_ki",
+      "text": "精神，心思",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_ki-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_ki.mp3",
+      "original_sha256": "7465dc3140db85bd0f269f611b28b36d8c39d877af7b8310f1d4a8aedc7e7e06",
+      "final_sha256": "71d30d3ceb5b5ca7fc0865d09a38e00e9c07ba18e4511ae0cf6aa55d2eaaa70c",
+      "source_trim_seconds": [
+        0.01,
+        1.74
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.671837,
+      "peak": 0.967132568359375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_uchiawase",
+      "text": "事先商量，碰头",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_uchiawase-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_uchiawase.mp3",
+      "original_sha256": "ad9a17954f2048040c284d625b611615216666eed2c10142cf013500f46e9b26",
+      "final_sha256": "95c8143ea8770bca6875c2f0e136fa7ab2f6f7d9362e16e7c3be8bdff4720a35",
+      "source_trim_seconds": [
+        0.02,
+        2.2757
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 2.089796,
+      "peak": 0.7244110107421875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_muri",
+      "text": "勉强，难以做到",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_muri-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_muri.mp3",
+      "original_sha256": "8eea535f714e2da0730c00a5a41a8f40a963398487e9d2b07e2c1375d46b8bf4",
+      "final_sha256": "dccc78fdcee23f48de786db0e730e395c4ad7902c15a1fb7019334fcc2c75b74",
+      "source_trim_seconds": [
+        0.01,
+        2.2501
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 2.063673,
+      "peak": 0.970062255859375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_chuushakinshi",
+      "text": "禁止停车",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_chuushakinshi-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_chuushakinshi.mp3",
+      "original_sha256": "e576dd4e373b2fc9473de05339c3a114b4f1814414aa13bb19672c1490ea8a25",
+      "final_sha256": "0862b9c6f50d021a18e09554ddf6b4b6b58654271e2dd6d5d6fa5cda378ba7ec",
+      "source_trim_seconds": [
+        0.02,
+        1.3549
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.358367,
+      "peak": 0.63702392578125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_tachiirikinshi",
+      "text": "禁止入内",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_tachiirikinshi-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_tachiirikinshi.mp3",
+      "original_sha256": "e91fd8887bafd6dfce9b18d4c7c979b77e9c9b35cd211673b9162dedcc30c346",
+      "final_sha256": "8609c14c2c9a5b90813d229f7d7f6673a901bb4fe94dd08c48e8b6712f53b309",
+      "source_trim_seconds": [
+        0.01,
+        1.0254
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.123265,
+      "peak": 0.7928314208984375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_kakigenkin",
+      "text": "严禁烟火",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_kakigenkin-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_kakigenkin.mp3",
+      "original_sha256": "e5a53b88d25cfca88cfcfb5e717546ab7c4907918c677ac7fa08b4f5d41e781d",
+      "final_sha256": "7b0c1423a34d9c23482092bfb14ea6e56d4f70d0ed7ac8e982dff93f17a056df",
+      "source_trim_seconds": [
+        0,
+        1.437
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.436735,
+      "peak": 0.54986572265625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_satsueikinshi",
+      "text": "禁止拍照",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_satsueikinshi-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_satsueikinshi.mp3",
+      "original_sha256": "25a37e7130d946aaa7b7a514e6f78f6b829f0b186ca2a7655a11491b117b21e0",
+      "final_sha256": "de7afc427ffbdeaf0861a5b999f013326f4be31d564f61e004913bb56894eb9f",
+      "source_trim_seconds": [
+        0.01,
+        1.2387
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.28,
+      "peak": 0.7114105224609375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_norimasu",
+      "text": "乘坐",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_norimasu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_norimasu.mp3",
+      "original_sha256": "fd66781e8584c2993a078843b15c5a3f8962195b574f9f76543f6bae62183dd8",
+      "final_sha256": "577334a6ce2661826d4cbb2033a440f6448506e637e5fcc45e74fd390929c59e",
+      "source_trim_seconds": [
+        0.01,
+        0.7093
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.888163,
+      "peak": 0.6812591552734375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_tsukaimasu",
+      "text": "使用",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_tsukaimasu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_tsukaimasu.mp3",
+      "original_sha256": "582be08fcbe3e409ce442600a9ea25dacc132ad7ea08c8a48734a1314cb317b0",
+      "final_sha256": "5d9e34499093715af5cb18827fcd70a2c07f335f0d3a43845b3c4a5dcb85902b",
+      "source_trim_seconds": [
+        0.02,
+        0.725
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.888163,
+      "peak": 0.6016693115234375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_suwarimasu",
+      "text": "坐下",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_suwarimasu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_suwarimasu.mp3",
+      "original_sha256": "9c0468efe8c321f5b3932b22017f44581259ceefc9761b35427d723fb8dfe85a",
+      "final_sha256": "0d1f0437d618fe2c5293aedfa52f4836e84360f412f4e4028f1e0d782fc385b6",
+      "source_trim_seconds": [
+        0.02,
+        0.67
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.835918,
+      "peak": 0.6349334716796875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_hairimasu",
+      "text": "进入，加入",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_hairimasu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_hairimasu.mp3",
+      "original_sha256": "bccfcde716fdb1ec6abfe8b431f754f04733a2703f55576081c1fbd4db7ec68d",
+      "final_sha256": "bd6a5673ba86ab2a04a65629db5cbef56861d05caf33c5b314354456a2576ddf",
+      "source_trim_seconds": [
+        0.01,
+        1.7295
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.671837,
+      "peak": 0.6991729736328125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_moushimasu",
+      "text": "叫作，说",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_moushimasu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_moushimasu.mp3",
+      "original_sha256": "5c566552bdfba9e26a4e30869ba2fe10c20cca2b780ac233508d52af6563648c",
+      "final_sha256": "7ae5b70ddea4a5593effb727f0172c5ee63490e4d247df1896f9d822fcf25d99",
+      "source_trim_seconds": [
+        0.02,
+        1.4892
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.48898,
+      "peak": 0.795928955078125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_torimasu",
+      "text": "取，取得",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_torimasu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_torimasu.mp3",
+      "original_sha256": "a96c88419d70c6d2425033bb2a07b6a7d9f3a271f7cfb166c33b952de604a71b",
+      "final_sha256": "2c967f809c94caeea483503867b88bc681e4560f6b0c35fbb16666699b3b84b1",
+      "source_trim_seconds": [
+        0.02,
+        1.76
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.697959,
+      "peak": 0.95074462890625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_utaimasu",
+      "text": "唱歌",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_utaimasu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_utaimasu.mp3",
+      "original_sha256": "7349979fa49679c69262a75df82d4e6bf784cb9224be8f58b0e028e84c88a79b",
+      "final_sha256": "e691058ca51d5a7613718ea83f125329a6eecbcc3cffd8483e377bdce0fb5b7c",
+      "source_trim_seconds": [
+        0.01,
+        0.87
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.018776,
+      "peak": 0.6814117431640625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_tsutaemasu",
+      "text": "传达，转告",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_tsutaemasu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_tsutaemasu.mp3",
+      "original_sha256": "cc92915ea808c189d4386e4cfa8ec0bf58027af7eec031e5b14fe052e6fdda46",
+      "final_sha256": "abcc493891b5f45cb3dcff3d027448ae91494623e575e9c5ae467c3bae900e52",
+      "source_trim_seconds": [
+        0.01,
+        1.9226
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.802449,
+      "peak": 0.7357635498046875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_tomemasu",
+      "text": "停下，制止",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_tomemasu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_tomemasu.mp3",
+      "original_sha256": "d26e62c268ed3eaafcbf10438d799c66355eaa92decc52ae83de21686be4f601",
+      "final_sha256": "6c495841492236ffd7bb2a8f475573a7153044e5b9561698930574aea88e6cee",
+      "source_trim_seconds": [
+        0.01,
+        1.869
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.776327,
+      "peak": 0.73828125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_atatakai",
+      "text": "温热，暖和",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_atatakai-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_atatakai.mp3",
+      "original_sha256": "f174c266c0f9848e65376223c742f70c649a21835bf4206458a891b319a87404",
+      "final_sha256": "a91825db8db4f171b058c95ae295cb1ae2c903df1c98a9567e1b8b4f171dfd52",
+      "source_trim_seconds": [
+        0.01,
+        1.97
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.854694,
+      "peak": 0.7369384765625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_daijoubu",
+      "text": "没事，没问题",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_daijoubu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_daijoubu.mp3",
+      "original_sha256": "f158f98dcce249d66398649cefcfe4e09fa7043e78cde04f35d7a297880578cc",
+      "final_sha256": "55884d6f14be6d42e55bb8dec4eb8d083267f155a89d9ca7ccaaa26b13897eca",
+      "source_trim_seconds": [
+        0.01,
+        1.8914
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.802449,
+      "peak": 0.7318115234375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_dame",
+      "text": "不行",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_dame-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_dame.mp3",
+      "original_sha256": "049ed807c3f29aaca8e1b6055dfe71d03ccc914c5415944d677ef0d2ecd2c839",
+      "final_sha256": "29905e52c34245d82fe83ea18180df8cbca9876d07842c2d6be9ca37db5fa74c",
+      "source_trim_seconds": [
+        0.01,
+        0.7298
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.888163,
+      "peak": 0.80340576171875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_juubun",
+      "text": "充分，足够",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_juubun-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_juubun.mp3",
+      "original_sha256": "c9606f1c6bf90b206ace3c3c6d98843874d4e8ba61e14496c13f7c4c3147a331",
+      "final_sha256": "e79554b5226b2b4a8f9ac3503fc1cab38b5bb3a8a57b1f04cdbb5e377a09e17f",
+      "source_trim_seconds": [
+        0.02,
+        1.9855
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.854694,
+      "peak": 0.823577880859375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_mochiron",
+      "text": "当然",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_mochiron-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_mochiron.mp3",
+      "original_sha256": "89285161fcbe2fe7f065565ed4fee8bf05ce35c0de7554085177721816881c06",
+      "final_sha256": "6414477b49686cd4407a3b4a20cbb9ed104740ffc709edb9206b59f04d2a1cdb",
+      "source_trim_seconds": [
+        0,
+        0.76
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.940408,
+      "peak": 0.8955535888671875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_yukkuri",
+      "text": "慢慢地，好好地",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_yukkuri-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_yukkuri.mp3",
+      "original_sha256": "4091aa8bb16853887bcdb065b3f1044afccaa931b0be4d65c8ca38034d4a6500",
+      "final_sha256": "898dbcadc3db278779324d15bd7e299878b43fc37c62a23d822d70086d216535",
+      "source_trim_seconds": [
+        0,
+        2.22
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 2.063673,
+      "peak": 0.7083892822265625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_moshimoshi",
+      "text": "喂",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_moshimoshi-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_moshimoshi.mp3",
+      "original_sha256": "400213efd889da0206f629c3b6a774fc507db75e4e59cb77b9b654f5629aa407",
+      "final_sha256": "b989dec04c3fea98e16d4000f96c4861a3676985e81fd8d0708f86a4048a9447",
+      "source_trim_seconds": [
+        0.01,
+        0.47
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 0.705306,
+      "peak": 0.618133544921875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_ie",
+      "text": "不，不是",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_ie-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_ie.mp3",
+      "original_sha256": "704ba0f76d4ab87b9861d00e82e1c49a99771fecfd6a3f40084be0cf81f2b694",
+      "final_sha256": "dfbc527f5ac42430cb7e30de2eb1972b77cc7cc8f48d4a4df9e186489343766e",
+      "source_trim_seconds": [
+        0.01,
+        1.4676
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.462857,
+      "peak": 0.689178466796875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_odaijini",
+      "text": "请多保重",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_odaijini-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_odaijini.mp3",
+      "original_sha256": "73bc76a7be8e91cdf7a9a90d97c129c26dbe96126899f29b09f97c5b20672c65",
+      "final_sha256": "0c03be8a9ea498a8aced47a99d71e69e8e3f209870614c90eeab8984e9bf4d63",
+      "source_trim_seconds": [
+        0.01,
+        1.26
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.306122,
+      "peak": 0.5989532470703125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_ikemasen",
+      "text": "不行，不可以",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_ikemasen-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_ikemasen.mp3",
+      "original_sha256": "4cb588554b561ca614d0695bf888e410748d0b3aa5fc86f4a99751c9c05056ee",
+      "final_sha256": "a24e82c6f4fc5287cf02aeb59b89068497d147ba70eab2408d6b34ed7a76759c",
+      "source_trim_seconds": [
+        0.01,
+        1.92
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.828571,
+      "peak": 0.7280120849609375,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_kamaimasen",
+      "text": "没关系",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_kamaimasen-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_kamaimasen.mp3",
+      "original_sha256": "db0480095d9d6f2886f94e895b805f25e939a187765129027ec99212951b6197",
+      "final_sha256": "226f5f107f7a334e8a75ed699f5d4d8b233a6f59b69fe24df29804b5fa36c6a6",
+      "source_trim_seconds": [
+        0.01,
+        1.0139
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.123265,
+      "peak": 0.9173126220703125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_madadesu",
+      "text": "还没有",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_madadesu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_madadesu.mp3",
+      "original_sha256": "fa1e6c3aef05807512dc4bb4ca7671e01921a21cf9027153acf34f73d1aff9ce",
+      "final_sha256": "1e74833ccc2b66cf7dc5b517ea1a95859b9e4e5831c621f17806e7935784a4bc",
+      "source_trim_seconds": [
+        0.02,
+        0.88
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.018776,
+      "peak": 0.8760986328125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_kiwotsukemasu",
+      "text": "注意，小心",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_kiwotsukemasu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_kiwotsukemasu.mp3",
+      "original_sha256": "1c167a1db7fb3f9f605d19eb17c42f96fb2ed6097b50c3c997d167c3268b77d5",
+      "final_sha256": "e9969bb64cd6eae85d6401ec4774edf6b35edb0465397cae44bf26dea9690217",
+      "source_trim_seconds": [
+        0.02,
+        1.8213
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.724082,
+      "peak": 0.71514892578125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_muriwoshimasu",
+      "text": "勉强自己",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_muriwoshimasu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_muriwoshimasu.mp3",
+      "original_sha256": "3bedccc2ee4d5986e85073ff5aa2a618559556bf8910ee0e416d385e58c7a45c",
+      "final_sha256": "c7793e4c38bb95276509a3bfd81660da7ab235df85229c4f39af27956bc65f75",
+      "source_trim_seconds": [
+        0.01,
+        1.16
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.227755,
+      "peak": 0.9689483642578125,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_suiminwotorimasu",
+      "text": "保证睡眠，好好睡觉",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_suiminwotorimasu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_suiminwotorimasu.mp3",
+      "original_sha256": "fc9b79ea133ae54ab9923812a3b2176c1eebf221bb6342b8a441f541e719a668",
+      "final_sha256": "57a6153e9237db4c9e1e6ea64491fd47463bf3ac648fabc6072e57d8a4243d57",
+      "source_trim_seconds": [
+        0,
+        2.4098
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 2.194286,
+      "peak": 0.751678466796875,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "key": "l15_ofuronihairimasu",
+      "text": "洗澡，泡澡",
+      "original_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/originals/l15_ofuronihairimasu-original.wav",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/lesson15-zh/l15_ofuronihairimasu.mp3",
+      "original_sha256": "12ff80ed0fbf20745b54e08eeb6e3e7758fbfc207b716a962421c695697dec1c",
+      "final_sha256": "c3a2898e92cc61577229c9114f795f7e6e97b9c61cde38203fed3ad71d70a99a",
+      "source_trim_seconds": [
+        0.02,
+        1.982
+      ],
+      "tempo": 1.3,
+      "preserves_pitch": true,
+      "leading_padding_seconds": 0.06,
+      "trailing_padding_seconds": 0.25,
+      "duration_seconds": 1.854694,
+      "peak": 0.729888916015625,
+      "streams": [
+        {
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ]
+    }
+  ],
+  "added_japanese": []
+}

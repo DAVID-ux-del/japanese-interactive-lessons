@@ -1,0 +1,1103 @@
+{
+  "lesson": 13,
+  "model": "mlx-community/whisper-large-v3-turbo",
+  "items": [
+    {
+      "key": "l13_nimotsu",
+      "expected": "行李，包裹",
+      "start": 0,
+      "end": 1.7920181405895692,
+      "recognized": "行李 包裹"
+    },
+    {
+      "key": "l13_hagaki",
+      "expected": "明信片",
+      "start": 2.1920181405895693,
+      "end": 3.161904761904762,
+      "recognized": " 明信片"
+    },
+    {
+      "key": "l13_kitte",
+      "expected": "邮票",
+      "start": 3.561904761904762,
+      "end": 4.292721088435375,
+      "recognized": " 油票"
+    },
+    {
+      "key": "l13_hikidashi",
+      "expected": "抽屉",
+      "start": 4.692721088435374,
+      "end": 5.389251700680273,
+      "recognized": " 抽屉"
+    },
+    {
+      "key": "l13_arubamu",
+      "expected": "相册",
+      "start": 5.789251700680272,
+      "end": 6.615034013605442,
+      "recognized": " 相册"
+    },
+    {
+      "key": "l13_tabako",
+      "expected": "香烟",
+      "start": 7.015034013605442,
+      "end": 7.7765759637188205,
+      "recognized": " 香烟"
+    },
+    {
+      "key": "l13_manga",
+      "expected": "漫画",
+      "start": 8.176575963718822,
+      "end": 8.871179138321997,
+      "recognized": " 漫画"
+    },
+    {
+      "key": "l13_gareeji",
+      "expected": "车库",
+      "start": 9.271179138321996,
+      "end": 9.996371882086168,
+      "recognized": " 车库"
+    },
+    {
+      "key": "l13_shuuri",
+      "expected": "修理",
+      "start": 10.396371882086168,
+      "end": 11.09532879818594,
+      "recognized": " 修理"
+    },
+    {
+      "key": "l13_izakaya",
+      "expected": "居酒屋",
+      "start": 11.495328798185941,
+      "end": 12.240090702947846,
+      "recognized": " 教授"
+    },
+    {
+      "key": "l13_namabiiru",
+      "expected": "生啤酒",
+      "start": 12.640090702947846,
+      "end": 13.593492063492064,
+      "recognized": " 整皮球"
+    },
+    {
+      "key": "l13_yakitori",
+      "expected": "烤鸡肉串",
+      "start": 13.993492063492065,
+      "end": 15.159229024943311,
+      "recognized": " 烤鸡肉串"
+    },
+    {
+      "key": "l13_karaage",
+      "expected": "日式炸鸡，油炸食品",
+      "start": 15.559229024943312,
+      "end": 18.36324263038549,
+      "recognized": " 日式炸鸡 油炸食品"
+    },
+    {
+      "key": "l13_nikujaga",
+      "expected": "土豆炖肉",
+      "start": 18.763242630385488,
+      "end": 19.908956916099772,
+      "recognized": " 土豆炖肉"
+    },
+    {
+      "key": "l13_booringu",
+      "expected": "保龄球",
+      "start": 20.308956916099774,
+      "end": 21.227256235827664,
+      "recognized": " 包林球"
+    },
+    {
+      "key": "l13_kami",
+      "expected": "头发",
+      "start": 21.627256235827666,
+      "end": 22.256145124716554,
+      "recognized": " 头发"
+    },
+    {
+      "key": "l13_zou",
+      "expected": "大象",
+      "start": 22.656145124716556,
+      "end": 23.380000000000003,
+      "recognized": "象"
+    },
+    {
+      "key": "l13_hiru",
+      "expected": "白天，中午",
+      "start": 23.78,
+      "end": 25.635532879818594,
+      "recognized": " 白天 中午"
+    },
+    {
+      "key": "l13_hoka",
+      "expected": "其他，另外",
+      "start": 26.035532879818597,
+      "end": 27.783832199546488,
+      "recognized": " 其他另外"
+    },
+    {
+      "key": "l13_kakarimasu",
+      "expected": "花费",
+      "start": 28.183832199546487,
+      "end": 28.877845804988663,
+      "recognized": "费"
+    },
+    {
+      "key": "l13_sakimasu",
+      "expected": "开花",
+      "start": 29.277845804988665,
+      "end": 30.023990929705217,
+      "recognized": "花"
+    },
+    {
+      "key": "l13_oyogimasu",
+      "expected": "游泳",
+      "start": 30.42399092970522,
+      "end": 31.150022675736967,
+      "recognized": "泳"
+    },
+    {
+      "key": "l13_asobimasu",
+      "expected": "玩",
+      "start": 31.550022675736965,
+      "end": 32.149569160997736,
+      "recognized": "玩"
+    },
+    {
+      "key": "l13_suimasu",
+      "expected": "吸",
+      "start": 32.549569160997734,
+      "end": 33.1091156462585,
+      "recognized": "稀"
+    },
+    {
+      "key": "l13_kirimasu",
+      "expected": "切，剪",
+      "start": 33.50911564625851,
+      "end": 34.931609977324264,
+      "recognized": "切减"
+    },
+    {
+      "key": "l13_daitai",
+      "expected": "大约，大致",
+      "start": 35.33160997732427,
+      "end": 37.05063492063493,
+      "recognized": "约大致"
+    },
+    {
+      "key": "l13_toriaezu",
+      "expected": "先，暂且",
+      "start": 37.450634920634926,
+      "end": 39.051405895691616,
+      "recognized": "先暂且"
+    },
+    {
+      "key": "l13_donogurai",
+      "expected": "多久，多少",
+      "start": 39.451405895691614,
+      "end": 41.17263038548753,
+      "recognized": "久多少"
+    },
+    {
+      "key": "l13_doregurai",
+      "expected": "多久，多少",
+      "start": 41.572630385487535,
+      "end": 43.31503401360545,
+      "recognized": "久多少"
+    }
+  ],
+  "transcription": {
+    "text": "行李 包裹 明信片 油票 抽屉 相册 香烟 漫画 车库 修理 教授 整皮球 烤鸡肉串 日式炸鸡 油炸食品 土豆炖肉 包林球 头发 大象 白天 中午 其他另外花费开花游泳玩稀切减大约大致先暂且多久多少多久多少",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 26.58,
+        "text": "行李 包裹 明信片 油票 抽屉 相册 香烟 漫画 车库 修理 教授 整皮球 烤鸡肉串 日式炸鸡 油炸食品 土豆炖肉 包林球 头发 大象 白天 中午 其他",
+        "tokens": [
+          50365,
+          8082,
+          31206,
+          220,
+          23305,
+          8083,
+          117,
+          220,
+          11100,
+          17665,
+          16668,
+          220,
+          14420,
+          41925,
+          220,
+          46022,
+          9636,
+          231,
+          220,
+          15106,
+          5676,
+          234,
+          220,
+          16017,
+          23661,
+          253,
+          220,
+          14065,
+          104,
+          27126,
+          220,
+          17819,
+          99,
+          6346,
+          241,
+          220,
+          7792,
+          106,
+          13876,
+          220,
+          21936,
+          6900,
+          230,
+          220,
+          27662,
+          34582,
+          28533,
+          220,
+          23661,
+          97,
+          165,
+          116,
+          94,
+          31980,
+          940,
+          110,
+          220,
+          6890,
+          27584,
+          4804,
+          116,
+          165,
+          116,
+          94,
+          220,
+          14420,
+          4804,
+          116,
+          25155,
+          30246,
+          220,
+          45506,
+          45169,
+          4804,
+          244,
+          31980,
+          220,
+          23305,
+          32063,
+          28533,
+          220,
+          39862,
+          28926,
+          28589,
+          45007,
+          220,
+          13558,
+          6135,
+          220,
+          5975,
+          44237,
+          220,
+          9572,
+          5000,
+          51698
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.18083871271192414,
+        "compression_ratio": 1.1204819277108433,
+        "no_speech_prob": 2.4694649103373933e-11,
+        "words": [
+          {
+            "word": "行",
+            "start": 0.0,
+            "end": 0.28,
+            "probability": 0.2044677734375
+          },
+          {
+            "word": "李",
+            "start": 0.28,
+            "end": 0.62,
+            "probability": 0.98486328125
+          },
+          {
+            "word": " 包",
+            "start": 1.04,
+            "end": 1.38,
+            "probability": 0.98876953125
+          },
+          {
+            "word": "裹",
+            "start": 1.38,
+            "end": 1.7,
+            "probability": 0.9970703125
+          },
+          {
+            "word": " 明",
+            "start": 2.26,
+            "end": 2.42,
+            "probability": 0.98388671875
+          },
+          {
+            "word": "信",
+            "start": 2.42,
+            "end": 2.72,
+            "probability": 0.99560546875
+          },
+          {
+            "word": "片",
+            "start": 2.72,
+            "end": 3.0,
+            "probability": 0.99951171875
+          },
+          {
+            "word": " 油",
+            "start": 3.64,
+            "end": 3.82,
+            "probability": 0.88134765625
+          },
+          {
+            "word": "票",
+            "start": 3.82,
+            "end": 4.14,
+            "probability": 0.78173828125
+          },
+          {
+            "word": " 抽",
+            "start": 4.78,
+            "end": 4.96,
+            "probability": 0.998046875
+          },
+          {
+            "word": "屉",
+            "start": 4.96,
+            "end": 5.3,
+            "probability": 0.837890625
+          },
+          {
+            "word": " 相",
+            "start": 5.68,
+            "end": 6.08,
+            "probability": 0.99169921875
+          },
+          {
+            "word": "册",
+            "start": 6.08,
+            "end": 6.48,
+            "probability": 0.97265625
+          },
+          {
+            "word": " 香",
+            "start": 6.92,
+            "end": 7.34,
+            "probability": 0.92724609375
+          },
+          {
+            "word": "烟",
+            "start": 7.34,
+            "end": 7.66,
+            "probability": 0.73779296875
+          },
+          {
+            "word": " 漫",
+            "start": 8.26,
+            "end": 8.46,
+            "probability": 0.9931640625
+          },
+          {
+            "word": "画",
+            "start": 8.46,
+            "end": 8.76,
+            "probability": 0.88916015625
+          },
+          {
+            "word": " 车",
+            "start": 9.34,
+            "end": 9.58,
+            "probability": 0.9755859375
+          },
+          {
+            "word": "库",
+            "start": 9.58,
+            "end": 9.88,
+            "probability": 0.96484375
+          },
+          {
+            "word": " 修",
+            "start": 10.52,
+            "end": 10.78,
+            "probability": 0.99072265625
+          },
+          {
+            "word": "理",
+            "start": 10.78,
+            "end": 11.02,
+            "probability": 0.99853515625
+          },
+          {
+            "word": " 教",
+            "start": 11.54,
+            "end": 11.72,
+            "probability": 0.59228515625
+          },
+          {
+            "word": "授",
+            "start": 11.72,
+            "end": 12.06,
+            "probability": 0.64306640625
+          },
+          {
+            "word": " 整",
+            "start": 12.76,
+            "end": 12.94,
+            "probability": 0.16748046875
+          },
+          {
+            "word": "皮",
+            "start": 12.94,
+            "end": 13.2,
+            "probability": 0.36474609375
+          },
+          {
+            "word": "球",
+            "start": 13.2,
+            "end": 13.48,
+            "probability": 0.149658203125
+          },
+          {
+            "word": " 烤",
+            "start": 14.04,
+            "end": 14.26,
+            "probability": 0.99853515625
+          },
+          {
+            "word": "鸡",
+            "start": 14.26,
+            "end": 14.52,
+            "probability": 0.998046875
+          },
+          {
+            "word": "肉",
+            "start": 14.52,
+            "end": 14.72,
+            "probability": 0.99951171875
+          },
+          {
+            "word": "串",
+            "start": 14.72,
+            "end": 15.04,
+            "probability": 0.9951171875
+          },
+          {
+            "word": " 日",
+            "start": 15.58,
+            "end": 15.74,
+            "probability": 0.9990234375
+          },
+          {
+            "word": "式",
+            "start": 15.74,
+            "end": 16.04,
+            "probability": 0.99560546875
+          },
+          {
+            "word": "炸",
+            "start": 16.04,
+            "end": 16.3,
+            "probability": 0.998046875
+          },
+          {
+            "word": "鸡",
+            "start": 16.3,
+            "end": 16.62,
+            "probability": 0.98681640625
+          },
+          {
+            "word": " 油",
+            "start": 17.06,
+            "end": 17.48,
+            "probability": 0.9990234375
+          },
+          {
+            "word": "炸",
+            "start": 17.48,
+            "end": 17.78,
+            "probability": 0.99951171875
+          },
+          {
+            "word": "食",
+            "start": 17.78,
+            "end": 18.04,
+            "probability": 0.9990234375
+          },
+          {
+            "word": "品",
+            "start": 18.04,
+            "end": 18.3,
+            "probability": 1.0
+          },
+          {
+            "word": " 土",
+            "start": 18.82,
+            "end": 18.94,
+            "probability": 0.9970703125
+          },
+          {
+            "word": "豆",
+            "start": 18.94,
+            "end": 19.26,
+            "probability": 1.0
+          },
+          {
+            "word": "炖",
+            "start": 19.26,
+            "end": 19.54,
+            "probability": 0.9892578125
+          },
+          {
+            "word": "肉",
+            "start": 19.54,
+            "end": 19.82,
+            "probability": 0.99951171875
+          },
+          {
+            "word": " 包",
+            "start": 20.34,
+            "end": 20.5,
+            "probability": 0.256591796875
+          },
+          {
+            "word": "林",
+            "start": 20.5,
+            "end": 20.76,
+            "probability": 0.82373046875
+          },
+          {
+            "word": "球",
+            "start": 20.76,
+            "end": 21.08,
+            "probability": 0.8203125
+          },
+          {
+            "word": " 头",
+            "start": 21.68,
+            "end": 21.86,
+            "probability": 0.99560546875
+          },
+          {
+            "word": "发",
+            "start": 21.86,
+            "end": 22.18,
+            "probability": 0.99951171875
+          },
+          {
+            "word": " 大",
+            "start": 22.18,
+            "end": 22.82,
+            "probability": 0.9775390625
+          },
+          {
+            "word": "象",
+            "start": 22.82,
+            "end": 23.24,
+            "probability": 0.9482421875
+          },
+          {
+            "word": " 白",
+            "start": 23.8,
+            "end": 23.94,
+            "probability": 1.0
+          },
+          {
+            "word": "天",
+            "start": 23.94,
+            "end": 24.32,
+            "probability": 1.0
+          },
+          {
+            "word": " 中",
+            "start": 25.04,
+            "end": 25.18,
+            "probability": 0.998046875
+          },
+          {
+            "word": "午",
+            "start": 25.18,
+            "end": 25.54,
+            "probability": 0.9990234375
+          },
+          {
+            "word": " 其",
+            "start": 26.16,
+            "end": 26.3,
+            "probability": 0.9833984375
+          },
+          {
+            "word": "他",
+            "start": 26.3,
+            "end": 26.58,
+            "probability": 0.98974609375
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "seek": 2658,
+        "start": 26.58,
+        "end": 27.54,
+        "text": "另外",
+        "tokens": [
+          50365,
+          26202,
+          50416
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3095803480881911,
+        "compression_ratio": 1.0,
+        "no_speech_prob": 5.0565961140502935e-11,
+        "words": [
+          {
+            "word": "另外",
+            "start": 26.58,
+            "end": 27.54,
+            "probability": 0.974609375
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "seek": 2658,
+        "start": 27.54,
+        "end": 28.82,
+        "text": "花费",
+        "tokens": [
+          50416,
+          20127,
+          18464,
+          117,
+          50476
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3095803480881911,
+        "compression_ratio": 1.0,
+        "no_speech_prob": 5.0565961140502935e-11,
+        "words": [
+          {
+            "word": "花",
+            "start": 27.54,
+            "end": 28.4,
+            "probability": 0.6669921875
+          },
+          {
+            "word": "费",
+            "start": 28.4,
+            "end": 28.82,
+            "probability": 0.9853515625
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "seek": 2658,
+        "start": 28.82,
+        "end": 29.92,
+        "text": "开花",
+        "tokens": [
+          50476,
+          18937,
+          20127,
+          50535
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3095803480881911,
+        "compression_ratio": 1.0,
+        "no_speech_prob": 5.0565961140502935e-11,
+        "words": [
+          {
+            "word": "开",
+            "start": 28.82,
+            "end": 29.5,
+            "probability": 0.9365234375
+          },
+          {
+            "word": "花",
+            "start": 29.5,
+            "end": 29.92,
+            "probability": 1.0
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "seek": 2658,
+        "start": 29.92,
+        "end": 31.04,
+        "text": "游泳",
+        "tokens": [
+          50535,
+          9592,
+          116,
+          6847,
+          111,
+          50589
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3095803480881911,
+        "compression_ratio": 1.0,
+        "no_speech_prob": 5.0565961140502935e-11,
+        "words": [
+          {
+            "word": "游",
+            "start": 29.92,
+            "end": 30.72,
+            "probability": 0.9892578125
+          },
+          {
+            "word": "泳",
+            "start": 30.72,
+            "end": 31.04,
+            "probability": 0.9990234375
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "seek": 2658,
+        "start": 31.04,
+        "end": 31.88,
+        "text": "玩",
+        "tokens": [
+          50589,
+          19912,
+          50638
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3095803480881911,
+        "compression_ratio": 1.0,
+        "no_speech_prob": 5.0565961140502935e-11,
+        "words": [
+          {
+            "word": "玩",
+            "start": 31.04,
+            "end": 31.88,
+            "probability": 0.9189453125
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "seek": 2658,
+        "start": 31.88,
+        "end": 33.1,
+        "text": "稀",
+        "tokens": [
+          50638,
+          10415,
+          222,
+          50686
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3095803480881911,
+        "compression_ratio": 1.0,
+        "no_speech_prob": 5.0565961140502935e-11,
+        "words": [
+          {
+            "word": "稀",
+            "start": 31.88,
+            "end": 33.1,
+            "probability": 0.66650390625
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "seek": 2658,
+        "start": 33.1,
+        "end": 33.82,
+        "text": "切",
+        "tokens": [
+          50686,
+          23632,
+          50730
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3095803480881911,
+        "compression_ratio": 1.0,
+        "no_speech_prob": 5.0565961140502935e-11,
+        "words": [
+          {
+            "word": "切",
+            "start": 33.1,
+            "end": 33.82,
+            "probability": 0.37255859375
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "seek": 2658,
+        "start": 33.82,
+        "end": 34.82,
+        "text": "减",
+        "tokens": [
+          50730,
+          6336,
+          237,
+          50777
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3095803480881911,
+        "compression_ratio": 1.0,
+        "no_speech_prob": 5.0565961140502935e-11,
+        "words": [
+          {
+            "word": "减",
+            "start": 33.82,
+            "end": 34.82,
+            "probability": 0.857421875
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "seek": 2658,
+        "start": 34.82,
+        "end": 35.9,
+        "text": "大约",
+        "tokens": [
+          50777,
+          3582,
+          16853,
+          99,
+          50831
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3095803480881911,
+        "compression_ratio": 1.0,
+        "no_speech_prob": 5.0565961140502935e-11,
+        "words": [
+          {
+            "word": "大",
+            "start": 34.82,
+            "end": 35.52,
+            "probability": 0.98681640625
+          },
+          {
+            "word": "约",
+            "start": 35.52,
+            "end": 35.9,
+            "probability": 0.9912109375
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "seek": 2658,
+        "start": 35.9,
+        "end": 37.04,
+        "text": "大致",
+        "tokens": [
+          50831,
+          3582,
+          6784,
+          112,
+          50887
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3095803480881911,
+        "compression_ratio": 1.0,
+        "no_speech_prob": 5.0565961140502935e-11,
+        "words": [
+          {
+            "word": "大",
+            "start": 35.9,
+            "end": 36.6,
+            "probability": 0.99658203125
+          },
+          {
+            "word": "致",
+            "start": 36.6,
+            "end": 37.04,
+            "probability": 0.931640625
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "seek": 2658,
+        "start": 37.04,
+        "end": 37.76,
+        "text": "先",
+        "tokens": [
+          50887,
+          10108,
+          50930
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3095803480881911,
+        "compression_ratio": 1.0,
+        "no_speech_prob": 5.0565961140502935e-11,
+        "words": [
+          {
+            "word": "先",
+            "start": 37.04,
+            "end": 37.76,
+            "probability": 0.93701171875
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "seek": 2658,
+        "start": 37.76,
+        "end": 38.94,
+        "text": "暂且",
+        "tokens": [
+          50930,
+          23826,
+          224,
+          20334,
+          50987
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3095803480881911,
+        "compression_ratio": 1.0,
+        "no_speech_prob": 5.0565961140502935e-11,
+        "words": [
+          {
+            "word": "暂",
+            "start": 37.76,
+            "end": 38.56,
+            "probability": 0.94140625
+          },
+          {
+            "word": "且",
+            "start": 38.56,
+            "end": 38.94,
+            "probability": 0.99951171875
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "seek": 2658,
+        "start": 38.94,
+        "end": 39.98,
+        "text": "多久",
+        "tokens": [
+          50987,
+          6392,
+          25320,
+          51037
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3095803480881911,
+        "compression_ratio": 1.0,
+        "no_speech_prob": 5.0565961140502935e-11,
+        "words": [
+          {
+            "word": "多",
+            "start": 38.94,
+            "end": 39.62,
+            "probability": 0.998046875
+          },
+          {
+            "word": "久",
+            "start": 39.62,
+            "end": 39.98,
+            "probability": 0.99853515625
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "seek": 2658,
+        "start": 39.98,
+        "end": 40.9,
+        "text": "多少",
+        "tokens": [
+          51037,
+          41492,
+          51089
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3095803480881911,
+        "compression_ratio": 1.0,
+        "no_speech_prob": 5.0565961140502935e-11,
+        "words": [
+          {
+            "word": "多少",
+            "start": 39.98,
+            "end": 40.9,
+            "probability": 0.93212890625
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "seek": 2658,
+        "start": 40.9,
+        "end": 42.08,
+        "text": "多久",
+        "tokens": [
+          51089,
+          6392,
+          25320,
+          51142
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3095803480881911,
+        "compression_ratio": 1.0,
+        "no_speech_prob": 5.0565961140502935e-11,
+        "words": [
+          {
+            "word": "多",
+            "start": 40.9,
+            "end": 41.74,
+            "probability": 0.92138671875
+          },
+          {
+            "word": "久",
+            "start": 41.74,
+            "end": 42.08,
+            "probability": 0.99853515625
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "seek": 2658,
+        "start": 42.08,
+        "end": 42.86,
+        "text": "多少",
+        "tokens": [
+          51142,
+          41492,
+          51196
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3095803480881911,
+        "compression_ratio": 1.0,
+        "no_speech_prob": 5.0565961140502935e-11,
+        "words": [
+          {
+            "word": "多少",
+            "start": 42.08,
+            "end": 42.86,
+            "probability": 0.99658203125
+          }
+        ]
+      }
+    ],
+    "language": "zh"
+  }
+}

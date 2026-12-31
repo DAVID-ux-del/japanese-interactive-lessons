@@ -1,0 +1,2470 @@
+{
+  "playing": 176,
+  "ended": 176,
+  "evidence": [
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-booto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "1 / 44 · ボート · 日文 1 / 3",
+      "time": 561.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-booto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "1 / 44 · ボート · 日文 1 / 3",
+      "time": 1372.4000000059605
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-booto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "1 / 44 · ボート · 日文 2 / 3",
+      "time": 1493.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-booto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "1 / 44 · ボート · 日文 2 / 3",
+      "time": 2288.5999999940395
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-booto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "1 / 44 · ボート · 日文 3 / 3",
+      "time": 2410.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-booto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "1 / 44 · ボート · 日文 3 / 3",
+      "time": 3205.9000000059605
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_booto.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "1 / 44 · ボート · 中文 1 / 1",
+      "time": 3337.300000011921
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_booto.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "1 / 44 · ボート · 中文 1 / 1",
+      "time": 5318.0999999940395
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-benchi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "2 / 44 · ベンチ · 日文 1 / 3",
+      "time": 5577.699999988079
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-benchi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "2 / 44 · ベンチ · 日文 1 / 3",
+      "time": 6384.5999999940395
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-benchi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "2 / 44 · ベンチ · 日文 2 / 3",
+      "time": 6506.199999988079
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-benchi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "2 / 44 · ベンチ · 日文 2 / 3",
+      "time": 7301.9000000059605
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-benchi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "2 / 44 · ベンチ · 日文 3 / 3",
+      "time": 7423.699999988079
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-benchi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "2 / 44 · ベンチ · 日文 3 / 3",
+      "time": 8219.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_benchi.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "2 / 44 · ベンチ · 中文 1 / 1",
+      "time": 8350.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_benchi.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "2 / 44 · ベンチ · 中文 1 / 1",
+      "time": 9456.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-shiyakusho.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "3 / 44 · 市役所 · 日文 1 / 3",
+      "time": 9714.699999988079
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-shiyakusho.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "3 / 44 · 市役所 · 日文 1 / 3",
+      "time": 10501.800000011921
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-shiyakusho.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "3 / 44 · 市役所 · 日文 2 / 3",
+      "time": 10623.699999988079
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-shiyakusho.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "3 / 44 · 市役所 · 日文 2 / 3",
+      "time": 11397.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-shiyakusho.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "3 / 44 · 市役所 · 日文 3 / 3",
+      "time": 11519.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-shiyakusho.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "3 / 44 · 市役所 · 日文 3 / 3",
+      "time": 12293.800000011921
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_shiyakusho.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "3 / 44 · 市役所 · 中文 1 / 1",
+      "time": 12425.800000011921
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_shiyakusho.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "3 / 44 · 市役所 · 中文 1 / 1",
+      "time": 13531.199999988079
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-keitaidenwa.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "4 / 44 · 携帯電話 · 日文 1 / 3",
+      "time": 13789.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-keitaidenwa.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "4 / 44 · 携帯電話 · 日文 1 / 3",
+      "time": 15024.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-keitaidenwa.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "4 / 44 · 携帯電話 · 日文 2 / 3",
+      "time": 15146.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-keitaidenwa.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "4 / 44 · 携帯電話 · 日文 2 / 3",
+      "time": 16368.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-keitaidenwa.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "4 / 44 · 携帯電話 · 日文 3 / 3",
+      "time": 16489.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-keitaidenwa.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "4 / 44 · 携帯電話 · 日文 3 / 3",
+      "time": 17712.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_keitaidenwa.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "4 / 44 · 携帯電話 · 中文 1 / 1",
+      "time": 17843.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_keitaidenwa.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "4 / 44 · 携帯電話 · 中文 1 / 1",
+      "time": 18864.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kin_en.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "5 / 44 · 禁煙 · 日文 1 / 3",
+      "time": 19127.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kin_en.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "5 / 44 · 禁煙 · 日文 1 / 3",
+      "time": 19995.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kin_en.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "5 / 44 · 禁煙 · 日文 2 / 3",
+      "time": 20116.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kin_en.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "5 / 44 · 禁煙 · 日文 2 / 3",
+      "time": 20976.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kin_en.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "5 / 44 · 禁煙 · 日文 3 / 3",
+      "time": 21098.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kin_en.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "5 / 44 · 禁煙 · 日文 3 / 3",
+      "time": 21958
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_kin_en.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "5 / 44 · 禁煙 · 中文 1 / 1",
+      "time": 22089
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_kin_en.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "5 / 44 · 禁煙 · 中文 1 / 1",
+      "time": 23366.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kaze.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "6 / 44 · 風邪 · 日文 1 / 3",
+      "time": 23624.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kaze.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "6 / 44 · 風邪 · 日文 1 / 3",
+      "time": 24240.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kaze.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "6 / 44 · 風邪 · 日文 2 / 3",
+      "time": 24362.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kaze.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "6 / 44 · 風邪 · 日文 2 / 3",
+      "time": 24965.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kaze.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "6 / 44 · 風邪 · 日文 3 / 3",
+      "time": 25088.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kaze.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "6 / 44 · 風邪 · 日文 3 / 3",
+      "time": 25691.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_kaze.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "6 / 44 · 風邪 · 中文 1 / 1",
+      "time": 25820.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_kaze.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "6 / 44 · 風邪 · 中文 1 / 1",
+      "time": 26715.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-netsu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "7 / 44 · 熱 · 日文 1 / 3",
+      "time": 26973.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-netsu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "7 / 44 · 熱 · 日文 1 / 3",
+      "time": 27675.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-netsu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "7 / 44 · 熱 · 日文 2 / 3",
+      "time": 27797
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-netsu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "7 / 44 · 熱 · 日文 2 / 3",
+      "time": 28485.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-netsu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "7 / 44 · 熱 · 日文 3 / 3",
+      "time": 28608.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-netsu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "7 / 44 · 熱 · 日文 3 / 3",
+      "time": 29296.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_netsu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "7 / 44 · 熱 · 中文 1 / 1",
+      "time": 29427.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_netsu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "7 / 44 · 熱 · 中文 1 / 1",
+      "time": 31259.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-suimin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "8 / 44 · 睡眠 · 日文 1 / 3",
+      "time": 31518.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-suimin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "8 / 44 · 睡眠 · 日文 1 / 3",
+      "time": 32475.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-suimin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "8 / 44 · 睡眠 · 日文 2 / 3",
+      "time": 32597.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-suimin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "8 / 44 · 睡眠 · 日文 2 / 3",
+      "time": 33541.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-suimin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "8 / 44 · 睡眠 · 日文 3 / 3",
+      "time": 33663.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-suimin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "8 / 44 · 睡眠 · 日文 3 / 3",
+      "time": 34608.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_suimin.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "8 / 44 · 睡眠 · 中文 1 / 1",
+      "time": 34739.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_suimin.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "8 / 44 · 睡眠 · 中文 1 / 1",
+      "time": 35867
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-ofuro.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "9 / 44 · お風呂 · 日文 1 / 3",
+      "time": 36124.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-ofuro.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "9 / 44 · お風呂 · 日文 1 / 3",
+      "time": 36848.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-ofuro.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "9 / 44 · お風呂 · 日文 2 / 3",
+      "time": 36969.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-ofuro.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "9 / 44 · お風呂 · 日文 2 / 3",
+      "time": 37680.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-ofuro.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "9 / 44 · お風呂 · 日文 3 / 3",
+      "time": 37802.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-ofuro.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "9 / 44 · お風呂 · 日文 3 / 3",
+      "time": 38512.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_ofuro.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "9 / 44 · お風呂 · 中文 1 / 1",
+      "time": 38643.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_ofuro.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "9 / 44 · お風呂 · 中文 1 / 1",
+      "time": 40411.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-yakkyoku.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "10 / 44 · 薬局 · 日文 1 / 3",
+      "time": 40671
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-yakkyoku.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "10 / 44 · 薬局 · 日文 1 / 3",
+      "time": 41584.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-yakkyoku.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "10 / 44 · 薬局 · 日文 2 / 3",
+      "time": 41705.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-yakkyoku.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "10 / 44 · 薬局 · 日文 2 / 3",
+      "time": 42608.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-yakkyoku.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "10 / 44 · 薬局 · 日文 3 / 3",
+      "time": 42730.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-yakkyoku.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "10 / 44 · 薬局 · 日文 3 / 3",
+      "time": 43632.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_yakkyoku.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "10 / 44 · 薬局 · 中文 1 / 1",
+      "time": 43763.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_yakkyoku.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "10 / 44 · 薬局 · 中文 1 / 1",
+      "time": 44720.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kuuraa.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "11 / 44 · クーラー · 日文 1 / 3",
+      "time": 44978.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kuuraa.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "11 / 44 · クーラー · 日文 1 / 3",
+      "time": 45893.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kuuraa.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "11 / 44 · クーラー · 日文 2 / 3",
+      "time": 46015
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kuuraa.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "11 / 44 · クーラー · 日文 2 / 3",
+      "time": 46917.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kuuraa.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "11 / 44 · クーラー · 日文 3 / 3",
+      "time": 47039.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kuuraa.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "11 / 44 · クーラー · 日文 3 / 3",
+      "time": 47941.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_kuuraa.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "11 / 44 · クーラー · 中文 1 / 1",
+      "time": 48072.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_kuuraa.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "11 / 44 · クーラー · 中文 1 / 1",
+      "time": 50096.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-hi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "12 / 44 · 火 · 日文 1 / 3",
+      "time": 50354.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-hi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "12 / 44 · 火 · 日文 1 / 3",
+      "time": 50821.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-hi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "12 / 44 · 火 · 日文 2 / 3",
+      "time": 50942.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-hi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "12 / 44 · 火 · 日文 2 / 3",
+      "time": 51397.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-hi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "12 / 44 · 火 · 日文 3 / 3",
+      "time": 51518.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-hi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "12 / 44 · 火 · 日文 3 / 3",
+      "time": 51973.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_hi.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "12 / 44 · 火 · 中文 1 / 1",
+      "time": 52104.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_hi.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "12 / 44 · 火 · 中文 1 / 1",
+      "time": 52891
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-ki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "13 / 44 · 気 · 日文 1 / 3",
+      "time": 53149.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-ki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "13 / 44 · 気 · 日文 1 / 3",
+      "time": 53637.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-ki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "13 / 44 · 気 · 日文 2 / 3",
+      "time": 53759.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-ki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "13 / 44 · 気 · 日文 2 / 3",
+      "time": 54235
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-ki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "13 / 44 · 気 · 日文 3 / 3",
+      "time": 54356.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-ki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "13 / 44 · 気 · 日文 3 / 3",
+      "time": 54832.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_ki.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "13 / 44 · 気 · 中文 1 / 1",
+      "time": 54963.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_ki.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "13 / 44 · 気 · 中文 1 / 1",
+      "time": 56688.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-uchiawase.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "14 / 44 · 打ち合わせ · 日文 1 / 3",
+      "time": 56946.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-uchiawase.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "14 / 44 · 打ち合わせ · 日文 1 / 3",
+      "time": 57968.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-uchiawase.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "14 / 44 · 打ち合わせ · 日文 2 / 3",
+      "time": 58089.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-uchiawase.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "14 / 44 · 打ち合わせ · 日文 2 / 3",
+      "time": 59099.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-uchiawase.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "14 / 44 · 打ち合わせ · 日文 3 / 3",
+      "time": 59220.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-uchiawase.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "14 / 44 · 打ち合わせ · 日文 3 / 3",
+      "time": 60229.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_uchiawase.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "14 / 44 · 打ち合わせ · 中文 1 / 1",
+      "time": 60360
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_uchiawase.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "14 / 44 · 打ち合わせ · 中文 1 / 1",
+      "time": 62491.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-muri.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "15 / 44 · 無理 · 日文 1 / 3",
+      "time": 62750.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-muri.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "15 / 44 · 無理 · 日文 1 / 3",
+      "time": 63237.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-muri.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "15 / 44 · 無理 · 日文 2 / 3",
+      "time": 63359.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-muri.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "15 / 44 · 無理 · 日文 2 / 3",
+      "time": 63834.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-muri.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "15 / 44 · 無理 · 日文 3 / 3",
+      "time": 63956.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-muri.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "15 / 44 · 無理 · 日文 3 / 3",
+      "time": 64432.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_muri.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "15 / 44 · 無理 · 中文 1 / 1",
+      "time": 64563.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_muri.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "15 / 44 · 無理 · 中文 1 / 1",
+      "time": 66672.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-chuushakinshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "16 / 44 · 駐車禁止 · 日文 1 / 3",
+      "time": 66931.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-chuushakinshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "16 / 44 · 駐車禁止 · 日文 1 / 3",
+      "time": 68186.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-chuushakinshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "16 / 44 · 駐車禁止 · 日文 2 / 3",
+      "time": 68309
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-chuushakinshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "16 / 44 · 駐車禁止 · 日文 2 / 3",
+      "time": 69552.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-chuushakinshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "16 / 44 · 駐車禁止 · 日文 3 / 3",
+      "time": 69674.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-chuushakinshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "16 / 44 · 駐車禁止 · 日文 3 / 3",
+      "time": 70917.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_chuushakinshi.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "16 / 44 · 駐車禁止 · 中文 1 / 1",
+      "time": 71048.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_chuushakinshi.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "16 / 44 · 駐車禁止 · 中文 1 / 1",
+      "time": 72453.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-tachiirikinshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "17 / 44 · 立入禁止 · 日文 1 / 3",
+      "time": 72713.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-tachiirikinshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "17 / 44 · 立入禁止 · 日文 1 / 3",
+      "time": 73989.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-tachiirikinshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "17 / 44 · 立入禁止 · 日文 2 / 3",
+      "time": 74111.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-tachiirikinshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "17 / 44 · 立入禁止 · 日文 2 / 3",
+      "time": 75376.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-tachiirikinshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "17 / 44 · 立入禁止 · 日文 3 / 3",
+      "time": 75497.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-tachiirikinshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "17 / 44 · 立入禁止 · 日文 3 / 3",
+      "time": 76763
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_tachiirikinshi.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "17 / 44 · 立入禁止 · 中文 1 / 1",
+      "time": 76892.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_tachiirikinshi.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "17 / 44 · 立入禁止 · 中文 1 / 1",
+      "time": 78064.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kakigenkin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "18 / 44 · 火気厳禁 · 日文 1 / 3",
+      "time": 78322.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kakigenkin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "18 / 44 · 火気厳禁 · 日文 1 / 3",
+      "time": 79514.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kakigenkin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "18 / 44 · 火気厳禁 · 日文 2 / 3",
+      "time": 79636.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kakigenkin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "18 / 44 · 火気厳禁 · 日文 2 / 3",
+      "time": 80816.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kakigenkin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "18 / 44 · 火気厳禁 · 日文 3 / 3",
+      "time": 80937.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kakigenkin.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "18 / 44 · 火気厳禁 · 日文 3 / 3",
+      "time": 82117.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_kakigenkin.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "18 / 44 · 火気厳禁 · 中文 1 / 1",
+      "time": 82248.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_kakigenkin.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "18 / 44 · 火気厳禁 · 中文 1 / 1",
+      "time": 83717.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-satsueikinshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "19 / 44 · 撮影禁止 · 日文 1 / 3",
+      "time": 83977.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-satsueikinshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "19 / 44 · 撮影禁止 · 日文 1 / 3",
+      "time": 85381.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-satsueikinshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "19 / 44 · 撮影禁止 · 日文 2 / 3",
+      "time": 85503.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-satsueikinshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "19 / 44 · 撮影禁止 · 日文 2 / 3",
+      "time": 86896.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-satsueikinshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "19 / 44 · 撮影禁止 · 日文 3 / 3",
+      "time": 87017.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-satsueikinshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "19 / 44 · 撮影禁止 · 日文 3 / 3",
+      "time": 88410.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_satsueikinshi.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "19 / 44 · 撮影禁止 · 中文 1 / 1",
+      "time": 88825.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_satsueikinshi.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "19 / 44 · 撮影禁止 · 中文 1 / 1",
+      "time": 90170.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-norimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "20 / 44 · 乗ります · 日文 1 / 3",
+      "time": 90430.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-norimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "20 / 44 · 乗ります · 日文 1 / 3",
+      "time": 91431
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-norimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "20 / 44 · 乗ります · 日文 2 / 3",
+      "time": 91553
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-norimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "20 / 44 · 乗ります · 日文 2 / 3",
+      "time": 92538.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-norimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "20 / 44 · 乗ります · 日文 3 / 3",
+      "time": 92660.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-norimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "20 / 44 · 乗ります · 日文 3 / 3",
+      "time": 93648
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_norimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "20 / 44 · 乗ります · 中文 1 / 1",
+      "time": 94089.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_norimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "20 / 44 · 乗ります · 中文 1 / 1",
+      "time": 94992
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-tsukaimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "21 / 44 · 使います · 日文 1 / 3",
+      "time": 95252.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-tsukaimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "21 / 44 · 使います · 日文 1 / 3",
+      "time": 96293.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-tsukaimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "21 / 44 · 使います · 日文 2 / 3",
+      "time": 96415.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-tsukaimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "21 / 44 · 使います · 日文 2 / 3",
+      "time": 97445.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-tsukaimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "21 / 44 · 使います · 日文 3 / 3",
+      "time": 97568
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-tsukaimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "21 / 44 · 使います · 日文 3 / 3",
+      "time": 98597.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_tsukaimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "21 / 44 · 使います · 中文 1 / 1",
+      "time": 98728
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_tsukaimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "21 / 44 · 使います · 中文 1 / 1",
+      "time": 99664
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-suwarimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "22 / 44 · 座ります · 日文 1 / 3",
+      "time": 99923.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-suwarimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "22 / 44 · 座ります · 日文 1 / 3",
+      "time": 101050.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-suwarimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "22 / 44 · 座ります · 日文 2 / 3",
+      "time": 101172.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-suwarimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "22 / 44 · 座ります · 日文 2 / 3",
+      "time": 102288
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-suwarimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "22 / 44 · 座ります · 日文 3 / 3",
+      "time": 102408.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-suwarimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "22 / 44 · 座ります · 日文 3 / 3",
+      "time": 103525.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_suwarimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "22 / 44 · 座ります · 中文 1 / 1",
+      "time": 103656.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_suwarimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "22 / 44 · 座ります · 中文 1 / 1",
+      "time": 104549.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-hairimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "23 / 44 · 入ります · 日文 1 / 3",
+      "time": 104808.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-hairimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "23 / 44 · 入ります · 日文 1 / 3",
+      "time": 105850.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-hairimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "23 / 44 · 入ります · 日文 2 / 3",
+      "time": 105972.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-hairimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "23 / 44 · 入ります · 日文 2 / 3",
+      "time": 107002.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-hairimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "23 / 44 · 入ります · 日文 3 / 3",
+      "time": 107125.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-hairimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "23 / 44 · 入ります · 日文 3 / 3",
+      "time": 108154.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_hairimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "23 / 44 · 入ります · 中文 1 / 1",
+      "time": 108285.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_hairimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "23 / 44 · 入ります · 中文 1 / 1",
+      "time": 110010.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-moushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "24 / 44 · 申します · 日文 1 / 3",
+      "time": 110269.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-moushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "24 / 44 · 申します · 日文 1 / 3",
+      "time": 111354.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-moushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "24 / 44 · 申します · 日文 2 / 3",
+      "time": 111475.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-moushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "24 / 44 · 申します · 日文 2 / 3",
+      "time": 112549.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-moushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "24 / 44 · 申します · 日文 3 / 3",
+      "time": 112669.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-moushimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "24 / 44 · 申します · 日文 3 / 3",
+      "time": 113743.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_moushimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "24 / 44 · 申します · 中文 1 / 1",
+      "time": 113873.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_moushimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "24 / 44 · 申します · 中文 1 / 1",
+      "time": 115386.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-torimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "25 / 44 · とります · 日文 1 / 3",
+      "time": 115645.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-torimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "25 / 44 · とります · 日文 1 / 3",
+      "time": 116538.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-torimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "25 / 44 · とります · 日文 2 / 3",
+      "time": 116660.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-torimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "25 / 44 · とります · 日文 2 / 3",
+      "time": 117541.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-torimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "25 / 44 · とります · 日文 3 / 3",
+      "time": 117663.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-torimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "25 / 44 · とります · 日文 3 / 3",
+      "time": 118544
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_torimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "25 / 44 · とります · 中文 1 / 1",
+      "time": 118675.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_torimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "25 / 44 · とります · 中文 1 / 1",
+      "time": 120401.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-utaimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "26 / 44 · 歌います · 日文 1 / 3",
+      "time": 120659.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-utaimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "26 / 44 · 歌います · 日文 1 / 3",
+      "time": 121679.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-utaimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "26 / 44 · 歌います · 日文 2 / 3",
+      "time": 121801.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-utaimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "26 / 44 · 歌います · 日文 2 / 3",
+      "time": 122810.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-utaimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "26 / 44 · 歌います · 日文 3 / 3",
+      "time": 122932.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-utaimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "26 / 44 · 歌います · 日文 3 / 3",
+      "time": 123941.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_utaimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "26 / 44 · 歌います · 中文 1 / 1",
+      "time": 124072.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_utaimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "26 / 44 · 歌います · 中文 1 / 1",
+      "time": 125114.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-tsutaemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "27 / 44 · 伝えます · 日文 1 / 3",
+      "time": 125373.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-tsutaemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "27 / 44 · 伝えます · 日文 1 / 3",
+      "time": 126458.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-tsutaemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "27 / 44 · 伝えます · 日文 2 / 3",
+      "time": 126581.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-tsutaemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "27 / 44 · 伝えます · 日文 2 / 3",
+      "time": 127653.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-tsutaemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "27 / 44 · 伝えます · 日文 3 / 3",
+      "time": 127775.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-tsutaemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "27 / 44 · 伝えます · 日文 3 / 3",
+      "time": 128848
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_tsutaemasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "27 / 44 · 伝えます · 中文 1 / 1",
+      "time": 128978.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_tsutaemasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "27 / 44 · 伝えます · 中文 1 / 1",
+      "time": 130831.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-tomemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "28 / 44 · 止めます · 日文 1 / 3",
+      "time": 131090.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-tomemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "28 / 44 · 止めます · 日文 1 / 3",
+      "time": 132069.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-tomemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "28 / 44 · 止めます · 日文 2 / 3",
+      "time": 132191.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-tomemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "28 / 44 · 止めます · 日文 2 / 3",
+      "time": 133157.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-tomemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "28 / 44 · 止めます · 日文 3 / 3",
+      "time": 133278.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-tomemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "28 / 44 · 止めます · 日文 3 / 3",
+      "time": 134245.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_tomemasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "28 / 44 · 止めます · 中文 1 / 1",
+      "time": 134383.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_tomemasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "28 / 44 · 止めます · 中文 1 / 1",
+      "time": 136186.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-atatakai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "29 / 44 · 温かい · 日文 1 / 3",
+      "time": 136445.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-atatakai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "29 / 44 · 温かい · 日文 1 / 3",
+      "time": 137509.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-atatakai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "29 / 44 · 温かい · 日文 2 / 3",
+      "time": 137630.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-atatakai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "29 / 44 · 温かい · 日文 2 / 3",
+      "time": 138682.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-atatakai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "29 / 44 · 温かい · 日文 3 / 3",
+      "time": 138803.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-atatakai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "29 / 44 · 温かい · 日文 3 / 3",
+      "time": 139855.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_atatakai.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "29 / 44 · 温かい · 中文 1 / 1",
+      "time": 139986.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_atatakai.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "29 / 44 · 温かい · 中文 1 / 1",
+      "time": 141882.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-daijoubu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "30 / 44 · 大丈夫 · 日文 1 / 3",
+      "time": 142141.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-daijoubu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "30 / 44 · 大丈夫 · 日文 1 / 3",
+      "time": 143525.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-daijoubu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "30 / 44 · 大丈夫 · 日文 2 / 3",
+      "time": 143647.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-daijoubu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "30 / 44 · 大丈夫 · 日文 2 / 3",
+      "time": 145018.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-daijoubu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "30 / 44 · 大丈夫 · 日文 3 / 3",
+      "time": 145139.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-daijoubu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "30 / 44 · 大丈夫 · 日文 3 / 3",
+      "time": 146511.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_daijoubu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "30 / 44 · 大丈夫 · 中文 1 / 1",
+      "time": 146645.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_daijoubu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "30 / 44 · 大丈夫 · 中文 1 / 1",
+      "time": 148474.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-dame.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "31 / 44 · だめ · 日文 1 / 3",
+      "time": 148734.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-dame.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "31 / 44 · だめ · 日文 1 / 3",
+      "time": 149413
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-dame.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "31 / 44 · だめ · 日文 2 / 3",
+      "time": 149535.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-dame.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "31 / 44 · だめ · 日文 2 / 3",
+      "time": 150202.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-dame.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "31 / 44 · だめ · 日文 3 / 3",
+      "time": 150324.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-dame.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "31 / 44 · だめ · 日文 3 / 3",
+      "time": 150991.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_dame.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "31 / 44 · だめ · 中文 1 / 1",
+      "time": 151122.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_dame.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "31 / 44 · だめ · 中文 1 / 1",
+      "time": 152058.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-juubun.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "32 / 44 · 十分 · 日文 1 / 3",
+      "time": 152317.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-juubun.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "32 / 44 · 十分 · 日文 1 / 3",
+      "time": 153210.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-juubun.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "32 / 44 · 十分 · 日文 2 / 3",
+      "time": 153332.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-juubun.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "32 / 44 · 十分 · 日文 2 / 3",
+      "time": 154213.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-juubun.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "32 / 44 · 十分 · 日文 3 / 3",
+      "time": 154334.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-juubun.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "32 / 44 · 十分 · 日文 3 / 3",
+      "time": 155216
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_juubun.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "32 / 44 · 十分 · 中文 1 / 1",
+      "time": 155346.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_juubun.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "32 / 44 · 十分 · 中文 1 / 1",
+      "time": 157242.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-mochiron.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "33 / 44 · もちろん · 日文 1 / 3",
+      "time": 157501.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-mochiron.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "33 / 44 · もちろん · 日文 1 / 3",
+      "time": 158415.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-mochiron.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "33 / 44 · もちろん · 日文 2 / 3",
+      "time": 158538
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-mochiron.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "33 / 44 · もちろん · 日文 2 / 3",
+      "time": 159439.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-mochiron.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "33 / 44 · もちろん · 日文 3 / 3",
+      "time": 159561.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-mochiron.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "33 / 44 · もちろん · 日文 3 / 3",
+      "time": 160463.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_mochiron.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "33 / 44 · もちろん · 中文 1 / 1",
+      "time": 160593.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_mochiron.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "33 / 44 · もちろん · 中文 1 / 1",
+      "time": 161573.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-yukkuri.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "34 / 44 · ゆっくり · 日文 1 / 3",
+      "time": 161831.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-yukkuri.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "34 / 44 · ゆっくり · 日文 1 / 3",
+      "time": 162554.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-yukkuri.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "34 / 44 · ゆっくり · 日文 2 / 3",
+      "time": 162675.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-yukkuri.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "34 / 44 · ゆっくり · 日文 2 / 3",
+      "time": 163386.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-yukkuri.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "34 / 44 · ゆっくり · 日文 3 / 3",
+      "time": 163508.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-yukkuri.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "34 / 44 · ゆっくり · 日文 3 / 3",
+      "time": 164218.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_yukkuri.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "34 / 44 · ゆっくり · 中文 1 / 1",
+      "time": 164347.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_yukkuri.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "34 / 44 · ゆっくり · 中文 1 / 1",
+      "time": 166458.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-moshimoshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "35 / 44 · もしもし · 日文 1 / 3",
+      "time": 166718.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-moshimoshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "35 / 44 · もしもし · 日文 1 / 3",
+      "time": 167610.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-moshimoshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "35 / 44 · もしもし · 日文 2 / 3",
+      "time": 167733.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-moshimoshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "35 / 44 · もしもし · 日文 2 / 3",
+      "time": 168612.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-moshimoshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "35 / 44 · もしもし · 日文 3 / 3",
+      "time": 168734.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-moshimoshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "35 / 44 · もしもし · 日文 3 / 3",
+      "time": 169615.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_moshimoshi.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "35 / 44 · もしもし · 中文 1 / 1",
+      "time": 169746.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_moshimoshi.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "35 / 44 · もしもし · 中文 1 / 1",
+      "time": 170490.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-ie.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "36 / 44 · いえ · 日文 1 / 3",
+      "time": 170748.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-ie.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "36 / 44 · いえ · 日文 1 / 3",
+      "time": 171301
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-ie.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "36 / 44 · いえ · 日文 2 / 3",
+      "time": 171423.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-ie.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "36 / 44 · いえ · 日文 2 / 3",
+      "time": 171962.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-ie.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "36 / 44 · いえ · 日文 3 / 3",
+      "time": 172083.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-ie.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "36 / 44 · いえ · 日文 3 / 3",
+      "time": 172623.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_ie.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "36 / 44 · いえ · 中文 1 / 1",
+      "time": 172754.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_ie.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "36 / 44 · いえ · 中文 1 / 1",
+      "time": 174266.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-odaijini.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "37 / 44 · お大事に · 日文 1 / 3",
+      "time": 174524.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-odaijini.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "37 / 44 · お大事に · 日文 1 / 3",
+      "time": 175503.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-odaijini.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "37 / 44 · お大事に · 日文 2 / 3",
+      "time": 175624.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-odaijini.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "37 / 44 · お大事に · 日文 2 / 3",
+      "time": 176591.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-odaijini.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "37 / 44 · お大事に · 日文 3 / 3",
+      "time": 176712.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-odaijini.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "37 / 44 · お大事に · 日文 3 / 3",
+      "time": 177679.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_odaijini.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "37 / 44 · お大事に · 中文 1 / 1",
+      "time": 177809.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_odaijini.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "37 / 44 · お大事に · 中文 1 / 1",
+      "time": 179173
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-ikemasen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "38 / 44 · いけません · 日文 1 / 3",
+      "time": 179432
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-ikemasen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "38 / 44 · いけません · 日文 1 / 3",
+      "time": 180431.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-ikemasen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "38 / 44 · いけません · 日文 2 / 3",
+      "time": 180553
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-ikemasen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "38 / 44 · いけません · 日文 2 / 3",
+      "time": 181540.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-ikemasen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "38 / 44 · いけません · 日文 3 / 3",
+      "time": 181662.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-ikemasen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "38 / 44 · いけません · 日文 3 / 3",
+      "time": 182650.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_ikemasen.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "38 / 44 · いけません · 中文 1 / 1",
+      "time": 182780.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_ikemasen.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "38 / 44 · いけません · 中文 1 / 1",
+      "time": 184634.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kamaimasen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "39 / 44 · かまいません · 日文 1 / 3",
+      "time": 184893.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kamaimasen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "39 / 44 · かまいません · 日文 1 / 3",
+      "time": 185999.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kamaimasen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "39 / 44 · かまいません · 日文 2 / 3",
+      "time": 186121.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kamaimasen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "39 / 44 · かまいません · 日文 2 / 3",
+      "time": 187216.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kamaimasen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "39 / 44 · かまいません · 日文 3 / 3",
+      "time": 187337.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kamaimasen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "39 / 44 · かまいません · 日文 3 / 3",
+      "time": 188431.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_kamaimasen.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "39 / 44 · かまいません · 中文 1 / 1",
+      "time": 188561.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_kamaimasen.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "39 / 44 · かまいません · 中文 1 / 1",
+      "time": 189732.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-madadesu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "40 / 44 · まだです · 日文 1 / 3",
+      "time": 189991.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-madadesu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "40 / 44 · まだです · 日文 1 / 3",
+      "time": 190863.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-madadesu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "40 / 44 · まだです · 日文 2 / 3",
+      "time": 190984.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-madadesu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "40 / 44 · まだです · 日文 2 / 3",
+      "time": 191844.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-madadesu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "40 / 44 · まだです · 日文 3 / 3",
+      "time": 191966.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-madadesu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "40 / 44 · まだです · 日文 3 / 3",
+      "time": 192826.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_madadesu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "40 / 44 · まだです · 中文 1 / 1",
+      "time": 192955
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_madadesu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "40 / 44 · まだです · 中文 1 / 1",
+      "time": 193999.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kiwotsukemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "41 / 44 · 気をつけます · 日文 1 / 3",
+      "time": 194256.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kiwotsukemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "41 / 44 · 気をつけます · 日文 1 / 3",
+      "time": 195407.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kiwotsukemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "41 / 44 · 気をつけます · 日文 2 / 3",
+      "time": 195528.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kiwotsukemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "41 / 44 · 気をつけます · 日文 2 / 3",
+      "time": 196666.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kiwotsukemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "41 / 44 · 気をつけます · 日文 3 / 3",
+      "time": 196787.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-kiwotsukemasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "41 / 44 · 気をつけます · 日文 3 / 3",
+      "time": 197924.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_kiwotsukemasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "41 / 44 · 気をつけます · 中文 1 / 1",
+      "time": 198092.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_kiwotsukemasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "41 / 44 · 気をつけます · 中文 1 / 1",
+      "time": 199845.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-muriwoshimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "42 / 44 · 無理をします · 日文 1 / 3",
+      "time": 200105.40000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-muriwoshimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "42 / 44 · 無理をします · 日文 1 / 3",
+      "time": 201253.80000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-muriwoshimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "42 / 44 · 無理をします · 日文 2 / 3",
+      "time": 201374.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-muriwoshimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "42 / 44 · 無理をします · 日文 2 / 3",
+      "time": 202512.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-muriwoshimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "42 / 44 · 無理をします · 日文 3 / 3",
+      "time": 202633.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-muriwoshimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "42 / 44 · 無理をします · 日文 3 / 3",
+      "time": 203771
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_muriwoshimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "42 / 44 · 無理をします · 中文 1 / 1",
+      "time": 203902.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_muriwoshimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "42 / 44 · 無理をします · 中文 1 / 1",
+      "time": 205179
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-suiminwotorimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "43 / 44 · 睡眠をとります · 日文 1 / 3",
+      "time": 205436
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-suiminwotorimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "43 / 44 · 睡眠をとります · 日文 1 / 3",
+      "time": 206992.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-suiminwotorimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "43 / 44 · 睡眠をとります · 日文 2 / 3",
+      "time": 207114.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-suiminwotorimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "43 / 44 · 睡眠をとります · 日文 2 / 3",
+      "time": 208656.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-suiminwotorimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "43 / 44 · 睡眠をとります · 日文 3 / 3",
+      "time": 208777.90000000596
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-suiminwotorimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "43 / 44 · 睡眠をとります · 日文 3 / 3",
+      "time": 210320.30000001192
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_suiminwotorimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "43 / 44 · 睡眠をとります · 中文 1 / 1",
+      "time": 210451.80000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_suiminwotorimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "43 / 44 · 睡眠をとります · 中文 1 / 1",
+      "time": 212688.40000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-ofuronihairimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "44 / 44 · お風呂に入ります · 日文 1 / 3",
+      "time": 212947.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-ofuronihairimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "44 / 44 · お風呂に入ります · 日文 1 / 3",
+      "time": 214266.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-ofuronihairimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "44 / 44 · お風呂に入ります · 日文 2 / 3",
+      "time": 214389
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-ofuronihairimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "44 / 44 · お風呂に入ります · 日文 2 / 3",
+      "time": 215696.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-ofuronihairimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "44 / 44 · お風呂に入ります · 日文 3 / 3",
+      "time": 215818.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l15-vocab-ofuronihairimasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "44 / 44 · お風呂に入ります · 日文 3 / 3",
+      "time": 217125.90000000596
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_ofuronihairimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "44 / 44 · お風呂に入ります · 中文 1 / 1",
+      "time": 217257.30000001192
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson15-zh/l15_ofuronihairimasu.mp3?v=20261230-1",
+      "rate": 1,
+      "status": "已读完 44 个词 · 日文 3 遍 · 中文 1 遍",
+      "time": 219173.90000000596
+    }
+  ]
+}

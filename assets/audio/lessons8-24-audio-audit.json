@@ -1,0 +1,145 @@
+{
+  "lessons": [
+    {
+      "lesson": 8,
+      "words": 54,
+      "addedJapanese": 1,
+      "sourcesAndHashesVerified": true,
+      "nativeTool": "audio_to_audio_plus",
+      "transcriptionReview": true
+    },
+    {
+      "lesson": 9,
+      "words": 74,
+      "addedJapanese": 0,
+      "sourcesAndHashesVerified": true,
+      "nativeTool": "audio_to_audio_plus",
+      "transcriptionReview": true
+    },
+    {
+      "lesson": 10,
+      "words": 52,
+      "addedJapanese": 0,
+      "sourcesAndHashesVerified": true,
+      "nativeTool": "audio_to_audio_plus",
+      "transcriptionReview": true
+    },
+    {
+      "lesson": 11,
+      "words": 55,
+      "addedJapanese": 0,
+      "sourcesAndHashesVerified": true,
+      "nativeTool": "audio_to_audio_plus",
+      "transcriptionReview": true
+    },
+    {
+      "lesson": 12,
+      "words": 34,
+      "addedJapanese": 0,
+      "sourcesAndHashesVerified": true,
+      "nativeTool": "audio_to_audio_plus",
+      "transcriptionReview": true
+    },
+    {
+      "lesson": 13,
+      "words": 29,
+      "addedJapanese": 0,
+      "sourcesAndHashesVerified": true,
+      "nativeTool": "audio_to_audio_plus",
+      "transcriptionReview": true
+    },
+    {
+      "lesson": 14,
+      "words": 54,
+      "addedJapanese": 0,
+      "sourcesAndHashesVerified": true,
+      "nativeTool": "audio_to_audio_plus",
+      "transcriptionReview": true
+    },
+    {
+      "lesson": 15,
+      "words": 44,
+      "addedJapanese": 0,
+      "sourcesAndHashesVerified": true,
+      "nativeTool": "audio_to_audio_plus",
+      "transcriptionReview": true
+    },
+    {
+      "lesson": 16,
+      "words": 71,
+      "addedJapanese": 1,
+      "sourcesAndHashesVerified": true,
+      "nativeTool": "audio_to_audio_plus",
+      "transcriptionReview": true
+    },
+    {
+      "lesson": 17,
+      "words": 32,
+      "addedJapanese": 1,
+      "sourcesAndHashesVerified": true,
+      "nativeTool": "audio_to_audio_plus",
+      "transcriptionReview": true
+    },
+    {
+      "lesson": 18,
+      "words": 40,
+      "addedJapanese": 0,
+      "sourcesAndHashesVerified": true,
+      "nativeTool": "audio_to_audio_plus",
+      "transcriptionReview": true
+    },
+    {
+      "lesson": 19,
+      "words": 40,
+      "addedJapanese": 0,
+      "sourcesAndHashesVerified": true,
+      "nativeTool": "audio_to_audio_plus",
+      "transcriptionReview": true
+    },
+    {
+      "lesson": 20,
+      "words": 40,
+      "addedJapanese": 0,
+      "sourcesAndHashesVerified": true,
+      "nativeTool": "audio_to_audio_plus",
+      "transcriptionReview": true
+    },
+    {
+      "lesson": 21,
+      "words": 27,
+      "addedJapanese": 1,
+      "sourcesAndHashesVerified": true,
+      "nativeTool": "audio_to_audio_plus",
+      "transcriptionReview": true
+    },
+    {
+      "lesson": 22,
+      "words": 30,
+      "addedJapanese": 1,
+      "sourcesAndHashesVerified": true,
+      "nativeTool": "audio_to_audio_plus",
+      "transcriptionReview": true
+    },
+    {
+      "lesson": 23,
+      "words": 20,
+      "addedJapanese": 0,
+      "sourcesAndHashesVerified": true,
+      "nativeTool": "audio_to_audio_plus",
+      "transcriptionReview": true
+    },
+    {
+      "lesson": 24,
+      "words": 31,
+      "addedJapanese": 1,
+      "sourcesAndHashesVerified": true,
+      "nativeTool": "audio_to_audio_plus",
+      "transcriptionReview": true
+    }
+  ],
+  "chineseCount": 727,
+  "addedJapaneseCount": 6,
+  "usesEachCourseOriginalJapaneseVoiceReference": true,
+  "playbackOrder": "JP JP JP ZH, short pause, next word",
+  "voiceReferenceLimitation": "Native tool uses reference audio and provides no lockable speaker ID; no claim of human listening verification."
+}

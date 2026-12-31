@@ -1,0 +1,271 @@
+{
+  "lesson": "lesson23",
+  "number": 23,
+  "count": 20,
+  "reference_original": "/Users/bytedance/Documents/日语互动/assets/audio/lesson23-zh/reference-japanese.wav",
+  "reference_source": "Concatenation of first 12 currently used Japanese word MP3s, without voice synthesis",
+  "items": [
+    {
+      "text": "週末",
+      "reading": "しゅうまつ",
+      "meaning": "周末",
+      "slug": "shuumatsu",
+      "romaji": "shuumatsu",
+      "key": "l23_shuumatsu",
+      "chineseText": "周末"
+    },
+    {
+      "text": "スケート",
+      "reading": "すけーと",
+      "meaning": "滑冰",
+      "slug": "sukeeto",
+      "romaji": "sukeeto",
+      "key": "l23_sukeeto",
+      "chineseText": "滑冰"
+    },
+    {
+      "text": "味",
+      "reading": "あじ",
+      "meaning": "味道",
+      "slug": "aji",
+      "romaji": "aji",
+      "key": "l23_aji",
+      "chineseText": "味道"
+    },
+    {
+      "text": "毎回",
+      "reading": "まいかい",
+      "meaning": "每次",
+      "slug": "maikai",
+      "romaji": "maikai",
+      "key": "l23_maikai",
+      "chineseText": "每次"
+    },
+    {
+      "text": "通勤",
+      "reading": "つうきん",
+      "meaning": "上下班；通勤",
+      "slug": "tsuukin",
+      "romaji": "tsuukin",
+      "key": "l23_tsuukin",
+      "chineseText": "上下班，通勤"
+    },
+    {
+      "text": "船",
+      "reading": "ふね",
+      "meaning": "船",
+      "slug": "fune",
+      "romaji": "fune",
+      "key": "l23_fune",
+      "chineseText": "船"
+    },
+    {
+      "text": "生地",
+      "reading": "きじ",
+      "meaning": "布料",
+      "slug": "kiji",
+      "romaji": "kiji",
+      "key": "l23_kiji",
+      "chineseText": "布料"
+    },
+    {
+      "text": "閉店時刻",
+      "reading": "へいてんじこく",
+      "meaning": "打烊时间",
+      "slug": "heitenjikoku",
+      "romaji": "heitenjikoku",
+      "key": "l23_heitenjikoku",
+      "chineseText": "打烊时间"
+    },
+    {
+      "text": "卒業式",
+      "reading": "そつぎょうしき",
+      "meaning": "毕业典礼",
+      "slug": "sotsugyoushiki",
+      "romaji": "sotsugyoushiki",
+      "key": "l23_sotsugyoushiki",
+      "chineseText": "毕业典礼"
+    },
+    {
+      "text": "違います",
+      "reading": "ちがいます",
+      "meaning": "不同；不一样",
+      "slug": "chigaimasu",
+      "romaji": "chigaimasu",
+      "rubyParts": [
+        {
+          "text": "違",
+          "reading": "ちが"
+        },
+        {
+          "text": "います"
+        }
+      ],
+      "key": "l23_chigaimasu",
+      "chineseText": "不同，不一样"
+    },
+    {
+      "text": "込みます",
+      "reading": "こみます",
+      "meaning": "拥挤",
+      "slug": "komimasu",
+      "romaji": "komimasu",
+      "rubyParts": [
+        {
+          "text": "込",
+          "reading": "こ"
+        },
+        {
+          "text": "みます"
+        }
+      ],
+      "key": "l23_komimasu",
+      "chineseText": "拥挤"
+    },
+    {
+      "text": "決まります",
+      "reading": "きまります",
+      "meaning": "定下来",
+      "slug": "kimarimasu",
+      "romaji": "kimarimasu",
+      "rubyParts": [
+        {
+          "text": "決",
+          "reading": "き"
+        },
+        {
+          "text": "まります"
+        }
+      ],
+      "key": "l23_kimarimasu",
+      "chineseText": "定下来"
+    },
+    {
+      "text": "知らせます",
+      "reading": "しらせます",
+      "meaning": "通知；告诉",
+      "slug": "shirasemasu",
+      "romaji": "shirasemasu",
+      "rubyParts": [
+        {
+          "text": "知",
+          "reading": "し"
+        },
+        {
+          "text": "らせます"
+        }
+      ],
+      "key": "l23_shirasemasu",
+      "chineseText": "通知，告诉"
+    },
+    {
+      "text": "確かめます",
+      "reading": "たしかめます",
+      "meaning": "核实；确认",
+      "slug": "tashikamemasu",
+      "romaji": "tashikamemasu",
+      "rubyParts": [
+        {
+          "text": "確",
+          "reading": "たし"
+        },
+        {
+          "text": "かめます"
+        }
+      ],
+      "key": "l23_tashikamemasu",
+      "chineseText": "核实，确认"
+    },
+    {
+      "text": "濃い",
+      "reading": "こい",
+      "meaning": "浓；口味重",
+      "slug": "koi",
+      "romaji": "koi",
+      "rubyParts": [
+        {
+          "text": "濃",
+          "reading": "こ"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l23_koi",
+      "chineseText": "浓，口味重"
+    },
+    {
+      "text": "薄い",
+      "reading": "うすい",
+      "meaning": "淡；口味轻",
+      "slug": "usui",
+      "romaji": "usui",
+      "rubyParts": [
+        {
+          "text": "薄",
+          "reading": "うす"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l23_usui",
+      "chineseText": "淡，口味轻"
+    },
+    {
+      "text": "早い",
+      "reading": "はやい",
+      "meaning": "早",
+      "slug": "hayai",
+      "romaji": "hayai",
+      "rubyParts": [
+        {
+          "text": "早",
+          "reading": "はや"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l23_hayai",
+      "chineseText": "早"
+    },
+    {
+      "text": "遅い",
+      "reading": "おそい",
+      "meaning": "晚；慢",
+      "slug": "osoi",
+      "romaji": "osoi",
+      "rubyParts": [
+        {
+          "text": "遅",
+          "reading": "おそ"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l23_osoi",
+      "chineseText": "晚，慢"
+    },
+    {
+      "text": "たぶん",
+      "reading": "たぶん",
+      "meaning": "大概；可能",
+      "slug": "tabun",
+      "romaji": "tabun",
+      "key": "l23_tabun",
+      "chineseText": "大概，可能"
+    },
+    {
+      "text": "東京駅",
+      "reading": "とうきょうえき",
+      "meaning": "东京站",
+      "slug": "toukyoueki",
+      "romaji": "toukyoueki",
+      "key": "l23_toukyoueki",
+      "chineseText": "东京站"
+    }
+  ],
+  "missing_japanese": []
+}

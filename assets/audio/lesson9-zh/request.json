@@ -1,0 +1,1048 @@
+{
+  "lesson": "lesson9",
+  "number": 9,
+  "count": 74,
+  "reference_original": "/Users/bytedance/Documents/日语互动/assets/audio/lesson9-zh/reference-japanese.wav",
+  "reference_source": "Concatenation of first 12 currently used Japanese word MP3s, without voice synthesis",
+  "items": [
+    {
+      "text": "料理",
+      "reading": "りようり",
+      "meaning": "菜肴；饭菜",
+      "slug": "riyouri",
+      "romaji": "riyouri",
+      "key": "l9_riyouri",
+      "chineseText": "菜肴，饭菜"
+    },
+    {
+      "text": "四川料理",
+      "reading": "しせんりょうり",
+      "meaning": "四川菜",
+      "slug": "shisenryouri",
+      "romaji": "shisenryouri",
+      "key": "l9_shisenryouri",
+      "chineseText": "四川菜"
+    },
+    {
+      "text": "スープ",
+      "reading": "すーぷ",
+      "meaning": "汤",
+      "slug": "suupu",
+      "romaji": "suupu",
+      "key": "l9_suupu",
+      "chineseText": "汤"
+    },
+    {
+      "text": "北京ダック",
+      "reading": "ぺきんだっく",
+      "meaning": "北京烤鸭",
+      "slug": "pekindakku",
+      "romaji": "pekindakku",
+      "rubyParts": [
+        {
+          "text": "北京",
+          "reading": "ぺきん"
+        },
+        {
+          "text": "ダック",
+          "reading": "だっく"
+        }
+      ],
+      "key": "l9_pekindakku",
+      "chineseText": "北京烤鸭"
+    },
+    {
+      "text": "食べ物",
+      "reading": "たべもの",
+      "meaning": "食物",
+      "slug": "tabemono",
+      "romaji": "tabemono",
+      "rubyParts": [
+        {
+          "text": "食",
+          "reading": "た"
+        },
+        {
+          "text": "べ"
+        },
+        {
+          "text": "物",
+          "reading": "もの"
+        }
+      ],
+      "key": "l9_tabemono",
+      "chineseText": "食物"
+    },
+    {
+      "text": "すき焼き",
+      "reading": "すきやき",
+      "meaning": "寿喜烧（日式牛肉锅）",
+      "slug": "sukiyaki",
+      "romaji": "sukiyaki",
+      "rubyParts": [
+        {
+          "text": "すき"
+        },
+        {
+          "text": "焼",
+          "reading": "や"
+        },
+        {
+          "text": "き"
+        }
+      ],
+      "key": "l9_sukiyaki",
+      "chineseText": "寿喜烧"
+    },
+    {
+      "text": "温泉",
+      "reading": "おんせん",
+      "meaning": "温泉",
+      "slug": "onsen",
+      "romaji": "onsen",
+      "key": "l9_onsen",
+      "chineseText": "温泉"
+    },
+    {
+      "text": "お湯",
+      "reading": "おゆ",
+      "meaning": "热水；开水",
+      "slug": "oyu",
+      "romaji": "oyu",
+      "rubyParts": [
+        {
+          "text": "お"
+        },
+        {
+          "text": "湯",
+          "reading": "ゆ"
+        }
+      ],
+      "key": "l9_oyu",
+      "chineseText": "热水，开水"
+    },
+    {
+      "text": "水",
+      "reading": "みず",
+      "meaning": "水；凉水",
+      "slug": "mizu",
+      "romaji": "mizu",
+      "key": "l9_mizu",
+      "chineseText": "水，凉水"
+    },
+    {
+      "text": "浴衣",
+      "reading": "ゆかた",
+      "meaning": "浴衣（夏季穿的轻便和服）",
+      "slug": "yukata",
+      "romaji": "yukata",
+      "key": "l9_yukata",
+      "chineseText": "夏季穿的轻便和服"
+    },
+    {
+      "text": "眺め",
+      "reading": "ながめ",
+      "meaning": "景色；风景",
+      "slug": "nagame",
+      "romaji": "nagame",
+      "rubyParts": [
+        {
+          "text": "眺",
+          "reading": "なが"
+        },
+        {
+          "text": "め"
+        }
+      ],
+      "key": "l9_nagame",
+      "chineseText": "景色，风景"
+    },
+    {
+      "text": "薬",
+      "reading": "くすり",
+      "meaning": "药",
+      "slug": "kusuri",
+      "romaji": "kusuri",
+      "key": "l9_kusuri",
+      "chineseText": "药"
+    },
+    {
+      "text": "天気",
+      "reading": "てんき",
+      "meaning": "天气",
+      "slug": "tenki",
+      "romaji": "tenki",
+      "key": "l9_tenki",
+      "chineseText": "天气"
+    },
+    {
+      "text": "海",
+      "reading": "うみ",
+      "meaning": "海",
+      "slug": "umi",
+      "romaji": "umi",
+      "key": "l9_umi",
+      "chineseText": "海"
+    },
+    {
+      "text": "山",
+      "reading": "やま",
+      "meaning": "山",
+      "slug": "yama",
+      "romaji": "yama",
+      "key": "l9_yama",
+      "chineseText": "山"
+    },
+    {
+      "text": "紙",
+      "reading": "かみ",
+      "meaning": "纸",
+      "slug": "kami",
+      "romaji": "kami",
+      "key": "l9_kami",
+      "chineseText": "纸"
+    },
+    {
+      "text": "ニュース",
+      "reading": "にゅーす",
+      "meaning": "新闻",
+      "slug": "nyuusu",
+      "romaji": "nyuusu",
+      "key": "l9_nyuusu",
+      "chineseText": "新闻"
+    },
+    {
+      "text": "女性",
+      "reading": "じょせい",
+      "meaning": "女性",
+      "slug": "josei",
+      "romaji": "josei",
+      "key": "l9_josei",
+      "chineseText": "女性"
+    },
+    {
+      "text": "お客様",
+      "reading": "おきゃくさま",
+      "meaning": "客人；顾客",
+      "slug": "okyakusama",
+      "romaji": "okyakusama",
+      "rubyParts": [
+        {
+          "text": "お"
+        },
+        {
+          "text": "客様",
+          "reading": "きゃくさま"
+        }
+      ],
+      "key": "l9_okyakusama",
+      "chineseText": "客人，顾客"
+    },
+    {
+      "text": "グラス",
+      "reading": "ぐらす",
+      "meaning": "玻璃杯",
+      "slug": "gurasu",
+      "romaji": "gurasu",
+      "key": "l9_gurasu",
+      "chineseText": "玻璃杯"
+    },
+    {
+      "text": "歌舞伎",
+      "reading": "かぶき",
+      "meaning": "歌舞伎（日本传统戏剧）",
+      "slug": "kabuki",
+      "romaji": "kabuki",
+      "key": "l9_kabuki",
+      "chineseText": "歌舞伎"
+    },
+    {
+      "text": "気持ち",
+      "reading": "きもち",
+      "meaning": "心情；感受",
+      "slug": "kimochi",
+      "romaji": "kimochi",
+      "rubyParts": [
+        {
+          "text": "気持",
+          "reading": "きも"
+        },
+        {
+          "text": "ち"
+        }
+      ],
+      "key": "l9_kimochi",
+      "chineseText": "心情，感受"
+    },
+    {
+      "text": "たくさん",
+      "reading": "たくさん",
+      "meaning": "很多",
+      "slug": "takusan",
+      "romaji": "takusan",
+      "key": "l9_takusan",
+      "chineseText": "很多"
+    },
+    {
+      "text": "辛い",
+      "reading": "からい",
+      "meaning": "辣",
+      "slug": "karai",
+      "romaji": "karai",
+      "rubyParts": [
+        {
+          "text": "辛",
+          "reading": "から"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l9_karai",
+      "chineseText": "辣"
+    },
+    {
+      "text": "甘い",
+      "reading": "あまい",
+      "meaning": "甜",
+      "slug": "amai",
+      "romaji": "amai",
+      "rubyParts": [
+        {
+          "text": "甘",
+          "reading": "あま"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l9_amai",
+      "chineseText": "甜"
+    },
+    {
+      "text": "塩辛い",
+      "reading": "しおからい",
+      "meaning": "咸",
+      "slug": "shiokarai",
+      "romaji": "shiokarai",
+      "rubyParts": [
+        {
+          "text": "塩辛",
+          "reading": "しおから"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l9_shiokarai",
+      "chineseText": "咸"
+    },
+    {
+      "text": "しょっぱい",
+      "reading": "しょっぱい",
+      "meaning": "咸",
+      "slug": "shoppai",
+      "romaji": "shoppai",
+      "key": "l9_shoppai",
+      "chineseText": "咸"
+    },
+    {
+      "text": "酸っぱい",
+      "reading": "すっぱい",
+      "meaning": "酸",
+      "slug": "suppai",
+      "romaji": "suppai",
+      "rubyParts": [
+        {
+          "text": "酸",
+          "reading": "す"
+        },
+        {
+          "text": "っぱい"
+        }
+      ],
+      "key": "l9_suppai",
+      "chineseText": "酸"
+    },
+    {
+      "text": "苦い",
+      "reading": "にがい",
+      "meaning": "苦",
+      "slug": "nigai",
+      "romaji": "nigai",
+      "rubyParts": [
+        {
+          "text": "苦",
+          "reading": "にが"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l9_nigai",
+      "chineseText": "苦"
+    },
+    {
+      "text": "おいしい",
+      "reading": "おいしい",
+      "meaning": "好吃",
+      "slug": "oishii",
+      "romaji": "oishii",
+      "key": "l9_oishii",
+      "chineseText": "好吃"
+    },
+    {
+      "text": "まずい",
+      "reading": "まずい",
+      "meaning": "不好吃",
+      "slug": "mazui",
+      "romaji": "mazui",
+      "key": "l9_mazui",
+      "chineseText": "不好吃"
+    },
+    {
+      "text": "熱い",
+      "reading": "あつい",
+      "meaning": "热；烫（指物体）",
+      "slug": "atsui",
+      "romaji": "atsui",
+      "rubyParts": [
+        {
+          "text": "熱",
+          "reading": "あつ"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l9_atsui",
+      "chineseText": "热，烫"
+    },
+    {
+      "text": "冷たい",
+      "reading": "つめたい",
+      "meaning": "凉；冰凉",
+      "slug": "tsumetai",
+      "romaji": "tsumetai",
+      "rubyParts": [
+        {
+          "text": "冷",
+          "reading": "つめ"
+        },
+        {
+          "text": "たい"
+        }
+      ],
+      "key": "l9_tsumetai",
+      "chineseText": "凉，冰凉"
+    },
+    {
+      "text": "楽しい",
+      "reading": "たのしい",
+      "meaning": "开心；愉快",
+      "slug": "tanoshii",
+      "romaji": "tanoshii",
+      "rubyParts": [
+        {
+          "text": "楽",
+          "reading": "たの"
+        },
+        {
+          "text": "しい"
+        }
+      ],
+      "key": "l9_tanoshii",
+      "chineseText": "开心，愉快"
+    },
+    {
+      "text": "おもしろい",
+      "reading": "おもしろい",
+      "meaning": "有趣",
+      "slug": "omoshiroi",
+      "romaji": "omoshiroi",
+      "key": "l9_omoshiroi",
+      "chineseText": "有趣"
+    },
+    {
+      "text": "つまらない",
+      "reading": "つまらない",
+      "meaning": "无聊；没意思",
+      "slug": "tsumaranai",
+      "romaji": "tsumaranai",
+      "key": "l9_tsumaranai",
+      "chineseText": "无聊，没意思"
+    },
+    {
+      "text": "広い",
+      "reading": "ひろい",
+      "meaning": "宽敞；宽广",
+      "slug": "hiroi",
+      "romaji": "hiroi",
+      "rubyParts": [
+        {
+          "text": "広",
+          "reading": "ひろ"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l9_hiroi",
+      "chineseText": "宽敞，宽广"
+    },
+    {
+      "text": "狭い",
+      "reading": "せまい",
+      "meaning": "狭窄",
+      "slug": "semai",
+      "romaji": "semai",
+      "rubyParts": [
+        {
+          "text": "狭",
+          "reading": "せま"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l9_semai",
+      "chineseText": "狭窄"
+    },
+    {
+      "text": "大きい",
+      "reading": "おおきい",
+      "meaning": "大",
+      "slug": "ookii",
+      "romaji": "ookii",
+      "rubyParts": [
+        {
+          "text": "大",
+          "reading": "おお"
+        },
+        {
+          "text": "きい"
+        }
+      ],
+      "key": "l9_ookii",
+      "chineseText": "大"
+    },
+    {
+      "text": "小さい",
+      "reading": "ちいさい",
+      "meaning": "小",
+      "slug": "chiisai",
+      "romaji": "chiisai",
+      "rubyParts": [
+        {
+          "text": "小",
+          "reading": "ちい"
+        },
+        {
+          "text": "さい"
+        }
+      ],
+      "key": "l9_chiisai",
+      "chineseText": "小"
+    },
+    {
+      "text": "忙しい",
+      "reading": "いそがしい",
+      "meaning": "忙",
+      "slug": "isogashii",
+      "romaji": "isogashii",
+      "rubyParts": [
+        {
+          "text": "忙",
+          "reading": "いそが"
+        },
+        {
+          "text": "しい"
+        }
+      ],
+      "key": "l9_isogashii",
+      "chineseText": "忙"
+    },
+    {
+      "text": "いい",
+      "reading": "いい",
+      "meaning": "好",
+      "slug": "ii",
+      "romaji": "ii",
+      "key": "l9_ii",
+      "chineseText": "好"
+    },
+    {
+      "text": "悪い",
+      "reading": "わるい",
+      "meaning": "坏；不好",
+      "slug": "warui",
+      "romaji": "warui",
+      "rubyParts": [
+        {
+          "text": "悪",
+          "reading": "わる"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l9_warui",
+      "chineseText": "坏，不好"
+    },
+    {
+      "text": "すばらしい",
+      "reading": "すばらしい",
+      "meaning": "极好；出色",
+      "slug": "subarashii",
+      "romaji": "subarashii",
+      "key": "l9_subarashii",
+      "chineseText": "极好，出色"
+    },
+    {
+      "text": "遠い",
+      "reading": "とおい",
+      "meaning": "远",
+      "slug": "tooi",
+      "romaji": "tooi",
+      "rubyParts": [
+        {
+          "text": "遠",
+          "reading": "とお"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l9_tooi",
+      "chineseText": "远"
+    },
+    {
+      "text": "近い",
+      "reading": "ちかい",
+      "meaning": "近",
+      "slug": "chikai",
+      "romaji": "chikai",
+      "rubyParts": [
+        {
+          "text": "近",
+          "reading": "ちか"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l9_chikai",
+      "chineseText": "近"
+    },
+    {
+      "text": "高い",
+      "reading": "たかい",
+      "meaning": "高；贵",
+      "slug": "takai",
+      "romaji": "takai",
+      "rubyParts": [
+        {
+          "text": "高",
+          "reading": "たか"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l9_takai",
+      "chineseText": "高，贵"
+    },
+    {
+      "text": "低い",
+      "reading": "ひくい",
+      "meaning": "低；矮",
+      "slug": "hikui",
+      "romaji": "hikui",
+      "rubyParts": [
+        {
+          "text": "低",
+          "reading": "ひく"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l9_hikui",
+      "chineseText": "低，矮"
+    },
+    {
+      "text": "安い",
+      "reading": "やすい",
+      "meaning": "便宜",
+      "slug": "yasui",
+      "romaji": "yasui",
+      "rubyParts": [
+        {
+          "text": "安",
+          "reading": "やす"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l9_yasui",
+      "chineseText": "便宜"
+    },
+    {
+      "text": "寒い",
+      "reading": "さむい",
+      "meaning": "冷（指天气）",
+      "slug": "samui",
+      "romaji": "samui",
+      "rubyParts": [
+        {
+          "text": "寒",
+          "reading": "さむ"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l9_samui",
+      "chineseText": "冷"
+    },
+    {
+      "text": "暑い",
+      "reading": "あつい",
+      "meaning": "热（指天气）",
+      "slug": "atsui_2",
+      "romaji": "atsui",
+      "rubyParts": [
+        {
+          "text": "暑",
+          "reading": "あつ"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l9_atsui_2",
+      "chineseText": "热"
+    },
+    {
+      "text": "青い",
+      "reading": "あおい",
+      "meaning": "蓝色的",
+      "slug": "aoi",
+      "romaji": "aoi",
+      "rubyParts": [
+        {
+          "text": "青",
+          "reading": "あお"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l9_aoi",
+      "chineseText": "蓝色的"
+    },
+    {
+      "text": "白い",
+      "reading": "しろい",
+      "meaning": "白色的",
+      "slug": "shiroi",
+      "romaji": "shiroi",
+      "rubyParts": [
+        {
+          "text": "白",
+          "reading": "しろ"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l9_shiroi",
+      "chineseText": "白色的"
+    },
+    {
+      "text": "新しい",
+      "reading": "あたらしい",
+      "meaning": "新的",
+      "slug": "atarashii",
+      "romaji": "atarashii",
+      "rubyParts": [
+        {
+          "text": "新",
+          "reading": "あたら"
+        },
+        {
+          "text": "しい"
+        }
+      ],
+      "key": "l9_atarashii",
+      "chineseText": "新的"
+    },
+    {
+      "text": "古い",
+      "reading": "ふるい",
+      "meaning": "旧的",
+      "slug": "furui",
+      "romaji": "furui",
+      "rubyParts": [
+        {
+          "text": "古",
+          "reading": "ふる"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l9_furui",
+      "chineseText": "旧的"
+    },
+    {
+      "text": "難しい",
+      "reading": "むずかしい",
+      "meaning": "难",
+      "slug": "muzukashii",
+      "romaji": "muzukashii",
+      "rubyParts": [
+        {
+          "text": "難",
+          "reading": "むずか"
+        },
+        {
+          "text": "しい"
+        }
+      ],
+      "key": "l9_muzukashii",
+      "chineseText": "难"
+    },
+    {
+      "text": "易しい",
+      "reading": "やさしい",
+      "meaning": "容易",
+      "slug": "yasashii",
+      "romaji": "yasashii",
+      "rubyParts": [
+        {
+          "text": "易",
+          "reading": "やさ"
+        },
+        {
+          "text": "しい"
+        }
+      ],
+      "key": "l9_yasashii",
+      "chineseText": "容易"
+    },
+    {
+      "text": "多い",
+      "reading": "おおい",
+      "meaning": "多",
+      "slug": "ooi",
+      "romaji": "ooi",
+      "rubyParts": [
+        {
+          "text": "多",
+          "reading": "おお"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l9_ooi",
+      "chineseText": "多"
+    },
+    {
+      "text": "少ない",
+      "reading": "すくない",
+      "meaning": "少",
+      "slug": "sukunai",
+      "romaji": "sukunai",
+      "rubyParts": [
+        {
+          "text": "少",
+          "reading": "すく"
+        },
+        {
+          "text": "ない"
+        }
+      ],
+      "key": "l9_sukunai",
+      "chineseText": "少"
+    },
+    {
+      "text": "かわいい",
+      "reading": "かわいい",
+      "meaning": "可爱",
+      "slug": "kawaii",
+      "romaji": "kawaii",
+      "key": "l9_kawaii",
+      "chineseText": "可爱"
+    },
+    {
+      "text": "本当に",
+      "reading": "ほんとうに",
+      "meaning": "真的；确实",
+      "slug": "hontouni",
+      "romaji": "hontouni",
+      "rubyParts": [
+        {
+          "text": "本当",
+          "reading": "ほんとう"
+        },
+        {
+          "text": "に"
+        }
+      ],
+      "key": "l9_hontouni",
+      "chineseText": "真的，确实"
+    },
+    {
+      "text": "あまり",
+      "reading": "あまり",
+      "meaning": "不太……（常与否定搭配）",
+      "slug": "amari",
+      "romaji": "amari",
+      "key": "l9_amari",
+      "chineseText": "不太"
+    },
+    {
+      "text": "とても",
+      "reading": "とても",
+      "meaning": "很；非常",
+      "slug": "totemo",
+      "romaji": "totemo",
+      "key": "l9_totemo",
+      "chineseText": "很，非常"
+    },
+    {
+      "text": "たいへん",
+      "reading": "たいへん",
+      "meaning": "很；非常",
+      "slug": "taihen",
+      "romaji": "taihen",
+      "key": "l9_taihen",
+      "chineseText": "很，非常"
+    },
+    {
+      "text": "少し",
+      "reading": "すこし",
+      "meaning": "一点儿",
+      "slug": "sukoshi",
+      "romaji": "sukoshi",
+      "rubyParts": [
+        {
+          "text": "少",
+          "reading": "すこ"
+        },
+        {
+          "text": "し"
+        }
+      ],
+      "key": "l9_sukoshi",
+      "chineseText": "一点儿"
+    },
+    {
+      "text": "ちょっと",
+      "reading": "ちょっと",
+      "meaning": "稍微；一点儿",
+      "slug": "chotto",
+      "romaji": "chotto",
+      "key": "l9_chotto",
+      "chineseText": "稍微，一点儿"
+    },
+    {
+      "text": "全然",
+      "reading": "ぜんぜん",
+      "meaning": "一点也不……（与否定搭配）",
+      "slug": "zenzen",
+      "romaji": "zenzen",
+      "key": "l9_zenzen",
+      "chineseText": "一点也不"
+    },
+    {
+      "text": "ちょうど",
+      "reading": "ちょうど",
+      "meaning": "正好",
+      "slug": "choudo",
+      "romaji": "choudo",
+      "key": "l9_choudo",
+      "chineseText": "正好"
+    },
+    {
+      "text": "あら",
+      "reading": "あら",
+      "meaning": "哎呀",
+      "slug": "ara",
+      "romaji": "ara",
+      "key": "l9_ara",
+      "chineseText": "哎呀"
+    },
+    {
+      "text": "あれ",
+      "reading": "あれ",
+      "meaning": "咦",
+      "slug": "are",
+      "romaji": "are",
+      "key": "l9_are",
+      "chineseText": "咦"
+    },
+    {
+      "text": "ああ",
+      "reading": "ああ",
+      "meaning": "啊；哦",
+      "slug": "aa",
+      "romaji": "aa",
+      "key": "l9_aa",
+      "chineseText": "啊，哦"
+    },
+    {
+      "text": "天安門",
+      "reading": "てんあんもん",
+      "meaning": "天安门",
+      "slug": "ten_anmon",
+      "romaji": "ten'anmon",
+      "key": "l9_ten_anmon",
+      "chineseText": "天安门"
+    },
+    {
+      "text": "万里の長城",
+      "reading": "ばんりのちょうじょう",
+      "meaning": "万里长城",
+      "slug": "banrinochoujou",
+      "romaji": "banrinochoujou",
+      "rubyParts": [
+        {
+          "text": "万里",
+          "reading": "ばんり"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "長城",
+          "reading": "ちょうじょう"
+        }
+      ],
+      "key": "l9_banrinochoujou",
+      "chineseText": "万里长城"
+    },
+    {
+      "text": "気持ちがいい",
+      "reading": "きもちがいい",
+      "meaning": "感觉舒服",
+      "slug": "kimochigaii",
+      "romaji": "kimochigaii",
+      "rubyParts": [
+        {
+          "text": "気持",
+          "reading": "きも"
+        },
+        {
+          "text": "ちがいい"
+        }
+      ],
+      "key": "l9_kimochigaii",
+      "chineseText": "感觉舒服"
+    }
+  ],
+  "missing_japanese": []
+}

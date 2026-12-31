@@ -1,0 +1,196 @@
+{
+  "verifiedAt": "2026-12-30T14:58:56.184737",
+  "service": "local Doubao desktop app",
+  "sentences": 4,
+  "words": 24,
+  "nativeFiles": 28,
+  "nativeTextMappingsAndHashesVerified": true,
+  "image": {
+    "originalUnmodified": true,
+    "desktopAndMobileFit": true
+  },
+  "audio": {
+    "wordSpeedFromOriginal": 1.3,
+    "sentenceSpeedFromOriginal": 1,
+    "browserPlaybackRate": 1,
+    "originalsRetained": true
+  },
+  "browser": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "played": 53,
+      "maxLatencyMs": 20.200000002980232,
+      "errors": []
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "played": 53,
+      "maxLatencyMs": 26.299999997019768,
+      "errors": []
+    }
+  ],
+  "sentenceTranscripts": [
+    {
+      "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments-05/sentences/c01-original.wav",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.0,
+          "text": "カミサラサラー!"
+        },
+        {
+          "start": 2.0,
+          "end": 4.0,
+          "text": "シャンプー何使ってるの?"
+        }
+      ],
+      "text": "カミサラサラー!シャンプー何使ってるの?"
+    },
+    {
+      "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments-05/sentences/c02-original.wav",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.84,
+          "text": "今は一髪やけど、夜のが好きやったから、次また夜に戻す!"
+        }
+      ],
+      "text": "今は一髪やけど、夜のが好きやったから、次また夜に戻す!"
+    },
+    {
+      "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments-05/sentences/c03-original.wav",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.64,
+          "text": "どこの美容室か寄ってますか"
+        }
+      ],
+      "text": "どこの美容室か寄ってますか"
+    },
+    {
+      "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments-05/sentences/c04-original.wav",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.0,
+          "text": "ここです"
+        }
+      ],
+      "text": "ここです"
+    }
+  ],
+  "wordReviewTranscripts": [
+    {
+      "file": "/tmp/tiktok-doubao-audio/more-words-5-1.wav",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.140000000000001,
+          "text": "髪 サラサラ シャンプー"
+        },
+        {
+          "start": 6.140000000000001,
+          "end": 10.040000000000001,
+          "text": "なに 使ってる"
+        },
+        {
+          "start": 10.040000000000001,
+          "end": 13.34,
+          "text": "のう 今"
+        },
+        {
+          "start": 13.34,
+          "end": 17.240000000000002,
+          "text": "わ いちかみ"
+        },
+        {
+          "start": 17.240000000000002,
+          "end": 19.240000000000002,
+          "text": "やけど"
+        }
+      ],
+      "text": "髪 サラサラ シャンプーなに 使ってるのう 今わ いちかみやけど"
+    },
+    {
+      "file": "/tmp/tiktok-doubao-audio/more-words-5-2.wav",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.62,
+          "text": "夜のが好き"
+        },
+        {
+          "start": 5.62,
+          "end": 10.66,
+          "text": "やったから次"
+        },
+        {
+          "start": 10.66,
+          "end": 15.780000000000001,
+          "text": "またに戻す"
+        },
+        {
+          "start": 15.780000000000001,
+          "end": 17.66,
+          "text": "どこの"
+        }
+      ],
+      "text": "夜のが好きやったから次またに戻すどこの"
+    },
+    {
+      "file": "/tmp/tiktok-doubao-audio/more-words-5-3.wav",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.78,
+          "text": "美容室 通ってますか?"
+        },
+        {
+          "start": 4.78,
+          "end": 8.78,
+          "text": "ここ です"
+        }
+      ],
+      "text": "美容室 通ってますか?ここ です"
+    }
+  ],
+  "asrNote": "ASR supports pronunciation review; short words and homophones can be misrecognized. No claim of human listening or speaker-ID locking.",
+  "focusedTranscripts": [
+    {
+      "model": "base",
+      "lesson": 5,
+      "group": "words",
+      "key": "ichikami",
+      "text": "一紙"
+    },
+    {
+      "model": "base",
+      "lesson": 5,
+      "group": "sentences",
+      "key": "c03",
+      "text": "どこの美容室かよってますか?"
+    },
+    {
+      "model": "small",
+      "lesson": 5,
+      "group": "words",
+      "key": "ichikami",
+      "text": "いちかみ"
+    },
+    {
+      "model": "small",
+      "lesson": 5,
+      "group": "sentences",
+      "key": "c03",
+      "text": "どこの美容室か寄ってますか"
+    }
+  ],
+  "pronunciationReviewNote": "ASR preserves sentence content in general; SHEIN and Senacure remain uncertain in automatic transcripts. Native requested readings are retained; no claim of complete pronunciation accuracy."
+}

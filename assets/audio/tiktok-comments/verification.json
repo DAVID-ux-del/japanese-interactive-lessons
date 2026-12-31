@@ -1,0 +1,1071 @@
+{
+  "service": "local Doubao desktop app",
+  "sentences": 5,
+  "words": 23,
+  "browser": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "bounds": {
+        "top": 248.828125,
+        "bottom": 874.15625,
+        "screen": 900,
+        "overflow": false
+      },
+      "played": 56,
+      "maxLatencyMs": 146.09999999403954,
+      "checks": [
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/yatte.mp3?v=20261230-1",
+          "latency": 146.09999999403954,
+          "rate": 1,
+          "expected": "/words/yatte.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/kono.mp3?v=20261230-1",
+          "latency": 6.799999997019768,
+          "rate": 1,
+          "expected": "/words/kono.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/oyofuku.mp3?v=20261230-1",
+          "latency": 7.0999999940395355,
+          "rate": 1,
+          "expected": "/words/oyofuku.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/ga.mp3?v=20261230-1",
+          "latency": 7.299999997019768,
+          "rate": 1,
+          "expected": "/words/ga.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/tondemonaku.mp3?v=20261230-1",
+          "latency": 8,
+          "rate": 1,
+          "expected": "/words/tondemonaku.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/suki.mp3?v=20261230-1",
+          "latency": 7.5,
+          "rate": 1,
+          "expected": "/words/suki.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/dee.mp3?v=20261230-1",
+          "latency": 8.599999994039536,
+          "rate": 1,
+          "expected": "/words/dee.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/ore.mp3?v=20261230-1",
+          "latency": 7.299999997019768,
+          "rate": 1,
+          "expected": "/words/ore.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/mo.mp3?v=20261230-1",
+          "latency": 7.0999999940395355,
+          "rate": 1,
+          "expected": "/words/mo.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/konoko.mp3?v=20261230-1",
+          "latency": 8.5,
+          "rate": 1,
+          "expected": "/words/konoko.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/no.mp3?v=20261230-1",
+          "latency": 6.5,
+          "rate": 1,
+          "expected": "/words/no.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/fukuso.mp3?v=20261230-1",
+          "latency": 7.5,
+          "rate": 1,
+          "expected": "/words/fukuso.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/daissuki.mp3?v=20261230-1",
+          "latency": 7.5,
+          "rate": 1,
+          "expected": "/words/daissuki.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/kono.mp3?v=20261230-1",
+          "latency": 6.5,
+          "rate": 1,
+          "expected": "/words/kono.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/doga.mp3?v=20261230-1",
+          "latency": 8.299999997019768,
+          "rate": 1,
+          "expected": "/words/doga.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/de.mp3?v=20261230-1",
+          "latency": 8.400000005960464,
+          "rate": 1,
+          "expected": "/words/de.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/himarichan.mp3?v=20261230-1",
+          "latency": 7.199999988079071,
+          "rate": 1,
+          "expected": "/words/himarichan.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/nokoto.mp3?v=20261230-1",
+          "latency": 7.5,
+          "rate": 1,
+          "expected": "/words/nokoto.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/shirimasita.mp3?v=20261230-1",
+          "latency": 6.5,
+          "rate": 1,
+          "expected": "/words/shirimasita.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/himarisan.mp3?v=20261230-1",
+          "latency": 8,
+          "rate": 1,
+          "expected": "/words/himarisan.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/ikinari.mp3?v=20261230-1",
+          "latency": 7.5,
+          "rate": 1,
+          "expected": "/words/ikinari.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/warmup.mp3?v=20261230-1",
+          "latency": 7.4000000059604645,
+          "rate": 1,
+          "expected": "/words/warmup.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/de.mp3?v=20261230-1",
+          "latency": 8.299999997019768,
+          "rate": 1,
+          "expected": "/words/de.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/julius.mp3?v=20261230-1",
+          "latency": 7.199999988079071,
+          "rate": 1,
+          "expected": "/words/julius.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/julius.mp3?v=20261230-1",
+          "latency": 7.5,
+          "rate": 1,
+          "expected": "/words/julius.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/kimeru.mp3?v=20261230-1",
+          "latency": 5.799999997019768,
+          "rate": 1,
+          "expected": "/words/kimeru.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/sentences/c01.mp3?v=20261230-1",
+          "latency": 7.299999997019768,
+          "rate": 1,
+          "expected": "/sentences/c01.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/sentences/c02.mp3?v=20261230-1",
+          "latency": 7.899999991059303,
+          "rate": 1,
+          "expected": "/sentences/c02.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/sentences/c03.mp3?v=20261230-1",
+          "latency": 7.399999991059303,
+          "rate": 1,
+          "expected": "/sentences/c03.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/sentences/c04.mp3?v=20261230-1",
+          "latency": 8.400000005960464,
+          "rate": 1,
+          "expected": "/sentences/c04.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/sentences/c05.mp3?v=20261230-1",
+          "latency": 8.200000002980232,
+          "rate": 1,
+          "expected": "/sentences/c05.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/kono.mp3?v=20261230-1",
+          "latency": 6.800000011920929,
+          "rate": 1,
+          "expected": "/words/kono.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/oyofuku.mp3?v=20261230-1",
+          "latency": 7.799999997019768,
+          "rate": 1,
+          "expected": "/words/oyofuku.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/ga.mp3?v=20261230-1",
+          "latency": 7.9000000059604645,
+          "rate": 1,
+          "expected": "/words/ga.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/tondemonaku.mp3?v=20261230-1",
+          "latency": 7.799999997019768,
+          "rate": 1,
+          "expected": "/words/tondemonaku.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/suki.mp3?v=20261230-1",
+          "latency": 7.799999997019768,
+          "rate": 1,
+          "expected": "/words/suki.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/dee.mp3?v=20261230-1",
+          "latency": 16.200000002980232,
+          "rate": 1,
+          "expected": "/words/dee.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/ore.mp3?v=20261230-1",
+          "latency": 7.4000000059604645,
+          "rate": 1,
+          "expected": "/words/ore.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/mo.mp3?v=20261230-1",
+          "latency": 7.600000008940697,
+          "rate": 1,
+          "expected": "/words/mo.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/konoko.mp3?v=20261230-1",
+          "latency": 8.700000002980232,
+          "rate": 1,
+          "expected": "/words/konoko.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/no.mp3?v=20261230-1",
+          "latency": 7.5,
+          "rate": 1,
+          "expected": "/words/no.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/fukuso.mp3?v=20261230-1",
+          "latency": 8.699999988079071,
+          "rate": 1,
+          "expected": "/words/fukuso.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/daissuki.mp3?v=20261230-1",
+          "latency": 7.5,
+          "rate": 1,
+          "expected": "/words/daissuki.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/doga.mp3?v=20261230-1",
+          "latency": 7.5,
+          "rate": 1,
+          "expected": "/words/doga.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/de.mp3?v=20261230-1",
+          "latency": 7.700000002980232,
+          "rate": 1,
+          "expected": "/words/de.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/himarichan.mp3?v=20261230-1",
+          "latency": 7.299999997019768,
+          "rate": 1,
+          "expected": "/words/himarichan.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/nokoto.mp3?v=20261230-1",
+          "latency": 7.5999999940395355,
+          "rate": 1,
+          "expected": "/words/nokoto.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/shirimasita.mp3?v=20261230-1",
+          "latency": 7.700000002980232,
+          "rate": 1,
+          "expected": "/words/shirimasita.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/himarisan.mp3?v=20261230-1",
+          "latency": 7.5999999940395355,
+          "rate": 1,
+          "expected": "/words/himarisan.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/ikinari.mp3?v=20261230-1",
+          "latency": 8.600000008940697,
+          "rate": 1,
+          "expected": "/words/ikinari.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/warmup.mp3?v=20261230-1",
+          "latency": 6.299999997019768,
+          "rate": 1,
+          "expected": "/words/warmup.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/julius.mp3?v=20261230-1",
+          "latency": 7.699999988079071,
+          "rate": 1,
+          "expected": "/words/julius.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/kimeru.mp3?v=20261230-1",
+          "latency": 7,
+          "rate": 1,
+          "expected": "/words/kimeru.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/yatte.mp3?v=20261230-1",
+          "latency": 7.4000000059604645,
+          "rate": 1,
+          "expected": "/words/yatte.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/kono.mp3?v=20261230-1",
+          "latency": 6.4000000059604645,
+          "rate": 1,
+          "expected": "/words/kono.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/julius.mp3?v=20261230-1",
+          "latency": 6.899999991059303,
+          "rate": 1,
+          "expected": "/words/julius.mp3"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "bounds": {
+        "top": 499.671875,
+        "bottom": 816.671875,
+        "screen": 844,
+        "overflow": false
+      },
+      "played": 56,
+      "maxLatencyMs": 59.79999999701977,
+      "checks": [
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/yatte.mp3?v=20261230-1",
+          "latency": 59.79999999701977,
+          "rate": 1,
+          "expected": "/words/yatte.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/kono.mp3?v=20261230-1",
+          "latency": 7.299999997019768,
+          "rate": 1,
+          "expected": "/words/kono.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/oyofuku.mp3?v=20261230-1",
+          "latency": 7.4000000059604645,
+          "rate": 1,
+          "expected": "/words/oyofuku.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/ga.mp3?v=20261230-1",
+          "latency": 7.899999991059303,
+          "rate": 1,
+          "expected": "/words/ga.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/tondemonaku.mp3?v=20261230-1",
+          "latency": 7.4000000059604645,
+          "rate": 1,
+          "expected": "/words/tondemonaku.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/suki.mp3?v=20261230-1",
+          "latency": 7.5,
+          "rate": 1,
+          "expected": "/words/suki.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/dee.mp3?v=20261230-1",
+          "latency": 7.199999988079071,
+          "rate": 1,
+          "expected": "/words/dee.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/ore.mp3?v=20261230-1",
+          "latency": 7.399999991059303,
+          "rate": 1,
+          "expected": "/words/ore.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/mo.mp3?v=20261230-1",
+          "latency": 7,
+          "rate": 1,
+          "expected": "/words/mo.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/konoko.mp3?v=20261230-1",
+          "latency": 7.5999999940395355,
+          "rate": 1,
+          "expected": "/words/konoko.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/no.mp3?v=20261230-1",
+          "latency": 7.399999991059303,
+          "rate": 1,
+          "expected": "/words/no.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/fukuso.mp3?v=20261230-1",
+          "latency": 7.699999988079071,
+          "rate": 1,
+          "expected": "/words/fukuso.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/daissuki.mp3?v=20261230-1",
+          "latency": 6.9000000059604645,
+          "rate": 1,
+          "expected": "/words/daissuki.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/kono.mp3?v=20261230-1",
+          "latency": 8.400000005960464,
+          "rate": 1,
+          "expected": "/words/kono.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/doga.mp3?v=20261230-1",
+          "latency": 7.200000002980232,
+          "rate": 1,
+          "expected": "/words/doga.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/de.mp3?v=20261230-1",
+          "latency": 7.299999997019768,
+          "rate": 1,
+          "expected": "/words/de.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/himarichan.mp3?v=20261230-1",
+          "latency": 7.4000000059604645,
+          "rate": 1,
+          "expected": "/words/himarichan.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/nokoto.mp3?v=20261230-1",
+          "latency": 7.5,
+          "rate": 1,
+          "expected": "/words/nokoto.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/shirimasita.mp3?v=20261230-1",
+          "latency": 7.200000002980232,
+          "rate": 1,
+          "expected": "/words/shirimasita.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/himarisan.mp3?v=20261230-1",
+          "latency": 8.200000002980232,
+          "rate": 1,
+          "expected": "/words/himarisan.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/ikinari.mp3?v=20261230-1",
+          "latency": 7.5999999940395355,
+          "rate": 1,
+          "expected": "/words/ikinari.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/warmup.mp3?v=20261230-1",
+          "latency": 8,
+          "rate": 1,
+          "expected": "/words/warmup.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/de.mp3?v=20261230-1",
+          "latency": 7.399999991059303,
+          "rate": 1,
+          "expected": "/words/de.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/julius.mp3?v=20261230-1",
+          "latency": 7.299999997019768,
+          "rate": 1,
+          "expected": "/words/julius.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/julius.mp3?v=20261230-1",
+          "latency": 7.5999999940395355,
+          "rate": 1,
+          "expected": "/words/julius.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/kimeru.mp3?v=20261230-1",
+          "latency": 7.5999999940395355,
+          "rate": 1,
+          "expected": "/words/kimeru.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/sentences/c01.mp3?v=20261230-1",
+          "latency": 7.399999991059303,
+          "rate": 1,
+          "expected": "/sentences/c01.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/sentences/c02.mp3?v=20261230-1",
+          "latency": 9.600000008940697,
+          "rate": 1,
+          "expected": "/sentences/c02.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/sentences/c03.mp3?v=20261230-1",
+          "latency": 7.200000002980232,
+          "rate": 1,
+          "expected": "/sentences/c03.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/sentences/c04.mp3?v=20261230-1",
+          "latency": 7.200000002980232,
+          "rate": 1,
+          "expected": "/sentences/c04.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/sentences/c05.mp3?v=20261230-1",
+          "latency": 7.899999991059303,
+          "rate": 1,
+          "expected": "/sentences/c05.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/kono.mp3?v=20261230-1",
+          "latency": 8.200000002980232,
+          "rate": 1,
+          "expected": "/words/kono.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/oyofuku.mp3?v=20261230-1",
+          "latency": 7.799999997019768,
+          "rate": 1,
+          "expected": "/words/oyofuku.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/ga.mp3?v=20261230-1",
+          "latency": 8.600000008940697,
+          "rate": 1,
+          "expected": "/words/ga.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/tondemonaku.mp3?v=20261230-1",
+          "latency": 7.800000011920929,
+          "rate": 1,
+          "expected": "/words/tondemonaku.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/suki.mp3?v=20261230-1",
+          "latency": 7.9000000059604645,
+          "rate": 1,
+          "expected": "/words/suki.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/dee.mp3?v=20261230-1",
+          "latency": 7.5,
+          "rate": 1,
+          "expected": "/words/dee.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/ore.mp3?v=20261230-1",
+          "latency": 8.700000002980232,
+          "rate": 1,
+          "expected": "/words/ore.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/mo.mp3?v=20261230-1",
+          "latency": 7.799999997019768,
+          "rate": 1,
+          "expected": "/words/mo.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/konoko.mp3?v=20261230-1",
+          "latency": 8.799999997019768,
+          "rate": 1,
+          "expected": "/words/konoko.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/no.mp3?v=20261230-1",
+          "latency": 7.799999997019768,
+          "rate": 1,
+          "expected": "/words/no.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/fukuso.mp3?v=20261230-1",
+          "latency": 7.800000011920929,
+          "rate": 1,
+          "expected": "/words/fukuso.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/daissuki.mp3?v=20261230-1",
+          "latency": 8.5,
+          "rate": 1,
+          "expected": "/words/daissuki.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/doga.mp3?v=20261230-1",
+          "latency": 7.5999999940395355,
+          "rate": 1,
+          "expected": "/words/doga.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/de.mp3?v=20261230-1",
+          "latency": 7.600000008940697,
+          "rate": 1,
+          "expected": "/words/de.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/himarichan.mp3?v=20261230-1",
+          "latency": 7.699999988079071,
+          "rate": 1,
+          "expected": "/words/himarichan.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/nokoto.mp3?v=20261230-1",
+          "latency": 8.400000005960464,
+          "rate": 1,
+          "expected": "/words/nokoto.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/shirimasita.mp3?v=20261230-1",
+          "latency": 8.100000008940697,
+          "rate": 1,
+          "expected": "/words/shirimasita.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/himarisan.mp3?v=20261230-1",
+          "latency": 7.5999999940395355,
+          "rate": 1,
+          "expected": "/words/himarisan.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/ikinari.mp3?v=20261230-1",
+          "latency": 7.5,
+          "rate": 1,
+          "expected": "/words/ikinari.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/warmup.mp3?v=20261230-1",
+          "latency": 7.9000000059604645,
+          "rate": 1,
+          "expected": "/words/warmup.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/julius.mp3?v=20261230-1",
+          "latency": 7.700000002980232,
+          "rate": 1,
+          "expected": "/words/julius.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/kimeru.mp3?v=20261230-1",
+          "latency": 7.800000011920929,
+          "rate": 1,
+          "expected": "/words/kimeru.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/yatte.mp3?v=20261230-1",
+          "latency": 8,
+          "rate": 1,
+          "expected": "/words/yatte.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/kono.mp3?v=20261230-1",
+          "latency": 7.799999997019768,
+          "rate": 1,
+          "expected": "/words/kono.mp3"
+        },
+        {
+          "src": "file:///Users/bytedance/Documents/%E6%97%A5%E8%AF%AD%E4%BA%92%E5%8A%A8/assets/audio/tiktok-comments/words/julius.mp3?v=20261230-1",
+          "latency": 6.700000002980232,
+          "rate": 1,
+          "expected": "/words/julius.mp3"
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "transcription": {
+    "model": "faster-whisper base, Japanese",
+    "individualClips": [
+      {
+        "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments/sentences/c01-original.wav",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 3.6,
+            "text": "このお洋服がとんでもなく好きで"
+          }
+        ],
+        "text": "このお洋服がとんでもなく好きで"
+      },
+      {
+        "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments/sentences/c02-original.wav",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 1.44,
+            "text": "おれもー"
+          }
+        ],
+        "text": "おれもー"
+      },
+      {
+        "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments/sentences/c03-original.wav",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 2.72,
+            "text": "このこの服装大好き!"
+          }
+        ],
+        "text": "このこの服装大好き!"
+      },
+      {
+        "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments/sentences/c04-original.wav",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 4.0,
+            "text": "この動画で、ヒマリちゃんのこと知りました。"
+          }
+        ],
+        "text": "この動画で、ヒマリちゃんのこと知りました。"
+      },
+      {
+        "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments/sentences/c05-original.wav",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 5.0,
+            "text": "ひまりさん、いきなりウォーミングアップでジュリアスステップ決める。"
+          }
+        ],
+        "text": "ひまりさん、いきなりウォーミングアップでジュリアスステップ決める。"
+      },
+      {
+        "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments/words/daissuki-original.wav",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 2.0,
+            "text": "大好き"
+          }
+        ],
+        "text": "大好き"
+      },
+      {
+        "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments/words/de-original.wav",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 2.0,
+            "text": "で"
+          }
+        ],
+        "text": "で"
+      },
+      {
+        "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments/words/dee-original.wav",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 2.0,
+            "text": "で"
+          }
+        ],
+        "text": "で"
+      },
+      {
+        "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments/words/doga-original.wav",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 1.0,
+            "text": "動画"
+          }
+        ],
+        "text": "動画"
+      },
+      {
+        "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments/words/fukuso-original.wav",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 2.0,
+            "text": "複装"
+          }
+        ],
+        "text": "複装"
+      },
+      {
+        "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments/words/ga-original.wav",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 0.5,
+            "text": "Go!"
+          }
+        ],
+        "text": "Go!"
+      },
+      {
+        "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments/words/himarichan-original.wav",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 2.0,
+            "text": "Himari-chan"
+          }
+        ],
+        "text": "Himari-chan"
+      },
+      {
+        "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments/words/himarisan-original.wav",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 2.0,
+            "text": "Himari-san"
+          }
+        ],
+        "text": "Himari-san"
+      },
+      {
+        "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments/words/ikinari-original.wav",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 1.0,
+            "text": "いきなり"
+          }
+        ],
+        "text": "いきなり"
+      },
+      {
+        "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments/words/julius-original.wav",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 2.0,
+            "text": "ジュリアスステップ"
+          }
+        ],
+        "text": "ジュリアスステップ"
+      },
+      {
+        "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments/words/kimeru-original.wav",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 2.0,
+            "text": "決める"
+          }
+        ],
+        "text": "決める"
+      },
+      {
+        "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments/words/kono-original.wav",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 1.0,
+            "text": "この"
+          }
+        ],
+        "text": "この"
+      },
+      {
+        "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments/words/konoko-original.wav",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 2.0,
+            "text": "この子"
+          }
+        ],
+        "text": "この子"
+      },
+      {
+        "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments/words/mo-original.wav",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 2.0,
+            "text": "も"
+          }
+        ],
+        "text": "も"
+      },
+      {
+        "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments/words/no-original.wav",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 2.0,
+            "text": "の"
+          }
+        ],
+        "text": "の"
+      },
+      {
+        "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments/words/nokoto-original.wav",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 2.0,
+            "text": "残った"
+          }
+        ],
+        "text": "残った"
+      },
+      {
+        "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments/words/ore-original.wav",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 0.5,
+            "text": "おれ"
+          }
+        ],
+        "text": "おれ"
+      },
+      {
+        "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments/words/oyofuku-original.wav",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 2.0,
+            "text": "およふく"
+          }
+        ],
+        "text": "およふく"
+      },
+      {
+        "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments/words/shirimasita-original.wav",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 2.0,
+            "text": "知りました。"
+          }
+        ],
+        "text": "知りました。"
+      },
+      {
+        "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments/words/suki-original.wav",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 2.0,
+            "text": "好き?"
+          }
+        ],
+        "text": "好き?"
+      },
+      {
+        "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments/words/tondemonaku-original.wav",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 2.0,
+            "text": "とんでもなく"
+          }
+        ],
+        "text": "とんでもなく"
+      },
+      {
+        "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments/words/warmup-original.wav",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 2.0,
+            "text": "ウォーミングアップ"
+          }
+        ],
+        "text": "ウォーミングアップ"
+      },
+      {
+        "file": "/Users/bytedance/Documents/日语互动/assets/audio/tiktok-comments/words/yatte-original.wav",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 1.28,
+            "text": "やってやって"
+          }
+        ],
+        "text": "やってやって"
+      }
+    ],
+    "wordSequence": [
+      {
+        "file": "/tmp/tiktok-doubao-audio/word-review.wav",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 8.040000000000001,
+            "text": "このおよふくがとんでもなく"
+          },
+          {
+            "start": 8.040000000000001,
+            "end": 18.2,
+            "text": "好きで俺もこの子の"
+          },
+          {
+            "start": 18.2,
+            "end": 26.060000000000002,
+            "text": "福祥大好き動画で"
+          },
+          {
+            "start": 26.060000000000002,
+            "end": 32.74,
+            "text": "ひまりちゃんのことを知りました"
+          },
+          {
+            "start": 32.74,
+            "end": 39.540000000000006,
+            "text": "ひまりさんいきなり ワーミングアップ"
+          },
+          {
+            "start": 39.540000000000006,
+            "end": 44.620000000000005,
+            "text": "ジュリアスステップ 決める"
+          },
+          {
+            "start": 44.620000000000005,
+            "end": 46.94,
+            "text": "やってやって"
+          }
+        ],
+        "text": "このおよふくがとんでもなく好きで俺もこの子の福祥大好き動画でひまりちゃんのことを知りましたひまりさんいきなり ワーミングアップジュリアスステップ 決めるやってやって"
+      }
+    ],
+    "note": "ASR is supporting evidence: short particles, names, long vowels and expressive spellings may be normalized or mistranscribed."
+  },
+  "screenshotSha256": "13bb8909c33605643c2c57635d77c58be1d6a1263bddb0ed57bcf1e2cfa38ef4"
+}

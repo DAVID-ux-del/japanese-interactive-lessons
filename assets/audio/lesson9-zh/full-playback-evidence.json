@@ -1,0 +1,4150 @@
+{
+  "playing": 296,
+  "ended": 296,
+  "evidence": [
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-riyouri.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "1 / 74 · 料理 · 日文 1 / 3",
+      "time": 289.89999997615814
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-riyouri.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "1 / 74 · 料理 · 日文 1 / 3",
+      "time": 1066
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-riyouri.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "1 / 74 · 料理 · 日文 2 / 3",
+      "time": 1187.5999999940395
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-riyouri.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "1 / 74 · 料理 · 日文 2 / 3",
+      "time": 1940.2999999821186
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-riyouri.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "1 / 74 · 料理 · 日文 3 / 3",
+      "time": 2061.399999976158
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-riyouri.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "1 / 74 · 料理 · 日文 3 / 3",
+      "time": 2814.899999976158
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_riyouri.mp3?v=010cf8dadd2c",
+      "rate": 1,
+      "status": "1 / 74 · 料理 · 中文 1 / 1",
+      "time": 2944.5999999940395
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_riyouri.mp3?v=010cf8dadd2c",
+      "rate": 1,
+      "status": "1 / 74 · 料理 · 中文 1 / 1",
+      "time": 4908.699999988079
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-shisenryouri.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "2 / 74 · 四川料理 · 日文 1 / 3",
+      "time": 5166.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-shisenryouri.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "2 / 74 · 四川料理 · 日文 1 / 3",
+      "time": 6357.799999982119
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-shisenryouri.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "2 / 74 · 四川料理 · 日文 2 / 3",
+      "time": 6479.199999988079
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-shisenryouri.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "2 / 74 · 四川料理 · 日文 2 / 3",
+      "time": 7637.699999988079
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-shisenryouri.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "2 / 74 · 四川料理 · 日文 3 / 3",
+      "time": 7759.399999976158
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-shisenryouri.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "2 / 74 · 四川料理 · 日文 3 / 3",
+      "time": 8917.699999988079
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_shisenryouri.mp3?v=fdd5aa7dfff6",
+      "rate": 1,
+      "status": "2 / 74 · 四川料理 · 中文 1 / 1",
+      "time": 9048.899999976158
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_shisenryouri.mp3?v=fdd5aa7dfff6",
+      "rate": 1,
+      "status": "2 / 74 · 四川料理 · 中文 1 / 1",
+      "time": 10261.899999976158
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-suupu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "3 / 74 · スープ · 日文 1 / 3",
+      "time": 10519.899999976158
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-suupu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "3 / 74 · スープ · 日文 1 / 3",
+      "time": 11350.699999988079
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-suupu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "3 / 74 · スープ · 日文 2 / 3",
+      "time": 11472
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-suupu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "3 / 74 · スープ · 日文 2 / 3",
+      "time": 12268.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-suupu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "3 / 74 · スープ · 日文 3 / 3",
+      "time": 12390
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-suupu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "3 / 74 · スープ · 日文 3 / 3",
+      "time": 13185.399999976158
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_suupu.mp3?v=317bc3d6a798",
+      "rate": 1,
+      "status": "3 / 74 · スープ · 中文 1 / 1",
+      "time": 13314.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_suupu.mp3?v=317bc3d6a798",
+      "rate": 1,
+      "status": "3 / 74 · スープ · 中文 1 / 1",
+      "time": 14124.699999988079
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-pekindakku.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "4 / 74 · 北京ダック · 日文 1 / 3",
+      "time": 14382.699999988079
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-pekindakku.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "4 / 74 · 北京ダック · 日文 1 / 3",
+      "time": 15510.799999982119
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-pekindakku.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "4 / 74 · 北京ダック · 日文 2 / 3",
+      "time": 15633
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-pekindakku.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "4 / 74 · 北京ダック · 日文 2 / 3",
+      "time": 16726.899999976158
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-pekindakku.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "4 / 74 · 北京ダック · 日文 3 / 3",
+      "time": 16848.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-pekindakku.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "4 / 74 · 北京ダック · 日文 3 / 3",
+      "time": 17942.79999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_pekindakku.mp3?v=2c248dcc9f29",
+      "rate": 1,
+      "status": "4 / 74 · 北京ダック · 中文 1 / 1",
+      "time": 18072.899999976158
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_pekindakku.mp3?v=2c248dcc9f29",
+      "rate": 1,
+      "status": "4 / 74 · 北京ダック · 中文 1 / 1",
+      "time": 19414.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tabemono.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "5 / 74 · 食べ物 · 日文 1 / 3",
+      "time": 19672.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tabemono.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "5 / 74 · 食べ物 · 日文 1 / 3",
+      "time": 20544.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tabemono.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "5 / 74 · 食べ物 · 日文 2 / 3",
+      "time": 20665.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tabemono.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "5 / 74 · 食べ物 · 日文 2 / 3",
+      "time": 21504.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tabemono.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "5 / 74 · 食べ物 · 日文 3 / 3",
+      "time": 21625.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tabemono.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "5 / 74 · 食べ物 · 日文 3 / 3",
+      "time": 22464.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_tabemono.mp3?v=b697ed7dcfeb",
+      "rate": 1,
+      "status": "5 / 74 · 食べ物 · 中文 1 / 1",
+      "time": 22594.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_tabemono.mp3?v=b697ed7dcfeb",
+      "rate": 1,
+      "status": "5 / 74 · 食べ物 · 中文 1 / 1",
+      "time": 23553.29999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-sukiyaki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "6 / 74 · すき焼き · 日文 1 / 3",
+      "time": 23811.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-sukiyaki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "6 / 74 · すき焼き · 日文 1 / 3",
+      "time": 24747.79999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-sukiyaki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "6 / 74 · すき焼き · 日文 2 / 3",
+      "time": 24868.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-sukiyaki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "6 / 74 · すき焼き · 日文 2 / 3",
+      "time": 25771.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-sukiyaki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "6 / 74 · すき焼き · 日文 3 / 3",
+      "time": 25894.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-sukiyaki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "6 / 74 · すき焼き · 日文 3 / 3",
+      "time": 26795.79999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_sukiyaki.mp3?v=a064aaf97fb7",
+      "rate": 1,
+      "status": "6 / 74 · すき焼き · 中文 1 / 1",
+      "time": 26925.899999976158
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_sukiyaki.mp3?v=a064aaf97fb7",
+      "rate": 1,
+      "status": "6 / 74 · すき焼き · 中文 1 / 1",
+      "time": 28204.29999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-onsen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "7 / 74 · 温泉 · 日文 1 / 3",
+      "time": 28463.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-onsen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "7 / 74 · 温泉 · 日文 1 / 3",
+      "time": 29337
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-onsen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "7 / 74 · 温泉 · 日文 2 / 3",
+      "time": 29458.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-onsen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "7 / 74 · 温泉 · 日文 2 / 3",
+      "time": 30296.899999976158
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-onsen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "7 / 74 · 温泉 · 日文 3 / 3",
+      "time": 30420.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-onsen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "7 / 74 · 温泉 · 日文 3 / 3",
+      "time": 31256.899999976158
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_onsen.mp3?v=cc9e3e6bdd93",
+      "rate": 1,
+      "status": "7 / 74 · 温泉 · 中文 1 / 1",
+      "time": 31387.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_onsen.mp3?v=cc9e3e6bdd93",
+      "rate": 1,
+      "status": "7 / 74 · 温泉 · 中文 1 / 1",
+      "time": 32388.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-oyu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "8 / 74 · お湯 · 日文 1 / 3",
+      "time": 32645.899999976158
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-oyu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "8 / 74 · お湯 · 日文 1 / 3",
+      "time": 33307.39999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-oyu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "8 / 74 · お湯 · 日文 2 / 3",
+      "time": 33428.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-oyu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "8 / 74 · お湯 · 日文 2 / 3",
+      "time": 34054
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-oyu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "8 / 74 · お湯 · 日文 3 / 3",
+      "time": 34177
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-oyu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "8 / 74 · お湯 · 日文 3 / 3",
+      "time": 34800.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_oyu.mp3?v=827e53c8bbdc",
+      "rate": 1,
+      "status": "8 / 74 · お湯 · 中文 1 / 1",
+      "time": 34930.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_oyu.mp3?v=827e53c8bbdc",
+      "rate": 1,
+      "status": "8 / 74 · お湯 · 中文 1 / 1",
+      "time": 36954.29999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-mizu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "9 / 74 · 水 · 日文 1 / 3",
+      "time": 37212.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-mizu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "9 / 74 · 水 · 日文 1 / 3",
+      "time": 37894.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-mizu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "9 / 74 · 水 · 日文 2 / 3",
+      "time": 38017.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-mizu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "9 / 74 · 水 · 日文 2 / 3",
+      "time": 38662.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-mizu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "9 / 74 · 水 · 日文 3 / 3",
+      "time": 38785.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-mizu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "9 / 74 · 水 · 日文 3 / 3",
+      "time": 39430.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_mizu.mp3?v=d95862a6f2d3",
+      "rate": 1,
+      "status": "9 / 74 · 水 · 中文 1 / 1",
+      "time": 39559.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_mizu.mp3?v=d95862a6f2d3",
+      "rate": 1,
+      "status": "9 / 74 · 水 · 中文 1 / 1",
+      "time": 41368.89999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-yukata.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "10 / 74 · 浴衣 · 日文 1 / 3",
+      "time": 41627
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-yukata.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "10 / 74 · 浴衣 · 日文 1 / 3",
+      "time": 42412.29999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-yukata.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "10 / 74 · 浴衣 · 日文 2 / 3",
+      "time": 42533.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-yukata.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "10 / 74 · 浴衣 · 日文 2 / 3",
+      "time": 43286.89999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-yukata.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "10 / 74 · 浴衣 · 日文 3 / 3",
+      "time": 43408.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-yukata.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "10 / 74 · 浴衣 · 日文 3 / 3",
+      "time": 44161.89999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_yukata.mp3?v=ab4991588bf0",
+      "rate": 1,
+      "status": "10 / 74 · 浴衣 · 中文 1 / 1",
+      "time": 44293
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_yukata.mp3?v=ab4991588bf0",
+      "rate": 1,
+      "status": "10 / 74 · 浴衣 · 中文 1 / 1",
+      "time": 46362.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-nagame.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "11 / 74 · 眺め · 日文 1 / 3",
+      "time": 46619.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-nagame.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "11 / 74 · 眺め · 日文 1 / 3",
+      "time": 47429.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-nagame.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "11 / 74 · 眺め · 日文 2 / 3",
+      "time": 47550.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-nagame.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "11 / 74 · 眺め · 日文 2 / 3",
+      "time": 48325.29999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-nagame.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "11 / 74 · 眺め · 日文 3 / 3",
+      "time": 48447.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-nagame.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "11 / 74 · 眺め · 日文 3 / 3",
+      "time": 49221.39999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_nagame.mp3?v=1cc0ac370df2",
+      "rate": 1,
+      "status": "11 / 74 · 眺め · 中文 1 / 1",
+      "time": 49353.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_nagame.mp3?v=1cc0ac370df2",
+      "rate": 1,
+      "status": "11 / 74 · 眺め · 中文 1 / 1",
+      "time": 51187.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kusuri.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "12 / 74 · 薬 · 日文 1 / 3",
+      "time": 51445.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kusuri.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "12 / 74 · 薬 · 日文 1 / 3",
+      "time": 52168.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kusuri.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "12 / 74 · 薬 · 日文 2 / 3",
+      "time": 52290.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kusuri.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "12 / 74 · 薬 · 日文 2 / 3",
+      "time": 52978.89999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kusuri.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "12 / 74 · 薬 · 日文 3 / 3",
+      "time": 53102.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kusuri.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "12 / 74 · 薬 · 日文 3 / 3",
+      "time": 53789.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_kusuri.mp3?v=a85f98e1e981",
+      "rate": 1,
+      "status": "12 / 74 · 薬 · 中文 1 / 1",
+      "time": 53920.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_kusuri.mp3?v=a85f98e1e981",
+      "rate": 1,
+      "status": "12 / 74 · 薬 · 中文 1 / 1",
+      "time": 54687.39999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tenki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "13 / 74 · 天気 · 日文 1 / 3",
+      "time": 54946.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tenki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "13 / 74 · 天気 · 日文 1 / 3",
+      "time": 55689.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tenki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "13 / 74 · 天気 · 日文 2 / 3",
+      "time": 55812.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tenki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "13 / 74 · 天気 · 日文 2 / 3",
+      "time": 56521.29999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tenki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "13 / 74 · 天気 · 日文 3 / 3",
+      "time": 56644.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tenki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "13 / 74 · 天気 · 日文 3 / 3",
+      "time": 57353.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_tenki.mp3?v=693ee34c2b02",
+      "rate": 1,
+      "status": "13 / 74 · 天気 · 中文 1 / 1",
+      "time": 57483.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_tenki.mp3?v=693ee34c2b02",
+      "rate": 1,
+      "status": "13 / 74 · 天気 · 中文 1 / 1",
+      "time": 58402.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-umi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "14 / 74 · 海 · 日文 1 / 3",
+      "time": 58660.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-umi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "14 / 74 · 海 · 日文 1 / 3",
+      "time": 59277.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-umi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "14 / 74 · 海 · 日文 2 / 3",
+      "time": 59399.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-umi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "14 / 74 · 海 · 日文 2 / 3",
+      "time": 59981.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-umi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "14 / 74 · 海 · 日文 3 / 3",
+      "time": 60103.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-umi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "14 / 74 · 海 · 日文 3 / 3",
+      "time": 60685.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_umi.mp3?v=00b4ff9e3835",
+      "rate": 1,
+      "status": "14 / 74 · 海 · 中文 1 / 1",
+      "time": 60814.89999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_umi.mp3?v=00b4ff9e3835",
+      "rate": 1,
+      "status": "14 / 74 · 海 · 中文 1 / 1",
+      "time": 61688.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-yama.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "15 / 74 · 山 · 日文 1 / 3",
+      "time": 61949.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-yama.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "15 / 74 · 山 · 日文 1 / 3",
+      "time": 62604.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-yama.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "15 / 74 · 山 · 日文 2 / 3",
+      "time": 62727.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-yama.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "15 / 74 · 山 · 日文 2 / 3",
+      "time": 63351.89999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-yama.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "15 / 74 · 山 · 日文 3 / 3",
+      "time": 63473.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-yama.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "15 / 74 · 山 · 日文 3 / 3",
+      "time": 64098.29999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_yama.mp3?v=5b3cf2d067eb",
+      "rate": 1,
+      "status": "15 / 74 · 山 · 中文 1 / 1",
+      "time": 64228.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_yama.mp3?v=5b3cf2d067eb",
+      "rate": 1,
+      "status": "15 / 74 · 山 · 中文 1 / 1",
+      "time": 65079.89999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kami.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "16 / 74 · 紙 · 日文 1 / 3",
+      "time": 65337.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kami.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "16 / 74 · 紙 · 日文 1 / 3",
+      "time": 65954.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kami.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "16 / 74 · 紙 · 日文 2 / 3",
+      "time": 66078.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kami.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "16 / 74 · 紙 · 日文 2 / 3",
+      "time": 66658.79999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kami.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "16 / 74 · 紙 · 日文 3 / 3",
+      "time": 66780.89999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kami.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "16 / 74 · 紙 · 日文 3 / 3",
+      "time": 67362.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_kami.mp3?v=c4d599398d3e",
+      "rate": 1,
+      "status": "16 / 74 · 紙 · 中文 1 / 1",
+      "time": 67492.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_kami.mp3?v=c4d599398d3e",
+      "rate": 1,
+      "status": "16 / 74 · 紙 · 中文 1 / 1",
+      "time": 68365.89999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-nyuusu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "17 / 74 · ニュース · 日文 1 / 3",
+      "time": 68624.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-nyuusu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "17 / 74 · ニュース · 日文 1 / 3",
+      "time": 69452
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-nyuusu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "17 / 74 · ニュース · 日文 2 / 3",
+      "time": 69573.89999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-nyuusu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "17 / 74 · ニュース · 日文 2 / 3",
+      "time": 70369
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-nyuusu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "17 / 74 · ニュース · 日文 3 / 3",
+      "time": 70490.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-nyuusu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "17 / 74 · ニュース · 日文 3 / 3",
+      "time": 71286.39999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_nyuusu.mp3?v=a461aa30b2aa",
+      "rate": 1,
+      "status": "17 / 74 · ニュース · 中文 1 / 1",
+      "time": 71415.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_nyuusu.mp3?v=a461aa30b2aa",
+      "rate": 1,
+      "status": "17 / 74 · ニュース · 中文 1 / 1",
+      "time": 72481.79999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-josei.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "18 / 74 · 女性 · 日文 1 / 3",
+      "time": 72740.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-josei.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "18 / 74 · 女性 · 日文 1 / 3",
+      "time": 73614.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-josei.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "18 / 74 · 女性 · 日文 2 / 3",
+      "time": 73736.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-josei.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "18 / 74 · 女性 · 日文 2 / 3",
+      "time": 74574.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-josei.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "18 / 74 · 女性 · 日文 3 / 3",
+      "time": 74695.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-josei.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "18 / 74 · 女性 · 日文 3 / 3",
+      "time": 75534.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_josei.mp3?v=322d778637a7",
+      "rate": 1,
+      "status": "18 / 74 · 女性 · 中文 1 / 1",
+      "time": 75663.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_josei.mp3?v=322d778637a7",
+      "rate": 1,
+      "status": "18 / 74 · 女性 · 中文 1 / 1",
+      "time": 76643.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-okyakusama.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "19 / 74 · お客様 · 日文 1 / 3",
+      "time": 76901.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-okyakusama.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "19 / 74 · お客様 · 日文 1 / 3",
+      "time": 77966.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-okyakusama.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "19 / 74 · お客様 · 日文 2 / 3",
+      "time": 78087
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-okyakusama.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "19 / 74 · お客様 · 日文 2 / 3",
+      "time": 79118.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-okyakusama.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "19 / 74 · お客様 · 日文 3 / 3",
+      "time": 79240.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-okyakusama.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "19 / 74 · お客様 · 日文 3 / 3",
+      "time": 80270.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_okyakusama.mp3?v=ce56617e15e7",
+      "rate": 1,
+      "status": "19 / 74 · お客様 · 中文 1 / 1",
+      "time": 80401.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_okyakusama.mp3?v=ce56617e15e7",
+      "rate": 1,
+      "status": "19 / 74 · お客様 · 中文 1 / 1",
+      "time": 82234.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-gurasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "20 / 74 · グラス · 日文 1 / 3",
+      "time": 82493
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-gurasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "20 / 74 · グラス · 日文 1 / 3",
+      "time": 83303
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-gurasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "20 / 74 · グラス · 日文 2 / 3",
+      "time": 83426
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-gurasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "20 / 74 · グラス · 日文 2 / 3",
+      "time": 84199.29999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-gurasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "20 / 74 · グラス · 日文 3 / 3",
+      "time": 84321.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-gurasu.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "20 / 74 · グラス · 日文 3 / 3",
+      "time": 85095.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_gurasu.mp3?v=c1f2d70b92a5",
+      "rate": 1,
+      "status": "20 / 74 · グラス · 中文 1 / 1",
+      "time": 85225.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_gurasu.mp3?v=c1f2d70b92a5",
+      "rate": 1,
+      "status": "20 / 74 · グラス · 中文 1 / 1",
+      "time": 86269.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kabuki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "21 / 74 · 歌舞伎 · 日文 1 / 3",
+      "time": 86527.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kabuki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "21 / 74 · 歌舞伎 · 日文 1 / 3",
+      "time": 87294.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kabuki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "21 / 74 · 歌舞伎 · 日文 2 / 3",
+      "time": 87416.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kabuki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "21 / 74 · 歌舞伎 · 日文 2 / 3",
+      "time": 88147.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kabuki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "21 / 74 · 歌舞伎 · 日文 3 / 3",
+      "time": 88269.89999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kabuki.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "21 / 74 · 歌舞伎 · 日文 3 / 3",
+      "time": 89000.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_kabuki.mp3?v=d6b9cf38faa2",
+      "rate": 1,
+      "status": "21 / 74 · 歌舞伎 · 中文 1 / 1",
+      "time": 89130.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_kabuki.mp3?v=d6b9cf38faa2",
+      "rate": 1,
+      "status": "21 / 74 · 歌舞伎 · 中文 1 / 1",
+      "time": 90091.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kimochi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "22 / 74 · 気持ち · 日文 1 / 3",
+      "time": 90348.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kimochi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "22 / 74 · 気持ち · 日文 1 / 3",
+      "time": 91156.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kimochi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "22 / 74 · 気持ち · 日文 2 / 3",
+      "time": 91280
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kimochi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "22 / 74 · 気持ち · 日文 2 / 3",
+      "time": 92052.89999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kimochi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "22 / 74 · 気持ち · 日文 3 / 3",
+      "time": 92175
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kimochi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "22 / 74 · 気持ち · 日文 3 / 3",
+      "time": 92948.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_kimochi.mp3?v=8f61a84c5eb7",
+      "rate": 1,
+      "status": "22 / 74 · 気持ち · 中文 1 / 1",
+      "time": 93079.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_kimochi.mp3?v=8f61a84c5eb7",
+      "rate": 1,
+      "status": "22 / 74 · 気持ち · 中文 1 / 1",
+      "time": 94955.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-takusan.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "23 / 74 · たくさん · 日文 1 / 3",
+      "time": 95215.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-takusan.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "23 / 74 · たくさん · 日文 1 / 3",
+      "time": 96086.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-takusan.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "23 / 74 · たくさん · 日文 2 / 3",
+      "time": 96209.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-takusan.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "23 / 74 · たくさん · 日文 2 / 3",
+      "time": 97046.89999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-takusan.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "23 / 74 · たくさん · 日文 3 / 3",
+      "time": 97169.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-takusan.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "23 / 74 · たくさん · 日文 3 / 3",
+      "time": 98006.89999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_takusan.mp3?v=adc681aa4031",
+      "rate": 1,
+      "status": "23 / 74 · たくさん · 中文 1 / 1",
+      "time": 98137.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_takusan.mp3?v=adc681aa4031",
+      "rate": 1,
+      "status": "23 / 74 · たくさん · 中文 1 / 1",
+      "time": 99137.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-karai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "24 / 74 · 辛い · 日文 1 / 3",
+      "time": 99396.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-karai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "24 / 74 · 辛い · 日文 1 / 3",
+      "time": 100120.89999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-karai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "24 / 74 · 辛い · 日文 2 / 3",
+      "time": 100243.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-karai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "24 / 74 · 辛い · 日文 2 / 3",
+      "time": 100931.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-karai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "24 / 74 · 辛い · 日文 3 / 3",
+      "time": 101053.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-karai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "24 / 74 · 辛い · 日文 3 / 3",
+      "time": 101742
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_karai.mp3?v=9d347c7524ec",
+      "rate": 1,
+      "status": "24 / 74 · 辛い · 中文 1 / 1",
+      "time": 101872.89999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_karai.mp3?v=9d347c7524ec",
+      "rate": 1,
+      "status": "24 / 74 · 辛い · 中文 1 / 1",
+      "time": 102681.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-amai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "25 / 74 · 甘い · 日文 1 / 3",
+      "time": 102940.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-amai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "25 / 74 · 甘い · 日文 1 / 3",
+      "time": 103749.89999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-amai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "25 / 74 · 甘い · 日文 2 / 3",
+      "time": 103871.89999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-amai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "25 / 74 · 甘い · 日文 2 / 3",
+      "time": 104645.79999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-amai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "25 / 74 · 甘い · 日文 3 / 3",
+      "time": 104768.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-amai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "25 / 74 · 甘い · 日文 3 / 3",
+      "time": 105542.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_amai.mp3?v=ff84d24950f6",
+      "rate": 1,
+      "status": "25 / 74 · 甘い · 中文 1 / 1",
+      "time": 105672.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_amai.mp3?v=ff84d24950f6",
+      "rate": 1,
+      "status": "25 / 74 · 甘い · 中文 1 / 1",
+      "time": 106503.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-shiokarai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "26 / 74 · 塩辛い · 日文 1 / 3",
+      "time": 106762
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-shiokarai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "26 / 74 · 塩辛い · 日文 1 / 3",
+      "time": 107739.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-shiokarai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "26 / 74 · 塩辛い · 日文 2 / 3",
+      "time": 107860.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-shiokarai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "26 / 74 · 塩辛い · 日文 2 / 3",
+      "time": 108805.89999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-shiokarai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "26 / 74 · 塩辛い · 日文 3 / 3",
+      "time": 108927.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-shiokarai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "26 / 74 · 塩辛い · 日文 3 / 3",
+      "time": 109872.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_shiokarai.mp3?v=886abda7cfcb",
+      "rate": 1,
+      "status": "26 / 74 · 塩辛い · 中文 1 / 1",
+      "time": 110003.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_shiokarai.mp3?v=886abda7cfcb",
+      "rate": 1,
+      "status": "26 / 74 · 塩辛い · 中文 1 / 1",
+      "time": 110898.29999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-shoppai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "27 / 74 · しょっぱい · 日文 1 / 3",
+      "time": 111156.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-shoppai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "27 / 74 · しょっぱい · 日文 1 / 3",
+      "time": 112094
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-shoppai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "27 / 74 · しょっぱい · 日文 2 / 3",
+      "time": 112216.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-shoppai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "27 / 74 · しょっぱい · 日文 2 / 3",
+      "time": 113118
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-shoppai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "27 / 74 · しょっぱい · 日文 3 / 3",
+      "time": 113240.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-shoppai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "27 / 74 · しょっぱい · 日文 3 / 3",
+      "time": 114142.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_shoppai.mp3?v=a0a8289faaa3",
+      "rate": 1,
+      "status": "27 / 74 · しょっぱい · 中文 1 / 1",
+      "time": 114270.89999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_shoppai.mp3?v=a0a8289faaa3",
+      "rate": 1,
+      "status": "27 / 74 · しょっぱい · 中文 1 / 1",
+      "time": 115145.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-suppai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "28 / 74 · 酸っぱい · 日文 1 / 3",
+      "time": 115402.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-suppai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "28 / 74 · 酸っぱい · 日文 1 / 3",
+      "time": 116254.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-suppai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "28 / 74 · 酸っぱい · 日文 2 / 3",
+      "time": 116376.89999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-suppai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "28 / 74 · 酸っぱい · 日文 2 / 3",
+      "time": 117193.39999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-suppai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "28 / 74 · 酸っぱい · 日文 3 / 3",
+      "time": 117314.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-suppai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "28 / 74 · 酸っぱい · 日文 3 / 3",
+      "time": 118132.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_suppai.mp3?v=32d75bc99ecf",
+      "rate": 1,
+      "status": "28 / 74 · 酸っぱい · 中文 1 / 1",
+      "time": 118262.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_suppai.mp3?v=32d75bc99ecf",
+      "rate": 1,
+      "status": "28 / 74 · 酸っぱい · 中文 1 / 1",
+      "time": 119094
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-nigai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "29 / 74 · 苦い · 日文 1 / 3",
+      "time": 119351.89999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-nigai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "29 / 74 · 苦い · 日文 1 / 3",
+      "time": 120136.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-nigai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "29 / 74 · 苦い · 日文 2 / 3",
+      "time": 120257.89999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-nigai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "29 / 74 · 苦い · 日文 2 / 3",
+      "time": 121010.89999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-nigai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "29 / 74 · 苦い · 日文 3 / 3",
+      "time": 121132.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-nigai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "29 / 74 · 苦い · 日文 3 / 3",
+      "time": 121886
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_nigai.mp3?v=1ed697ca4412",
+      "rate": 1,
+      "status": "29 / 74 · 苦い · 中文 1 / 1",
+      "time": 122016.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_nigai.mp3?v=1ed697ca4412",
+      "rate": 1,
+      "status": "29 / 74 · 苦い · 中文 1 / 1",
+      "time": 122822.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-oishii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "30 / 74 · おいしい · 日文 1 / 3",
+      "time": 123081.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-oishii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "30 / 74 · おいしい · 日文 1 / 3",
+      "time": 124018.29999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-oishii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "30 / 74 · おいしい · 日文 2 / 3",
+      "time": 124139.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-oishii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "30 / 74 · おいしい · 日文 2 / 3",
+      "time": 125042.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-oishii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "30 / 74 · おいしい · 日文 3 / 3",
+      "time": 125165.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-oishii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "30 / 74 · おいしい · 日文 3 / 3",
+      "time": 126066.39999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_oishii.mp3?v=07c23d469db4",
+      "rate": 1,
+      "status": "30 / 74 · おいしい · 中文 1 / 1",
+      "time": 126196
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_oishii.mp3?v=07c23d469db4",
+      "rate": 1,
+      "status": "30 / 74 · おいしい · 中文 1 / 1",
+      "time": 127199
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-mazui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "31 / 74 · まずい · 日文 1 / 3",
+      "time": 127456.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-mazui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "31 / 74 · まずい · 日文 1 / 3",
+      "time": 128328.79999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-mazui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "31 / 74 · まずい · 日文 2 / 3",
+      "time": 128450.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-mazui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "31 / 74 · まずい · 日文 2 / 3",
+      "time": 129289.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-mazui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "31 / 74 · まずい · 日文 3 / 3",
+      "time": 129410.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-mazui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "31 / 74 · まずい · 日文 3 / 3",
+      "time": 130248.79999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_mazui.mp3?v=bc50bd08ec4c",
+      "rate": 1,
+      "status": "31 / 74 · まずい · 中文 1 / 1",
+      "time": 130377.89999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_mazui.mp3?v=bc50bd08ec4c",
+      "rate": 1,
+      "status": "31 / 74 · まずい · 中文 1 / 1",
+      "time": 131508.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-atsui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "32 / 74 · 熱い · 日文 1 / 3",
+      "time": 131766.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-atsui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "32 / 74 · 熱い · 日文 1 / 3",
+      "time": 132639.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-atsui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "32 / 74 · 熱い · 日文 2 / 3",
+      "time": 132762.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-atsui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "32 / 74 · 熱い · 日文 2 / 3",
+      "time": 133599.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-atsui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "32 / 74 · 熱い · 日文 3 / 3",
+      "time": 133723.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-atsui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "32 / 74 · 熱い · 日文 3 / 3",
+      "time": 134559.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_atsui.mp3?v=2e463640d34f",
+      "rate": 1,
+      "status": "32 / 74 · 熱い · 中文 1 / 1",
+      "time": 134690
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_atsui.mp3?v=2e463640d34f",
+      "rate": 1,
+      "status": "32 / 74 · 熱い · 中文 1 / 1",
+      "time": 136269
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tsumetai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "33 / 74 · 冷たい · 日文 1 / 3",
+      "time": 136526.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tsumetai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "33 / 74 · 冷たい · 日文 1 / 3",
+      "time": 137550
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tsumetai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "33 / 74 · 冷たい · 日文 2 / 3",
+      "time": 137673.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tsumetai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "33 / 74 · 冷たい · 日文 2 / 3",
+      "time": 138658.89999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tsumetai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "33 / 74 · 冷たい · 日文 3 / 3",
+      "time": 138781.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tsumetai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "33 / 74 · 冷たい · 日文 3 / 3",
+      "time": 139768.39999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_tsumetai.mp3?v=6ad2a0c32833",
+      "rate": 1,
+      "status": "33 / 74 · 冷たい · 中文 1 / 1",
+      "time": 139898.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_tsumetai.mp3?v=6ad2a0c32833",
+      "rate": 1,
+      "status": "33 / 74 · 冷たい · 中文 1 / 1",
+      "time": 141753.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tanoshii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "34 / 74 · 楽しい · 日文 1 / 3",
+      "time": 142013.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tanoshii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "34 / 74 · 楽しい · 日文 1 / 3",
+      "time": 142928.29999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tanoshii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "34 / 74 · 楽しい · 日文 2 / 3",
+      "time": 143049.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tanoshii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "34 / 74 · 楽しい · 日文 2 / 3",
+      "time": 143931.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tanoshii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "34 / 74 · 楽しい · 日文 3 / 3",
+      "time": 144052.89999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tanoshii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "34 / 74 · 楽しい · 日文 3 / 3",
+      "time": 144933.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_tanoshii.mp3?v=27f30c574e1e",
+      "rate": 1,
+      "status": "34 / 74 · 楽しい · 中文 1 / 1",
+      "time": 145063.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_tanoshii.mp3?v=27f30c574e1e",
+      "rate": 1,
+      "status": "34 / 74 · 楽しい · 中文 1 / 1",
+      "time": 146788.79999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-omoshiroi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "35 / 74 · おもしろい · 日文 1 / 3",
+      "time": 147047.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-omoshiroi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "35 / 74 · おもしろい · 日文 1 / 3",
+      "time": 148047.89999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-omoshiroi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "35 / 74 · おもしろい · 日文 2 / 3",
+      "time": 148170
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-omoshiroi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "35 / 74 · おもしろい · 日文 2 / 3",
+      "time": 149136.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-omoshiroi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "35 / 74 · おもしろい · 日文 3 / 3",
+      "time": 149258.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-omoshiroi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "35 / 74 · おもしろい · 日文 3 / 3",
+      "time": 150224.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_omoshiroi.mp3?v=3ab9e5d429e4",
+      "rate": 1,
+      "status": "35 / 74 · おもしろい · 中文 1 / 1",
+      "time": 150353.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_omoshiroi.mp3?v=3ab9e5d429e4",
+      "rate": 1,
+      "status": "35 / 74 · おもしろい · 中文 1 / 1",
+      "time": 151331
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tsumaranai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "36 / 74 · つまらない · 日文 1 / 3",
+      "time": 151587.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tsumaranai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "36 / 74 · つまらない · 日文 1 / 3",
+      "time": 152504.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tsumaranai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "36 / 74 · つまらない · 日文 2 / 3",
+      "time": 152625.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tsumaranai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "36 / 74 · つまらない · 日文 2 / 3",
+      "time": 153507
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tsumaranai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "36 / 74 · つまらない · 日文 3 / 3",
+      "time": 153629.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tsumaranai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "36 / 74 · つまらない · 日文 3 / 3",
+      "time": 154509.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_tsumaranai.mp3?v=ac739b4010b2",
+      "rate": 1,
+      "status": "36 / 74 · つまらない · 中文 1 / 1",
+      "time": 154638.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_tsumaranai.mp3?v=ac739b4010b2",
+      "rate": 1,
+      "status": "36 / 74 · つまらない · 中文 1 / 1",
+      "time": 156643
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-hiroi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "37 / 74 · 広い · 日文 1 / 3",
+      "time": 156900.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-hiroi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "37 / 74 · 広い · 日文 1 / 3",
+      "time": 157665.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-hiroi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "37 / 74 · 広い · 日文 2 / 3",
+      "time": 157787.89999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-hiroi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "37 / 74 · 広い · 日文 2 / 3",
+      "time": 158518.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-hiroi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "37 / 74 · 広い · 日文 3 / 3",
+      "time": 158639.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-hiroi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "37 / 74 · 広い · 日文 3 / 3",
+      "time": 159372.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_hiroi.mp3?v=55f43cacaa49",
+      "rate": 1,
+      "status": "37 / 74 · 広い · 中文 1 / 1",
+      "time": 159501.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_hiroi.mp3?v=55f43cacaa49",
+      "rate": 1,
+      "status": "37 / 74 · 広い · 中文 1 / 1",
+      "time": 161483.29999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-semai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "38 / 74 · 狭い · 日文 1 / 3",
+      "time": 161741.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-semai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "38 / 74 · 狭い · 日文 1 / 3",
+      "time": 162591.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-semai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "38 / 74 · 狭い · 日文 2 / 3",
+      "time": 162712.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-semai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "38 / 74 · 狭い · 日文 2 / 3",
+      "time": 163530.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-semai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "38 / 74 · 狭い · 日文 3 / 3",
+      "time": 163652.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-semai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "38 / 74 · 狭い · 日文 3 / 3",
+      "time": 164468.79999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_semai.mp3?v=d67ca8b7c2a9",
+      "rate": 1,
+      "status": "38 / 74 · 狭い · 中文 1 / 1",
+      "time": 164599.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_semai.mp3?v=d67ca8b7c2a9",
+      "rate": 1,
+      "status": "38 / 74 · 狭い · 中文 1 / 1",
+      "time": 165597.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-ookii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "39 / 74 · 大きい · 日文 1 / 3",
+      "time": 165855.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-ookii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "39 / 74 · 大きい · 日文 1 / 3",
+      "time": 166939.89999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-ookii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "39 / 74 · 大きい · 日文 2 / 3",
+      "time": 167061.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-ookii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "39 / 74 · 大きい · 日文 2 / 3",
+      "time": 168113.29999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-ookii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "39 / 74 · 大きい · 日文 3 / 3",
+      "time": 168235.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-ookii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "39 / 74 · 大きい · 日文 3 / 3",
+      "time": 169286.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_ookii.mp3?v=ea28dadf42f1",
+      "rate": 1,
+      "status": "39 / 74 · 大きい · 中文 1 / 1",
+      "time": 169415.89999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_ookii.mp3?v=ea28dadf42f1",
+      "rate": 1,
+      "status": "39 / 74 · 大きい · 中文 1 / 1",
+      "time": 170203.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-chiisai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "40 / 74 · 小さい · 日文 1 / 3",
+      "time": 170461.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-chiisai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "40 / 74 · 小さい · 日文 1 / 3",
+      "time": 171439.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-chiisai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "40 / 74 · 小さい · 日文 2 / 3",
+      "time": 171562.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-chiisai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "40 / 74 · 小さい · 日文 2 / 3",
+      "time": 172506.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-chiisai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "40 / 74 · 小さい · 日文 3 / 3",
+      "time": 172629
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-chiisai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "40 / 74 · 小さい · 日文 3 / 3",
+      "time": 173573.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_chiisai.mp3?v=87c6fd6864ef",
+      "rate": 1,
+      "status": "40 / 74 · 小さい · 中文 1 / 1",
+      "time": 173702.89999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_chiisai.mp3?v=87c6fd6864ef",
+      "rate": 1,
+      "status": "40 / 74 · 小さい · 中文 1 / 1",
+      "time": 174534
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-isogashii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "41 / 74 · 忙しい · 日文 1 / 3",
+      "time": 174792.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-isogashii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "41 / 74 · 忙しい · 日文 1 / 3",
+      "time": 175899.79999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-isogashii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "41 / 74 · 忙しい · 日文 2 / 3",
+      "time": 176022.89999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-isogashii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "41 / 74 · 忙しい · 日文 2 / 3",
+      "time": 177094.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-isogashii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "41 / 74 · 忙しい · 日文 3 / 3",
+      "time": 177216.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-isogashii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "41 / 74 · 忙しい · 日文 3 / 3",
+      "time": 178289.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_isogashii.mp3?v=5a5e8dc8e7de",
+      "rate": 1,
+      "status": "41 / 74 · 忙しい · 中文 1 / 1",
+      "time": 178419.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_isogashii.mp3?v=5a5e8dc8e7de",
+      "rate": 1,
+      "status": "41 / 74 · 忙しい · 中文 1 / 1",
+      "time": 179272.79999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-ii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "42 / 74 · いい · 日文 1 / 3",
+      "time": 179530.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-ii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "42 / 74 · いい · 日文 1 / 3",
+      "time": 180230.89999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-ii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "42 / 74 · いい · 日文 2 / 3",
+      "time": 180352.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-ii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "42 / 74 · いい · 日文 2 / 3",
+      "time": 181020.29999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-ii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "42 / 74 · いい · 日文 3 / 3",
+      "time": 181141.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-ii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "42 / 74 · いい · 日文 3 / 3",
+      "time": 181809.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_ii.mp3?v=069e10867741",
+      "rate": 1,
+      "status": "42 / 74 · いい · 中文 1 / 1",
+      "time": 181939.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_ii.mp3?v=069e10867741",
+      "rate": 1,
+      "status": "42 / 74 · いい · 中文 1 / 1",
+      "time": 182748.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-warui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "43 / 74 · 悪い · 日文 1 / 3",
+      "time": 183009.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-warui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "43 / 74 · 悪い · 日文 1 / 3",
+      "time": 183795
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-warui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "43 / 74 · 悪い · 日文 2 / 3",
+      "time": 183916.89999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-warui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "43 / 74 · 悪い · 日文 2 / 3",
+      "time": 184669.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-warui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "43 / 74 · 悪い · 日文 3 / 3",
+      "time": 184791
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-warui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "43 / 74 · 悪い · 日文 3 / 3",
+      "time": 185544.39999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_warui.mp3?v=39e75c3f216b",
+      "rate": 1,
+      "status": "43 / 74 · 悪い · 中文 1 / 1",
+      "time": 185674.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_warui.mp3?v=39e75c3f216b",
+      "rate": 1,
+      "status": "43 / 74 · 悪い · 中文 1 / 1",
+      "time": 187293.79999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-subarashii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "44 / 74 · すばらしい · 日文 1 / 3",
+      "time": 187551.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-subarashii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "44 / 74 · すばらしい · 日文 1 / 3",
+      "time": 188722.89999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-subarashii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "44 / 74 · すばらしい · 日文 2 / 3",
+      "time": 188845.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-subarashii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "44 / 74 · すばらしい · 日文 2 / 3",
+      "time": 189981.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-subarashii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "44 / 74 · すばらしい · 日文 3 / 3",
+      "time": 190103.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-subarashii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "44 / 74 · すばらしい · 日文 3 / 3",
+      "time": 191240.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_subarashii.mp3?v=0b339899d08e",
+      "rate": 1,
+      "status": "44 / 74 · すばらしい · 中文 1 / 1",
+      "time": 191369.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_subarashii.mp3?v=0b339899d08e",
+      "rate": 1,
+      "status": "44 / 74 · すばらしい · 中文 1 / 1",
+      "time": 193223.79999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tooi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "45 / 74 · 遠い · 日文 1 / 3",
+      "time": 193481.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tooi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "45 / 74 · 遠い · 日文 1 / 3",
+      "time": 194374.39999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tooi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "45 / 74 · 遠い · 日文 2 / 3",
+      "time": 194495.89999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tooi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "45 / 74 · 遠い · 日文 2 / 3",
+      "time": 195355.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tooi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "45 / 74 · 遠い · 日文 3 / 3",
+      "time": 195477.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-tooi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "45 / 74 · 遠い · 日文 3 / 3",
+      "time": 196337.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_tooi.mp3?v=7a0f571da4a7",
+      "rate": 1,
+      "status": "45 / 74 · 遠い · 中文 1 / 1",
+      "time": 196467.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_tooi.mp3?v=7a0f571da4a7",
+      "rate": 1,
+      "status": "45 / 74 · 遠い · 中文 1 / 1",
+      "time": 197296.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-chikai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "46 / 74 · 近い · 日文 1 / 3",
+      "time": 197553.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-chikai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "46 / 74 · 近い · 日文 1 / 3",
+      "time": 198340.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-chikai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "46 / 74 · 近い · 日文 2 / 3",
+      "time": 198463.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-chikai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "46 / 74 · 近い · 日文 2 / 3",
+      "time": 199215.89999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-chikai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "46 / 74 · 近い · 日文 3 / 3",
+      "time": 199337.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-chikai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "46 / 74 · 近い · 日文 3 / 3",
+      "time": 200090.29999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_chikai.mp3?v=d5ea029268a9",
+      "rate": 1,
+      "status": "46 / 74 · 近い · 中文 1 / 1",
+      "time": 200221
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_chikai.mp3?v=d5ea029268a9",
+      "rate": 1,
+      "status": "46 / 74 · 近い · 中文 1 / 1",
+      "time": 201052.79999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-takai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "47 / 74 · 高い · 日文 1 / 3",
+      "time": 201311.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-takai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "47 / 74 · 高い · 日文 1 / 3",
+      "time": 202205.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-takai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "47 / 74 · 高い · 日文 2 / 3",
+      "time": 202327.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-takai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "47 / 74 · 高い · 日文 2 / 3",
+      "time": 203186.29999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-takai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "47 / 74 · 高い · 日文 3 / 3",
+      "time": 203307.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-takai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "47 / 74 · 高い · 日文 3 / 3",
+      "time": 204167.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_takai.mp3?v=984bccab7fed",
+      "rate": 1,
+      "status": "47 / 74 · 高い · 中文 1 / 1",
+      "time": 204297.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_takai.mp3?v=984bccab7fed",
+      "rate": 1,
+      "status": "47 / 74 · 高い · 中文 1 / 1",
+      "time": 205788.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-hikui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "48 / 74 · 低い · 日文 1 / 3",
+      "time": 206045.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-hikui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "48 / 74 · 低い · 日文 1 / 3",
+      "time": 206938.79999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-hikui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "48 / 74 · 低い · 日文 2 / 3",
+      "time": 207059.89999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-hikui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "48 / 74 · 低い · 日文 2 / 3",
+      "time": 207920.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-hikui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "48 / 74 · 低い · 日文 3 / 3",
+      "time": 208042.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-hikui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "48 / 74 · 低い · 日文 3 / 3",
+      "time": 208901.39999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_hikui.mp3?v=2549f78f7c9d",
+      "rate": 1,
+      "status": "48 / 74 · 低い · 中文 1 / 1",
+      "time": 209031.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_hikui.mp3?v=2549f78f7c9d",
+      "rate": 1,
+      "status": "48 / 74 · 低い · 中文 1 / 1",
+      "time": 210521.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-yasui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "49 / 74 · 安い · 日文 1 / 3",
+      "time": 210778.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-yasui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "49 / 74 · 安い · 日文 1 / 3",
+      "time": 211713.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-yasui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "49 / 74 · 安い · 日文 2 / 3",
+      "time": 211835.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-yasui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "49 / 74 · 安い · 日文 2 / 3",
+      "time": 212737.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-yasui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "49 / 74 · 安い · 日文 3 / 3",
+      "time": 212859.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-yasui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "49 / 74 · 安い · 日文 3 / 3",
+      "time": 213761.39999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_yasui.mp3?v=bad359958055",
+      "rate": 1,
+      "status": "49 / 74 · 安い · 中文 1 / 1",
+      "time": 213891
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_yasui.mp3?v=bad359958055",
+      "rate": 1,
+      "status": "49 / 74 · 安い · 中文 1 / 1",
+      "time": 214805.29999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-samui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "50 / 74 · 寒い · 日文 1 / 3",
+      "time": 215063
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-samui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "50 / 74 · 寒い · 日文 1 / 3",
+      "time": 216149.39999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-samui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "50 / 74 · 寒い · 日文 2 / 3",
+      "time": 216271.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-samui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "50 / 74 · 寒い · 日文 2 / 3",
+      "time": 217322.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-samui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "50 / 74 · 寒い · 日文 3 / 3",
+      "time": 217444.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-samui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "50 / 74 · 寒い · 日文 3 / 3",
+      "time": 218496.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_samui.mp3?v=5ec5cf394183",
+      "rate": 1,
+      "status": "50 / 74 · 寒い · 中文 1 / 1",
+      "time": 218626.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_samui.mp3?v=5ec5cf394183",
+      "rate": 1,
+      "status": "50 / 74 · 寒い · 中文 1 / 1",
+      "time": 219583.29999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-atsui_2.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "51 / 74 · 暑い · 日文 1 / 3",
+      "time": 219841.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-atsui_2.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "51 / 74 · 暑い · 日文 1 / 3",
+      "time": 220436.19999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-atsui_2.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "51 / 74 · 暑い · 日文 2 / 3",
+      "time": 220557.89999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-atsui_2.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "51 / 74 · 暑い · 日文 2 / 3",
+      "time": 221119
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-atsui_2.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "51 / 74 · 暑い · 日文 3 / 3",
+      "time": 221240.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-atsui_2.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "51 / 74 · 暑い · 日文 3 / 3",
+      "time": 221801.39999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_atsui_2.mp3?v=0371e009b915",
+      "rate": 1,
+      "status": "51 / 74 · 暑い · 中文 1 / 1",
+      "time": 221932.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_atsui_2.mp3?v=0371e009b915",
+      "rate": 1,
+      "status": "51 / 74 · 暑い · 中文 1 / 1",
+      "time": 222698.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-aoi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "52 / 74 · 青い · 日文 1 / 3",
+      "time": 222956.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-aoi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "52 / 74 · 青い · 日文 1 / 3",
+      "time": 223786.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-aoi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "52 / 74 · 青い · 日文 2 / 3",
+      "time": 223908.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-aoi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "52 / 74 · 青い · 日文 2 / 3",
+      "time": 224703.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-aoi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "52 / 74 · 青い · 日文 3 / 3",
+      "time": 224825.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-aoi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "52 / 74 · 青い · 日文 3 / 3",
+      "time": 225621.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_aoi.mp3?v=3430788e6cc0",
+      "rate": 1,
+      "status": "52 / 74 · 青い · 中文 1 / 1",
+      "time": 225751
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_aoi.mp3?v=3430788e6cc0",
+      "rate": 1,
+      "status": "52 / 74 · 青い · 中文 1 / 1",
+      "time": 226942.79999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-shiroi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "53 / 74 · 白い · 日文 1 / 3",
+      "time": 227202.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-shiroi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "53 / 74 · 白い · 日文 1 / 3",
+      "time": 228134.39999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-shiroi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "53 / 74 · 白い · 日文 2 / 3",
+      "time": 228256.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-shiroi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "53 / 74 · 白い · 日文 2 / 3",
+      "time": 229158.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-shiroi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "53 / 74 · 白い · 日文 3 / 3",
+      "time": 229280.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-shiroi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "53 / 74 · 白い · 日文 3 / 3",
+      "time": 230182.29999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_shiroi.mp3?v=251afe03163e",
+      "rate": 1,
+      "status": "53 / 74 · 白い · 中文 1 / 1",
+      "time": 230311.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_shiroi.mp3?v=251afe03163e",
+      "rate": 1,
+      "status": "53 / 74 · 白い · 中文 1 / 1",
+      "time": 231441.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-atarashii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "54 / 74 · 新しい · 日文 1 / 3",
+      "time": 231699.89999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-atarashii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "54 / 74 · 新しい · 日文 1 / 3",
+      "time": 232848.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-atarashii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "54 / 74 · 新しい · 日文 2 / 3",
+      "time": 232970.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-atarashii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "54 / 74 · 新しい · 日文 2 / 3",
+      "time": 234085.89999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-atarashii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "54 / 74 · 新しい · 日文 3 / 3",
+      "time": 234206.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-atarashii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "54 / 74 · 新しい · 日文 3 / 3",
+      "time": 235323.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_atarashii.mp3?v=28f07079317b",
+      "rate": 1,
+      "status": "54 / 74 · 新しい · 中文 1 / 1",
+      "time": 235452.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_atarashii.mp3?v=28f07079317b",
+      "rate": 1,
+      "status": "54 / 74 · 新しい · 中文 1 / 1",
+      "time": 236411
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-furui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "55 / 74 · 古い · 日文 1 / 3",
+      "time": 236668.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-furui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "55 / 74 · 古い · 日文 1 / 3",
+      "time": 237477.69999998808
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-furui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "55 / 74 · 古い · 日文 2 / 3",
+      "time": 237599.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-furui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "55 / 74 · 古い · 日文 2 / 3",
+      "time": 238373.79999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-furui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "55 / 74 · 古い · 日文 3 / 3",
+      "time": 238497.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-furui.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "55 / 74 · 古い · 日文 3 / 3",
+      "time": 239269.79999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_furui.mp3?v=d0fc7200fc2c",
+      "rate": 1,
+      "status": "55 / 74 · 古い · 中文 1 / 1",
+      "time": 239400.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_furui.mp3?v=d0fc7200fc2c",
+      "rate": 1,
+      "status": "55 / 74 · 古い · 中文 1 / 1",
+      "time": 240272.79999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-muzukashii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "56 / 74 · 難しい · 日文 1 / 3",
+      "time": 240531
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-muzukashii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "56 / 74 · 難しい · 日文 1 / 3",
+      "time": 241722
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-muzukashii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "56 / 74 · 難しい · 日文 2 / 3",
+      "time": 241844
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-muzukashii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "56 / 74 · 難しい · 日文 2 / 3",
+      "time": 243001.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-muzukashii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "56 / 74 · 難しい · 日文 3 / 3",
+      "time": 243123.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-muzukashii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "56 / 74 · 難しい · 日文 3 / 3",
+      "time": 244282
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_muzukashii.mp3?v=557bd447394c",
+      "rate": 1,
+      "status": "56 / 74 · 難しい · 中文 1 / 1",
+      "time": 244412.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_muzukashii.mp3?v=557bd447394c",
+      "rate": 1,
+      "status": "56 / 74 · 難しい · 中文 1 / 1",
+      "time": 245286.29999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-yasashii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "57 / 74 · 易しい · 日文 1 / 3",
+      "time": 245544.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-yasashii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "57 / 74 · 易しい · 日文 1 / 3",
+      "time": 246565.79999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-yasashii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "57 / 74 · 易しい · 日文 2 / 3",
+      "time": 246689.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-yasashii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "57 / 74 · 易しい · 日文 2 / 3",
+      "time": 247675.39999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-yasashii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "57 / 74 · 易しい · 日文 3 / 3",
+      "time": 247797.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-yasashii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "57 / 74 · 易しい · 日文 3 / 3",
+      "time": 248784.79999998212
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_yasashii.mp3?v=fb9bf9b5d414",
+      "rate": 1,
+      "status": "57 / 74 · 易しい · 中文 1 / 1",
+      "time": 248915.29999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_yasashii.mp3?v=fb9bf9b5d414",
+      "rate": 1,
+      "status": "57 / 74 · 易しい · 中文 1 / 1",
+      "time": 249850
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-ooi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "58 / 74 · 多い · 日文 1 / 3",
+      "time": 250107.69999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-ooi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "58 / 74 · 多い · 日文 1 / 3",
+      "time": 250981.39999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-ooi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "58 / 74 · 多い · 日文 2 / 3",
+      "time": 251103.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-ooi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "58 / 74 · 多い · 日文 2 / 3",
+      "time": 251941.39999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-ooi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "58 / 74 · 多い · 日文 3 / 3",
+      "time": 252063.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-ooi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "58 / 74 · 多い · 日文 3 / 3",
+      "time": 252901.39999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_ooi.mp3?v=f42f96d941f7",
+      "rate": 1,
+      "status": "58 / 74 · 多い · 中文 1 / 1",
+      "time": 253032.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_ooi.mp3?v=f42f96d941f7",
+      "rate": 1,
+      "status": "58 / 74 · 多い · 中文 1 / 1",
+      "time": 253734.39999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-sukunai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "59 / 74 · 少ない · 日文 1 / 3",
+      "time": 253991.89999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-sukunai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "59 / 74 · 少ない · 日文 1 / 3",
+      "time": 254927.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-sukunai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "59 / 74 · 少ない · 日文 2 / 3",
+      "time": 255047.89999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-sukunai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "59 / 74 · 少ない · 日文 2 / 3",
+      "time": 255951
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-sukunai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "59 / 74 · 少ない · 日文 3 / 3",
+      "time": 256073.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-sukunai.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "59 / 74 · 少ない · 日文 3 / 3",
+      "time": 256975.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_sukunai.mp3?v=6c50840ba8a7",
+      "rate": 1,
+      "status": "59 / 74 · 少ない · 中文 1 / 1",
+      "time": 257104.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_sukunai.mp3?v=6c50840ba8a7",
+      "rate": 1,
+      "status": "59 / 74 · 少ない · 中文 1 / 1",
+      "time": 257936
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kawaii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "60 / 74 · かわいい · 日文 1 / 3",
+      "time": 258192.79999998212
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kawaii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "60 / 74 · かわいい · 日文 1 / 3",
+      "time": 259301.39999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kawaii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "60 / 74 · かわいい · 日文 2 / 3",
+      "time": 259422.19999998808
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kawaii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "60 / 74 · かわいい · 日文 2 / 3",
+      "time": 260496
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kawaii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "60 / 74 · かわいい · 日文 3 / 3",
+      "time": 260617.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kawaii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "60 / 74 · かわいい · 日文 3 / 3",
+      "time": 261690.39999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_kawaii.mp3?v=a970aa543e09",
+      "rate": 1,
+      "status": "60 / 74 · かわいい · 中文 1 / 1",
+      "time": 261819.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_kawaii.mp3?v=a970aa543e09",
+      "rate": 1,
+      "status": "60 / 74 · かわいい · 中文 1 / 1",
+      "time": 262797.39999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-hontouni.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "61 / 74 · 本当に · 日文 1 / 3",
+      "time": 263055.1999999881
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-hontouni.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "61 / 74 · 本当に · 日文 1 / 3",
+      "time": 264182.2999999821
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-hontouni.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "61 / 74 · 本当に · 日文 2 / 3",
+      "time": 264305
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-hontouni.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "61 / 74 · 本当に · 日文 2 / 3",
+      "time": 265397.89999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-hontouni.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "61 / 74 · 本当に · 日文 3 / 3",
+      "time": 265520.6999999881
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-hontouni.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "61 / 74 · 本当に · 日文 3 / 3",
+      "time": 266614.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_hontouni.mp3?v=ad096cc1adc1",
+      "rate": 1,
+      "status": "61 / 74 · 本当に · 中文 1 / 1",
+      "time": 266743.7999999821
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_hontouni.mp3?v=ad096cc1adc1",
+      "rate": 1,
+      "status": "61 / 74 · 本当に · 中文 1 / 1",
+      "time": 268600
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-amari.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "62 / 74 · あまり · 日文 1 / 3",
+      "time": 268857.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-amari.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "62 / 74 · あまり · 日文 1 / 3",
+      "time": 269708.39999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-amari.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "62 / 74 · あまり · 日文 2 / 3",
+      "time": 269830.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-amari.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "62 / 74 · あまり · 日文 2 / 3",
+      "time": 270648
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-amari.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "62 / 74 · あまり · 日文 3 / 3",
+      "time": 270770.2999999821
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-amari.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "62 / 74 · あまり · 日文 3 / 3",
+      "time": 271586
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_amari.mp3?v=5a0166222cd5",
+      "rate": 1,
+      "status": "62 / 74 · あまり · 中文 1 / 1",
+      "time": 271715.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_amari.mp3?v=5a0166222cd5",
+      "rate": 1,
+      "status": "62 / 74 · あまり · 中文 1 / 1",
+      "time": 272608.6999999881
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-totemo.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "63 / 74 · とても · 日文 1 / 3",
+      "time": 272866.7999999821
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-totemo.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "63 / 74 · とても · 日文 1 / 3",
+      "time": 273738.89999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-totemo.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "63 / 74 · とても · 日文 2 / 3",
+      "time": 273861.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-totemo.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "63 / 74 · とても · 日文 2 / 3",
+      "time": 274699
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-totemo.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "63 / 74 · とても · 日文 3 / 3",
+      "time": 274820.89999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-totemo.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "63 / 74 · とても · 日文 3 / 3",
+      "time": 275658.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_totemo.mp3?v=3e66cd8c2d6e",
+      "rate": 1,
+      "status": "63 / 74 · とても · 中文 1 / 1",
+      "time": 275789.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_totemo.mp3?v=3e66cd8c2d6e",
+      "rate": 1,
+      "status": "63 / 74 · とても · 中文 1 / 1",
+      "time": 277474.7999999821
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-taihen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "64 / 74 · たいへん · 日文 1 / 3",
+      "time": 277733.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-taihen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "64 / 74 · たいへん · 日文 1 / 3",
+      "time": 278796.2999999821
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-taihen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "64 / 74 · たいへん · 日文 2 / 3",
+      "time": 278918.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-taihen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "64 / 74 · たいへん · 日文 2 / 3",
+      "time": 279948.39999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-taihen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "64 / 74 · たいへん · 日文 3 / 3",
+      "time": 280070.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-taihen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "64 / 74 · たいへん · 日文 3 / 3",
+      "time": 281100.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_taihen.mp3?v=9bc26da71781",
+      "rate": 1,
+      "status": "64 / 74 · たいへん · 中文 1 / 1",
+      "time": 281231
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_taihen.mp3?v=9bc26da71781",
+      "rate": 1,
+      "status": "64 / 74 · たいへん · 中文 1 / 1",
+      "time": 282894.7999999821
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-sukoshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "65 / 74 · 少し · 日文 1 / 3",
+      "time": 283152.7999999821
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-sukoshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "65 / 74 · 少し · 日文 1 / 3",
+      "time": 283960.7999999821
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-sukoshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "65 / 74 · 少し · 日文 2 / 3",
+      "time": 284082
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-sukoshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "65 / 74 · 少し · 日文 2 / 3",
+      "time": 284856.89999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-sukoshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "65 / 74 · 少し · 日文 3 / 3",
+      "time": 284978.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-sukoshi.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "65 / 74 · 少し · 日文 3 / 3",
+      "time": 285752.7999999821
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_sukoshi.mp3?v=3f8a194bd24d",
+      "rate": 1,
+      "status": "65 / 74 · 少し · 中文 1 / 1",
+      "time": 285882.09999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_sukoshi.mp3?v=3f8a194bd24d",
+      "rate": 1,
+      "status": "65 / 74 · 少し · 中文 1 / 1",
+      "time": 286796.2999999821
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-chotto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "66 / 74 · ちょっと · 日文 1 / 3",
+      "time": 287053.7999999821
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-chotto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "66 / 74 · ちょっと · 日文 1 / 3",
+      "time": 287839.7999999821
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-chotto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "66 / 74 · ちょっと · 日文 2 / 3",
+      "time": 287960.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-chotto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "66 / 74 · ちょっと · 日文 2 / 3",
+      "time": 288714.39999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-chotto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "66 / 74 · ちょっと · 日文 3 / 3",
+      "time": 288835.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-chotto.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "66 / 74 · ちょっと · 日文 3 / 3",
+      "time": 289589.39999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_chotto.mp3?v=31ed30d71286",
+      "rate": 1,
+      "status": "66 / 74 · ちょっと · 中文 1 / 1",
+      "time": 289719.7999999821
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_chotto.mp3?v=31ed30d71286",
+      "rate": 1,
+      "status": "66 / 74 · ちょっと · 中文 1 / 1",
+      "time": 291529.7999999821
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-zenzen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "67 / 74 · 全然 · 日文 1 / 3",
+      "time": 291787.6999999881
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-zenzen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "67 / 74 · 全然 · 日文 1 / 3",
+      "time": 292850.6999999881
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-zenzen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "67 / 74 · 全然 · 日文 2 / 3",
+      "time": 292972.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-zenzen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "67 / 74 · 全然 · 日文 2 / 3",
+      "time": 294002.6999999881
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-zenzen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "67 / 74 · 全然 · 日文 3 / 3",
+      "time": 294124.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-zenzen.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "67 / 74 · 全然 · 日文 3 / 3",
+      "time": 295154.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_zenzen.mp3?v=887cb0b3776f",
+      "rate": 1,
+      "status": "67 / 74 · 全然 · 中文 1 / 1",
+      "time": 295284.89999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_zenzen.mp3?v=887cb0b3776f",
+      "rate": 1,
+      "status": "67 / 74 · 全然 · 中文 1 / 1",
+      "time": 297073.89999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-choudo.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "68 / 74 · ちょうど · 日文 1 / 3",
+      "time": 297332.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-choudo.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "68 / 74 · ちょうど · 日文 1 / 3",
+      "time": 298223.6999999881
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-choudo.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "68 / 74 · ちょうど · 日文 2 / 3",
+      "time": 298345.7999999821
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-choudo.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "68 / 74 · ちょうど · 日文 2 / 3",
+      "time": 299205.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-choudo.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "68 / 74 · ちょうど · 日文 3 / 3",
+      "time": 299326.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-choudo.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "68 / 74 · ちょうど · 日文 3 / 3",
+      "time": 300186.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_choudo.mp3?v=d229b2d5fc40",
+      "rate": 1,
+      "status": "68 / 74 · ちょうど · 中文 1 / 1",
+      "time": 300315.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_choudo.mp3?v=d229b2d5fc40",
+      "rate": 1,
+      "status": "68 / 74 · ちょうど · 中文 1 / 1",
+      "time": 301401.7999999821
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-ara.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "69 / 74 · あら · 日文 1 / 3",
+      "time": 301660.1999999881
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-ara.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "69 / 74 · あら · 日文 1 / 3",
+      "time": 302318
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-ara.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "69 / 74 · あら · 日文 2 / 3",
+      "time": 302439.1999999881
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-ara.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "69 / 74 · あら · 日文 2 / 3",
+      "time": 303064.7999999821
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-ara.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "69 / 74 · あら · 日文 3 / 3",
+      "time": 303186.7999999821
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-ara.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "69 / 74 · あら · 日文 3 / 3",
+      "time": 303811.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_ara.mp3?v=8f1185f9c943",
+      "rate": 1,
+      "status": "69 / 74 · あら · 中文 1 / 1",
+      "time": 303942.1999999881
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_ara.mp3?v=8f1185f9c943",
+      "rate": 1,
+      "status": "69 / 74 · あら · 中文 1 / 1",
+      "time": 304856.89999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-are.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "70 / 74 · あれ · 日文 1 / 3",
+      "time": 305115.2999999821
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-are.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "70 / 74 · あれ · 日文 1 / 3",
+      "time": 305879.1999999881
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-are.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "70 / 74 · あれ · 日文 2 / 3",
+      "time": 306000.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-are.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "70 / 74 · あれ · 日文 2 / 3",
+      "time": 306732.6999999881
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-are.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "70 / 74 · あれ · 日文 3 / 3",
+      "time": 306855
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-are.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "70 / 74 · あれ · 日文 3 / 3",
+      "time": 307586
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_are.mp3?v=ce916a845ff3",
+      "rate": 1,
+      "status": "70 / 74 · あれ · 中文 1 / 1",
+      "time": 307715.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_are.mp3?v=ce916a845ff3",
+      "rate": 1,
+      "status": "70 / 74 · あれ · 中文 1 / 1",
+      "time": 308481.1999999881
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-aa.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "71 / 74 · ああ · 日文 1 / 3",
+      "time": 308740
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-aa.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "71 / 74 · ああ · 日文 1 / 3",
+      "time": 310102
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-aa.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "71 / 74 · ああ · 日文 2 / 3",
+      "time": 310223.7999999821
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-aa.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "71 / 74 · ああ · 日文 2 / 3",
+      "time": 311552.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-aa.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "71 / 74 · ああ · 日文 3 / 3",
+      "time": 311674
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-aa.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "71 / 74 · ああ · 日文 3 / 3",
+      "time": 313003.1999999881
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_aa.mp3?v=f5d07d341af7",
+      "rate": 1,
+      "status": "71 / 74 · ああ · 中文 1 / 1",
+      "time": 313133.59999999404
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_aa.mp3?v=f5d07d341af7",
+      "rate": 1,
+      "status": "71 / 74 · ああ · 中文 1 / 1",
+      "time": 314517.39999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-ten_anmon.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "72 / 74 · 天安門 · 日文 1 / 3",
+      "time": 314775.39999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-ten_anmon.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "72 / 74 · 天安門 · 日文 1 / 3",
+      "time": 316053.89999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-ten_anmon.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "72 / 74 · 天安門 · 日文 2 / 3",
+      "time": 316175.2999999821
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-ten_anmon.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "72 / 74 · 天安門 · 日文 2 / 3",
+      "time": 317419.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-ten_anmon.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "72 / 74 · 天安門 · 日文 3 / 3",
+      "time": 317540
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-ten_anmon.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "72 / 74 · 天安門 · 日文 3 / 3",
+      "time": 318784.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_ten_anmon.mp3?v=3b368f51fc31",
+      "rate": 1,
+      "status": "72 / 74 · 天安門 · 中文 1 / 1",
+      "time": 318914.89999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_ten_anmon.mp3?v=3b368f51fc31",
+      "rate": 1,
+      "status": "72 / 74 · 天安門 · 中文 1 / 1",
+      "time": 320235.39999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-banrinochoujou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "73 / 74 · 万里の長城 · 日文 1 / 3",
+      "time": 320492.7999999821
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-banrinochoujou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "73 / 74 · 万里の長城 · 日文 1 / 3",
+      "time": 322493.7999999821
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-banrinochoujou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "73 / 74 · 万里の長城 · 日文 2 / 3",
+      "time": 322614.7999999821
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-banrinochoujou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "73 / 74 · 万里の長城 · 日文 2 / 3",
+      "time": 324584.09999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-banrinochoujou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "73 / 74 · 万里の長城 · 日文 3 / 3",
+      "time": 324706
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-banrinochoujou.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "73 / 74 · 万里の長城 · 日文 3 / 3",
+      "time": 326675
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_banrinochoujou.mp3?v=af4a66ebc9ad",
+      "rate": 1,
+      "status": "73 / 74 · 万里の長城 · 中文 1 / 1",
+      "time": 326805.1999999881
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_banrinochoujou.mp3?v=af4a66ebc9ad",
+      "rate": 1,
+      "status": "73 / 74 · 万里の長城 · 中文 1 / 1",
+      "time": 328256.39999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kimochigaii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "74 / 74 · 気持ちがいい · 日文 1 / 3",
+      "time": 328515
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kimochigaii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "74 / 74 · 気持ちがいい · 日文 1 / 3",
+      "time": 329898.39999997616
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kimochigaii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "74 / 74 · 気持ちがいい · 日文 2 / 3",
+      "time": 330020.89999997616
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kimochigaii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "74 / 74 · 気持ちがいい · 日文 2 / 3",
+      "time": 331370.5
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kimochigaii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "74 / 74 · 気持ちがいい · 日文 3 / 3",
+      "time": 331492
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/words/l9-vocab-kimochigaii.mp3?v=20261230-zh1",
+      "rate": 1,
+      "status": "74 / 74 · 気持ちがいい · 日文 3 / 3",
+      "time": 332842.59999999404
+    },
+    {
+      "event": "playing",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_kimochigaii.mp3?v=8dd4265776ff",
+      "rate": 1,
+      "status": "74 / 74 · 気持ちがいい · 中文 1 / 1",
+      "time": 332972.5
+    },
+    {
+      "event": "ended",
+      "src": "http://127.0.0.1:18770/assets/audio/lesson9-zh/l9_kimochigaii.mp3?v=8dd4265776ff",
+      "rate": 1,
+      "status": "已读完 74 个词 · 日文 3 遍 · 中文 1 遍",
+      "time": 334826.6999999881
+    }
+  ]
+}

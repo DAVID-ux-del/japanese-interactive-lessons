@@ -1,0 +1,882 @@
+{
+  "lesson": "lesson16",
+  "number": 16,
+  "count": 71,
+  "reference_original": "/Users/bytedance/Documents/日语互动/assets/audio/lesson16-zh/reference-japanese.wav",
+  "reference_source": "Concatenation of first 12 currently used Japanese word MP3s, without voice synthesis",
+  "items": [
+    {
+      "text": "操作",
+      "reading": "そうさ",
+      "meaning": "操作；操纵",
+      "slug": "sousa",
+      "romaji": "sousa",
+      "key": "l16_sousa",
+      "chineseText": "操作，操纵"
+    },
+    {
+      "text": "機械",
+      "reading": "きかい",
+      "meaning": "机器；机械",
+      "slug": "kikai",
+      "romaji": "kikai",
+      "key": "l16_kikai",
+      "chineseText": "机器，机械"
+    },
+    {
+      "text": "旅行会社",
+      "reading": "りょこうがいしゃ",
+      "meaning": "旅行社",
+      "slug": "ryokougaisha",
+      "romaji": "ryokougaisha",
+      "key": "l16_ryokougaisha",
+      "chineseText": "旅行社"
+    },
+    {
+      "text": "航空会社",
+      "reading": "こうくうがいしゃ",
+      "meaning": "航空公司",
+      "slug": "koukuugaisha",
+      "romaji": "koukuugaisha",
+      "key": "l16_koukuugaisha",
+      "chineseText": "航空公司"
+    },
+    {
+      "text": "営業部",
+      "reading": "えいぎょうぶ",
+      "meaning": "营业部",
+      "slug": "eigyoubu",
+      "romaji": "eigyoubu",
+      "key": "l16_eigyoubu",
+      "chineseText": "营业部"
+    },
+    {
+      "text": "IT産業",
+      "reading": "あいてぃーさんぎょう",
+      "meaning": "信息技术产业",
+      "slug": "aiteiisangyou",
+      "romaji": "aiteiisangyou",
+      "rubyParts": [
+        {
+          "text": "IT"
+        },
+        {
+          "text": "産業",
+          "reading": "あいてぃーさんぎょう"
+        }
+      ],
+      "key": "l16_aiteiisangyou",
+      "chineseText": "信息技术产业"
+    },
+    {
+      "text": "製品",
+      "reading": "せいひん",
+      "meaning": "产品",
+      "slug": "seihin",
+      "romaji": "seihin",
+      "key": "l16_seihin",
+      "chineseText": "产品"
+    },
+    {
+      "text": "建築家",
+      "reading": "けんちくか",
+      "meaning": "建筑师",
+      "slug": "kenchikuka",
+      "romaji": "kenchikuka",
+      "key": "l16_kenchikuka",
+      "chineseText": "建筑师"
+    },
+    {
+      "text": "設計",
+      "reading": "せっけい",
+      "meaning": "设计",
+      "slug": "sekkei",
+      "romaji": "sekkei",
+      "key": "l16_sekkei",
+      "chineseText": "设计"
+    },
+    {
+      "text": "デザイン",
+      "reading": "でざいん",
+      "meaning": "设计；图案",
+      "slug": "dezain",
+      "romaji": "dezain",
+      "key": "l16_dezain",
+      "chineseText": "设计，图案"
+    },
+    {
+      "text": "形",
+      "reading": "かたち",
+      "meaning": "形状；外形",
+      "slug": "katachi",
+      "romaji": "katachi",
+      "key": "l16_katachi",
+      "chineseText": "形状，外形"
+    },
+    {
+      "text": "最新",
+      "reading": "さいしん",
+      "meaning": "最新",
+      "slug": "saishin",
+      "romaji": "saishin",
+      "key": "l16_saishin",
+      "chineseText": "最新"
+    },
+    {
+      "text": "ネクタイ",
+      "reading": "ねくたい",
+      "meaning": "领带",
+      "slug": "nekutai",
+      "romaji": "nekutai",
+      "key": "l16_nekutai",
+      "chineseText": "领带"
+    },
+    {
+      "text": "財布",
+      "reading": "さいふ",
+      "meaning": "钱包",
+      "slug": "saifu",
+      "romaji": "saifu",
+      "key": "l16_saifu",
+      "chineseText": "钱包"
+    },
+    {
+      "text": "革",
+      "reading": "かわ",
+      "meaning": "皮革",
+      "slug": "kawa",
+      "romaji": "kawa",
+      "key": "l16_kawa",
+      "chineseText": "皮革"
+    },
+    {
+      "text": "布",
+      "reading": "ぬの",
+      "meaning": "布；布料",
+      "slug": "nuno",
+      "romaji": "nuno",
+      "key": "l16_nuno",
+      "chineseText": "布，布料"
+    },
+    {
+      "text": "水筒",
+      "reading": "すいとう",
+      "meaning": "水壶",
+      "slug": "suitou",
+      "romaji": "suitou",
+      "key": "l16_suitou",
+      "chineseText": "水壶"
+    },
+    {
+      "text": "緑",
+      "reading": "みどり",
+      "meaning": "绿色",
+      "slug": "midori",
+      "romaji": "midori",
+      "key": "l16_midori",
+      "chineseText": "绿色"
+    },
+    {
+      "text": "足",
+      "reading": "あし",
+      "meaning": "脚；腿",
+      "slug": "ashi",
+      "romaji": "ashi",
+      "key": "l16_ashi",
+      "chineseText": "脚，腿"
+    },
+    {
+      "text": "指",
+      "reading": "ゆび",
+      "meaning": "手指",
+      "slug": "yubi",
+      "romaji": "yubi",
+      "key": "l16_yubi",
+      "chineseText": "手指"
+    },
+    {
+      "text": "目",
+      "reading": "め",
+      "meaning": "眼睛",
+      "slug": "me",
+      "romaji": "me",
+      "key": "l16_me",
+      "chineseText": "眼睛"
+    },
+    {
+      "text": "鼻",
+      "reading": "はな",
+      "meaning": "鼻子",
+      "slug": "hana",
+      "romaji": "hana",
+      "key": "l16_hana",
+      "chineseText": "鼻子"
+    },
+    {
+      "text": "顔",
+      "reading": "かお",
+      "meaning": "脸",
+      "slug": "kao",
+      "romaji": "kao",
+      "key": "l16_kao",
+      "chineseText": "脸"
+    },
+    {
+      "text": "頭",
+      "reading": "あたま",
+      "meaning": "头；头脑",
+      "slug": "atama",
+      "romaji": "atama",
+      "key": "l16_atama",
+      "chineseText": "头，头脑"
+    },
+    {
+      "text": "IDカード",
+      "reading": "あいでぃーかーど",
+      "meaning": "身份证件",
+      "slug": "aidiikaado",
+      "romaji": "aidiikaado",
+      "rubyParts": [
+        {
+          "text": "ID"
+        },
+        {
+          "text": "カード",
+          "reading": "かーど"
+        }
+      ],
+      "key": "l16_aidiikaado",
+      "chineseText": "身份证件"
+    },
+    {
+      "text": "間違い",
+      "reading": "まちがい",
+      "meaning": "错误；失误",
+      "slug": "machigai",
+      "romaji": "machigai",
+      "rubyParts": [
+        {
+          "text": "間違",
+          "reading": "まちが"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l16_machigai",
+      "chineseText": "错误，失误"
+    },
+    {
+      "text": "問題",
+      "reading": "もんだい",
+      "meaning": "问题",
+      "slug": "mondai",
+      "romaji": "mondai",
+      "key": "l16_mondai",
+      "chineseText": "问题"
+    },
+    {
+      "text": "広告",
+      "reading": "こうこく",
+      "meaning": "广告",
+      "slug": "koukoku",
+      "romaji": "koukoku",
+      "key": "l16_koukoku",
+      "chineseText": "广告"
+    },
+    {
+      "text": "看板",
+      "reading": "かんばん",
+      "meaning": "招牌；牌子",
+      "slug": "kanban",
+      "romaji": "kanban",
+      "key": "l16_kanban",
+      "chineseText": "招牌，牌子"
+    },
+    {
+      "text": "展示場",
+      "reading": "てんじじょう",
+      "meaning": "展厅；展览场地",
+      "slug": "tenjijou",
+      "romaji": "tenjijou",
+      "key": "l16_tenjijou",
+      "chineseText": "展厅，展览场地"
+    },
+    {
+      "text": "入場料",
+      "reading": "にゅうじょうりょう",
+      "meaning": "门票；入场费",
+      "slug": "nyuujouryou",
+      "romaji": "nyuujouryou",
+      "key": "l16_nyuujouryou",
+      "chineseText": "门票，入场费"
+    },
+    {
+      "text": "サービス",
+      "reading": "さーびす",
+      "meaning": "服务",
+      "slug": "saabisu",
+      "romaji": "saabisu",
+      "key": "l16_saabisu",
+      "chineseText": "服务"
+    },
+    {
+      "text": "天井",
+      "reading": "てんじょう",
+      "meaning": "天花板",
+      "slug": "tenjou",
+      "romaji": "tenjou",
+      "key": "l16_tenjou",
+      "chineseText": "天花板"
+    },
+    {
+      "text": "警備",
+      "reading": "けいび",
+      "meaning": "警戒；安保",
+      "slug": "keibi",
+      "romaji": "keibi",
+      "key": "l16_keibi",
+      "chineseText": "警戒，安保"
+    },
+    {
+      "text": "クリスマスツリー",
+      "reading": "くりすますつりー",
+      "meaning": "圣诞树",
+      "slug": "kurisumasutsurii",
+      "romaji": "kurisumasutsurii",
+      "key": "l16_kurisumasutsurii",
+      "chineseText": "圣诞树"
+    },
+    {
+      "text": "オーストラリア人",
+      "reading": "おーすとらりあじん",
+      "meaning": "澳大利亚人",
+      "slug": "oosutorariajin",
+      "romaji": "oosutorariajin",
+      "rubyParts": [
+        {
+          "text": "オーストラリア",
+          "reading": "おーすとらりあ"
+        },
+        {
+          "text": "人",
+          "reading": "じん"
+        }
+      ],
+      "key": "l16_oosutorariajin",
+      "chineseText": "澳大利亚人"
+    },
+    {
+      "text": "皆さん",
+      "reading": "みなさん",
+      "meaning": "大家；各位",
+      "slug": "minasan",
+      "romaji": "minasan",
+      "rubyParts": [
+        {
+          "text": "皆",
+          "reading": "みな"
+        },
+        {
+          "text": "さん"
+        }
+      ],
+      "key": "l16_minasan",
+      "chineseText": "大家，各位"
+    },
+    {
+      "text": "子",
+      "reading": "こ",
+      "meaning": "孩子",
+      "slug": "ko",
+      "romaji": "ko",
+      "key": "l16_ko",
+      "chineseText": "孩子"
+    },
+    {
+      "text": "横",
+      "reading": "よこ",
+      "meaning": "旁边；侧面",
+      "slug": "yoko",
+      "romaji": "yoko",
+      "key": "l16_yoko",
+      "chineseText": "旁边，侧面"
+    },
+    {
+      "text": "持ちます",
+      "reading": "もちます",
+      "meaning": "拿；持有",
+      "slug": "mochimasu",
+      "romaji": "mochimasu",
+      "rubyParts": [
+        {
+          "text": "持",
+          "reading": "も"
+        },
+        {
+          "text": "ちます"
+        }
+      ],
+      "key": "l16_mochimasu",
+      "chineseText": "拿，持有"
+    },
+    {
+      "text": "住みます",
+      "reading": "すみます",
+      "meaning": "住；居住",
+      "slug": "sumimasu",
+      "romaji": "sumimasu",
+      "rubyParts": [
+        {
+          "text": "住",
+          "reading": "す"
+        },
+        {
+          "text": "みます"
+        }
+      ],
+      "key": "l16_sumimasu",
+      "chineseText": "住，居住"
+    },
+    {
+      "text": "知ります",
+      "reading": "しります",
+      "meaning": "知道；认识",
+      "slug": "shirimasu",
+      "romaji": "shirimasu",
+      "rubyParts": [
+        {
+          "text": "知",
+          "reading": "し"
+        },
+        {
+          "text": "ります"
+        }
+      ],
+      "key": "l16_shirimasu",
+      "chineseText": "知道，认识"
+    },
+    {
+      "text": "直します",
+      "reading": "なおします",
+      "meaning": "改正；修理",
+      "slug": "naoshimasu",
+      "romaji": "naoshimasu",
+      "rubyParts": [
+        {
+          "text": "直",
+          "reading": "なお"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l16_naoshimasu",
+      "chineseText": "改正，修理"
+    },
+    {
+      "text": "片づけます",
+      "reading": "かたづけます",
+      "meaning": "收拾；整理",
+      "slug": "katazukemasu",
+      "romaji": "katazukemasu",
+      "rubyParts": [
+        {
+          "text": "片",
+          "reading": "かた"
+        },
+        {
+          "text": "づけます"
+        }
+      ],
+      "key": "l16_katazukemasu",
+      "chineseText": "收拾，整理"
+    },
+    {
+      "text": "練習します",
+      "reading": "れんしゅうします",
+      "meaning": "练习",
+      "slug": "renshuushimasu",
+      "romaji": "renshuushimasu",
+      "rubyParts": [
+        {
+          "text": "練習",
+          "reading": "れんしゅう"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l16_renshuushimasu",
+      "chineseText": "练习"
+    },
+    {
+      "text": "結婚します",
+      "reading": "けっこんします",
+      "meaning": "结婚",
+      "slug": "kekkonshimasu",
+      "romaji": "kekkonshimasu",
+      "rubyParts": [
+        {
+          "text": "結婚",
+          "reading": "けっこん"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l16_kekkonshimasu",
+      "chineseText": "结婚"
+    },
+    {
+      "text": "安心します",
+      "reading": "あんしんします",
+      "meaning": "放心",
+      "slug": "anshinshimasu",
+      "romaji": "anshinshimasu",
+      "rubyParts": [
+        {
+          "text": "安心",
+          "reading": "あんしん"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l16_anshinshimasu",
+      "chineseText": "放心"
+    },
+    {
+      "text": "明るい",
+      "reading": "あかるい",
+      "meaning": "明亮；开朗",
+      "slug": "akarui",
+      "romaji": "akarui",
+      "rubyParts": [
+        {
+          "text": "明",
+          "reading": "あか"
+        },
+        {
+          "text": "るい"
+        }
+      ],
+      "key": "l16_akarui",
+      "chineseText": "明亮，开朗"
+    },
+    {
+      "text": "長い",
+      "reading": "ながい",
+      "meaning": "长；长久",
+      "slug": "nagai",
+      "romaji": "nagai",
+      "rubyParts": [
+        {
+          "text": "長",
+          "reading": "なが"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l16_nagai",
+      "chineseText": "长，长久"
+    },
+    {
+      "text": "短い",
+      "reading": "みじかい",
+      "meaning": "短；短暂",
+      "slug": "mijikai",
+      "romaji": "mijikai",
+      "rubyParts": [
+        {
+          "text": "短",
+          "reading": "みじか"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l16_mijikai",
+      "chineseText": "短，短暂"
+    },
+    {
+      "text": "軽い",
+      "reading": "かるい",
+      "meaning": "轻；轻松",
+      "slug": "karui",
+      "romaji": "karui",
+      "rubyParts": [
+        {
+          "text": "軽",
+          "reading": "かる"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l16_karui",
+      "chineseText": "轻，轻松"
+    },
+    {
+      "text": "優しい",
+      "reading": "やさしい",
+      "meaning": "温和；体贴",
+      "slug": "yasashii",
+      "romaji": "yasashii",
+      "rubyParts": [
+        {
+          "text": "優",
+          "reading": "やさ"
+        },
+        {
+          "text": "しい"
+        }
+      ],
+      "key": "l16_yasashii",
+      "chineseText": "温和，体贴"
+    },
+    {
+      "text": "細い",
+      "reading": "ほそい",
+      "meaning": "细；纤细",
+      "slug": "hosoi",
+      "romaji": "hosoi",
+      "rubyParts": [
+        {
+          "text": "細",
+          "reading": "ほそ"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l16_hosoi",
+      "chineseText": "细，纤细"
+    },
+    {
+      "text": "太い",
+      "reading": "ふとい",
+      "meaning": "粗；胖",
+      "slug": "futoi",
+      "romaji": "futoi",
+      "rubyParts": [
+        {
+          "text": "太",
+          "reading": "ふと"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l16_futoi",
+      "chineseText": "粗，胖"
+    },
+    {
+      "text": "黒い",
+      "reading": "くろい",
+      "meaning": "黑色的",
+      "slug": "kuroi",
+      "romaji": "kuroi",
+      "rubyParts": [
+        {
+          "text": "黒",
+          "reading": "くろ"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l16_kuroi",
+      "chineseText": "黑色的"
+    },
+    {
+      "text": "ユニーク",
+      "reading": "ゆにーく",
+      "meaning": "独特",
+      "slug": "yuniiku",
+      "romaji": "yuniiku",
+      "key": "l16_yuniiku",
+      "chineseText": "独特"
+    },
+    {
+      "text": "安全",
+      "reading": "あんぜん",
+      "meaning": "安全",
+      "slug": "anzen",
+      "romaji": "anzen",
+      "key": "l16_anzen",
+      "chineseText": "安全"
+    },
+    {
+      "text": "派手",
+      "reading": "はで",
+      "meaning": "鲜艳；花哨",
+      "slug": "hade",
+      "romaji": "hade",
+      "key": "l16_hade",
+      "chineseText": "鲜艳，花哨"
+    },
+    {
+      "text": "地味",
+      "reading": "じみ",
+      "meaning": "朴素；不显眼",
+      "slug": "jimi",
+      "romaji": "jimi",
+      "key": "l16_jimi",
+      "chineseText": "朴素，不显眼"
+    },
+    {
+      "text": "厳重",
+      "reading": "げんじゅう",
+      "meaning": "严密；严格",
+      "slug": "genjuu",
+      "romaji": "genjuu",
+      "key": "l16_genjuu",
+      "chineseText": "严密，严格"
+    },
+    {
+      "text": "まじめ",
+      "reading": "まじめ",
+      "meaning": "认真；踏实",
+      "slug": "majime",
+      "romaji": "majime",
+      "key": "l16_majime",
+      "chineseText": "认真，踏实"
+    },
+    {
+      "text": "大切",
+      "reading": "たいせつ",
+      "meaning": "重要；珍贵",
+      "slug": "taisetsu",
+      "romaji": "taisetsu",
+      "key": "l16_taisetsu",
+      "chineseText": "重要，珍贵"
+    },
+    {
+      "text": "複雑",
+      "reading": "ふくざつ",
+      "meaning": "复杂",
+      "slug": "fukuzatsu",
+      "romaji": "fukuzatsu",
+      "key": "l16_fukuzatsu",
+      "chineseText": "复杂"
+    },
+    {
+      "text": "ちゃんと",
+      "reading": "ちゃんと",
+      "meaning": "好好地；妥当地",
+      "slug": "chanto",
+      "romaji": "chanto",
+      "key": "l16_chanto",
+      "chineseText": "好好地，妥当地"
+    },
+    {
+      "text": "まだ",
+      "reading": "まだ",
+      "meaning": "还；尚未",
+      "slug": "mada",
+      "romaji": "mada",
+      "key": "l16_mada",
+      "chineseText": "还，尚未"
+    },
+    {
+      "text": "すぐ",
+      "reading": "すぐ",
+      "meaning": "马上",
+      "slug": "sugu",
+      "romaji": "sugu",
+      "key": "l16_sugu",
+      "chineseText": "马上"
+    },
+    {
+      "text": "ずいぶん",
+      "reading": "ずいぶん",
+      "meaning": "相当；很",
+      "slug": "zuibun",
+      "romaji": "zuibun",
+      "key": "l16_zuibun",
+      "chineseText": "相当，很"
+    },
+    {
+      "text": "ほら",
+      "reading": "ほら",
+      "meaning": "你看；瞧",
+      "slug": "hora",
+      "romaji": "hora",
+      "key": "l16_hora",
+      "chineseText": "你看，瞧"
+    },
+    {
+      "text": "日中電気",
+      "reading": "にっちゅうでんき",
+      "meaning": "日中电器（公司名）",
+      "slug": "nitchuudenki",
+      "romaji": "nitchuudenki",
+      "key": "l16_nitchuudenki",
+      "chineseText": "日中电器"
+    },
+    {
+      "text": "頭がいい",
+      "reading": "あたまがいい",
+      "meaning": "聪明",
+      "slug": "atamagaii",
+      "romaji": "atamagaii",
+      "rubyParts": [
+        {
+          "text": "頭",
+          "reading": "あたま"
+        },
+        {
+          "text": "がいい"
+        }
+      ],
+      "key": "l16_atamagaii",
+      "chineseText": "聪明"
+    },
+    {
+      "text": "～製／～料／～費／～代",
+      "reading": "～せい／～りょう／～ひ／～だい",
+      "meaning": "～製：由……制造；～料、～費：……费；～代：……的钱",
+      "slug": "sei_ryou_hi_dai",
+      "romaji": "~ sei / ~ ryou / ~ hi / ~ dai",
+      "rubyParts": [
+        {
+          "text": "～"
+        },
+        {
+          "text": "製",
+          "reading": "～せい／～りょう／～ひ／～だい"
+        },
+        {
+          "text": "／～"
+        },
+        {
+          "text": "料"
+        },
+        {
+          "text": "／～"
+        },
+        {
+          "text": "費"
+        },
+        {
+          "text": "／～"
+        },
+        {
+          "text": "代"
+        }
+      ],
+      "key": "l16_sei_ryou_hi_dai",
+      "chineseText": "制造，费用，费用，价钱"
+    }
+  ],
+  "missing_japanese": [
+    {
+      "key": "l16_sei_ryou_hi_dai",
+      "text": "～製／～料／～費／～代",
+      "reading": "～せい／～りょう／～ひ／～だい",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/words/l16-vocab-sei_ryou_hi_dai.mp3"
+    }
+  ]
+}

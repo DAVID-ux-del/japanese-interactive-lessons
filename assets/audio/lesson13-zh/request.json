@@ -1,0 +1,373 @@
+{
+  "lesson": "lesson13",
+  "number": 13,
+  "count": 29,
+  "reference_original": "/Users/bytedance/Documents/日语互动/assets/audio/lesson13-zh/reference-japanese.wav",
+  "reference_source": "Concatenation of first 12 currently used Japanese word MP3s, without voice synthesis",
+  "items": [
+    {
+      "text": "荷物",
+      "reading": "にもつ",
+      "meaning": "行李；包裹",
+      "slug": "nimotsu",
+      "romaji": "nimotsu",
+      "key": "l13_nimotsu",
+      "chineseText": "行李，包裹"
+    },
+    {
+      "text": "はがき",
+      "reading": "はがき",
+      "meaning": "明信片",
+      "slug": "hagaki",
+      "romaji": "hagaki",
+      "key": "l13_hagaki",
+      "chineseText": "明信片"
+    },
+    {
+      "text": "切手",
+      "reading": "きって",
+      "meaning": "邮票",
+      "slug": "kitte",
+      "romaji": "kitte",
+      "key": "l13_kitte",
+      "chineseText": "邮票"
+    },
+    {
+      "text": "引き出し",
+      "reading": "ひきだし",
+      "meaning": "抽屉",
+      "slug": "hikidashi",
+      "romaji": "hikidashi",
+      "rubyParts": [
+        {
+          "text": "引",
+          "reading": "ひ"
+        },
+        {
+          "text": "き"
+        },
+        {
+          "text": "出",
+          "reading": "だ"
+        },
+        {
+          "text": "し"
+        }
+      ],
+      "key": "l13_hikidashi",
+      "chineseText": "抽屉"
+    },
+    {
+      "text": "アルバム",
+      "reading": "あるばむ",
+      "meaning": "相册",
+      "slug": "arubamu",
+      "romaji": "arubamu",
+      "key": "l13_arubamu",
+      "chineseText": "相册"
+    },
+    {
+      "text": "タバコ",
+      "reading": "たばこ",
+      "meaning": "香烟",
+      "slug": "tabako",
+      "romaji": "tabako",
+      "key": "l13_tabako",
+      "chineseText": "香烟"
+    },
+    {
+      "text": "漫画",
+      "reading": "まんが",
+      "meaning": "漫画",
+      "slug": "manga",
+      "romaji": "manga",
+      "key": "l13_manga",
+      "chineseText": "漫画"
+    },
+    {
+      "text": "ガレージ",
+      "reading": "がれーじ",
+      "meaning": "车库",
+      "slug": "gareeji",
+      "romaji": "gareeji",
+      "key": "l13_gareeji",
+      "chineseText": "车库"
+    },
+    {
+      "text": "修理",
+      "reading": "しゅうり",
+      "meaning": "修理",
+      "slug": "shuuri",
+      "romaji": "shuuri",
+      "key": "l13_shuuri",
+      "chineseText": "修理"
+    },
+    {
+      "text": "居酒屋",
+      "reading": "いざかや",
+      "meaning": "居酒屋（日式小酒馆）",
+      "slug": "izakaya",
+      "romaji": "izakaya",
+      "key": "l13_izakaya",
+      "chineseText": "居酒屋"
+    },
+    {
+      "text": "生ビール",
+      "reading": "なまびーる",
+      "meaning": "生啤酒",
+      "slug": "namabiiru",
+      "romaji": "namabiiru",
+      "rubyParts": [
+        {
+          "text": "生",
+          "reading": "なま"
+        },
+        {
+          "text": "ビール",
+          "reading": "びーる"
+        }
+      ],
+      "key": "l13_namabiiru",
+      "chineseText": "生啤酒"
+    },
+    {
+      "text": "焼き鳥",
+      "reading": "やきとり",
+      "meaning": "烤鸡肉串",
+      "slug": "yakitori",
+      "romaji": "yakitori",
+      "rubyParts": [
+        {
+          "text": "焼",
+          "reading": "や"
+        },
+        {
+          "text": "き"
+        },
+        {
+          "text": "鳥",
+          "reading": "とり"
+        }
+      ],
+      "key": "l13_yakitori",
+      "chineseText": "烤鸡肉串"
+    },
+    {
+      "text": "唐揚げ",
+      "reading": "からあげ",
+      "meaning": "日式炸鸡；油炸食品",
+      "slug": "karaage",
+      "romaji": "karaage",
+      "rubyParts": [
+        {
+          "text": "唐揚",
+          "reading": "からあ"
+        },
+        {
+          "text": "げ"
+        }
+      ],
+      "key": "l13_karaage",
+      "chineseText": "日式炸鸡，油炸食品"
+    },
+    {
+      "text": "肉じゃが",
+      "reading": "にくじゃが",
+      "meaning": "土豆炖肉",
+      "slug": "nikujaga",
+      "romaji": "nikujaga",
+      "rubyParts": [
+        {
+          "text": "肉",
+          "reading": "にく"
+        },
+        {
+          "text": "じゃが"
+        }
+      ],
+      "key": "l13_nikujaga",
+      "chineseText": "土豆炖肉"
+    },
+    {
+      "text": "ボーリング",
+      "reading": "ぼーりんぐ",
+      "meaning": "保龄球",
+      "slug": "booringu",
+      "romaji": "booringu",
+      "key": "l13_booringu",
+      "chineseText": "保龄球"
+    },
+    {
+      "text": "髪",
+      "reading": "かみ",
+      "meaning": "头发",
+      "slug": "kami",
+      "romaji": "kami",
+      "key": "l13_kami",
+      "chineseText": "头发"
+    },
+    {
+      "text": "象",
+      "reading": "ぞう",
+      "meaning": "大象",
+      "slug": "zou",
+      "romaji": "zou",
+      "key": "l13_zou",
+      "chineseText": "大象"
+    },
+    {
+      "text": "昼",
+      "reading": "ひる",
+      "meaning": "白天；中午",
+      "slug": "hiru",
+      "romaji": "hiru",
+      "key": "l13_hiru",
+      "chineseText": "白天，中午"
+    },
+    {
+      "text": "ほか",
+      "reading": "ほか",
+      "meaning": "其他；另外",
+      "slug": "hoka",
+      "romaji": "hoka",
+      "key": "l13_hoka",
+      "chineseText": "其他，另外"
+    },
+    {
+      "text": "かかります",
+      "reading": "かかります",
+      "meaning": "花费（时间或金钱）",
+      "slug": "kakarimasu",
+      "romaji": "kakarimasu",
+      "key": "l13_kakarimasu",
+      "chineseText": "花费"
+    },
+    {
+      "text": "咲きます",
+      "reading": "さきます",
+      "meaning": "开花",
+      "slug": "sakimasu",
+      "romaji": "sakimasu",
+      "rubyParts": [
+        {
+          "text": "咲",
+          "reading": "さ"
+        },
+        {
+          "text": "きます"
+        }
+      ],
+      "key": "l13_sakimasu",
+      "chineseText": "开花"
+    },
+    {
+      "text": "泳ぎます",
+      "reading": "およぎます",
+      "meaning": "游泳",
+      "slug": "oyogimasu",
+      "romaji": "oyogimasu",
+      "rubyParts": [
+        {
+          "text": "泳",
+          "reading": "およ"
+        },
+        {
+          "text": "ぎます"
+        }
+      ],
+      "key": "l13_oyogimasu",
+      "chineseText": "游泳"
+    },
+    {
+      "text": "遊びます",
+      "reading": "あそびます",
+      "meaning": "玩",
+      "slug": "asobimasu",
+      "romaji": "asobimasu",
+      "rubyParts": [
+        {
+          "text": "遊",
+          "reading": "あそ"
+        },
+        {
+          "text": "びます"
+        }
+      ],
+      "key": "l13_asobimasu",
+      "chineseText": "玩"
+    },
+    {
+      "text": "吸います",
+      "reading": "すいます",
+      "meaning": "吸（烟）",
+      "slug": "suimasu",
+      "romaji": "suimasu",
+      "rubyParts": [
+        {
+          "text": "吸",
+          "reading": "す"
+        },
+        {
+          "text": "います"
+        }
+      ],
+      "key": "l13_suimasu",
+      "chineseText": "吸"
+    },
+    {
+      "text": "切ります",
+      "reading": "きります",
+      "meaning": "切；剪",
+      "slug": "kirimasu",
+      "romaji": "kirimasu",
+      "rubyParts": [
+        {
+          "text": "切",
+          "reading": "き"
+        },
+        {
+          "text": "ります"
+        }
+      ],
+      "key": "l13_kirimasu",
+      "chineseText": "切，剪"
+    },
+    {
+      "text": "だいたい",
+      "reading": "だいたい",
+      "meaning": "大约；大致",
+      "slug": "daitai",
+      "romaji": "daitai",
+      "key": "l13_daitai",
+      "chineseText": "大约，大致"
+    },
+    {
+      "text": "とりあえず",
+      "reading": "とりあえず",
+      "meaning": "先；暂且",
+      "slug": "toriaezu",
+      "romaji": "toriaezu",
+      "key": "l13_toriaezu",
+      "chineseText": "先，暂且"
+    },
+    {
+      "text": "どのぐらい",
+      "reading": "どのぐらい",
+      "meaning": "多久；多少",
+      "slug": "donogurai",
+      "romaji": "donogurai",
+      "key": "l13_donogurai",
+      "chineseText": "多久，多少"
+    },
+    {
+      "text": "どれぐらい",
+      "reading": "どれぐらい",
+      "meaning": "多久；多少",
+      "slug": "doregurai",
+      "romaji": "doregurai",
+      "key": "l13_doregurai",
+      "chineseText": "多久，多少"
+    }
+  ],
+  "missing_japanese": []
+}

@@ -1,0 +1,399 @@
+{
+  "lesson": "lesson12",
+  "number": 12,
+  "count": 34,
+  "reference_original": "/Users/bytedance/Documents/日语互动/assets/audio/lesson12-zh/reference-japanese.wav",
+  "reference_source": "Concatenation of first 12 currently used Japanese word MP3s, without voice synthesis",
+  "items": [
+    {
+      "text": "季節",
+      "reading": "きせつ",
+      "meaning": "季节",
+      "slug": "kisetsu",
+      "romaji": "kisetsu",
+      "key": "l12_kisetsu",
+      "chineseText": "季节"
+    },
+    {
+      "text": "冬",
+      "reading": "ふゆ",
+      "meaning": "冬天",
+      "slug": "fuyu",
+      "romaji": "fuyu",
+      "key": "l12_fuyu",
+      "chineseText": "冬天"
+    },
+    {
+      "text": "春",
+      "reading": "はる",
+      "meaning": "春天",
+      "slug": "haru",
+      "romaji": "haru",
+      "key": "l12_haru",
+      "chineseText": "春天"
+    },
+    {
+      "text": "日本料理",
+      "reading": "にほんりょうり",
+      "meaning": "日本菜",
+      "slug": "nihonryouri",
+      "romaji": "nihonryouri",
+      "key": "l12_nihonryouri",
+      "chineseText": "日本菜"
+    },
+    {
+      "text": "寿司",
+      "reading": "すし",
+      "meaning": "寿司",
+      "slug": "sushi",
+      "romaji": "sushi",
+      "key": "l12_sushi",
+      "chineseText": "寿司"
+    },
+    {
+      "text": "ナシ",
+      "reading": "なし",
+      "meaning": "梨",
+      "slug": "nashi",
+      "romaji": "nashi",
+      "key": "l12_nashi",
+      "chineseText": "梨"
+    },
+    {
+      "text": "バナナ",
+      "reading": "ばなな",
+      "meaning": "香蕉",
+      "slug": "banana",
+      "romaji": "banana",
+      "key": "l12_banana",
+      "chineseText": "香蕉"
+    },
+    {
+      "text": "ミカン",
+      "reading": "みかん",
+      "meaning": "橘子",
+      "slug": "mikan",
+      "romaji": "mikan",
+      "key": "l12_mikan",
+      "chineseText": "橘子"
+    },
+    {
+      "text": "焼酎",
+      "reading": "しょうちゅう",
+      "meaning": "烧酒（蒸馏酒）",
+      "slug": "shouchuu",
+      "romaji": "shouchuu",
+      "key": "l12_shouchuu",
+      "chineseText": "烧酒"
+    },
+    {
+      "text": "日本酒",
+      "reading": "にほんしゅ",
+      "meaning": "日本清酒",
+      "slug": "nihonshu",
+      "romaji": "nihonshu",
+      "key": "l12_nihonshu",
+      "chineseText": "日本清酒"
+    },
+    {
+      "text": "紅茶",
+      "reading": "こうちゃ",
+      "meaning": "红茶",
+      "slug": "koucha",
+      "romaji": "koucha",
+      "key": "l12_koucha",
+      "chineseText": "红茶"
+    },
+    {
+      "text": "ウーロン茶",
+      "reading": "うーろんちゃ",
+      "meaning": "乌龙茶",
+      "slug": "uuroncha",
+      "romaji": "uuroncha",
+      "rubyParts": [
+        {
+          "text": "ウーロン",
+          "reading": "うーろん"
+        },
+        {
+          "text": "茶",
+          "reading": "ちゃ"
+        }
+      ],
+      "key": "l12_uuroncha",
+      "chineseText": "乌龙茶"
+    },
+    {
+      "text": "ジャスミン茶",
+      "reading": "じゃすみんちゃ",
+      "meaning": "茉莉花茶",
+      "slug": "jasumincha",
+      "romaji": "jasumincha",
+      "rubyParts": [
+        {
+          "text": "ジャスミン",
+          "reading": "じゃすみん"
+        },
+        {
+          "text": "茶",
+          "reading": "ちゃ"
+        }
+      ],
+      "key": "l12_jasumincha",
+      "chineseText": "茉莉花茶"
+    },
+    {
+      "text": "緑茶",
+      "reading": "りょくちゃ",
+      "meaning": "绿茶",
+      "slug": "ryokucha",
+      "romaji": "ryokucha",
+      "key": "l12_ryokucha",
+      "chineseText": "绿茶"
+    },
+    {
+      "text": "ジュース",
+      "reading": "じゅーす",
+      "meaning": "果汁",
+      "slug": "juusu",
+      "romaji": "juusu",
+      "key": "l12_juusu",
+      "chineseText": "果汁"
+    },
+    {
+      "text": "人気",
+      "reading": "にんき",
+      "meaning": "人气；受欢迎程度",
+      "slug": "ninki",
+      "romaji": "ninki",
+      "key": "l12_ninki",
+      "chineseText": "人气，受欢迎程度"
+    },
+    {
+      "text": "席",
+      "reading": "せき",
+      "meaning": "座位",
+      "slug": "seki",
+      "romaji": "seki",
+      "key": "l12_seki",
+      "chineseText": "座位"
+    },
+    {
+      "text": "クラス",
+      "reading": "くらす",
+      "meaning": "班级",
+      "slug": "kurasu",
+      "romaji": "kurasu",
+      "key": "l12_kurasu",
+      "chineseText": "班级"
+    },
+    {
+      "text": "種類",
+      "reading": "しゅるい",
+      "meaning": "种类",
+      "slug": "shurui",
+      "romaji": "shurui",
+      "key": "l12_shurui",
+      "chineseText": "种类"
+    },
+    {
+      "text": "背",
+      "reading": "せ",
+      "meaning": "个子；身高",
+      "slug": "se",
+      "romaji": "se",
+      "key": "l12_se",
+      "chineseText": "个子，身高"
+    },
+    {
+      "text": "兄",
+      "reading": "あに",
+      "meaning": "我哥哥",
+      "slug": "ani",
+      "romaji": "ani",
+      "key": "l12_ani",
+      "chineseText": "我哥哥"
+    },
+    {
+      "text": "最近",
+      "reading": "さいきん",
+      "meaning": "最近",
+      "slug": "saikin",
+      "romaji": "saikin",
+      "key": "l12_saikin",
+      "chineseText": "最近"
+    },
+    {
+      "text": "降ります",
+      "reading": "ふります",
+      "meaning": "下（雨、雪）",
+      "slug": "furimasu",
+      "romaji": "furimasu",
+      "rubyParts": [
+        {
+          "text": "降",
+          "reading": "ふ"
+        },
+        {
+          "text": "ります"
+        }
+      ],
+      "key": "l12_furimasu",
+      "chineseText": "下雨，下雪"
+    },
+    {
+      "text": "若い",
+      "reading": "わかい",
+      "meaning": "年轻",
+      "slug": "wakai",
+      "romaji": "wakai",
+      "rubyParts": [
+        {
+          "text": "若",
+          "reading": "わか"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l12_wakai",
+      "chineseText": "年轻"
+    },
+    {
+      "text": "暖かい",
+      "reading": "あたたかい",
+      "meaning": "暖和",
+      "slug": "atatakai",
+      "romaji": "atatakai",
+      "rubyParts": [
+        {
+          "text": "暖",
+          "reading": "あたた"
+        },
+        {
+          "text": "かい"
+        }
+      ],
+      "key": "l12_atatakai",
+      "chineseText": "暖和"
+    },
+    {
+      "text": "涼しい",
+      "reading": "すずしい",
+      "meaning": "凉爽",
+      "slug": "suzushii",
+      "romaji": "suzushii",
+      "rubyParts": [
+        {
+          "text": "涼",
+          "reading": "すず"
+        },
+        {
+          "text": "しい"
+        }
+      ],
+      "key": "l12_suzushii",
+      "chineseText": "凉爽"
+    },
+    {
+      "text": "速い",
+      "reading": "はやい",
+      "meaning": "快（指速度）",
+      "slug": "hayai",
+      "romaji": "hayai",
+      "rubyParts": [
+        {
+          "text": "速",
+          "reading": "はや"
+        },
+        {
+          "text": "い"
+        }
+      ],
+      "key": "l12_hayai",
+      "chineseText": "快"
+    },
+    {
+      "text": "大好き",
+      "reading": "だいすき",
+      "meaning": "非常喜欢",
+      "slug": "daisuki",
+      "romaji": "daisuki",
+      "rubyParts": [
+        {
+          "text": "大好",
+          "reading": "だいす"
+        },
+        {
+          "text": "き"
+        }
+      ],
+      "key": "l12_daisuki",
+      "chineseText": "非常喜欢"
+    },
+    {
+      "text": "いちばん",
+      "reading": "いちばん",
+      "meaning": "最；第一",
+      "slug": "ichiban",
+      "romaji": "ichiban",
+      "key": "l12_ichiban",
+      "chineseText": "最，第一"
+    },
+    {
+      "text": "ずっと",
+      "reading": "ずっと",
+      "meaning": "……得多（比较时强调差距）",
+      "slug": "zutto",
+      "romaji": "zutto",
+      "key": "l12_zutto",
+      "chineseText": "得多，用于比较时强调差距"
+    },
+    {
+      "text": "やはり",
+      "reading": "やはり",
+      "meaning": "还是；果然",
+      "slug": "yahari",
+      "romaji": "yahari",
+      "key": "l12_yahari",
+      "chineseText": "还是，果然"
+    },
+    {
+      "text": "やっぱり",
+      "reading": "やっぱり",
+      "meaning": "还是；果然（口语）",
+      "slug": "yappari",
+      "romaji": "yappari",
+      "key": "l12_yappari",
+      "chineseText": "还是，果然"
+    },
+    {
+      "text": "チョモランマ",
+      "reading": "ちょもらんま",
+      "meaning": "珠穆朗玛峰",
+      "slug": "chomoranma",
+      "romaji": "chomoranma",
+      "key": "l12_chomoranma",
+      "chineseText": "珠穆朗玛峰"
+    },
+    {
+      "text": "人気があります",
+      "reading": "にんきがあります",
+      "meaning": "受欢迎",
+      "slug": "ninkigaarimasu",
+      "romaji": "ninkigaarimasu",
+      "rubyParts": [
+        {
+          "text": "人気",
+          "reading": "にんき"
+        },
+        {
+          "text": "があります"
+        }
+      ],
+      "key": "l12_ninkigaarimasu",
+      "chineseText": "受欢迎"
+    }
+  ],
+  "missing_japanese": []
+}

@@ -1,0 +1,390 @@
+{
+  "lesson": "lesson21",
+  "number": 21,
+  "count": 27,
+  "reference_original": "/Users/bytedance/Documents/日语互动/assets/audio/lesson21-zh/reference-japanese.wav",
+  "reference_source": "Concatenation of first 12 currently used Japanese word MP3s, without voice synthesis",
+  "items": [
+    {
+      "text": "言葉",
+      "reading": "ことば",
+      "meaning": "语言；话语",
+      "slug": "kotoba",
+      "romaji": "kotoba",
+      "key": "l21_kotoba",
+      "chineseText": "语言，话语"
+    },
+    {
+      "text": "メールアドレス",
+      "reading": "めーるあどれす",
+      "meaning": "电子邮箱地址",
+      "slug": "meeruadoresu",
+      "romaji": "meeruadoresu",
+      "key": "l21_meeruadoresu",
+      "chineseText": "电子邮箱地址"
+    },
+    {
+      "text": "連休",
+      "reading": "れんきゅう",
+      "meaning": "连续假期",
+      "slug": "renkyuu",
+      "romaji": "renkyuu",
+      "key": "l21_renkyuu",
+      "chineseText": "连续假期"
+    },
+    {
+      "text": "ゴールデンウィーク",
+      "reading": "ごーるでんうぃーく",
+      "meaning": "黄金周",
+      "slug": "gooruden_uiiku",
+      "romaji": "gooruden'uiiku",
+      "key": "l21_gooruden_uiiku",
+      "chineseText": "黄金周"
+    },
+    {
+      "text": "終わり",
+      "reading": "おわり",
+      "meaning": "结束",
+      "slug": "owari",
+      "romaji": "owari",
+      "rubyParts": [
+        {
+          "text": "終",
+          "reading": "お"
+        },
+        {
+          "text": "わり"
+        }
+      ],
+      "key": "l21_owari",
+      "chineseText": "结束"
+    },
+    {
+      "text": "休憩時間",
+      "reading": "きゅうけいじかん",
+      "meaning": "休息时间",
+      "slug": "kyuukeijikan",
+      "romaji": "kyuukeijikan",
+      "key": "l21_kyuukeijikan",
+      "chineseText": "休息时间"
+    },
+    {
+      "text": "京劇",
+      "reading": "きょうげき",
+      "meaning": "京剧",
+      "slug": "kyougeki",
+      "romaji": "kyougeki",
+      "key": "l21_kyougeki",
+      "chineseText": "京剧"
+    },
+    {
+      "text": "切符",
+      "reading": "きっぷ",
+      "meaning": "票；车票",
+      "slug": "kippu",
+      "romaji": "kippu",
+      "key": "l21_kippu",
+      "chineseText": "票，车票"
+    },
+    {
+      "text": "体",
+      "reading": "からだ",
+      "meaning": "身体",
+      "slug": "karada",
+      "romaji": "karada",
+      "key": "l21_karada",
+      "chineseText": "身体"
+    },
+    {
+      "text": "地震",
+      "reading": "じしん",
+      "meaning": "地震",
+      "slug": "jishin",
+      "romaji": "jishin",
+      "key": "l21_jishin",
+      "chineseText": "地震"
+    },
+    {
+      "text": "泥棒",
+      "reading": "どろぼう",
+      "meaning": "小偷",
+      "slug": "dorobou",
+      "romaji": "dorobou",
+      "key": "l21_dorobou",
+      "chineseText": "小偷"
+    },
+    {
+      "text": "駐車場",
+      "reading": "ちゅうしゃじょう",
+      "meaning": "停车场",
+      "slug": "chuushajou",
+      "romaji": "chuushajou",
+      "key": "l21_chuushajou",
+      "chineseText": "停车场"
+    },
+    {
+      "text": "渡します",
+      "reading": "わたします",
+      "meaning": "交给；递给",
+      "slug": "watashimasu",
+      "romaji": "watashimasu",
+      "rubyParts": [
+        {
+          "text": "渡",
+          "reading": "わた"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l21_watashimasu",
+      "chineseText": "交给，递交给别人"
+    },
+    {
+      "text": "遅れます",
+      "reading": "おくれます",
+      "meaning": "迟到；晚到",
+      "slug": "okuremasu",
+      "romaji": "okuremasu",
+      "rubyParts": [
+        {
+          "text": "遅",
+          "reading": "おく"
+        },
+        {
+          "text": "れます"
+        }
+      ],
+      "key": "l21_okuremasu",
+      "chineseText": "迟到，晚到"
+    },
+    {
+      "text": "考えます",
+      "reading": "かんがえます",
+      "meaning": "考虑；思考",
+      "slug": "kangaemasu",
+      "romaji": "kangaemasu",
+      "rubyParts": [
+        {
+          "text": "考",
+          "reading": "かんが"
+        },
+        {
+          "text": "えます"
+        }
+      ],
+      "key": "l21_kangaemasu",
+      "chineseText": "考虑，思考"
+    },
+    {
+      "text": "調べます",
+      "reading": "しらべます",
+      "meaning": "调查；查找",
+      "slug": "shirabemasu",
+      "romaji": "shirabemasu",
+      "rubyParts": [
+        {
+          "text": "調",
+          "reading": "しら"
+        },
+        {
+          "text": "べます"
+        }
+      ],
+      "key": "l21_shirabemasu",
+      "chineseText": "调查，查找"
+    },
+    {
+      "text": "着ます",
+      "reading": "きます",
+      "meaning": "穿（衣服）",
+      "slug": "kimasu",
+      "romaji": "kimasu",
+      "rubyParts": [
+        {
+          "text": "着",
+          "reading": "き"
+        },
+        {
+          "text": "ます"
+        }
+      ],
+      "key": "l21_kimasu",
+      "chineseText": "穿"
+    },
+    {
+      "text": "予約します",
+      "reading": "よやくします",
+      "meaning": "预约；预订",
+      "slug": "yoyakushimasu",
+      "romaji": "yoyakushimasu",
+      "rubyParts": [
+        {
+          "text": "予約",
+          "reading": "よやく"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l21_yoyakushimasu",
+      "chineseText": "预约，预订"
+    },
+    {
+      "text": "感謝します",
+      "reading": "かんしゃします",
+      "meaning": "感谢",
+      "slug": "kanshashimasu",
+      "romaji": "kanshashimasu",
+      "rubyParts": [
+        {
+          "text": "感謝",
+          "reading": "かんしゃ"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l21_kanshashimasu",
+      "chineseText": "感谢"
+    },
+    {
+      "text": "運動します",
+      "reading": "うんどうします",
+      "meaning": "运动",
+      "slug": "undoushimasu",
+      "romaji": "undoushimasu",
+      "rubyParts": [
+        {
+          "text": "運動",
+          "reading": "うんどう"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l21_undoushimasu",
+      "chineseText": "运动"
+    },
+    {
+      "text": "洗濯します",
+      "reading": "せんたくします",
+      "meaning": "洗衣服",
+      "slug": "sentakushimasu",
+      "romaji": "sentakushimasu",
+      "rubyParts": [
+        {
+          "text": "洗濯",
+          "reading": "せんたく"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l21_sentakushimasu",
+      "chineseText": "洗衣服"
+    },
+    {
+      "text": "報告します",
+      "reading": "ほうこくします",
+      "meaning": "报告；汇报",
+      "slug": "houkokushimasu",
+      "romaji": "houkokushimasu",
+      "rubyParts": [
+        {
+          "text": "報告",
+          "reading": "ほうこく"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l21_houkokushimasu",
+      "chineseText": "报告，汇报"
+    },
+    {
+      "text": "危ない",
+      "reading": "あぶない",
+      "meaning": "危险",
+      "slug": "abunai",
+      "romaji": "abunai",
+      "rubyParts": [
+        {
+          "text": "危",
+          "reading": "あぶ"
+        },
+        {
+          "text": "ない"
+        }
+      ],
+      "key": "l21_abunai",
+      "chineseText": "危险"
+    },
+    {
+      "text": "それとも",
+      "reading": "それとも",
+      "meaning": "还是（连接两个选项）",
+      "slug": "soretomo",
+      "romaji": "soretomo",
+      "key": "l21_soretomo",
+      "chineseText": "还是"
+    },
+    {
+      "text": "東京タワー",
+      "reading": "とうきょうたわー",
+      "meaning": "东京塔",
+      "slug": "toukyoutawaa",
+      "romaji": "toukyoutawaa",
+      "rubyParts": [
+        {
+          "text": "東京",
+          "reading": "とうきょう"
+        },
+        {
+          "text": "タワー",
+          "reading": "たわー"
+        }
+      ],
+      "key": "l21_toukyoutawaa",
+      "chineseText": "东京塔"
+    },
+    {
+      "text": "そんなに",
+      "reading": "そんなに",
+      "meaning": "那么；那样地",
+      "slug": "sonnani",
+      "romaji": "sonnani",
+      "key": "l21_sonnani",
+      "chineseText": "那么，那样地"
+    },
+    {
+      "text": "～過ぎ",
+      "reading": "～すぎ",
+      "meaning": "……过一点（接在时间后，如九点多）",
+      "slug": "sugi",
+      "romaji": "~ sugi",
+      "rubyParts": [
+        {
+          "text": "～"
+        },
+        {
+          "text": "過",
+          "reading": "～す"
+        },
+        {
+          "text": "ぎ"
+        }
+      ],
+      "key": "l21_sugi",
+      "chineseText": "某个时间过一点"
+    }
+  ],
+  "missing_japanese": [
+    {
+      "key": "l21_sugi",
+      "text": "～過ぎ",
+      "reading": "～すぎ",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/words/l21-vocab-sugi.mp3"
+    }
+  ]
+}

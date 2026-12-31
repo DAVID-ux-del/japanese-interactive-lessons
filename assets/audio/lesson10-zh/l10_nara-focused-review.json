@@ -1,0 +1,65 @@
+{
+  "key": "l10_nara",
+  "expected": "奈良",
+  "expected_pinyin": "nài liáng",
+  "language": "zh",
+  "answer_fed_to_model": false,
+  "condition_on_previous_text": false,
+  "prompt_used": null,
+  "models": [
+    {
+      "model": "mlx-community/whisper-large-v3-turbo",
+      "recognized": "耐良",
+      "norm_expected": "奈良",
+      "norm_recognized": "耐良",
+      "char_ratio": 0.5,
+      "recognized_pinyin": "nài liáng",
+      "homophone_match": true,
+      "homophone_note": "耐/奈 同音 nài；良 与目标字一致",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.0,
+          "avg_logprob": -0.74,
+          "no_speech_prob": 0.0,
+          "compression_ratio": 0.429
+        }
+      ]
+    },
+    {
+      "model": "mlx-community/whisper-small-mlx",
+      "recognized": "耐凉",
+      "norm_expected": "奈良",
+      "norm_recognized": "耐凉",
+      "char_ratio": 0.0,
+      "recognized_pinyin": "nài liáng",
+      "homophone_match": true,
+      "homophone_note": "耐/奈 同音 nài；凉/良 同音 liáng（同二声）",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.0,
+          "avg_logprob": -0.527,
+          "no_speech_prob": 0.266,
+          "compression_ratio": 0.429
+        }
+      ]
+    }
+  ],
+  "homophone_table": {
+    "奈": "nài",
+    "耐": "nài",
+    "良": "liáng",
+    "凉": "liáng",
+    "量": "liàng"
+  },
+  "checks": {
+    "japanese_romaji_nara_detected": false,
+    "repetition_or_hallucination_detected": false,
+    "extra_opening_or_prompt_words_detected": false,
+    "pinyin_read_aloud_detected": false,
+    "voiced_regions": 1,
+    "note": "孤立短词下 Whisper 只输出同音近形字，属同音字识别偏差；两模型拼音均为 nài liáng，与目标读音一致"
+  },
+  "conclusion": "发音通过：标准普通话两音节 nài liáng，未读日语 nara，未读拼音，无重复幻觉、无开场或提示词；字符级转写为同音字（耐/奈、凉/良），非发音错误。"
+}

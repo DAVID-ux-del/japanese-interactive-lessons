@@ -1,0 +1,474 @@
+{
+  "lesson": "lesson20",
+  "number": 20,
+  "count": 40,
+  "reference_original": "/Users/bytedance/Documents/日语互动/assets/audio/lesson20-zh/reference-japanese.wav",
+  "reference_source": "Concatenation of first 12 currently used Japanese word MP3s, without voice synthesis",
+  "items": [
+    {
+      "text": "趣味",
+      "reading": "しゅみ",
+      "meaning": "爱好",
+      "slug": "shumi",
+      "romaji": "shumi",
+      "key": "l20_shumi",
+      "chineseText": "爱好"
+    },
+    {
+      "text": "特技",
+      "reading": "とくぎ",
+      "meaning": "特长；拿手本领",
+      "slug": "tokugi",
+      "romaji": "tokugi",
+      "key": "l20_tokugi",
+      "chineseText": "特长，拿手本领"
+    },
+    {
+      "text": "興味",
+      "reading": "きょうみ",
+      "meaning": "兴趣",
+      "slug": "kyoumi",
+      "romaji": "kyoumi",
+      "key": "l20_kyoumi",
+      "chineseText": "兴趣"
+    },
+    {
+      "text": "夢",
+      "reading": "ゆめ",
+      "meaning": "梦想；理想",
+      "slug": "yume",
+      "romaji": "yume",
+      "key": "l20_yume",
+      "chineseText": "梦想，理想"
+    },
+    {
+      "text": "ギター",
+      "reading": "ぎたー",
+      "meaning": "吉他",
+      "slug": "gitaa",
+      "romaji": "gitaa",
+      "key": "l20_gitaa",
+      "chineseText": "吉他"
+    },
+    {
+      "text": "胡弓",
+      "reading": "こきゅう",
+      "meaning": "胡琴（弓弦乐器）",
+      "slug": "kokyuu",
+      "romaji": "kokyuu",
+      "key": "l20_kokyuu",
+      "chineseText": "胡琴"
+    },
+    {
+      "text": "書道",
+      "reading": "しょどう",
+      "meaning": "书法",
+      "slug": "shodou",
+      "romaji": "shodou",
+      "key": "l20_shodou",
+      "chineseText": "书法"
+    },
+    {
+      "text": "釣り",
+      "reading": "つり",
+      "meaning": "钓鱼",
+      "slug": "tsuri",
+      "romaji": "tsuri",
+      "rubyParts": [
+        {
+          "text": "釣",
+          "reading": "つ"
+        },
+        {
+          "text": "り"
+        }
+      ],
+      "key": "l20_tsuri",
+      "chineseText": "钓鱼"
+    },
+    {
+      "text": "ドライブ",
+      "reading": "どらいぶ",
+      "meaning": "开车兜风",
+      "slug": "doraibu",
+      "romaji": "doraibu",
+      "key": "l20_doraibu",
+      "chineseText": "开车兜风"
+    },
+    {
+      "text": "編み物",
+      "reading": "あみもの",
+      "meaning": "编织；编织品",
+      "slug": "amimono",
+      "romaji": "amimono",
+      "rubyParts": [
+        {
+          "text": "編",
+          "reading": "あ"
+        },
+        {
+          "text": "み"
+        },
+        {
+          "text": "物",
+          "reading": "もの"
+        }
+      ],
+      "key": "l20_amimono",
+      "chineseText": "编织，编织品"
+    },
+    {
+      "text": "手作り",
+      "reading": "てづくり",
+      "meaning": "手工制作",
+      "slug": "tezukuri",
+      "romaji": "tezukuri",
+      "rubyParts": [
+        {
+          "text": "手作",
+          "reading": "てづく"
+        },
+        {
+          "text": "り"
+        }
+      ],
+      "key": "l20_tezukuri",
+      "chineseText": "手工制作"
+    },
+    {
+      "text": "中華街",
+      "reading": "ちゅうかがい",
+      "meaning": "唐人街",
+      "slug": "chuukagai",
+      "romaji": "chuukagai",
+      "key": "l20_chuukagai",
+      "chineseText": "唐人街"
+    },
+    {
+      "text": "中華料理",
+      "reading": "ちゅうかりょうり",
+      "meaning": "中国菜",
+      "slug": "chuukaryouri",
+      "romaji": "chuukaryouri",
+      "key": "l20_chuukaryouri",
+      "chineseText": "中国菜"
+    },
+    {
+      "text": "餃子",
+      "reading": "ぎょーざ",
+      "meaning": "饺子",
+      "slug": "gyooza",
+      "romaji": "gyooza",
+      "key": "l20_gyooza",
+      "chineseText": "饺子"
+    },
+    {
+      "text": "皮",
+      "reading": "かわ",
+      "meaning": "皮；外皮（本课指饺子皮）",
+      "slug": "kawa",
+      "romaji": "kawa",
+      "key": "l20_kawa",
+      "chineseText": "皮，外皮"
+    },
+    {
+      "text": "春節",
+      "reading": "しゅんせつ",
+      "meaning": "春节",
+      "slug": "shunsetsu",
+      "romaji": "shunsetsu",
+      "key": "l20_shunsetsu",
+      "chineseText": "春节"
+    },
+    {
+      "text": "獅子舞",
+      "reading": "ししまい",
+      "meaning": "舞狮",
+      "slug": "shishimai",
+      "romaji": "shishimai",
+      "key": "l20_shishimai",
+      "chineseText": "舞狮"
+    },
+    {
+      "text": "寮",
+      "reading": "りょう",
+      "meaning": "宿舍",
+      "slug": "ryou",
+      "romaji": "ryou",
+      "key": "l20_ryou",
+      "chineseText": "宿舍"
+    },
+    {
+      "text": "洗濯機",
+      "reading": "せんたくき",
+      "meaning": "洗衣机",
+      "slug": "sentakuki",
+      "romaji": "sentakuki",
+      "key": "l20_sentakuki",
+      "chineseText": "洗衣机"
+    },
+    {
+      "text": "シャワー",
+      "reading": "しゃわー",
+      "meaning": "淋浴",
+      "slug": "shawaa",
+      "romaji": "shawaa",
+      "key": "l20_shawaa",
+      "chineseText": "淋浴"
+    },
+    {
+      "text": "おなか",
+      "reading": "おなか",
+      "meaning": "肚子",
+      "slug": "onaka",
+      "romaji": "onaka",
+      "key": "l20_onaka",
+      "chineseText": "肚子"
+    },
+    {
+      "text": "授業",
+      "reading": "じゅぎょう",
+      "meaning": "上课；课程",
+      "slug": "jugyou",
+      "romaji": "jugyou",
+      "key": "l20_jugyou",
+      "chineseText": "上课，课程"
+    },
+    {
+      "text": "資料",
+      "reading": "しりょう",
+      "meaning": "资料",
+      "slug": "shiryou",
+      "romaji": "shiryou",
+      "key": "l20_shiryou",
+      "chineseText": "资料"
+    },
+    {
+      "text": "フランス語",
+      "reading": "ふらんすご",
+      "meaning": "法语",
+      "slug": "furansugo",
+      "romaji": "furansugo",
+      "rubyParts": [
+        {
+          "text": "フランス",
+          "reading": "ふらんす"
+        },
+        {
+          "text": "語",
+          "reading": "ご"
+        }
+      ],
+      "key": "l20_furansugo",
+      "chineseText": "法语"
+    },
+    {
+      "text": "小説",
+      "reading": "しょうせつ",
+      "meaning": "小说",
+      "slug": "shousetsu",
+      "romaji": "shousetsu",
+      "key": "l20_shousetsu",
+      "chineseText": "小说"
+    },
+    {
+      "text": "海岸",
+      "reading": "かいがん",
+      "meaning": "海岸",
+      "slug": "kaigan",
+      "romaji": "kaigan",
+      "key": "l20_kaigan",
+      "chineseText": "海岸"
+    },
+    {
+      "text": "冬休み",
+      "reading": "ふゆやすみ",
+      "meaning": "寒假",
+      "slug": "fuyuyasumi",
+      "romaji": "fuyuyasumi",
+      "rubyParts": [
+        {
+          "text": "冬休",
+          "reading": "ふゆやす"
+        },
+        {
+          "text": "み"
+        }
+      ],
+      "key": "l20_fuyuyasumi",
+      "chineseText": "寒假"
+    },
+    {
+      "text": "キャンプ",
+      "reading": "きゃんぷ",
+      "meaning": "露营",
+      "slug": "kyanpu",
+      "romaji": "kyanpu",
+      "key": "l20_kyanpu",
+      "chineseText": "露营"
+    },
+    {
+      "text": "みんな",
+      "reading": "みんな",
+      "meaning": "大家",
+      "slug": "minna",
+      "romaji": "minna",
+      "key": "l20_minna",
+      "chineseText": "大家"
+    },
+    {
+      "text": "自分",
+      "reading": "じぶん",
+      "meaning": "自己",
+      "slug": "jibun",
+      "romaji": "jibun",
+      "key": "l20_jibun",
+      "chineseText": "自己"
+    },
+    {
+      "text": "全員",
+      "reading": "ぜんいん",
+      "meaning": "全体人员",
+      "slug": "zen_in",
+      "romaji": "zen'in",
+      "key": "l20_zen_in",
+      "chineseText": "全体人员"
+    },
+    {
+      "text": "弾きます",
+      "reading": "ひきます",
+      "meaning": "弹奏（钢琴、吉他等）",
+      "slug": "hikimasu",
+      "romaji": "hikimasu",
+      "rubyParts": [
+        {
+          "text": "弾",
+          "reading": "ひ"
+        },
+        {
+          "text": "きます"
+        }
+      ],
+      "key": "l20_hikimasu",
+      "chineseText": "弹奏"
+    },
+    {
+      "text": "すきます",
+      "reading": "すきます",
+      "meaning": "变空；肚子饿",
+      "slug": "sukimasu",
+      "romaji": "sukimasu",
+      "key": "l20_sukimasu",
+      "chineseText": "变空，肚子饿"
+    },
+    {
+      "text": "登ります",
+      "reading": "のぼります",
+      "meaning": "登；爬",
+      "slug": "noborimasu",
+      "romaji": "noborimasu",
+      "rubyParts": [
+        {
+          "text": "登",
+          "reading": "のぼ"
+        },
+        {
+          "text": "ります"
+        }
+      ],
+      "key": "l20_noborimasu",
+      "chineseText": "登，爬"
+    },
+    {
+      "text": "集めます",
+      "reading": "あつめます",
+      "meaning": "收集",
+      "slug": "atsumemasu",
+      "romaji": "atsumemasu",
+      "rubyParts": [
+        {
+          "text": "集",
+          "reading": "あつ"
+        },
+        {
+          "text": "めます"
+        }
+      ],
+      "key": "l20_atsumemasu",
+      "chineseText": "收集"
+    },
+    {
+      "text": "浴びます",
+      "reading": "あびます",
+      "meaning": "淋；沐浴",
+      "slug": "abimasu",
+      "romaji": "abimasu",
+      "rubyParts": [
+        {
+          "text": "浴",
+          "reading": "あ"
+        },
+        {
+          "text": "びます"
+        }
+      ],
+      "key": "l20_abimasu",
+      "chineseText": "淋，沐浴"
+    },
+    {
+      "text": "ごちそうします",
+      "reading": "ごちそうします",
+      "meaning": "请客",
+      "slug": "gochisoushimasu",
+      "romaji": "gochisoushimasu",
+      "key": "l20_gochisoushimasu",
+      "chineseText": "请客"
+    },
+    {
+      "text": "帰国します",
+      "reading": "きこくします",
+      "meaning": "回国",
+      "slug": "kikokushimasu",
+      "romaji": "kikokushimasu",
+      "rubyParts": [
+        {
+          "text": "帰国",
+          "reading": "きこく"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l20_kikokushimasu",
+      "chineseText": "回国"
+    },
+    {
+      "text": "特に",
+      "reading": "とくに",
+      "meaning": "特别；尤其",
+      "slug": "tokuni",
+      "romaji": "tokuni",
+      "rubyParts": [
+        {
+          "text": "特",
+          "reading": "とく"
+        },
+        {
+          "text": "に"
+        }
+      ],
+      "key": "l20_tokuni",
+      "chineseText": "特别，尤其"
+    },
+    {
+      "text": "おなかがすきます",
+      "reading": "おなかがすきます",
+      "meaning": "肚子饿了",
+      "slug": "onakagasukimasu",
+      "romaji": "onakagasukimasu",
+      "key": "l20_onakagasukimasu",
+      "chineseText": "肚子饿了"
+    }
+  ],
+  "missing_japanese": []
+}

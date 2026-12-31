@@ -1,0 +1,689 @@
+{
+  "lesson": "lesson8",
+  "number": 8,
+  "count": 54,
+  "reference_original": "/Users/bytedance/Documents/日语互动/assets/audio/lesson8-zh/reference-japanese.wav",
+  "reference_source": "Concatenation of first 12 currently used Japanese word MP3s, without voice synthesis",
+  "items": [
+    {
+      "text": "プレゼント",
+      "reading": "ぷれぜんと",
+      "meaning": "礼物",
+      "slug": "purezento",
+      "romaji": "purezento",
+      "key": "l8_purezento",
+      "chineseText": "礼物"
+    },
+    {
+      "text": "チケット",
+      "reading": "ちけっと",
+      "meaning": "票",
+      "slug": "chiketto",
+      "romaji": "chiketto",
+      "key": "l8_chiketto",
+      "chineseText": "票"
+    },
+    {
+      "text": "パンフレット",
+      "reading": "ぱんふれっと",
+      "meaning": "小册子",
+      "slug": "panfuretto",
+      "romaji": "panfuretto",
+      "key": "l8_panfuretto",
+      "chineseText": "小册子"
+    },
+    {
+      "text": "記念品",
+      "reading": "きねんひん",
+      "meaning": "纪念品",
+      "slug": "kinenhin",
+      "romaji": "kinenhin",
+      "key": "l8_kinenhin",
+      "chineseText": "纪念品"
+    },
+    {
+      "text": "スケジュール表",
+      "reading": "すけじゅーるひょう",
+      "meaning": "日程表",
+      "slug": "sukejuuruhyou",
+      "romaji": "sukejūruhyō",
+      "rubyParts": [
+        {
+          "text": "スケジュール"
+        },
+        {
+          "text": "表",
+          "reading": "ひょう"
+        }
+      ],
+      "key": "l8_sukejuuruhyou",
+      "chineseText": "日程表"
+    },
+    {
+      "text": "写真集",
+      "reading": "しゃしんしゅう",
+      "meaning": "影集；摄影集",
+      "slug": "shashinshuu",
+      "romaji": "shashinshuu",
+      "key": "l8_shashinshuu",
+      "chineseText": "影集，摄影集"
+    },
+    {
+      "text": "花",
+      "reading": "はな",
+      "meaning": "花",
+      "slug": "hana",
+      "romaji": "hana",
+      "key": "l8_hana",
+      "chineseText": "花"
+    },
+    {
+      "text": "お金",
+      "reading": "おかね",
+      "meaning": "钱",
+      "slug": "okane",
+      "romaji": "okane",
+      "rubyParts": [
+        {
+          "text": "お"
+        },
+        {
+          "text": "金",
+          "reading": "かね"
+        }
+      ],
+      "key": "l8_okane",
+      "chineseText": "钱"
+    },
+    {
+      "text": "ボールペン",
+      "reading": "ぼーるぺん",
+      "meaning": "圆珠笔",
+      "slug": "boorupen",
+      "romaji": "boorupen",
+      "key": "l8_boorupen",
+      "chineseText": "圆珠笔"
+    },
+    {
+      "text": "宿題",
+      "reading": "しゅくだい",
+      "meaning": "作业",
+      "slug": "shukudai",
+      "romaji": "shukudai",
+      "key": "l8_shukudai",
+      "chineseText": "作业"
+    },
+    {
+      "text": "航空便",
+      "reading": "こうくうびん",
+      "meaning": "航空邮件",
+      "slug": "koukuubin",
+      "romaji": "koukuubin",
+      "key": "l8_koukuubin",
+      "chineseText": "航空邮件"
+    },
+    {
+      "text": "速達",
+      "reading": "そくたつ",
+      "meaning": "快件；快递",
+      "slug": "sokutatsu",
+      "romaji": "sokutatsu",
+      "key": "l8_sokutatsu",
+      "chineseText": "快件，快递"
+    },
+    {
+      "text": "ファックス",
+      "reading": "ふぁっくす",
+      "meaning": "传真",
+      "slug": "fakkusu",
+      "romaji": "fakkusu",
+      "key": "l8_fakkusu",
+      "chineseText": "传真"
+    },
+    {
+      "text": "メール",
+      "reading": "めーる",
+      "meaning": "电子邮件",
+      "slug": "meeru",
+      "romaji": "meeru",
+      "key": "l8_meeru",
+      "chineseText": "电子邮件"
+    },
+    {
+      "text": "電話番号",
+      "reading": "でんわばんごう",
+      "meaning": "电话号码",
+      "slug": "denwabangou",
+      "romaji": "denwabangou",
+      "key": "l8_denwabangou",
+      "chineseText": "电话号码"
+    },
+    {
+      "text": "住所",
+      "reading": "じゅうしょ",
+      "meaning": "住址",
+      "slug": "juusho",
+      "romaji": "juusho",
+      "key": "l8_juusho",
+      "chineseText": "住址"
+    },
+    {
+      "text": "名前",
+      "reading": "なまえ",
+      "meaning": "姓名",
+      "slug": "namae",
+      "romaji": "namae",
+      "key": "l8_namae",
+      "chineseText": "姓名"
+    },
+    {
+      "text": "件",
+      "reading": "けん",
+      "meaning": "事情；事项",
+      "slug": "ken",
+      "romaji": "ken",
+      "key": "l8_ken",
+      "chineseText": "事情，事项"
+    },
+    {
+      "text": "新聞紙",
+      "reading": "しんぶんし",
+      "meaning": "报纸",
+      "slug": "shinbunshi",
+      "romaji": "shinbunshi",
+      "key": "l8_shinbunshi",
+      "chineseText": "报纸"
+    },
+    {
+      "text": "紙飛行機",
+      "reading": "かみひこうき",
+      "meaning": "纸飞机",
+      "slug": "kamihikouki",
+      "romaji": "kamihikouki",
+      "key": "l8_kamihikouki",
+      "chineseText": "纸飞机"
+    },
+    {
+      "text": "チョコレート",
+      "reading": "ちょこれーと",
+      "meaning": "巧克力",
+      "slug": "chokoreeto",
+      "romaji": "chokoreeto",
+      "key": "l8_chokoreeto",
+      "chineseText": "巧克力"
+    },
+    {
+      "text": "アイスクリーム",
+      "reading": "あいすくりーむ",
+      "meaning": "冰淇淋",
+      "slug": "aisukuriimu",
+      "romaji": "aisukuriimu",
+      "key": "l8_aisukuriimu",
+      "chineseText": "冰淇淋"
+    },
+    {
+      "text": "小麦粉",
+      "reading": "こむぎこ",
+      "meaning": "面粉",
+      "slug": "komugiko",
+      "romaji": "komugiko",
+      "key": "l8_komugiko",
+      "chineseText": "面粉"
+    },
+    {
+      "text": "はし",
+      "reading": "はし",
+      "meaning": "筷子",
+      "slug": "hashi",
+      "romaji": "hashi",
+      "key": "l8_hashi",
+      "chineseText": "筷子"
+    },
+    {
+      "text": "スプーン",
+      "reading": "すぷーん",
+      "meaning": "勺子",
+      "slug": "supuun",
+      "romaji": "supuun",
+      "key": "l8_supuun",
+      "chineseText": "勺子"
+    },
+    {
+      "text": "お兄さん",
+      "reading": "おにいさん",
+      "meaning": "哥哥",
+      "slug": "oniisan",
+      "romaji": "oniisan",
+      "rubyParts": [
+        {
+          "text": "お"
+        },
+        {
+          "text": "兄",
+          "reading": "にい"
+        },
+        {
+          "text": "さん"
+        }
+      ],
+      "key": "l8_oniisan",
+      "chineseText": "哥哥"
+    },
+    {
+      "text": "韓国語",
+      "reading": "かんこくご",
+      "meaning": "韩语",
+      "slug": "kankokugo",
+      "romaji": "kankokugo",
+      "key": "l8_kankokugo",
+      "chineseText": "韩语"
+    },
+    {
+      "text": "夕方",
+      "reading": "ゆうがた",
+      "meaning": "傍晚",
+      "slug": "yuugata",
+      "romaji": "yuugata",
+      "key": "l8_yuugata",
+      "chineseText": "傍晚"
+    },
+    {
+      "text": "昼休み",
+      "reading": "ひるやすみ",
+      "meaning": "午休",
+      "slug": "hiruyasumi",
+      "romaji": "hiruyasumi",
+      "rubyParts": [
+        {
+          "text": "昼休",
+          "reading": "ひるやす"
+        },
+        {
+          "text": "み"
+        }
+      ],
+      "key": "l8_hiruyasumi",
+      "chineseText": "午休"
+    },
+    {
+      "text": "もらいます",
+      "reading": "もらいます",
+      "meaning": "收到；得到",
+      "slug": "moraimasu",
+      "romaji": "moraimasu",
+      "key": "l8_moraimasu",
+      "chineseText": "收到，得到"
+    },
+    {
+      "text": "会います",
+      "reading": "あいます",
+      "meaning": "见面",
+      "slug": "aimasu",
+      "romaji": "aimasu",
+      "rubyParts": [
+        {
+          "text": "会",
+          "reading": "あ"
+        },
+        {
+          "text": "います"
+        }
+      ],
+      "key": "l8_aimasu",
+      "chineseText": "见面"
+    },
+    {
+      "text": "送ります",
+      "reading": "おくります",
+      "meaning": "寄；发送",
+      "slug": "okurimasu",
+      "romaji": "okurimasu",
+      "rubyParts": [
+        {
+          "text": "送",
+          "reading": "おく"
+        },
+        {
+          "text": "ります"
+        }
+      ],
+      "key": "l8_okurimasu",
+      "chineseText": "寄，发送"
+    },
+    {
+      "text": "作ります",
+      "reading": "つくります",
+      "meaning": "做；制作",
+      "slug": "tsukurimasu",
+      "romaji": "tsukurimasu",
+      "rubyParts": [
+        {
+          "text": "作",
+          "reading": "つく"
+        },
+        {
+          "text": "ります"
+        }
+      ],
+      "key": "l8_tsukurimasu",
+      "chineseText": "做，制作"
+    },
+    {
+      "text": "太ります",
+      "reading": "ふとります",
+      "meaning": "变胖",
+      "slug": "futorimasu",
+      "romaji": "futorimasu",
+      "rubyParts": [
+        {
+          "text": "太",
+          "reading": "ふと"
+        },
+        {
+          "text": "ります"
+        }
+      ],
+      "key": "l8_futorimasu",
+      "chineseText": "变胖"
+    },
+    {
+      "text": "出します",
+      "reading": "だします",
+      "meaning": "寄出（信件）",
+      "slug": "dashimasu",
+      "romaji": "dashimasu",
+      "rubyParts": [
+        {
+          "text": "出",
+          "reading": "だ"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l8_dashimasu",
+      "chineseText": "寄出"
+    },
+    {
+      "text": "届きます",
+      "reading": "とどきます",
+      "meaning": "送到；寄到",
+      "slug": "todokimasu",
+      "romaji": "todokimasu",
+      "rubyParts": [
+        {
+          "text": "届",
+          "reading": "とど"
+        },
+        {
+          "text": "きます"
+        }
+      ],
+      "key": "l8_todokimasu",
+      "chineseText": "送到，寄到"
+    },
+    {
+      "text": "かきます",
+      "reading": "かきます",
+      "meaning": "画",
+      "slug": "kakimasu",
+      "romaji": "kakimasu",
+      "key": "l8_kakimasu",
+      "chineseText": "画"
+    },
+    {
+      "text": "貸します",
+      "reading": "かします",
+      "meaning": "借出；借给别人",
+      "slug": "kashimasu",
+      "romaji": "kashimasu",
+      "rubyParts": [
+        {
+          "text": "貸",
+          "reading": "か"
+        },
+        {
+          "text": "します"
+        }
+      ],
+      "key": "l8_kashimasu",
+      "chineseText": "借出，借给别人"
+    },
+    {
+      "text": "習います",
+      "reading": "ならいます",
+      "meaning": "学习",
+      "slug": "naraimasu",
+      "romaji": "naraimasu",
+      "rubyParts": [
+        {
+          "text": "習",
+          "reading": "なら"
+        },
+        {
+          "text": "います"
+        }
+      ],
+      "key": "l8_naraimasu",
+      "chineseText": "学习"
+    },
+    {
+      "text": "あげます",
+      "reading": "あげます",
+      "meaning": "给别人",
+      "slug": "agemasu",
+      "romaji": "agemasu",
+      "key": "l8_agemasu",
+      "chineseText": "给别人"
+    },
+    {
+      "text": "かけます",
+      "reading": "かけます",
+      "meaning": "打电话",
+      "slug": "kakemasu",
+      "romaji": "kakemasu",
+      "key": "l8_kakemasu",
+      "chineseText": "打电话"
+    },
+    {
+      "text": "借ります",
+      "reading": "かります",
+      "meaning": "借入；向别人借",
+      "slug": "karimasu",
+      "romaji": "karimasu",
+      "rubyParts": [
+        {
+          "text": "借",
+          "reading": "か"
+        },
+        {
+          "text": "ります"
+        }
+      ],
+      "key": "l8_karimasu",
+      "chineseText": "借入，向别人借"
+    },
+    {
+      "text": "教えます",
+      "reading": "おしえます",
+      "meaning": "教；告诉",
+      "slug": "oshiemasu",
+      "romaji": "oshiemasu",
+      "rubyParts": [
+        {
+          "text": "教",
+          "reading": "おし"
+        },
+        {
+          "text": "えます"
+        }
+      ],
+      "key": "l8_oshiemasu",
+      "chineseText": "教，告诉"
+    },
+    {
+      "text": "もう",
+      "reading": "もう",
+      "meaning": "已经",
+      "slug": "mou",
+      "romaji": "mou",
+      "key": "l8_mou",
+      "chineseText": "已经"
+    },
+    {
+      "text": "さっき",
+      "reading": "さっき",
+      "meaning": "刚才",
+      "slug": "sakki",
+      "romaji": "sakki",
+      "key": "l8_sakki",
+      "chineseText": "刚才"
+    },
+    {
+      "text": "たった今",
+      "reading": "たったいま",
+      "meaning": "刚刚；就在刚才",
+      "slug": "tattaima",
+      "romaji": "tattaima",
+      "rubyParts": [
+        {
+          "text": "たった"
+        },
+        {
+          "text": "今",
+          "reading": "いま"
+        }
+      ],
+      "key": "l8_tattaima",
+      "chineseText": "刚刚，就在刚才"
+    },
+    {
+      "text": "もう一度",
+      "reading": "もういちど",
+      "meaning": "再一次",
+      "slug": "mouichido",
+      "romaji": "mouichido",
+      "rubyParts": [
+        {
+          "text": "もう"
+        },
+        {
+          "text": "一度",
+          "reading": "いちど"
+        }
+      ],
+      "key": "l8_mouichido",
+      "chineseText": "再一次"
+    },
+    {
+      "text": "前に",
+      "reading": "まえに",
+      "meaning": "以前",
+      "slug": "maeni",
+      "romaji": "maeni",
+      "rubyParts": [
+        {
+          "text": "前",
+          "reading": "まえ"
+        },
+        {
+          "text": "に"
+        }
+      ],
+      "key": "l8_maeni",
+      "chineseText": "以前"
+    },
+    {
+      "text": "陳",
+      "reading": "ちん",
+      "meaning": "陈（姓氏）",
+      "slug": "chin",
+      "romaji": "chin",
+      "key": "l8_chin",
+      "chineseText": "陈"
+    },
+    {
+      "text": "どうですか",
+      "reading": "どうですか",
+      "meaning": "怎么样？",
+      "slug": "doudesuka",
+      "romaji": "doudesuka",
+      "key": "l8_doudesuka",
+      "chineseText": "怎么样？"
+    },
+    {
+      "text": "お願いします",
+      "reading": "おねがいします",
+      "meaning": "拜托了；麻烦您",
+      "slug": "onegaishimasu",
+      "romaji": "onegaishimasu",
+      "rubyParts": [
+        {
+          "text": "お"
+        },
+        {
+          "text": "願",
+          "reading": "ねが"
+        },
+        {
+          "text": "いします"
+        }
+      ],
+      "key": "l8_onegaishimasu",
+      "chineseText": "拜托了，麻烦您"
+    },
+    {
+      "text": "分かりました",
+      "reading": "わかりました",
+      "meaning": "明白了",
+      "slug": "wakarimashita",
+      "romaji": "wakarimashita",
+      "rubyParts": [
+        {
+          "text": "分",
+          "reading": "わ"
+        },
+        {
+          "text": "かりました"
+        }
+      ],
+      "key": "l8_wakarimashita",
+      "chineseText": "明白了"
+    },
+    {
+      "text": "よかったです",
+      "reading": "よかったです",
+      "meaning": "太好了",
+      "slug": "yokattadesu",
+      "romaji": "yokattadesu",
+      "key": "l8_yokattadesu",
+      "chineseText": "太好了"
+    },
+    {
+      "text": "～様",
+      "reading": "～さま",
+      "meaning": "接在人名后表示尊敬，相当于“先生”或“女士”",
+      "slug": "sama",
+      "romaji": "~ sama",
+      "rubyParts": [
+        {
+          "text": "～"
+        },
+        {
+          "text": "様",
+          "reading": "～さま"
+        }
+      ],
+      "key": "l8_sama",
+      "chineseText": "接在人名后表示尊敬，相当于先生或女士"
+    }
+  ],
+  "missing_japanese": [
+    {
+      "key": "l8_sama",
+      "text": "～様",
+      "reading": "～さま",
+      "final_path": "/Users/bytedance/Documents/日语互动/assets/audio/words/l8-vocab-sama.mp3"
+    }
+  ]
+}
